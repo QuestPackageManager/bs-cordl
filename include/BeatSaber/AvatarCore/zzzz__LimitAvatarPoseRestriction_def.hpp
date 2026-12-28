@@ -173,6 +173,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::AvatarCore::LimitAvatarPoseRestriction_Parameters, ___maxHeadSquareDistanceFromCenter) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::AvatarCore::LimitAvatarPoseRestriction_Parameters, ___minHeadYPos) == 0x14, "Offset mismatch!");
@@ -193,6 +194,7 @@ static_assert(offsetof(::BeatSaber::AvatarCore::LimitAvatarPoseRestriction_Param
 
 static_assert(sizeof(::BeatSaber::AvatarCore::LimitAvatarPoseRestriction_Parameters) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::AvatarCore
 // Dependencies System.Object
 namespace BeatSaber::AvatarCore {
@@ -254,8 +256,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::AvatarCore::LimitAvatarPoseRestriction, ____parameters) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::AvatarCore::LimitAvatarPoseRestriction) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::AvatarCore

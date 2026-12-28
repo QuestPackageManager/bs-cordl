@@ -215,8 +215,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Input::OpenXRInput_SerializedGuid) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Input
 // Dependencies
 namespace UnityEngine::XR::OpenXR::Input {
@@ -248,12 +250,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Input::OpenXRInput_SerializedBinding, actionId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Input::OpenXRInput_SerializedBinding, path) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Input::OpenXRInput_SerializedBinding) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Input
 // [Flags]
 // Dependencies
@@ -314,10 +318,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Input::OpenXRInput_InputSourceNameFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Input::OpenXRInput_InputSourceNameFlags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Input
 // Dependencies UnityEngine.InputSystem.LowLevel.InputDeviceCommand
 namespace UnityEngine::XR::OpenXR::Input {
@@ -420,8 +426,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Input::OpenXRInput_GetInternalDeviceIdCommand) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Input
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -526,8 +534,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Input::OpenXRInput___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Input
 // Dependencies System.Object
 namespace UnityEngine::XR::OpenXR::Input {
@@ -743,6 +753,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Input::OpenXRInput) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Input

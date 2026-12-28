@@ -64,8 +64,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::XRInputSubsystem_BindingsMarshaller) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR
 // [NativeType(Header = "Modules/XR/Subsystems/Input/XRInputSubsystem.h")]
 // [UsedByNativeCode]
@@ -181,6 +183,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::XRInputSubsystem, ___trackingOriginUpdated) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::XRInputSubsystem, ___boundaryChanged) == 0x28, "Offset mismatch!");
@@ -189,4 +192,5 @@ static_assert(offsetof(::UnityEngine::XR::XRInputSubsystem, ___m_DeviceIdsCache)
 
 static_assert(sizeof(::UnityEngine::XR::XRInputSubsystem) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR

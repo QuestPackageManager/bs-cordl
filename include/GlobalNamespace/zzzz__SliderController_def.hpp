@@ -217,10 +217,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SliderController_LengthType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::SliderController_LengthType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies Zenject.MonoMemoryPool`1<TValue>
 namespace GlobalNamespace {
@@ -254,8 +256,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::Pool_SliderController_Short) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies Zenject.MonoMemoryPool`1<TValue>
 namespace GlobalNamespace {
@@ -289,8 +293,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::Pool_SliderController_Medium) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies Zenject.MonoMemoryPool`1<TValue>
 namespace GlobalNamespace {
@@ -324,8 +330,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::Pool_SliderController_Long) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -429,6 +437,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SliderController_Pool, ____variableMovementDataProvider) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SliderController_Pool, ____shortPool) == 0x18, "Offset mismatch!");
@@ -439,6 +448,7 @@ static_assert(offsetof(::GlobalNamespace::SliderController_Pool, ____longPool) =
 
 static_assert(sizeof(::GlobalNamespace::SliderController_Pool) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -564,6 +574,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SliderController__DissolveCoroutine_d__72, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SliderController__DissolveCoroutine_d__72, _____2__current) == 0x18, "Offset mismatch!");
@@ -574,6 +585,7 @@ static_assert(offsetof(::GlobalNamespace::SliderController__DissolveCoroutine_d_
 
 static_assert(sizeof(::GlobalNamespace::SliderController__DissolveCoroutine_d__72) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies SliderController::LengthType, SliderControllerBase, SliderSpawnData, UnityEngine.Color
 namespace GlobalNamespace {
@@ -1109,6 +1121,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SliderController, ____sliderIntensityEffect) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SliderController, ____sliderMeshController) == 0x40, "Offset mismatch!");
@@ -1163,4 +1176,5 @@ static_assert(offsetof(::GlobalNamespace::SliderController, ____closeSmoothedSab
 
 static_assert(sizeof(::GlobalNamespace::SliderController) == 0x118, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

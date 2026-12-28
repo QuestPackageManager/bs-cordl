@@ -111,6 +111,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRRaycaster_RaycastHit, graphic) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRRaycaster_RaycastHit, worldPos) == 0x8, "Offset mismatch!");
@@ -119,6 +120,7 @@ static_assert(offsetof(::GlobalNamespace::OVRRaycaster_RaycastHit, fromMouse) ==
 
 static_assert(sizeof(::GlobalNamespace::OVRRaycaster_RaycastHit) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -170,8 +172,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRRaycaster___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [RequireComponent(typeof(UnityEngine.Canvas))]
 // [HelpURL("https://developer.oculus.com/documentation/unity/unity-dronerage-example-scenes/")]
@@ -352,6 +356,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRRaycaster, ___pointer) == 0x48, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRRaycaster, ___sortOrder) == 0x50, "Offset mismatch!");
@@ -364,4 +369,5 @@ static_assert(offsetof(::GlobalNamespace::OVRRaycaster, ___m_RaycastResults) == 
 
 static_assert(sizeof(::GlobalNamespace::OVRRaycaster) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

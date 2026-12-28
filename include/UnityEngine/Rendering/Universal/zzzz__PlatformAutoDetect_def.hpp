@@ -129,6 +129,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PlatformAutoDetect_PlatformDetectionCache, ___isXRMobile) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PlatformAutoDetect_PlatformDetectionCache, ___isShaderAPIMobileDefined) == 0x11, "Offset mismatch!");
@@ -141,6 +142,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::PlatformAutoDetect_P
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PlatformAutoDetect_PlatformDetectionCache) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -185,8 +187,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PlatformAutoDetect___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object
 namespace UnityEngine::Rendering::Universal {
@@ -257,6 +261,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PlatformAutoDetect) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

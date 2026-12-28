@@ -157,6 +157,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::TlsStreamCipher, ___context) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::TlsStreamCipher, ___encryptCipher) == 0x18, "Offset mismatch!");
@@ -171,4 +172,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::TlsStreamCipher, ___use
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Tls::TlsStreamCipher) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Tls

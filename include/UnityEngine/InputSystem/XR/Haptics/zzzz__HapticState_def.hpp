@@ -70,10 +70,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::XR::Haptics::HapticState, _samplesQueued_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::XR::Haptics::HapticState, _samplesAvailable_k__BackingField) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::XR::Haptics::HapticState) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::XR::Haptics

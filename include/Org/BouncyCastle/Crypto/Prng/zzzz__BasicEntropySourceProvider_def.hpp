@@ -119,6 +119,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Prng::BasicEntropySourceProvider_BasicEntropySource, ___mSecureRandom) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Prng::BasicEntropySourceProvider_BasicEntropySource, ___mPredictionResistant) == 0x18, "Offset mismatch!");
@@ -127,6 +128,7 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Prng::BasicEntropySourceProv
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Prng::BasicEntropySourceProvider_BasicEntropySource) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Prng
 // Dependencies System.Object
 namespace Org::BouncyCastle::Crypto::Prng {
@@ -195,10 +197,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Prng::BasicEntropySourceProvider, ___mSecureRandom) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Prng::BasicEntropySourceProvider, ___mPredictionResistant) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Prng::BasicEntropySourceProvider) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Prng

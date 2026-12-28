@@ -174,6 +174,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::ZenjectSettings_SignalSettings, ____defaultSyncMode) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::ZenjectSettings_SignalSettings, ____missingHandlerDefaultResponse) == 0x14, "Offset mismatch!");
@@ -184,6 +185,7 @@ static_assert(offsetof(::Zenject::ZenjectSettings_SignalSettings, ____defaultAsy
 
 static_assert(sizeof(::Zenject::ZenjectSettings_SignalSettings) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [NoReflectionBaking]
 // [ZenjectAllowDuringValidation]
@@ -332,6 +334,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::ZenjectSettings, ____ensureDeterministicDestructionOrderOnApplicationQuit) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::ZenjectSettings, ____displayWarningWhenResolvingDuringInstall) == 0x11, "Offset mismatch!");
@@ -344,4 +347,5 @@ static_assert(offsetof(::Zenject::ZenjectSettings, ____signalSettings) == 0x20, 
 
 static_assert(sizeof(::Zenject::ZenjectSettings) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

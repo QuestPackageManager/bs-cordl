@@ -126,10 +126,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::NativeInputRuntime___c__DisplayClass10_0, ___value) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::LowLevel::NativeInputRuntime___c__DisplayClass10_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::LowLevel
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -179,10 +181,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::NativeInputRuntime___c__DisplayClass13_0, ___value) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::LowLevel::NativeInputRuntime___c__DisplayClass13_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::LowLevel
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -232,10 +236,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::NativeInputRuntime___c__DisplayClass7_0, ___value) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::LowLevel::NativeInputRuntime___c__DisplayClass7_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::LowLevel
 // Dependencies System.Object
 namespace UnityEngine::InputSystem::LowLevel {
@@ -507,6 +513,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::NativeInputRuntime, ___m_RunInBackground) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::NativeInputRuntime, ___m_ShutdownMethod) == 0x18, "Offset mismatch!");
@@ -523,4 +530,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::NativeInputRuntime,
 
 static_assert(sizeof(::UnityEngine::InputSystem::LowLevel::NativeInputRuntime) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::LowLevel

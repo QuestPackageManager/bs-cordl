@@ -74,8 +74,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TutorialReturnToMenuController, ____tutorialSceneSetupData) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::TutorialReturnToMenuController) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

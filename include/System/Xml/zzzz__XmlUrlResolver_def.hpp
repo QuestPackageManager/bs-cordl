@@ -116,6 +116,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlUrlResolver__GetEntityAsync_d__15, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlUrlResolver__GetEntityAsync_d__15, __t__builder) == 0x8, "Offset mismatch!");
@@ -130,6 +131,7 @@ static_assert(offsetof(::System::Xml::XmlUrlResolver__GetEntityAsync_d__15, __u_
 
 static_assert(sizeof(::System::Xml::XmlUrlResolver__GetEntityAsync_d__15) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Xml.XmlResolver
 namespace System::Xml {
@@ -221,6 +223,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlUrlResolver, ____credentials) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlUrlResolver, ____proxy) == 0x18, "Offset mismatch!");
@@ -229,4 +232,5 @@ static_assert(offsetof(::System::Xml::XmlUrlResolver, ____cachePolicy) == 0x20, 
 
 static_assert(sizeof(::System::Xml::XmlUrlResolver) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

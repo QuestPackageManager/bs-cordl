@@ -331,10 +331,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::ControlItem_InputControlLayout_Flags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::ControlItem_InputControlLayout_Flags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts
 // Dependencies UnityEngine.InputSystem.Layouts.InputControlLayout::ControlItem::Flags, UnityEngine.InputSystem.Utilities.FourCC, UnityEngine.InputSystem.Utilities.InternedString,
 // UnityEngine.InputSystem.Utilities.NameAndParameters, UnityEngine.InputSystem.Utilities.NamedValue, UnityEngine.InputSystem.Utilities.PrimitiveValue,
@@ -723,6 +725,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout_ControlItem, _name_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout_ControlItem, _layout_k__BackingField) == 0x10, "Offset mismatch!");
@@ -763,6 +766,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout_C
 
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::InputControlLayout_ControlItem) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -814,8 +818,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::ControlBuilder_Builder_InputControlLayout___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts
 // Dependencies
 namespace UnityEngine::InputSystem::Layouts {
@@ -906,12 +912,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::Builder_InputControlLayout_ControlBuilder, builder) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::Builder_InputControlLayout_ControlBuilder, index) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::Builder_InputControlLayout_ControlBuilder) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts
 // Dependencies System.Nullable`1<T>, System.Object, UnityEngine.InputSystem.InputControl, UnityEngine.InputSystem.Layouts.InputControlLayout::ControlItem, UnityEngine.InputSystem.Utilities.FourCC
 namespace UnityEngine::InputSystem::Layouts {
@@ -1165,6 +1173,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout_Builder, ____name_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout_Builder, ____displayName_k__BackingField) == 0x18, "Offset mismatch!");
@@ -1185,6 +1194,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout_B
 
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::InputControlLayout_Builder) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts
 // [Flags]
 // Dependencies
@@ -1253,10 +1263,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout_Flags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::InputControlLayout_Flags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts
 // Dependencies UnityEngine.InputSystem.Layouts.InputDeviceMatcher::MatcherJson
 namespace UnityEngine::InputSystem::Layouts {
@@ -1296,6 +1308,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout_LayoutJsonNameAndDescriptorOnly, name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout_LayoutJsonNameAndDescriptorOnly, extend) == 0x8, "Offset mismatch!");
@@ -1306,6 +1319,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout_L
 
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::InputControlLayout_LayoutJsonNameAndDescriptorOnly) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1377,8 +1391,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::LayoutJson_InputControlLayout___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts
 // Dependencies System.Object
 namespace UnityEngine::InputSystem::Layouts {
@@ -1697,6 +1713,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout_ControlItemJson, ___name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout_ControlItemJson, ___layout) == 0x18, "Offset mismatch!");
@@ -1745,6 +1762,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout_C
 
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::InputControlLayout_ControlItemJson) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts
 // Dependencies UnityEngine.InputSystem.Layouts.InputControlLayout::ControlItemJson
 namespace UnityEngine::InputSystem::Layouts {
@@ -1828,6 +1846,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout_LayoutJson, name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout_LayoutJson, extend) == 0x8, "Offset mismatch!");
@@ -1858,6 +1877,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout_L
 
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::InputControlLayout_LayoutJson) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1959,8 +1979,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::ControlItemJson_InputControlLayout___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts
 // Dependencies UnityEngine.InputSystem.Layouts.InputDeviceMatcher, UnityEngine.InputSystem.Utilities.InternedString
 namespace UnityEngine::InputSystem::Layouts {
@@ -1993,12 +2015,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::Collection_InputControlLayout_LayoutMatcher, layoutName) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::Collection_InputControlLayout_LayoutMatcher, deviceMatcher) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::Collection_InputControlLayout_LayoutMatcher) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts
 // Dependencies
 namespace UnityEngine::InputSystem::Layouts {
@@ -2030,12 +2054,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::Collection_InputControlLayout_PrecompiledLayout, factoryMethod) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::Collection_InputControlLayout_PrecompiledLayout, metadata) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::Collection_InputControlLayout_PrecompiledLayout) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts
 // Dependencies
 namespace UnityEngine::InputSystem::Layouts {
@@ -2169,6 +2195,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout_Collection, layoutTypes) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout_Collection, layoutStrings) == 0x8, "Offset mismatch!");
@@ -2187,6 +2214,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout_C
 
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::InputControlLayout_Collection) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.InputSystem.Layouts.InputControlLayout::Collection, UnityEngine.InputSystem.Utilities.InternedString
@@ -2396,6 +2424,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::Collection_InputControlLayout__GetBaseLayouts_d__24, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::Collection_InputControlLayout__GetBaseLayouts_d__24, _____2__current) == 0x18, "Offset mismatch!");
@@ -2416,6 +2445,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::Layouts::Collection_InputCont
 
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::Collection_InputControlLayout__GetBaseLayouts_d__24) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts
 // Dependencies System.Exception
 namespace UnityEngine::InputSystem::Layouts {
@@ -2489,10 +2519,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout_LayoutNotFoundException, ____layout_k__BackingField) == 0x90, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::InputControlLayout_LayoutNotFoundException) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts
 // Dependencies
 namespace UnityEngine::InputSystem::Layouts {
@@ -2529,10 +2561,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout_Cache, table) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::InputControlLayout_Cache) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts
 // Dependencies
 namespace UnityEngine::InputSystem::Layouts {
@@ -2569,10 +2603,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout_CacheRefInstance, valid) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::InputControlLayout_CacheRefInstance) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -2644,8 +2680,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::InputControlLayout___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts
 // [DefaultMember("Item")]
 // Dependencies System.Nullable`1<T>, System.Object, UnityEngine.InputSystem.Layouts.InputControlLayout::Cache, UnityEngine.InputSystem.Layouts.InputControlLayout::Collection,
@@ -3081,6 +3119,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout, ___m_Name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout, ___m_Type) == 0x20, "Offset mismatch!");
@@ -3109,4 +3148,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlLayout, 
 
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::InputControlLayout) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts

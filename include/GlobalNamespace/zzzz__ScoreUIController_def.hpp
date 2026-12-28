@@ -90,10 +90,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ScoreUIController_ScoreDisplayType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ScoreUIController_ScoreDisplayType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ScoreUIController::ScoreDisplayType, System.Object
 namespace GlobalNamespace {
@@ -139,10 +141,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ScoreUIController_InitData, ___scoreDisplayType) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ScoreUIController_InitData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/ScoreUIController")]
 // Dependencies UnityEngine.MonoBehaviour
@@ -262,6 +266,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ScoreUIController, ____scoreText) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ScoreUIController, ____scoreController) == 0x28, "Offset mismatch!");
@@ -272,4 +277,5 @@ static_assert(offsetof(::GlobalNamespace::ScoreUIController, ____stringBuilder) 
 
 static_assert(sizeof(::GlobalNamespace::ScoreUIController) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

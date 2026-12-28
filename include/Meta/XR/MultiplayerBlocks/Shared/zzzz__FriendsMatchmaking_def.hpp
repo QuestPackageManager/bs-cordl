@@ -185,10 +185,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking___c__DisplayClass21_0, ___tcs) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking___c__DisplayClass21_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -238,10 +240,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking___c__DisplayClass23_0, ___tcs) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking___c__DisplayClass23_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -291,10 +295,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking___c__DisplayClass28_0, ___tcs) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking___c__DisplayClass28_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -344,10 +350,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking___c__DisplayClass29_0, ___tcs) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking___c__DisplayClass29_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared
 // [CompilerGenerated]
 // Dependencies Meta.XR.MultiplayerBlocks.Shared.CustomMatchmaking::RoomOperationResult, System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -410,6 +418,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking__JoinRoom_d__25, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking__JoinRoom_d__25, __t__builder) == 0x8, "Offset mismatch!");
@@ -424,6 +433,7 @@ static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking__JoinRoom_d__25) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -484,6 +494,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking__OnJoinIntentReceived_d__31, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking__OnJoinIntentReceived_d__31, __t__builder) == 0x8, "Offset mismatch!");
@@ -496,6 +507,7 @@ static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking__OnJoinIntentReceived_d__31) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared
 // [CompilerGenerated]
 // Dependencies Meta.XR.MultiplayerBlocks.Shared.CustomMatchmaking::RoomOperationResult, System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -556,6 +568,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking__OnRoomOperationResult_d__24, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking__OnRoomOperationResult_d__24, __t__builder) == 0x8, "Offset mismatch!");
@@ -568,6 +581,7 @@ static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking__OnRoomOperationResult_d__24) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -633,6 +647,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking__RegisterGameRoom_d__27, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking__RegisterGameRoom_d__27, __t__builder) == 0x8, "Offset mismatch!");
@@ -649,6 +664,7 @@ static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking__RegisterGameRoom_d__27) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared
 // Dependencies UnityEngine.MonoBehaviour
 namespace Meta::XR::MultiplayerBlocks::Shared {
@@ -886,6 +902,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking, ___destinationApi) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking, ___inviteMessage) == 0x28, "Offset mismatch!");
@@ -902,4 +919,5 @@ static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::FriendsMatchmaking) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared

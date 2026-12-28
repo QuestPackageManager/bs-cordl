@@ -100,10 +100,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::QualitySettings_MainEffectOption, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Settings::QualitySettings_MainEffectOption) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings
 // Dependencies
 namespace BeatSaber::Settings {
@@ -155,10 +157,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::QualitySettings_BloomQuality, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Settings::QualitySettings_BloomQuality) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings
 // Dependencies
 namespace BeatSaber::Settings {
@@ -218,10 +222,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::QualitySettings_MirrorQuality, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Settings::QualitySettings_MirrorQuality) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings
 // Dependencies
 namespace BeatSaber::Settings {
@@ -277,10 +283,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::QualitySettings_ObstacleQuality, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Settings::QualitySettings_ObstacleQuality) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings
 // [AnalyticsSettingsStruct("graphics")]
 // Dependencies BeatSaber.Settings.QualitySettings::BloomQuality, BeatSaber.Settings.QualitySettings::MainEffectOption, BeatSaber.Settings.QualitySettings::MirrorQuality,
@@ -375,6 +383,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::QualitySettings, renderViewportScale) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Settings::QualitySettings, vrResolutionScale) == 0x4, "Offset mismatch!");
@@ -409,4 +418,5 @@ static_assert(offsetof(::BeatSaber::Settings::QualitySettings, maxNumberOfCutSou
 
 static_assert(sizeof(::BeatSaber::Settings::QualitySettings) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings

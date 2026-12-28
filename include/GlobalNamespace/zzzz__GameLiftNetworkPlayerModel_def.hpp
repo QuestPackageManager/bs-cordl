@@ -159,6 +159,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameLiftNetworkPlayerModel, ____gameLiftPlayerSessionProvider) == 0x108, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameLiftNetworkPlayerModel, ____cachedConnectToServerParams) == 0x110, "Offset mismatch!");
@@ -167,4 +168,5 @@ static_assert(offsetof(::GlobalNamespace::GameLiftNetworkPlayerModel, ____cached
 
 static_assert(sizeof(::GlobalNamespace::GameLiftNetworkPlayerModel) == 0x120, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

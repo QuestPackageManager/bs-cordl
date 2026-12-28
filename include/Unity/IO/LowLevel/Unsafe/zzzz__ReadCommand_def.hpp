@@ -46,6 +46,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::IO::LowLevel::Unsafe::ReadCommand, Buffer) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::IO::LowLevel::Unsafe::ReadCommand, Offset) == 0x8, "Offset mismatch!");
@@ -54,4 +55,5 @@ static_assert(offsetof(::Unity::IO::LowLevel::Unsafe::ReadCommand, Size) == 0x10
 
 static_assert(sizeof(::Unity::IO::LowLevel::Unsafe::ReadCommand) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::IO::LowLevel::Unsafe

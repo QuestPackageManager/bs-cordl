@@ -159,10 +159,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RTHandleSystem_ResizeMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::RTHandleSystem_ResizeMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -214,8 +216,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::RTHandleSystem___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.Vector2
@@ -265,10 +269,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RTHandleSystem___c__DisplayClass37_0, ___scaleFactor) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::RTHandleSystem___c__DisplayClass37_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -318,10 +324,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RTHandleSystem___c__DisplayClass41_0, ___scaleFunc) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::RTHandleSystem___c__DisplayClass41_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.Rendering.RTHandle, UnityEngine.Rendering.RTHandleProperties
 namespace UnityEngine::Rendering {
@@ -624,6 +632,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RTHandleSystem, ___m_HardwareDynamicResRequested) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RTHandleSystem, ___m_AutoSizedRTs) == 0x18, "Offset mismatch!");
@@ -640,4 +649,5 @@ static_assert(offsetof(::UnityEngine::Rendering::RTHandleSystem, ___m_MaxHeights
 
 static_assert(sizeof(::UnityEngine::Rendering::RTHandleSystem) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

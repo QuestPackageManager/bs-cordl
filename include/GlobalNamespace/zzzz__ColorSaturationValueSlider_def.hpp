@@ -179,6 +179,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ColorSaturationValueSlider, ____hue) == 0x12c, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ColorSaturationValueSlider, ____graphics) == 0x130, "Offset mismatch!");
@@ -191,4 +192,5 @@ static_assert(offsetof(::GlobalNamespace::ColorSaturationValueSlider, ___colorSa
 
 static_assert(sizeof(::GlobalNamespace::ColorSaturationValueSlider) == 0x160, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

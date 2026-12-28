@@ -78,12 +78,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::AttributeCollection_AttributeEntry, type) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::ComponentModel::AttributeCollection_AttributeEntry, index) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::System::ComponentModel::AttributeCollection_AttributeEntry) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel
 // [DefaultMember("Item")]
 // Dependencies System.Attribute, System.ComponentModel.AttributeCollection::AttributeEntry, System.Object
@@ -235,6 +237,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::AttributeCollection, ____attributes) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::ComponentModel::AttributeCollection, ____foundAttributeTypes) == 0x18, "Offset mismatch!");
@@ -243,4 +246,5 @@ static_assert(offsetof(::System::ComponentModel::AttributeCollection, ____index)
 
 static_assert(sizeof(::System::ComponentModel::AttributeCollection) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel

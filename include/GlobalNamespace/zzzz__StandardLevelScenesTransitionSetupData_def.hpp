@@ -146,8 +146,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::StandardLevelScenesTransitionSetupData___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [NullableContext(2)]
 // [Nullable(0)]
@@ -487,6 +489,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::StandardLevelScenesTransitionSetupData, ___didFinishEvent) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::StandardLevelScenesTransitionSetupData, ____gameMode_k__BackingField) == 0x40, "Offset mismatch!");
@@ -511,4 +514,5 @@ static_assert(offsetof(::GlobalNamespace::StandardLevelScenesTransitionSetupData
 
 static_assert(sizeof(::GlobalNamespace::StandardLevelScenesTransitionSetupData) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

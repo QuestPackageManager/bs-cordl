@@ -128,6 +128,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::VolumeCollection, ___m_SortedVolumes) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::VolumeCollection, ___m_Volumes) == 0x18, "Offset mismatch!");
@@ -136,4 +137,5 @@ static_assert(offsetof(::UnityEngine::Rendering::VolumeCollection, ___m_SortNeed
 
 static_assert(sizeof(::UnityEngine::Rendering::VolumeCollection) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

@@ -118,6 +118,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::JetBrains::Annotations::MacroAttribute, ____Expression_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::JetBrains::Annotations::MacroAttribute, ____Editable_k__BackingField) == 0x18, "Offset mismatch!");
@@ -126,4 +127,5 @@ static_assert(offsetof(::JetBrains::Annotations::MacroAttribute, ____Target_k__B
 
 static_assert(sizeof(::JetBrains::Annotations::MacroAttribute) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace JetBrains::Annotations

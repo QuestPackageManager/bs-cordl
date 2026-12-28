@@ -297,6 +297,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Utilities::Zlib::InfCodes, ___mode) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Utilities::Zlib::InfCodes, ___len) == 0x14, "Offset mismatch!");
@@ -327,4 +328,5 @@ static_assert(offsetof(::Org::BouncyCastle::Utilities::Zlib::InfCodes, ___dtree_
 
 static_assert(sizeof(::Org::BouncyCastle::Utilities::Zlib::InfCodes) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Utilities::Zlib

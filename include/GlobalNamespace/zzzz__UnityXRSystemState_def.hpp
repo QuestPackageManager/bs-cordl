@@ -183,6 +183,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::UnityXRSystemState, ____onChangeStateEvent) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::UnityXRSystemState, ____userPresence) == 0x28, "Offset mismatch!");
@@ -193,4 +194,5 @@ static_assert(offsetof(::GlobalNamespace::UnityXRSystemState, ____hasVrFocus_k__
 
 static_assert(sizeof(::GlobalNamespace::UnityXRSystemState) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

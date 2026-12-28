@@ -92,6 +92,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapObjectRecorder_ObjectCounts, note) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapObjectRecorder_ObjectCounts, bomb) == 0x4, "Offset mismatch!");
@@ -108,6 +109,7 @@ static_assert(offsetof(::GlobalNamespace::BeatmapObjectRecorder_ObjectCounts, ob
 
 static_assert(sizeof(::GlobalNamespace::BeatmapObjectRecorder_ObjectCounts) == 0x1c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapObjectRecorder::ObjectCounts, System.Object
 namespace GlobalNamespace {
@@ -222,6 +224,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapObjectRecorder, ____samples) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapObjectRecorder, ____objectManager) == 0x18, "Offset mismatch!");
@@ -230,4 +233,5 @@ static_assert(offsetof(::GlobalNamespace::BeatmapObjectRecorder, ____objectCount
 
 static_assert(sizeof(::GlobalNamespace::BeatmapObjectRecorder) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

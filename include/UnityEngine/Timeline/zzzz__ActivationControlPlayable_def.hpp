@@ -102,10 +102,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::ActivationControlPlayable_PostPlaybackState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Timeline::ActivationControlPlayable_PostPlaybackState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // Dependencies
 namespace UnityEngine::Timeline {
@@ -161,10 +163,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::ActivationControlPlayable_InitialState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Timeline::ActivationControlPlayable_InitialState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // Dependencies UnityEngine.Playables.PlayableBehaviour, UnityEngine.Timeline.ActivationControlPlayable::InitialState, UnityEngine.Timeline.ActivationControlPlayable::PostPlaybackState
 namespace UnityEngine::Timeline {
@@ -257,6 +261,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::ActivationControlPlayable, ___gameObject) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Timeline::ActivationControlPlayable, ___postPlayback) == 0x18, "Offset mismatch!");
@@ -265,4 +270,5 @@ static_assert(offsetof(::UnityEngine::Timeline::ActivationControlPlayable, ___m_
 
 static_assert(sizeof(::UnityEngine::Timeline::ActivationControlPlayable) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline

@@ -158,6 +158,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PageControl, ____content) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PageControl, ____spacing) == 0x28, "Offset mismatch!");
@@ -174,4 +175,5 @@ static_assert(offsetof(::GlobalNamespace::PageControl, ____pagesCount) == 0x4c, 
 
 static_assert(sizeof(::GlobalNamespace::PageControl) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

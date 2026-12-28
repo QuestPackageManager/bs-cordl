@@ -238,6 +238,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::ServicePointScheduler_ConnectionGroup, ____Scheduler_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::ServicePointScheduler_ConnectionGroup, ____Name_k__BackingField) == 0x18, "Offset mismatch!");
@@ -250,6 +251,7 @@ static_assert(offsetof(::System::Net::ServicePointScheduler_ConnectionGroup, ___
 
 static_assert(sizeof(::System::Net::ServicePointScheduler_ConnectionGroup) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -301,8 +303,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::AsyncManualResetEvent_ServicePointScheduler___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Object
 namespace System::Net {
@@ -359,10 +363,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::ServicePointScheduler_AsyncManualResetEvent, ___m_tcs) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::ServicePointScheduler_AsyncManualResetEvent) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>, System.ValueTuple`2<T1, T2>,
@@ -442,6 +448,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::ServicePointScheduler__RunScheduler_d__32, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::ServicePointScheduler__RunScheduler_d__32, __t__builder) == 0x8, "Offset mismatch!");
@@ -462,6 +469,7 @@ static_assert(offsetof(::System::Net::ServicePointScheduler__RunScheduler_d__32,
 
 static_assert(sizeof(::System::Net::ServicePointScheduler__RunScheduler_d__32) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>
@@ -529,6 +537,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::ServicePointScheduler__WaitAsync_d__46, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::ServicePointScheduler__WaitAsync_d__46, __t__builder) == 0x8, "Offset mismatch!");
@@ -545,6 +554,7 @@ static_assert(offsetof(::System::Net::ServicePointScheduler__WaitAsync_d__46, __
 
 static_assert(sizeof(::System::Net::ServicePointScheduler__WaitAsync_d__46) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.DateTime, System.Object
 namespace System::Net {
@@ -820,6 +830,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::ServicePointScheduler, ____ServicePoint_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::ServicePointScheduler, ___running) == 0x18, "Offset mismatch!");
@@ -846,4 +857,5 @@ static_assert(offsetof(::System::Net::ServicePointScheduler, ____cordl_ID) == 0x
 
 static_assert(sizeof(::System::Net::ServicePointScheduler) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

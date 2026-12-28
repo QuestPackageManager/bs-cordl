@@ -226,6 +226,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightGroupSO, ____groupName) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightGroupSO, ____groupDescription) == 0x20, "Offset mismatch!");
@@ -246,4 +247,5 @@ static_assert(offsetof(::GlobalNamespace::LightGroupSO, ____compositeLimits) == 
 
 static_assert(sizeof(::GlobalNamespace::LightGroupSO) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

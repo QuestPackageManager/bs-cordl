@@ -121,12 +121,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::ScopableBindingFinalizer___c__DisplayClass3_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::ScopableBindingFinalizer___c__DisplayClass3_0, ___container) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::ScopableBindingFinalizer___c__DisplayClass3_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -195,12 +197,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::ScopableBindingFinalizer___c__DisplayClass4_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::ScopableBindingFinalizer___c__DisplayClass4_0, ___container) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::ScopableBindingFinalizer___c__DisplayClass4_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [NoReflectionBaking]
 // Dependencies Zenject.ProviderBindingFinalizer
@@ -261,8 +265,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::ScopableBindingFinalizer, ____providerFactory) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::ScopableBindingFinalizer) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

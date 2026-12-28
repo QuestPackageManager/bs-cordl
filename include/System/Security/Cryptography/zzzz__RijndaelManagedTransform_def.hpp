@@ -400,6 +400,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Cryptography::RijndaelManagedTransform, ___m_cipherMode) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Cryptography::RijndaelManagedTransform, ___m_paddingValue) == 0x14, "Offset mismatch!");
@@ -438,4 +439,5 @@ static_assert(offsetof(::System::Security::Cryptography::RijndaelManagedTransfor
 
 static_assert(sizeof(::System::Security::Cryptography::RijndaelManagedTransform) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Cryptography

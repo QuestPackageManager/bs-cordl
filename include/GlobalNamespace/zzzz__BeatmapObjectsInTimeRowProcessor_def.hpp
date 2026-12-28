@@ -305,10 +305,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapObjectsInTimeRowProcessor_SliderTailData, ___slider) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BeatmapObjectsInTimeRowProcessor_SliderTailData) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -360,8 +362,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::BeatmapObjectsInTimeRowProcessor___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -411,10 +415,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapObjectsInTimeRowProcessor___c__DisplayClass17_0, ___currentTimeSliceTime) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BeatmapObjectsInTimeRowProcessor___c__DisplayClass17_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Collections.Generic.List`1<T>, System.Object
 namespace GlobalNamespace {
@@ -588,6 +594,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapObjectsInTimeRowProcessor, ____currentTimeSliceColorNotes) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapObjectsInTimeRowProcessor, ____currentTimeSliceAllNotesAndSliders) == 0x18, "Offset mismatch!");
@@ -602,4 +609,5 @@ static_assert(offsetof(::GlobalNamespace::BeatmapObjectsInTimeRowProcessor, ____
 
 static_assert(sizeof(::GlobalNamespace::BeatmapObjectsInTimeRowProcessor) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

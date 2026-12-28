@@ -251,6 +251,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::XR::OpenVR::OpenVRHMD, ____deviceVelocity_k__BackingField) == 0x1d8, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::XR::OpenVR::OpenVRHMD, ____deviceAngularVelocity_k__BackingField) == 0x1e0, "Offset mismatch!");
@@ -269,4 +270,5 @@ static_assert(offsetof(::Unity::XR::OpenVR::OpenVRHMD, ____centerEyeAngularVeloc
 
 static_assert(sizeof(::Unity::XR::OpenVR::OpenVRHMD) == 0x218, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::XR::OpenVR

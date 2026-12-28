@@ -174,12 +174,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::LensFlareCommonSRP_LensFlareCompInfo, ___index) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::LensFlareCommonSRP_LensFlareCompInfo, ___comp) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::LensFlareCommonSRP_LensFlareCompInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -229,10 +231,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::LensFlareCommonSRP___c__DisplayClass56_0, ___newData) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::LensFlareCommonSRP___c__DisplayClass56_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -282,10 +286,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::LensFlareCommonSRP___c__DisplayClass57_0, ___data) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::LensFlareCommonSRP___c__DisplayClass57_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies UnityEngine.Vector2
@@ -336,6 +342,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::LensFlareCommonSRP___c__DisplayClass80_0, screenPos) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::LensFlareCommonSRP___c__DisplayClass80_0, position) == 0x8, "Offset mismatch!");
@@ -352,6 +359,7 @@ static_assert(offsetof(::UnityEngine::Rendering::LensFlareCommonSRP___c__Display
 
 static_assert(sizeof(::UnityEngine::Rendering::LensFlareCommonSRP___c__DisplayClass80_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -882,6 +890,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::LensFlareCommonSRP) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

@@ -72,10 +72,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::InclusiveRange, start) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::InclusiveRange, end) == 0x2, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::InclusiveRange) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

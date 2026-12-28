@@ -63,8 +63,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEditor::Analytics::SendGameBuildAnalytic, ___navmesh_count) == 0x2c, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEditor::Analytics::SendGameBuildAnalytic) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEditor::Analytics

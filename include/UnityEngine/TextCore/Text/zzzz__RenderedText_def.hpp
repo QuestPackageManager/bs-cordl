@@ -122,6 +122,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::Text::RenderedText, value) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::Text::RenderedText, valueStart) == 0x8, "Offset mismatch!");
@@ -136,6 +137,7 @@ static_assert(offsetof(::UnityEngine::TextCore::Text::RenderedText, repeatCount)
 
 static_assert(sizeof(::UnityEngine::TextCore::Text::RenderedText) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::Text
 // Dependencies UnityEngine.TextCore.Text.RenderedText
 namespace UnityEngine::TextCore::Text {
@@ -185,6 +187,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::Text::RenderedText_Enumerator, m_Source) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::Text::RenderedText_Enumerator, m_Stage) == 0x20, "Offset mismatch!");
@@ -195,4 +198,5 @@ static_assert(offsetof(::UnityEngine::TextCore::Text::RenderedText_Enumerator, m
 
 static_assert(sizeof(::UnityEngine::TextCore::Text::RenderedText_Enumerator) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::Text

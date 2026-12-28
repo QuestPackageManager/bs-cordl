@@ -179,12 +179,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::Design::DesignerOptionCollection_DesignerOptionService_WrappedPropertyDescriptor, ___target) == 0x88, "Offset mismatch!");
 
 static_assert(offsetof(::System::ComponentModel::Design::DesignerOptionCollection_DesignerOptionService_WrappedPropertyDescriptor, ___property) == 0x90, "Offset mismatch!");
 
 static_assert(sizeof(::System::ComponentModel::Design::DesignerOptionCollection_DesignerOptionService_WrappedPropertyDescriptor) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel::Design
 // [DefaultMember("Item")]
 // [TypeConverter(typeof(System.ComponentModel.Design.DesignerOptionService::DesignerOptionConverter))]
@@ -318,6 +320,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::Design::DesignerOptionService_DesignerOptionCollection, ____service) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::ComponentModel::Design::DesignerOptionService_DesignerOptionCollection, ____name) == 0x18, "Offset mismatch!");
@@ -330,6 +333,7 @@ static_assert(offsetof(::System::ComponentModel::Design::DesignerOptionService_D
 
 static_assert(sizeof(::System::ComponentModel::Design::DesignerOptionService_DesignerOptionCollection) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel::Design
 // Dependencies System.ComponentModel.PropertyDescriptor
 namespace System::ComponentModel::Design {
@@ -406,10 +410,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::Design::DesignerOptionConverter_DesignerOptionService_OptionPropertyDescriptor, ____option) == 0x88, "Offset mismatch!");
 
 static_assert(sizeof(::System::ComponentModel::Design::DesignerOptionConverter_DesignerOptionService_OptionPropertyDescriptor) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel::Design
 // Dependencies System.ComponentModel.TypeConverter
 namespace System::ComponentModel::Design {
@@ -455,8 +461,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::ComponentModel::Design::DesignerOptionService_DesignerOptionConverter) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel::Design
 // Dependencies System.Object
 namespace System::ComponentModel::Design {
@@ -492,6 +500,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::ComponentModel::Design::DesignerOptionService) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel::Design

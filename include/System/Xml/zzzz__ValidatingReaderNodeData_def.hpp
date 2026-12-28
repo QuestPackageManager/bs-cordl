@@ -288,6 +288,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::ValidatingReaderNodeData, ___localName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::ValidatingReaderNodeData, ___namespaceUri) == 0x18, "Offset mismatch!");
@@ -312,4 +313,5 @@ static_assert(offsetof(::System::Xml::ValidatingReaderNodeData, ___linePos) == 0
 
 static_assert(sizeof(::System::Xml::ValidatingReaderNodeData) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

@@ -73,8 +73,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Resources::MissingSatelliteAssemblyException, ____cultureName) == 0x90, "Offset mismatch!");
 
 static_assert(sizeof(::System::Resources::MissingSatelliteAssemblyException) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Resources

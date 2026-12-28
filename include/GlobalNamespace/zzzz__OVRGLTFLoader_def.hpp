@@ -194,10 +194,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRGLTFLoader___c__DisplayClass26_0, ___task) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRGLTFLoader___c__DisplayClass26_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -359,6 +361,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRGLTFLoader__LoadGLBCoroutine_d__26, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRGLTFLoader__LoadGLBCoroutine_d__26, _____2__current) == 0x18, "Offset mismatch!");
@@ -375,6 +378,7 @@ static_assert(offsetof(::GlobalNamespace::OVRGLTFLoader__LoadGLBCoroutine_d__26,
 
 static_assert(sizeof(::GlobalNamespace::OVRGLTFLoader__LoadGLBCoroutine_d__26) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRSimpleJSON.JSONNode::Enumerator, System.Object
@@ -560,6 +564,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRGLTFLoader__LoadGLTF_d__37, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRGLTFLoader__LoadGLTF_d__37, _____2__current) == 0x18, "Offset mismatch!");
@@ -580,6 +585,7 @@ static_assert(offsetof(::GlobalNamespace::OVRGLTFLoader__LoadGLTF_d__37, ____pro
 
 static_assert(sizeof(::GlobalNamespace::OVRGLTFLoader__LoadGLTF_d__37) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRSimpleJSON.JSONNode::Enumerator, System.Object
@@ -729,6 +735,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRGLTFLoader__ProcessAnimations_d__48, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRGLTFLoader__ProcessAnimations_d__48, _____2__current) == 0x18, "Offset mismatch!");
@@ -743,6 +750,7 @@ static_assert(offsetof(::GlobalNamespace::OVRGLTFLoader__ProcessAnimations_d__48
 
 static_assert(sizeof(::GlobalNamespace::OVRGLTFLoader__ProcessAnimations_d__48) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRSimpleJSON.JSONNode::ValueEnumerator, System.Object
@@ -988,6 +996,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRGLTFLoader__ProcessNode_d__38, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRGLTFLoader__ProcessNode_d__38, _____2__current) == 0x18, "Offset mismatch!");
@@ -1018,6 +1027,7 @@ static_assert(offsetof(::GlobalNamespace::OVRGLTFLoader__ProcessNode_d__38, ____
 
 static_assert(sizeof(::GlobalNamespace::OVRGLTFLoader__ProcessNode_d__38) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRGLTFScene, OVRTextureQualityFiltering, System.Object, UnityEngine.GameObject, UnityEngine.Vector3, UnityEngine.Vector4
 namespace GlobalNamespace {
@@ -1395,6 +1405,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRGLTFLoader, ___m_deferredStream) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRGLTFLoader, ___m_jsonData) == 0x18, "Offset mismatch!");
@@ -1431,4 +1442,5 @@ static_assert(offsetof(::GlobalNamespace::OVRGLTFLoader, ____dataAccessor) == 0x
 
 static_assert(sizeof(::GlobalNamespace::OVRGLTFLoader) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

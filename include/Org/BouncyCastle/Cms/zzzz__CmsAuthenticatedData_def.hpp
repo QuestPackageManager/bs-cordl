@@ -177,6 +177,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Cms::CmsAuthenticatedData, ___recipientInfoStore) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Cms::CmsAuthenticatedData, ___contentInfo) == 0x18, "Offset mismatch!");
@@ -191,4 +192,5 @@ static_assert(offsetof(::Org::BouncyCastle::Cms::CmsAuthenticatedData, ___mac) =
 
 static_assert(sizeof(::Org::BouncyCastle::Cms::CmsAuthenticatedData) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Cms

@@ -181,6 +181,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BindingUpdater_CastDataSourceVisitor, ____Binding_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::BindingUpdater_CastDataSourceVisitor, ____bindingContext_k__BackingField) == 0x18, "Offset mismatch!");
@@ -189,6 +190,7 @@ static_assert(offsetof(::UnityEngine::UIElements::BindingUpdater_CastDataSourceV
 
 static_assert(sizeof(::UnityEngine::UIElements::BindingUpdater_CastDataSourceVisitor) == 0x160, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies Unity.Properties.PathVisitor, UnityEngine.UIElements.BindingContext, UnityEngine.UIElements.BindingResult, UnityEngine.UIElements.BindingUpdateStage
 namespace UnityEngine::UIElements {
@@ -326,6 +328,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BindingUpdater_UIPathVisitor, ____binding_k__BackingField) == 0xb8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::BindingUpdater_UIPathVisitor, ____direction_k__BackingField) == 0xc0, "Offset mismatch!");
@@ -336,6 +339,7 @@ static_assert(offsetof(::UnityEngine::UIElements::BindingUpdater_UIPathVisitor, 
 
 static_assert(sizeof(::UnityEngine::UIElements::BindingUpdater_UIPathVisitor) == 0x210, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object
 namespace UnityEngine::UIElements {
@@ -443,6 +447,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::BindingUpdater) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

@@ -119,6 +119,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameObjectIntSwitchEventEffect_GameObjectValueList, ___value) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameObjectIntSwitchEventEffect_GameObjectValueList, ___gameObjects) == 0x18, "Offset mismatch!");
@@ -127,6 +128,7 @@ static_assert(offsetof(::GlobalNamespace::GameObjectIntSwitchEventEffect_GameObj
 
 static_assert(sizeof(::GlobalNamespace::GameObjectIntSwitchEventEffect_GameObjectValueList) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BasicBeatmapEventType, GameObjectIntSwitchEventEffect::GameObjectValueList, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -279,6 +281,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameObjectIntSwitchEventEffect, ____beatmapEventType) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameObjectIntSwitchEventEffect, ____ignoreOnFail) == 0x24, "Offset mismatch!");
@@ -297,4 +300,5 @@ static_assert(offsetof(::GlobalNamespace::GameObjectIntSwitchEventEffect, ____pr
 
 static_assert(sizeof(::GlobalNamespace::GameObjectIntSwitchEventEffect) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

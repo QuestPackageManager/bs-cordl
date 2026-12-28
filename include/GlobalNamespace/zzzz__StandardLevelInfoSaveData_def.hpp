@@ -196,6 +196,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::StandardLevelInfoSaveData_DifficultyBeatmap, ____difficulty) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::StandardLevelInfoSaveData_DifficultyBeatmap, ____difficultyRank) == 0x18, "Offset mismatch!");
@@ -212,6 +213,7 @@ static_assert(offsetof(::GlobalNamespace::StandardLevelInfoSaveData_DifficultyBe
 
 static_assert(sizeof(::GlobalNamespace::StandardLevelInfoSaveData_DifficultyBeatmap) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies StandardLevelInfoSaveData::DifficultyBeatmap, System.Object
 namespace GlobalNamespace {
@@ -283,12 +285,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::StandardLevelInfoSaveData_DifficultyBeatmapSet, ____beatmapCharacteristicName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::StandardLevelInfoSaveData_DifficultyBeatmapSet, ____difficultyBeatmaps) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::StandardLevelInfoSaveData_DifficultyBeatmapSet) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapLevelColorSchemeSaveData, StandardLevelInfoSaveData::DifficultyBeatmapSet, System.Object
 namespace GlobalNamespace {
@@ -673,6 +677,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::StandardLevelInfoSaveData, ____version) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::StandardLevelInfoSaveData, ____songName) == 0x18, "Offset mismatch!");
@@ -711,4 +716,5 @@ static_assert(offsetof(::GlobalNamespace::StandardLevelInfoSaveData, ____difficu
 
 static_assert(sizeof(::GlobalNamespace::StandardLevelInfoSaveData) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

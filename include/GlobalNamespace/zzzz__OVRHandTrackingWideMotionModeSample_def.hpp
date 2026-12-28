@@ -154,6 +154,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRHandTrackingWideMotionModeSample, ___fusionToggle) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRHandTrackingWideMotionModeSample, ___leftLinePointer) == 0x28, "Offset mismatch!");
@@ -168,4 +169,5 @@ static_assert(offsetof(::GlobalNamespace::OVRHandTrackingWideMotionModeSample, _
 
 static_assert(sizeof(::GlobalNamespace::OVRHandTrackingWideMotionModeSample) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

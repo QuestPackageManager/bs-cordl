@@ -111,6 +111,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NoteBigCuttableColliderSize, ____noteController) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::NoteBigCuttableColliderSize, ____boxCollider) == 0x28, "Offset mismatch!");
@@ -119,4 +120,5 @@ static_assert(offsetof(::GlobalNamespace::NoteBigCuttableColliderSize, ____defau
 
 static_assert(sizeof(::GlobalNamespace::NoteBigCuttableColliderSize) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

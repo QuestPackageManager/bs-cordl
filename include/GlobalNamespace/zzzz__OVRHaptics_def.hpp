@@ -176,8 +176,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRHaptics_Config) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -235,10 +237,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRHaptics_OVRHapticsChannel, ___m_output) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRHaptics_OVRHapticsChannel) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -318,12 +322,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRHapticsOutput_OVRHaptics_ClipPlaybackTracker, ____ReadCount_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRHapticsOutput_OVRHaptics_ClipPlaybackTracker, ____Clip_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRHapticsOutput_OVRHaptics_ClipPlaybackTracker) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -495,6 +501,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRHaptics_OVRHapticsOutput, ___m_lowLatencyMode) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRHaptics_OVRHapticsOutput, ___m_prevSamplesQueued) == 0x14, "Offset mismatch!");
@@ -517,6 +524,7 @@ static_assert(offsetof(::GlobalNamespace::OVRHaptics_OVRHapticsOutput, ___PrevSa
 
 static_assert(sizeof(::GlobalNamespace::OVRHaptics_OVRHapticsOutput) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [HelpURL("https://developer.oculus.com/documentation/unity/unity-haptics-apis/")]
 // Dependencies OVRHaptics::OVRHapticsChannel, OVRHaptics::OVRHapticsOutput, System.Object
@@ -583,6 +591,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRHaptics) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

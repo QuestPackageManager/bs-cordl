@@ -125,6 +125,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TextShadow, offset) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TextShadow, blurRadius) == 0x8, "Offset mismatch!");
@@ -133,6 +134,7 @@ static_assert(offsetof(::UnityEngine::UIElements::TextShadow, color) == 0xc, "Of
 
 static_assert(sizeof(::UnityEngine::UIElements::TextShadow) == 0x1c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies Unity.Properties.Property`2<TContainer, TValue>, UnityEngine.UIElements.TextShadow, UnityEngine.Vector2
 namespace UnityEngine::UIElements {
@@ -212,12 +214,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_TextShadow_OffsetProperty, ____Name_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_TextShadow_OffsetProperty, ____IsReadOnly_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::PropertyBag_TextShadow_OffsetProperty) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies Unity.Properties.Property`2<TContainer, TValue>, UnityEngine.UIElements.TextShadow
 namespace UnityEngine::UIElements {
@@ -297,12 +301,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_TextShadow_BlurRadiusProperty, ____Name_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_TextShadow_BlurRadiusProperty, ____IsReadOnly_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::PropertyBag_TextShadow_BlurRadiusProperty) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies Unity.Properties.Property`2<TContainer, TValue>, UnityEngine.Color, UnityEngine.UIElements.TextShadow
 namespace UnityEngine::UIElements {
@@ -382,12 +388,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_TextShadow_ColorProperty, ____Name_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_TextShadow_ColorProperty, ____IsReadOnly_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::PropertyBag_TextShadow_ColorProperty) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies Unity.Properties.ContainerPropertyBag`1<TContainer>, UnityEngine.UIElements.TextShadow
 namespace UnityEngine::UIElements {
@@ -427,6 +435,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::TextShadow_PropertyBag) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

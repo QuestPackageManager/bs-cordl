@@ -134,6 +134,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::AutoIncrementInt64, ____current) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::AutoIncrementInt64, ____seed) == 0x20, "Offset mismatch!");
@@ -142,4 +143,5 @@ static_assert(offsetof(::System::Data::AutoIncrementInt64, ____step) == 0x28, "O
 
 static_assert(sizeof(::System::Data::AutoIncrementInt64) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data

@@ -121,10 +121,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::PowerOfTwoTextureAtlas_BlitType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::PowerOfTwoTextureAtlas_BlitType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -177,8 +179,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::PowerOfTwoTextureAtlas___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.Texture2DAtlas
 namespace UnityEngine::Rendering {
@@ -315,10 +319,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::PowerOfTwoTextureAtlas, ___m_MipPadding) == 0x48, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::PowerOfTwoTextureAtlas, ___m_RequestedTextures) == 0x50, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::PowerOfTwoTextureAtlas) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

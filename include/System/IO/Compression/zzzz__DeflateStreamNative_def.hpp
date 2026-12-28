@@ -85,8 +85,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::IO::Compression::DeflateStreamNative_UnmanagedReadOrWrite) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO::Compression
 // Dependencies System.Runtime.InteropServices.SafeHandle
 namespace System::IO::Compression {
@@ -128,8 +130,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::IO::Compression::DeflateStreamNative_SafeDeflateStreamHandle) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO::Compression
 // Dependencies System.Object, System.Runtime.InteropServices.GCHandle
 namespace System::IO::Compression {
@@ -302,6 +306,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::Compression::DeflateStreamNative, ___feeder) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::Compression::DeflateStreamNative, ___base_stream) == 0x18, "Offset mismatch!");
@@ -318,4 +323,5 @@ static_assert(offsetof(::System::IO::Compression::DeflateStreamNative, ___last_e
 
 static_assert(sizeof(::System::IO::Compression::DeflateStreamNative) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO::Compression

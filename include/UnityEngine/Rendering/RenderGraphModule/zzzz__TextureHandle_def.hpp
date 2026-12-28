@@ -132,10 +132,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RenderGraphModule::TextureHandle, handle) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RenderGraphModule::TextureHandle, builtin) == 0xc, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::RenderGraphModule::TextureHandle) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::RenderGraphModule

@@ -132,6 +132,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::EventCallbackRegistry_DynamicCallbackList, m_UseTrickleDown) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::EventCallbackRegistry_DynamicCallbackList, m_Callbacks) == 0x8, "Offset mismatch!");
@@ -144,6 +145,7 @@ static_assert(offsetof(::UnityEngine::UIElements::EventCallbackRegistry_DynamicC
 
 static_assert(sizeof(::UnityEngine::UIElements::EventCallbackRegistry_DynamicCallbackList) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object, UnityEngine.UIElements.EventBase`1<T>, UnityEngine.UIElements.EventCallbackRegistry::DynamicCallbackList
 namespace UnityEngine::UIElements {
@@ -242,10 +244,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::EventCallbackRegistry, ___m_TrickleDownCallbacks) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::EventCallbackRegistry, ___m_BubbleUpCallbacks) == 0x38, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::EventCallbackRegistry) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

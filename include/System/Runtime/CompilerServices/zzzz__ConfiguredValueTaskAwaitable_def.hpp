@@ -91,10 +91,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::CompilerServices::ConfiguredValueTaskAwaitable_ConfiguredValueTaskAwaiter, _value) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::CompilerServices::ConfiguredValueTaskAwaitable_ConfiguredValueTaskAwaiter) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::CompilerServices
 // [IsReadOnly]
 // Dependencies System.Threading.Tasks.ValueTask
@@ -131,8 +133,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::CompilerServices::ConfiguredValueTaskAwaitable, _value) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::CompilerServices::ConfiguredValueTaskAwaitable) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::CompilerServices

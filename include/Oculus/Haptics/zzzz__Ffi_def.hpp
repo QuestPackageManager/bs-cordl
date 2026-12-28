@@ -196,10 +196,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Oculus::Haptics::Ffi_Result, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Oculus::Haptics::Ffi_Result) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Haptics
 // Dependencies
 namespace Oculus::Haptics {
@@ -234,6 +236,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Oculus::Haptics::Ffi_SdkVersion, major) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Oculus::Haptics::Ffi_SdkVersion, minor) == 0x2, "Offset mismatch!");
@@ -242,6 +245,7 @@ static_assert(offsetof(::Oculus::Haptics::Ffi_SdkVersion, patch) == 0x4, "Offset
 
 static_assert(sizeof(::Oculus::Haptics::Ffi_SdkVersion) == 0x6, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Haptics
 // Dependencies
 namespace Oculus::Haptics {
@@ -297,10 +301,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Oculus::Haptics::Ffi_Controller, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Oculus::Haptics::Ffi_Controller) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Haptics
 // Dependencies
 namespace Oculus::Haptics {
@@ -364,10 +370,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Oculus::Haptics::Ffi_LogLevel, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Oculus::Haptics::Ffi_LogLevel) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Haptics
 // Dependencies System.MulticastDelegate
 namespace Oculus::Haptics {
@@ -410,8 +418,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Oculus::Haptics::Ffi_LogCallback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Haptics
 // Dependencies System.MulticastDelegate
 namespace Oculus::Haptics {
@@ -455,8 +465,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Oculus::Haptics::Ffi_HapticsSdkPlayCallback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Haptics
 // Dependencies
 namespace Oculus::Haptics {
@@ -488,12 +500,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Oculus::Haptics::Ffi_NullBackendStatistics, stream_count) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Oculus::Haptics::Ffi_NullBackendStatistics, play_call_count) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::Oculus::Haptics::Ffi_NullBackendStatistics) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Haptics
 // Dependencies System.Object
 namespace Oculus::Haptics {
@@ -655,6 +669,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Oculus::Haptics::Ffi) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Haptics

@@ -160,6 +160,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::Platform::Oculus::OculusPlatform__InitializeUserAsync_d__27, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::Platform::Oculus::OculusPlatform__InitializeUserAsync_d__27, __t__builder) == 0x8, "Offset mismatch!");
@@ -172,6 +173,7 @@ static_assert(offsetof(::OculusStudios::Platform::Oculus::OculusPlatform__Initia
 
 static_assert(sizeof(::OculusStudios::Platform::Oculus::OculusPlatform__InitializeUserAsync_d__27) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::Platform::Oculus
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -241,6 +243,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::Platform::Oculus::OculusPlatform__OculusStudios_Platform_Core_IPlatformInternal_InitializeAsync_d__19, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::Platform::Oculus::OculusPlatform__OculusStudios_Platform_Core_IPlatformInternal_InitializeAsync_d__19, __t__builder) == 0x8, "Offset mismatch!");
@@ -257,6 +260,7 @@ static_assert(offsetof(::OculusStudios::Platform::Oculus::OculusPlatform__Oculus
 
 static_assert(sizeof(::OculusStudios::Platform::Oculus::OculusPlatform__OculusStudios_Platform_Core_IPlatformInternal_InitializeAsync_d__19) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::Platform::Oculus
 // Dependencies System.Object
 namespace OculusStudios::Platform::Oculus {
@@ -468,6 +472,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::Platform::Oculus::OculusPlatform, ___destinationRequestedEvent) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::Platform::Oculus::OculusPlatform, ___logger) == 0x18, "Offset mismatch!");
@@ -484,4 +489,5 @@ static_assert(offsetof(::OculusStudios::Platform::Oculus::OculusPlatform, ___las
 
 static_assert(sizeof(::OculusStudios::Platform::Oculus::OculusPlatform) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::Platform::Oculus

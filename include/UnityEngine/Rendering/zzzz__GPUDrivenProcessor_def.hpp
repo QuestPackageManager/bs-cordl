@@ -108,8 +108,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::GPUDrivenProcessor_BindingsMarshaller) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -159,8 +161,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::GPUDrivenProcessor___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [NativeHeader("Runtime/Camera/GPUDrivenProcessor.h")]
 // [RequiredByNativeCode]
@@ -355,6 +359,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUDrivenProcessor, ___m_Ptr) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GPUDrivenProcessor, ____scratchMeshes_k__BackingField) == 0x18, "Offset mismatch!");
@@ -363,4 +368,5 @@ static_assert(offsetof(::UnityEngine::Rendering::GPUDrivenProcessor, ____scratch
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUDrivenProcessor) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

@@ -189,6 +189,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::ManualResetEventSlim, ___m_lock) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Threading::ManualResetEventSlim, ___m_eventObj) == 0x18, "Offset mismatch!");
@@ -197,4 +198,5 @@ static_assert(offsetof(::System::Threading::ManualResetEventSlim, ___m_combinedS
 
 static_assert(sizeof(::System::Threading::ManualResetEventSlim) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading

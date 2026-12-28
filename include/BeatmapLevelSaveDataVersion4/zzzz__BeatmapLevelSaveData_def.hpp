@@ -93,6 +93,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapLevelSaveDataVersion4::BeatmapLevelSaveData_SongData, title) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatmapLevelSaveDataVersion4::BeatmapLevelSaveData_SongData, subTitle) == 0x8, "Offset mismatch!");
@@ -101,6 +102,7 @@ static_assert(offsetof(::BeatmapLevelSaveDataVersion4::BeatmapLevelSaveData_Song
 
 static_assert(sizeof(::BeatmapLevelSaveDataVersion4::BeatmapLevelSaveData_SongData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapLevelSaveDataVersion4
 // Dependencies
 namespace BeatmapLevelSaveDataVersion4 {
@@ -150,6 +152,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapLevelSaveDataVersion4::BeatmapLevelSaveData_AudioData, songFilename) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatmapLevelSaveDataVersion4::BeatmapLevelSaveData_AudioData, songDuration) == 0x8, "Offset mismatch!");
@@ -166,6 +169,7 @@ static_assert(offsetof(::BeatmapLevelSaveDataVersion4::BeatmapLevelSaveData_Audi
 
 static_assert(sizeof(::BeatmapLevelSaveDataVersion4::BeatmapLevelSaveData_AudioData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapLevelSaveDataVersion4
 // Dependencies System.Object
 namespace BeatmapLevelSaveDataVersion4 {
@@ -319,6 +323,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapLevelSaveDataVersion4::BeatmapLevelSaveData_ColorScheme, ___colorSchemeName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatmapLevelSaveDataVersion4::BeatmapLevelSaveData_ColorScheme, ___overrideNotes) == 0x18, "Offset mismatch!");
@@ -341,6 +346,7 @@ static_assert(offsetof(::BeatmapLevelSaveDataVersion4::BeatmapLevelSaveData_Colo
 
 static_assert(sizeof(::BeatmapLevelSaveDataVersion4::BeatmapLevelSaveData_ColorScheme) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapLevelSaveDataVersion4
 // Dependencies
 namespace BeatmapLevelSaveDataVersion4 {
@@ -372,12 +378,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapLevelSaveDataVersion4::BeatmapLevelSaveData_BeatmapAuthors, mappers) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatmapLevelSaveDataVersion4::BeatmapLevelSaveData_BeatmapAuthors, lighters) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::BeatmapLevelSaveDataVersion4::BeatmapLevelSaveData_BeatmapAuthors) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapLevelSaveDataVersion4
 // Dependencies BeatmapLevelSaveDataVersion4.BeatmapLevelSaveData::BeatmapAuthors, System.Object
 namespace BeatmapLevelSaveDataVersion4 {
@@ -519,6 +527,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapLevelSaveDataVersion4::BeatmapLevelSaveData_DifficultyBeatmap, ___characteristic) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatmapLevelSaveDataVersion4::BeatmapLevelSaveData_DifficultyBeatmap, ___difficulty) == 0x18, "Offset mismatch!");
@@ -539,6 +548,7 @@ static_assert(offsetof(::BeatmapLevelSaveDataVersion4::BeatmapLevelSaveData_Diff
 
 static_assert(sizeof(::BeatmapLevelSaveDataVersion4::BeatmapLevelSaveData_DifficultyBeatmap) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapLevelSaveDataVersion4
 // Dependencies BeatmapLevelSaveDataVersion4.BeatmapLevelSaveData::AudioData, BeatmapLevelSaveDataVersion4.BeatmapLevelSaveData::ColorScheme,
 // BeatmapLevelSaveDataVersion4.BeatmapLevelSaveData::DifficultyBeatmap, BeatmapLevelSaveDataVersion4.BeatmapLevelSaveData::SongData, System.Object
@@ -690,6 +700,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapLevelSaveDataVersion4::BeatmapLevelSaveData, ___version) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatmapLevelSaveDataVersion4::BeatmapLevelSaveData, ___song) == 0x18, "Offset mismatch!");
@@ -708,4 +719,5 @@ static_assert(offsetof(::BeatmapLevelSaveDataVersion4::BeatmapLevelSaveData, ___
 
 static_assert(sizeof(::BeatmapLevelSaveDataVersion4::BeatmapLevelSaveData) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapLevelSaveDataVersion4

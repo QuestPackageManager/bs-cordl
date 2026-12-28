@@ -148,6 +148,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::EventSystems::TouchInputModule, ___m_LastMousePosition) == 0x68, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::EventSystems::TouchInputModule, ___m_MousePosition) == 0x70, "Offset mismatch!");
@@ -158,4 +159,5 @@ static_assert(offsetof(::UnityEngine::EventSystems::TouchInputModule, ___m_Force
 
 static_assert(sizeof(::UnityEngine::EventSystems::TouchInputModule) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::EventSystems

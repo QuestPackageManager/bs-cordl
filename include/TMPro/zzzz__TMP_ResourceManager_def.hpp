@@ -78,6 +78,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_ResourceManager_FontAssetRef, nameHashCode) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_ResourceManager_FontAssetRef, familyNameHashCode) == 0x4, "Offset mismatch!");
@@ -90,6 +91,7 @@ static_assert(offsetof(::TMPro::TMP_ResourceManager_FontAssetRef, fontAsset) == 
 
 static_assert(sizeof(::TMPro::TMP_ResourceManager_FontAssetRef) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies System.Object
 namespace TMPro {
@@ -192,6 +194,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::TMPro::TMP_ResourceManager) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

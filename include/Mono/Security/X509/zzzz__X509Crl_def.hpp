@@ -131,6 +131,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Security::X509::X509Crl_X509CrlEntry, ___sn) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Security::X509::X509Crl_X509CrlEntry, ___revocationDate) == 0x18, "Offset mismatch!");
@@ -139,6 +140,7 @@ static_assert(offsetof(::Mono::Security::X509::X509Crl_X509CrlEntry, ___extensio
 
 static_assert(sizeof(::Mono::Security::X509::X509Crl_X509CrlEntry) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security::X509
 // [DefaultMember("Item")]
 // Dependencies System.DateTime, System.Object
@@ -336,6 +338,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Security::X509::X509Crl, ___issuer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Security::X509::X509Crl, ___version) == 0x18, "Offset mismatch!");
@@ -358,4 +361,5 @@ static_assert(offsetof(::Mono::Security::X509::X509Crl, ___hash_value) == 0x58, 
 
 static_assert(sizeof(::Mono::Security::X509::X509Crl) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security::X509

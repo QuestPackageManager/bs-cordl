@@ -123,8 +123,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Utils::AssemblyParser___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::Utils
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -178,6 +180,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Utils::AssemblyParser__LoadAssembliesMainThread_d__18, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Utils::AssemblyParser__LoadAssembliesMainThread_d__18, __t__builder) == 0x8, "Offset mismatch!");
@@ -188,6 +191,7 @@ static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Utils::AssemblyParser__Loa
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Utils::AssemblyParser__LoadAssembliesMainThread_d__18) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::Utils
 // Dependencies System.Object
 namespace Meta::XR::ImmersiveDebugger::Utils {
@@ -309,6 +313,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Utils::AssemblyParser) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::Utils

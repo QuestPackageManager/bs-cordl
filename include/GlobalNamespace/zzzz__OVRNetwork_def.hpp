@@ -115,6 +115,7 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRNetwork_FrameHeader, protocolIdentifier) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRNetwork_FrameHeader, payloadType) == 0x4, "Offset mismatch!");
@@ -123,6 +124,7 @@ static_assert(offsetof(::GlobalNamespace::OVRNetwork_FrameHeader, payloadLength)
 
 static_assert(sizeof(::GlobalNamespace::OVRNetwork_FrameHeader) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -210,6 +212,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRNetwork_OVRNetworkTcpServer, ___tcpListener) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRNetwork_OVRNetworkTcpServer, ___clientsLock) == 0x18, "Offset mismatch!");
@@ -218,6 +221,7 @@ static_assert(offsetof(::GlobalNamespace::OVRNetwork_OVRNetworkTcpServer, ___cli
 
 static_assert(sizeof(::GlobalNamespace::OVRNetwork_OVRNetworkTcpServer) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -273,10 +277,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRNetworkTcpClient_OVRNetwork_ConnectionState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRNetworkTcpClient_OVRNetwork_ConnectionState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -422,6 +428,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRNetwork_OVRNetworkTcpClient, ___connectionStateChangedCallback) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRNetwork_OVRNetworkTcpClient, ___payloadReceivedCallback) == 0x18, "Offset mismatch!");
@@ -438,6 +445,7 @@ static_assert(offsetof(::GlobalNamespace::OVRNetwork_OVRNetworkTcpClient, ___rea
 
 static_assert(sizeof(::GlobalNamespace::OVRNetwork_OVRNetworkTcpClient) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -486,6 +494,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRNetwork) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

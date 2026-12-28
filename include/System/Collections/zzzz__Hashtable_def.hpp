@@ -137,6 +137,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Collections::Hashtable_bucket, key) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Collections::Hashtable_bucket, val) == 0x8, "Offset mismatch!");
@@ -145,6 +146,7 @@ static_assert(offsetof(::System::Collections::Hashtable_bucket, hash_coll) == 0x
 
 static_assert(sizeof(::System::Collections::Hashtable_bucket) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections
 // Dependencies System.Object
 namespace System::Collections {
@@ -223,10 +225,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Collections::Hashtable_KeyCollection, ____hashtable) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Collections::Hashtable_KeyCollection) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections
 // Dependencies System.Object
 namespace System::Collections {
@@ -305,10 +309,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Collections::Hashtable_ValueCollection, ____hashtable) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Collections::Hashtable_ValueCollection) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections
 // Dependencies System.Object
 namespace System::Collections {
@@ -473,6 +479,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Collections::Hashtable_HashtableEnumerator, ____hashtable) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Collections::Hashtable_HashtableEnumerator, ____bucket) == 0x18, "Offset mismatch!");
@@ -489,6 +496,7 @@ static_assert(offsetof(::System::Collections::Hashtable_HashtableEnumerator, ___
 
 static_assert(sizeof(::System::Collections::Hashtable_HashtableEnumerator) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections
 // Dependencies System.Object
 namespace System::Collections {
@@ -517,8 +525,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Collections::Hashtable_HashtableDebugView) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections
 // [DefaultMember("Item")]
 // [DebuggerDisplay("Count = {Count}")]
@@ -914,6 +924,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Collections::Hashtable, ____buckets) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Collections::Hashtable, ____count) == 0x18, "Offset mismatch!");
@@ -938,4 +949,5 @@ static_assert(offsetof(::System::Collections::Hashtable, ____syncRoot) == 0x48, 
 
 static_assert(sizeof(::System::Collections::Hashtable) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections

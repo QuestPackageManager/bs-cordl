@@ -195,8 +195,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::LobbyGameStateController___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -279,6 +281,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LobbyGameStateController___c__DisplayClass98_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LobbyGameStateController___c__DisplayClass98_0, ___getGameStateAsyncTcs) == 0x18, "Offset mismatch!");
@@ -287,6 +290,7 @@ static_assert(offsetof(::GlobalNamespace::LobbyGameStateController___c__DisplayC
 
 static_assert(sizeof(::GlobalNamespace::LobbyGameStateController___c__DisplayClass98_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies CannotStartGameReason, DisconnectedReason, MultiplayerLobbyState, System.Object
 namespace GlobalNamespace {
@@ -1095,6 +1099,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LobbyGameStateController, ____lobbyPlayersDataModel) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LobbyGameStateController, ____playerDataModel) == 0x18, "Offset mismatch!");
@@ -1167,4 +1172,5 @@ static_assert(offsetof(::GlobalNamespace::LobbyGameStateController, ____selected
 
 static_assert(sizeof(::GlobalNamespace::LobbyGameStateController) == 0x110, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

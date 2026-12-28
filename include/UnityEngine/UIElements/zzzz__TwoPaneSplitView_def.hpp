@@ -91,8 +91,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::TwoPaneSplitView_UxmlFactory) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", false)]
 // Dependencies UnityEngine.UIElements.VisualElement::UxmlTraits
@@ -168,6 +170,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TwoPaneSplitView_UxmlTraits, ___m_FixedPaneIndex) == 0x88, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TwoPaneSplitView_UxmlTraits, ___m_FixedPaneInitialDimension) == 0x90, "Offset mismatch!");
@@ -176,6 +179,7 @@ static_assert(offsetof(::UnityEngine::UIElements::TwoPaneSplitView_UxmlTraits, _
 
 static_assert(sizeof(::UnityEngine::UIElements::TwoPaneSplitView_UxmlTraits) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.BindingId, UnityEngine.UIElements.TwoPaneSplitViewOrientation, UnityEngine.UIElements.VisualElement
 namespace UnityEngine::UIElements {
@@ -579,6 +583,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TwoPaneSplitView, ___m_LeftPane) == 0x2c8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TwoPaneSplitView, ___m_RightPane) == 0x2d0, "Offset mismatch!");
@@ -611,4 +616,5 @@ static_assert(offsetof(::UnityEngine::UIElements::TwoPaneSplitView, ___m_Resizer
 
 static_assert(sizeof(::UnityEngine::UIElements::TwoPaneSplitView) == 0x328, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

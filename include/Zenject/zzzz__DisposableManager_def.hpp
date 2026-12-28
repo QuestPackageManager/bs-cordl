@@ -123,12 +123,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::DisposableManager_DisposableInfo, Disposable) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::DisposableManager_DisposableInfo, Priority) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::DisposableManager_DisposableInfo) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // Dependencies System.Object
 namespace Zenject {
@@ -193,12 +195,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::DisposableManager_LateDisposableInfo, ___LateDisposable) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::DisposableManager_LateDisposableInfo, ___Priority) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::DisposableManager_LateDisposableInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -287,8 +291,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Zenject::DisposableManager___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -345,10 +351,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::DisposableManager___c__DisplayClass4_0, ___disposable) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::DisposableManager___c__DisplayClass4_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -405,10 +413,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::DisposableManager___c__DisplayClass4_1, ___lateDisposable) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::DisposableManager___c__DisplayClass4_1) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -465,10 +475,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::DisposableManager___c__DisplayClass9_0, ___disposable) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::DisposableManager___c__DisplayClass9_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // Dependencies System.Object
 namespace Zenject {
@@ -609,6 +621,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::DisposableManager, ____disposables) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::DisposableManager, ____lateDisposables) == 0x18, "Offset mismatch!");
@@ -619,4 +632,5 @@ static_assert(offsetof(::Zenject::DisposableManager, ____lateDisposed) == 0x21, 
 
 static_assert(sizeof(::Zenject::DisposableManager) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

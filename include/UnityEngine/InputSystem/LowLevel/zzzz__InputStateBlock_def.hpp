@@ -358,6 +358,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputStateBlock, _format_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputStateBlock, m_ByteOffset) == 0x4, "Offset mismatch!");
@@ -368,4 +369,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputStateBlock, _s
 
 static_assert(sizeof(::UnityEngine::InputSystem::LowLevel::InputStateBlock) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::LowLevel

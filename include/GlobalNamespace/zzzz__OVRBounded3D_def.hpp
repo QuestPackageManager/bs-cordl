@@ -152,8 +152,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRBounded3D, _Handle_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRBounded3D) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

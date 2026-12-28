@@ -168,10 +168,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::TimeSpanParse_ParseFailureKind, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Globalization::TimeSpanParse_ParseFailureKind) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization
 // [Flags]
 // Dependencies
@@ -236,10 +238,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::TimeSpanParse_TimeSpanStandardStyles, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Globalization::TimeSpanParse_TimeSpanStandardStyles) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization
 // Dependencies
 namespace System::Globalization {
@@ -303,10 +307,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::TimeSpanParse_TTT, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Globalization::TimeSpanParse_TTT) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization
 // [IsByRefLike]
 // [Obsolete("Types with embedded references are not supported in this version of your compiler.", true)]
@@ -362,6 +368,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::TimeSpanParse_TimeSpanToken, _ttt) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Globalization::TimeSpanParse_TimeSpanToken, _num) == 0x4, "Offset mismatch!");
@@ -372,6 +379,7 @@ static_assert(offsetof(::System::Globalization::TimeSpanParse_TimeSpanToken, _se
 
 static_assert(sizeof(::System::Globalization::TimeSpanParse_TimeSpanToken) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization
 // [Obsolete("Types with embedded references are not supported in this version of your compiler.", true)]
 // [IsByRefLike]
@@ -427,12 +435,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::TimeSpanParse_TimeSpanTokenizer, _value) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Globalization::TimeSpanParse_TimeSpanTokenizer, _pos) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Globalization::TimeSpanParse_TimeSpanTokenizer) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization
 // [IsByRefLike]
 // [Obsolete("Types with embedded references are not supported in this version of your compiler.", true)]
@@ -600,6 +610,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::TimeSpanParse_TimeSpanRawInfo, _lastSeenTTT) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Globalization::TimeSpanParse_TimeSpanRawInfo, _tokenCount) == 0x4, "Offset mismatch!");
@@ -644,6 +655,7 @@ static_assert(offsetof(::System::Globalization::TimeSpanParse_TimeSpanRawInfo, _
 
 static_assert(sizeof(::System::Globalization::TimeSpanParse_TimeSpanRawInfo) == 0x178, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization
 // Dependencies System.TimeSpan
 namespace System::Globalization {
@@ -681,12 +693,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::TimeSpanParse_TimeSpanResult, parsedTimeSpan) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Globalization::TimeSpanParse_TimeSpanResult, _throwOnFailure) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::System::Globalization::TimeSpanParse_TimeSpanResult) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization
 // [IsByRefLike]
 // [Obsolete("Types with embedded references are not supported in this version of your compiler.", true)]
@@ -745,6 +759,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::TimeSpanParse_StringParser, _str) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Globalization::TimeSpanParse_StringParser, _ch) == 0x10, "Offset mismatch!");
@@ -755,6 +770,7 @@ static_assert(offsetof(::System::Globalization::TimeSpanParse_StringParser, _len
 
 static_assert(sizeof(::System::Globalization::TimeSpanParse_StringParser) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization
 // Dependencies System.Object
 namespace System::Globalization {
@@ -863,6 +879,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Globalization::TimeSpanParse) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization

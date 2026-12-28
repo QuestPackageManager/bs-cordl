@@ -293,10 +293,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputManager_DeviceDisableScope, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputManager_DeviceDisableScope) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.Layouts.InputDeviceDescription
 namespace UnityEngine::InputSystem {
@@ -335,6 +337,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputManager_AvailableDevice, description) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputManager_AvailableDevice, deviceId) == 0x38, "Offset mismatch!");
@@ -345,6 +348,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputManager_AvailableDevice,
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputManager_AvailableDevice) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies
 namespace UnityEngine::InputSystem {
@@ -387,6 +391,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputManager_StateChangeMonitorTimeout, control) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputManager_StateChangeMonitorTimeout, time) == 0x8, "Offset mismatch!");
@@ -399,6 +404,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputManager_StateChangeMonit
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputManager_StateChangeMonitorTimeout) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies
 namespace UnityEngine::InputSystem {
@@ -438,6 +444,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputManager_StateChangeMonitorListener, control) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputManager_StateChangeMonitorListener, monitor) == 0x8, "Offset mismatch!");
@@ -448,6 +455,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputManager_StateChangeMonit
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputManager_StateChangeMonitorListener) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.DynamicBitfield, UnityEngine.InputSystem.InputManager::StateChangeMonitorListener, UnityEngine.InputSystem.Utilities.MemoryHelpers::BitRegion
 namespace UnityEngine::InputSystem {
@@ -515,6 +523,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputManager_StateChangeMonitorsForDevice, memoryRegions) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputManager_StateChangeMonitorsForDevice, listeners) == 0x8, "Offset mismatch!");
@@ -527,6 +536,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputManager_StateChangeMonit
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputManager_StateChangeMonitorsForDevice) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -578,8 +588,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::InputManager___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -881,6 +893,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputManager__ListControlLayouts_d__100, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputManager__ListControlLayouts_d__100, _____2__current) == 0x18, "Offset mismatch!");
@@ -903,6 +916,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputManager__ListControlLayo
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputManager__ListControlLayouts_d__100) == 0xe0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies System.Object, Unity.Profiling.ProfilerMarker, UnityEngine.InputSystem.InputControl, UnityEngine.InputSystem.InputDevice, UnityEngine.InputSystem.InputManager::AvailableDevice,
 // UnityEngine.InputSystem.InputManager::StateChangeMonitorTimeout, UnityEngine.InputSystem.InputManager::StateChangeMonitorsForDevice, UnityEngine.InputSystem.InputSettings::ScrollDeltaBehavior,
@@ -2161,6 +2175,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputManager, ___m_CustomTypesRegistered) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputManager, ___m_LayoutRegistrationVersion) == 0x14, "Offset mismatch!");
@@ -2255,4 +2270,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputManager, ___m_StateChang
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputManager) == 0x568, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem

@@ -142,6 +142,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::DefaultBinder_BinderState, ___m_argsMap) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::DefaultBinder_BinderState, ___m_originalSize) == 0x18, "Offset mismatch!");
@@ -150,6 +151,7 @@ static_assert(offsetof(::System::DefaultBinder_BinderState, ___m_isParamArray) =
 
 static_assert(sizeof(::System::DefaultBinder_BinderState) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // [Flags]
 // Dependencies
@@ -254,10 +256,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::DefaultBinder_Primitives, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::DefaultBinder_Primitives) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -309,8 +313,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::DefaultBinder___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies System.DefaultBinder::Primitives, System.Reflection.Binder
 namespace System {
@@ -436,6 +442,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::DefaultBinder) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

@@ -111,10 +111,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlDownloadManager___c__DisplayClass4_0, ___uri) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlDownloadManager___c__DisplayClass4_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>
@@ -189,6 +191,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlDownloadManager__GetNonFileStreamAsync_d__5, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlDownloadManager__GetNonFileStreamAsync_d__5, __t__builder) == 0x8, "Offset mismatch!");
@@ -209,6 +212,7 @@ static_assert(offsetof(::System::Xml::XmlDownloadManager__GetNonFileStreamAsync_
 
 static_assert(sizeof(::System::Xml::XmlDownloadManager__GetNonFileStreamAsync_d__5) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Object
 namespace System::Xml {
@@ -276,8 +280,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlDownloadManager, ___connections) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlDownloadManager) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

@@ -106,10 +106,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus_StatusCode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus_StatusCode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::NativeTypes
 // [IsReadOnly]
 // Dependencies UnityEngine.XR.OpenXR.NativeTypes.OpenXRResultStatus::StatusCode, UnityEngine.XR.OpenXR.NativeTypes.XrResult
@@ -213,10 +215,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus, _statusCode_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus, _nativeStatusCode_k__BackingField) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::NativeTypes

@@ -158,6 +158,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonObjectAttribute, ____memberSerialization) == 0x68, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonObjectAttribute, ____missingMemberHandling) == 0x6c, "Offset mismatch!");
@@ -168,4 +169,5 @@ static_assert(offsetof(::Newtonsoft::Json::JsonObjectAttribute, ____itemNullValu
 
 static_assert(sizeof(::Newtonsoft::Json::JsonObjectAttribute) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json

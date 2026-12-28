@@ -150,6 +150,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SimpleAudioPlayer, ____audioClip) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SimpleAudioPlayer, ____audioSource) == 0x28, "Offset mismatch!");
@@ -164,4 +165,5 @@ static_assert(offsetof(::GlobalNamespace::SimpleAudioPlayer, ____fadingIn) == 0x
 
 static_assert(sizeof(::GlobalNamespace::SimpleAudioPlayer) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

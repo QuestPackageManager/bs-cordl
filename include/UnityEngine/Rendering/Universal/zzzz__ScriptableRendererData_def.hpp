@@ -114,12 +114,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ScriptableRendererData_DebugShaderResources, ___debugReplacementPS) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ScriptableRendererData_DebugShaderResources, ___hdrDebugViewPS) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::ScriptableRendererData_DebugShaderResources) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [ReloadGroup]
 // [Obsolete("Probe volume debug resource are now in the ProbeVolumeDebugResources class. #from(2023.3)")]
@@ -248,6 +250,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ScriptableRendererData_ProbeVolumeResources, ___probeVolumeDebugShader) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ScriptableRendererData_ProbeVolumeResources, ___probeVolumeFragmentationDebugShader) == 0x18, "Offset mismatch!");
@@ -264,6 +267,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::ScriptableRendererDa
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::ScriptableRendererData_ProbeVolumeResources) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies UnityEngine.Rendering.Universal.ScriptableRendererFeature, UnityEngine.ScriptableObject
 namespace UnityEngine::Rendering::Universal {
@@ -465,6 +469,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ScriptableRendererData, ___debugShaders) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ScriptableRendererData, ___probeVolumeResources) == 0x20, "Offset mismatch!");
@@ -483,4 +488,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::ScriptableRendererDa
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::ScriptableRendererData) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

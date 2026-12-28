@@ -92,10 +92,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MovementBeatmapEventEffect_MovementData, ____localPositionOffset) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MovementBeatmapEventEffect_MovementData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/MovementBeatmapEventEffect")]
 // Dependencies BasicBeatmapEventType, MovementBeatmapEventEffect::MovementData, UnityEngine.MonoBehaviour, UnityEngine.Transform, UnityEngine.Vector3
@@ -292,6 +294,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MovementBeatmapEventEffect, ____beatmapEventType) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MovementBeatmapEventEffect, ____transitionSpeed) == 0x24, "Offset mismatch!");
@@ -316,4 +319,5 @@ static_assert(offsetof(::GlobalNamespace::MovementBeatmapEventEffect, ____beatma
 
 static_assert(sizeof(::GlobalNamespace::MovementBeatmapEventEffect) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

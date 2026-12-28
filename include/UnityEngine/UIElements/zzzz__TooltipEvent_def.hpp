@@ -69,8 +69,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::TooltipEvent___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [EventCategory((UnityEngine.UIElements.EventCategory)16)]
 // Dependencies UnityEngine.Rect, UnityEngine.UIElements.EventBase`1<T>
@@ -157,10 +159,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TooltipEvent, ____tooltip_k__BackingField) == 0x68, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TooltipEvent, ____rect_k__BackingField) == 0x70, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::TooltipEvent) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

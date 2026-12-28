@@ -196,6 +196,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::IO::CipherStream, ___stream) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::IO::CipherStream, ___inCipher) == 0x30, "Offset mismatch!");
@@ -210,4 +211,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::IO::CipherStream, ___inStrea
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::IO::CipherStream) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::IO

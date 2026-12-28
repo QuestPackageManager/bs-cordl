@@ -113,12 +113,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DirectionalLightWithIdsGroupEntry_GroupLightData, ____lightGroup) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DirectionalLightWithIdsGroupEntry_GroupLightData, ____groupIntensity) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::DirectionalLightWithIdsGroupEntry_GroupLightData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -188,12 +190,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DirectionalLightWithIdsGroupEntry_LightIntensitiesWithId, ____lightId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DirectionalLightWithIdsGroupEntry_LightIntensitiesWithId, ____intensity) == 0x14, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::DirectionalLightWithIdsGroupEntry_LightIntensitiesWithId) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ColorMixAndWeightingApproach, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -330,6 +334,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DirectionalLightWithIdsGroupEntry, ____directionalLightWithIds) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DirectionalLightWithIdsGroupEntry, ____groupLightData) == 0x28, "Offset mismatch!");
@@ -344,4 +349,5 @@ static_assert(offsetof(::GlobalNamespace::DirectionalLightWithIdsGroupEntry, ___
 
 static_assert(sizeof(::GlobalNamespace::DirectionalLightWithIdsGroupEntry) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

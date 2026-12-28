@@ -54,10 +54,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::CountingBloomFilter__m_Counters_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::CountingBloomFilter__m_Counters_e__FixedBuffer) == 0x4000, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.CountingBloomFilter::<m_Counters>e__FixedBuffer
 namespace UnityEngine::UIElements {
@@ -109,8 +111,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::CountingBloomFilter, m_Counters) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::CountingBloomFilter) == 0x4000, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

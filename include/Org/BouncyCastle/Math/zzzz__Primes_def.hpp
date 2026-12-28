@@ -120,12 +120,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Math::Primes_MROutput, ___mProvablyComposite) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Math::Primes_MROutput, ___mFactor) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Math::Primes_MROutput) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math
 // Dependencies System.Object
 namespace Org::BouncyCastle::Math {
@@ -210,6 +212,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Math::Primes_STOutput, ___mPrime) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Math::Primes_STOutput, ___mPrimeSeed) == 0x18, "Offset mismatch!");
@@ -218,6 +221,7 @@ static_assert(offsetof(::Org::BouncyCastle::Math::Primes_STOutput, ___mPrimeGenC
 
 static_assert(sizeof(::Org::BouncyCastle::Math::Primes_STOutput) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math
 // Dependencies System.Object
 namespace Org::BouncyCastle::Math {
@@ -327,6 +331,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Org::BouncyCastle::Math::Primes) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math

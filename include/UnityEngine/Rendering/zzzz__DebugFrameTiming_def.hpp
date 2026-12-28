@@ -266,6 +266,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugFrameTiming, ___m_FrameHistory) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugFrameTiming, ___m_BottleneckHistory) == 0x18, "Offset mismatch!");
@@ -280,4 +281,5 @@ static_assert(offsetof(::UnityEngine::Rendering::DebugFrameTiming, ___m_Sample) 
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugFrameTiming) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

@@ -179,6 +179,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Serialization::XmlSerializationReader_WriteCallbackInfo, ___Type) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Serialization::XmlSerializationReader_WriteCallbackInfo, ___TypeName) == 0x18, "Offset mismatch!");
@@ -189,6 +190,7 @@ static_assert(offsetof(::System::Xml::Serialization::XmlSerializationReader_Writ
 
 static_assert(sizeof(::System::Xml::Serialization::XmlSerializationReader_WriteCallbackInfo) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Serialization
 // Dependencies System.Object
 namespace System::Xml::Serialization {
@@ -294,6 +296,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Serialization::XmlSerializationReader_CollectionFixup, ___callback) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Serialization::XmlSerializationReader_CollectionFixup, ___collection) == 0x18, "Offset mismatch!");
@@ -304,6 +307,7 @@ static_assert(offsetof(::System::Xml::Serialization::XmlSerializationReader_Coll
 
 static_assert(sizeof(::System::Xml::Serialization::XmlSerializationReader_CollectionFixup) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Serialization
 // Dependencies System.Object
 namespace System::Xml::Serialization {
@@ -388,6 +392,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Serialization::XmlSerializationReader_Fixup, ___source) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Serialization::XmlSerializationReader_Fixup, ___ids) == 0x18, "Offset mismatch!");
@@ -396,6 +401,7 @@ static_assert(offsetof(::System::Xml::Serialization::XmlSerializationReader_Fixu
 
 static_assert(sizeof(::System::Xml::Serialization::XmlSerializationReader_Fixup) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Serialization
 // Dependencies System.Object
 namespace System::Xml::Serialization {
@@ -480,6 +486,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Serialization::XmlSerializationReader_CollectionItemFixup, ___list) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Serialization::XmlSerializationReader_CollectionItemFixup, ___index) == 0x18, "Offset mismatch!");
@@ -488,6 +495,7 @@ static_assert(offsetof(::System::Xml::Serialization::XmlSerializationReader_Coll
 
 static_assert(sizeof(::System::Xml::Serialization::XmlSerializationReader_CollectionItemFixup) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Serialization
 // [MonoTODO]
 // Dependencies System.Xml.Serialization.XmlSerializationGeneratedCode
@@ -984,6 +992,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Serialization::XmlSerializationReader, ___document) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Serialization::XmlSerializationReader, ___reader) == 0x18, "Offset mismatch!");
@@ -1036,4 +1045,5 @@ static_assert(offsetof(::System::Xml::Serialization::XmlSerializationReader, ___
 
 static_assert(sizeof(::System::Xml::Serialization::XmlSerializationReader) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Serialization

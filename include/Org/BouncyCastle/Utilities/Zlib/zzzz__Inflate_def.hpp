@@ -269,6 +269,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Utilities::Zlib::Inflate, ___mode) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Utilities::Zlib::Inflate, ___method) == 0x14, "Offset mismatch!");
@@ -287,4 +288,5 @@ static_assert(offsetof(::Org::BouncyCastle::Utilities::Zlib::Inflate, ___blocks)
 
 static_assert(sizeof(::Org::BouncyCastle::Utilities::Zlib::Inflate) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Utilities::Zlib

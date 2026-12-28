@@ -111,6 +111,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Experimental::Rendering::XRPassCreateInfo, renderTarget) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Experimental::Rendering::XRPassCreateInfo, renderTargetDesc) == 0x28, "Offset mismatch!");
@@ -147,4 +148,5 @@ static_assert(offsetof(::UnityEngine::Experimental::Rendering::XRPassCreateInfo,
 
 static_assert(sizeof(::UnityEngine::Experimental::Rendering::XRPassCreateInfo) == 0x810, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Experimental::Rendering

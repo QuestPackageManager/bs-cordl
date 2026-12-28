@@ -88,8 +88,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRResources__LoadSharedResource) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -134,8 +136,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRResources__GetResourceFullPath) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // Dependencies
 namespace OVR::OpenVR {
@@ -171,10 +175,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVR::OpenVR::IVRResources, LoadSharedResource) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OVR::OpenVR::IVRResources, GetResourceFullPath) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::OVR::OpenVR::IVRResources) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR

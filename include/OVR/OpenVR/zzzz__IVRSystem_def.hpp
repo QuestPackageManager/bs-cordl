@@ -510,8 +510,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetRecommendedRenderTargetSize) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -555,8 +557,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetProjectionMatrix) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -601,8 +605,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetProjectionRaw) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -647,8 +653,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__ComputeDistortion) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -692,8 +700,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetEyeToHeadTransform) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -737,8 +747,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetTimeSinceLastVsync) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -782,8 +794,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetD3D9AdapterIndex) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -827,8 +841,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetDXGIOutputInfo) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -873,8 +889,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetOutputDevice) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -918,8 +936,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__IsDisplayOnDesktop) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -963,8 +983,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__SetDisplayVisibility) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -1011,8 +1033,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetDeviceToAbsoluteTrackingPose) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -1056,8 +1080,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__ResetSeatedZeroPose) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -1101,8 +1127,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetSeatedZeroPoseToStandingAbsoluteTrackingPose) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -1146,8 +1174,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetRawZeroPoseToStandingAbsoluteTrackingPose) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -1193,8 +1223,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetSortedTrackedDeviceIndicesOfClass) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -1238,8 +1270,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetTrackedDeviceActivityLevel) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -1285,8 +1319,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__ApplyTransform) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -1330,8 +1366,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetTrackedDeviceIndexForControllerRole) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -1375,8 +1413,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetControllerRoleForTrackedDeviceIndex) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -1420,8 +1460,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetTrackedDeviceClass) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -1465,8 +1507,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__IsTrackedDeviceConnected) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -1511,8 +1555,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetBoolTrackedDeviceProperty) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -1557,8 +1603,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetFloatTrackedDeviceProperty) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -1603,8 +1651,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetInt32TrackedDeviceProperty) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -1649,8 +1699,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetUint64TrackedDeviceProperty) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -1695,8 +1747,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetMatrix34TrackedDeviceProperty) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -1742,8 +1796,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetArrayTrackedDeviceProperty) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -1789,8 +1845,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetStringTrackedDeviceProperty) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -1834,8 +1892,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetPropErrorNameFromEnum) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -1879,8 +1939,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__PollNextEvent) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -1925,8 +1987,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__PollNextEventWithPose) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -1970,8 +2034,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetEventTypeNameFromEnum) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -2015,8 +2081,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetHiddenAreaMesh) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -2061,8 +2129,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetControllerState) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -2109,8 +2179,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetControllerStateWithPose) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -2154,8 +2226,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__TriggerHapticPulse) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -2199,8 +2273,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetButtonIdNameFromEnum) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -2244,8 +2320,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__GetControllerAxisTypeNameFromEnum) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -2289,8 +2367,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__IsInputAvailable) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -2334,8 +2414,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__IsSteamVRDrawingControllers) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -2379,8 +2461,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__ShouldApplicationPause) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -2424,8 +2508,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__ShouldApplicationReduceRenderingWork) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -2470,8 +2556,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__DriverDebugRequest) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -2515,8 +2603,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__PerformFirmwareUpdate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -2560,8 +2650,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__AcknowledgeQuit_Exiting) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -2605,8 +2697,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::IVRSystem__AcknowledgeQuit_UserPrompt) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // Dependencies
 namespace OVR::OpenVR {
@@ -2932,6 +3026,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVR::OpenVR::IVRSystem, GetRecommendedRenderTargetSize) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OVR::OpenVR::IVRSystem, GetProjectionMatrix) == 0x8, "Offset mismatch!");
@@ -3028,4 +3123,5 @@ static_assert(offsetof(::OVR::OpenVR::IVRSystem, AcknowledgeQuit_UserPrompt) == 
 
 static_assert(sizeof(::OVR::OpenVR::IVRSystem) == 0x178, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR

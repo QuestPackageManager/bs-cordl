@@ -231,10 +231,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::BinaryNode_DataTypePrecedence, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Data::BinaryNode_DataTypePrecedence) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data
 // Dependencies System.Data.ExpressionNode
 namespace System::Data {
@@ -373,6 +375,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::BinaryNode, ____op) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::BinaryNode, ____left) == 0x20, "Offset mismatch!");
@@ -381,4 +384,5 @@ static_assert(offsetof(::System::Data::BinaryNode, ____right) == 0x28, "Offset m
 
 static_assert(sizeof(::System::Data::BinaryNode) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data

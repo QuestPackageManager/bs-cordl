@@ -300,6 +300,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Mathematics::double4x4, c0) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Mathematics::double4x4, c1) == 0x20, "Offset mismatch!");
@@ -310,4 +311,5 @@ static_assert(offsetof(::Unity::Mathematics::double4x4, c3) == 0x60, "Offset mis
 
 static_assert(sizeof(::Unity::Mathematics::double4x4) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Mathematics

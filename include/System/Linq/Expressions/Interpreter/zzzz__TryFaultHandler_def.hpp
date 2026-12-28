@@ -93,6 +93,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::TryFaultHandler, ___TryStartIndex) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::TryFaultHandler, ___TryEndIndex) == 0x14, "Offset mismatch!");
@@ -103,4 +104,5 @@ static_assert(offsetof(::System::Linq::Expressions::Interpreter::TryFaultHandler
 
 static_assert(sizeof(::System::Linq::Expressions::Interpreter::TryFaultHandler) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions::Interpreter

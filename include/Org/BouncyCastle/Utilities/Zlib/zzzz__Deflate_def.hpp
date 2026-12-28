@@ -121,6 +121,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Utilities::Zlib::Deflate_Config, ___good_length) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Utilities::Zlib::Deflate_Config, ___max_lazy) == 0x14, "Offset mismatch!");
@@ -133,6 +134,7 @@ static_assert(offsetof(::Org::BouncyCastle::Utilities::Zlib::Deflate_Config, ___
 
 static_assert(sizeof(::Org::BouncyCastle::Utilities::Zlib::Deflate_Config) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Utilities::Zlib
 // Dependencies Org.BouncyCastle.Utilities.Zlib.Deflate::Config, System.Object
 namespace Org::BouncyCastle::Utilities::Zlib {
@@ -1130,6 +1132,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Utilities::Zlib::Deflate, ___strm) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Utilities::Zlib::Deflate, ___status) == 0x18, "Offset mismatch!");
@@ -1244,4 +1247,5 @@ static_assert(offsetof(::Org::BouncyCastle::Utilities::Zlib::Deflate, ___bi_vali
 
 static_assert(sizeof(::Org::BouncyCastle::Utilities::Zlib::Deflate) == 0x130, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Utilities::Zlib

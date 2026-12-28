@@ -138,12 +138,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::FontDefinition, m_Font) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::FontDefinition, m_FontAsset) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::FontDefinition) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies Unity.Properties.Property`2<TContainer, TValue>, UnityEngine.UIElements.FontDefinition
 namespace UnityEngine::UIElements {
@@ -223,12 +225,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_FontDefinition_FontProperty, ____Name_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_FontDefinition_FontProperty, ____IsReadOnly_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::PropertyBag_FontDefinition_FontProperty) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies Unity.Properties.Property`2<TContainer, TValue>, UnityEngine.UIElements.FontDefinition
 namespace UnityEngine::UIElements {
@@ -308,12 +312,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_FontDefinition_FontAssetProperty, ____Name_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_FontDefinition_FontAssetProperty, ____IsReadOnly_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::PropertyBag_FontDefinition_FontAssetProperty) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies Unity.Properties.ContainerPropertyBag`1<TContainer>, UnityEngine.UIElements.FontDefinition
 namespace UnityEngine::UIElements {
@@ -351,6 +357,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::FontDefinition_PropertyBag) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

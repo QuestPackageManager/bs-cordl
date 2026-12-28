@@ -95,8 +95,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Runtime::Remoting::Lifetime::Lease_RenewalDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Remoting::Lifetime
 // Dependencies System.DateTime, System.MarshalByRefObject, System.Runtime.Remoting.Lifetime.LeaseState, System.TimeSpan
 namespace System::Runtime::Remoting::Lifetime {
@@ -267,6 +269,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Remoting::Lifetime::Lease, ____leaseExpireTime) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Remoting::Lifetime::Lease, ____currentState) == 0x20, "Offset mismatch!");
@@ -285,4 +288,5 @@ static_assert(offsetof(::System::Runtime::Remoting::Lifetime::Lease, ____renewal
 
 static_assert(sizeof(::System::Runtime::Remoting::Lifetime::Lease) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Remoting::Lifetime

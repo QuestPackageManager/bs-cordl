@@ -148,6 +148,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::SubManagerForAddon, ____dictionary) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::SubManagerForAddon, ____uiPanel) == 0x18, "Offset mismatch!");
@@ -156,4 +157,5 @@ static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::SubManagerForAddo
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Manager::SubManagerForAddon) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::Manager

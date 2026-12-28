@@ -71,10 +71,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::TempMeshAllocatorImpl_ThreadData, allocations) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::TempMeshAllocatorImpl_ThreadData) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies System.Object, System.Runtime.InteropServices.GCHandle, UnityEngine.UIElements.UIR.TempMeshAllocatorImpl::ThreadData
 namespace UnityEngine::UIElements::UIR {
@@ -210,6 +212,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::TempMeshAllocatorImpl, ___m_GCHandle) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::TempMeshAllocatorImpl, ___m_ThreadData) == 0x18, "Offset mismatch!");
@@ -222,4 +225,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::TempMeshAllocatorImpl, __
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::TempMeshAllocatorImpl) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

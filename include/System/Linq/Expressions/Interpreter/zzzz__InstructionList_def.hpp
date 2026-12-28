@@ -146,6 +146,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::DebugView_InstructionList_InstructionView, _index) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::DebugView_InstructionList_InstructionView, _stackDepth) == 0x4, "Offset mismatch!");
@@ -158,6 +159,7 @@ static_assert(offsetof(::System::Linq::Expressions::Interpreter::DebugView_Instr
 
 static_assert(sizeof(::System::Linq::Expressions::Interpreter::DebugView_InstructionList_InstructionView) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions::Interpreter
 // Dependencies System.Object
 namespace System::Linq::Expressions::Interpreter {
@@ -194,8 +196,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Interpreter::InstructionList_DebugView) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions::Interpreter
 // [DebuggerTypeProxy(typeof(System.Linq.Expressions.Interpreter.InstructionList::DebugView))]
 // Dependencies System.Linq.Expressions.Interpreter.Instruction, System.Linq.Expressions.Interpreter.RuntimeLabel, System.Object
@@ -801,6 +805,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::InstructionList, ____instructions) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::InstructionList, ____objects) == 0x18, "Offset mismatch!");
@@ -821,4 +826,5 @@ static_assert(offsetof(::System::Linq::Expressions::Interpreter::InstructionList
 
 static_assert(sizeof(::System::Linq::Expressions::Interpreter::InstructionList) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions::Interpreter

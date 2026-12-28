@@ -216,8 +216,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Blitter_BlitShaderIDs) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -353,10 +355,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Blitter_BlitShaderPassNames, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Blitter_BlitShaderPassNames) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -412,10 +416,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Blitter_BlitColorAndDepthPassNames, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Blitter_BlitColorAndDepthPassNames) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.Rendering.LocalKeyword
 namespace UnityEngine::Rendering {
@@ -734,6 +740,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Blitter) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

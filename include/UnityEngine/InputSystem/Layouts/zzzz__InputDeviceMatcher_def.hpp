@@ -114,12 +114,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::MatcherJson_InputDeviceMatcher_Capability, path) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::MatcherJson_InputDeviceMatcher_Capability, value) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::MatcherJson_InputDeviceMatcher_Capability) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts
 // Dependencies UnityEngine.InputSystem.Layouts.InputDeviceMatcher::MatcherJson::Capability
 namespace UnityEngine::InputSystem::Layouts {
@@ -196,6 +198,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputDeviceMatcher_MatcherJson, interface) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputDeviceMatcher_MatcherJson, interfaces) == 0x8, "Offset mismatch!");
@@ -222,6 +225,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputDeviceMatcher_M
 
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::InputDeviceMatcher_MatcherJson) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -273,8 +277,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::InputDeviceMatcher___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts
 // Dependencies System.Collections.Generic.KeyValuePair`2<TKey, TValue>, UnityEngine.InputSystem.Utilities.InternedString
 namespace UnityEngine::InputSystem::Layouts {
@@ -425,10 +431,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputDeviceMatcher, m_Patterns) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::InputDeviceMatcher) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts
 // [CompilerGenerated]
 // Dependencies System.Collections.Generic.KeyValuePair`2<TKey, TValue>, System.Object, UnityEngine.InputSystem.Layouts.InputDeviceMatcher
@@ -619,6 +627,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputDeviceMatcher__get_patterns_d__4, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputDeviceMatcher__get_patterns_d__4, _____2__current) == 0x18, "Offset mismatch!");
@@ -635,4 +644,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputDeviceMatcher__
 
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::InputDeviceMatcher__get_patterns_d__4) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts

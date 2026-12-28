@@ -49,6 +49,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::BottleneckHistogram, PresentLimited) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::BottleneckHistogram, CPU) == 0x4, "Offset mismatch!");
@@ -59,4 +60,5 @@ static_assert(offsetof(::UnityEngine::Rendering::BottleneckHistogram, Balanced) 
 
 static_assert(sizeof(::UnityEngine::Rendering::BottleneckHistogram) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

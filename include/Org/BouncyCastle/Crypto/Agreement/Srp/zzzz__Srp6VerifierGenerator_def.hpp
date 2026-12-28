@@ -100,6 +100,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Agreement::Srp::Srp6VerifierGenerator, ___N) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Agreement::Srp::Srp6VerifierGenerator, ___g) == 0x18, "Offset mismatch!");
@@ -108,4 +109,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Agreement::Srp::Srp6Verifier
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Agreement::Srp::Srp6VerifierGenerator) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Agreement::Srp

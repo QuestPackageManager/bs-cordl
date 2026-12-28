@@ -146,6 +146,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PresetsSettingsController, ____presets) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PresetsSettingsController, ____limitNumberOfElements) == 0x38, "Offset mismatch!");
@@ -158,4 +159,5 @@ static_assert(offsetof(::GlobalNamespace::PresetsSettingsController, ___valueDid
 
 static_assert(sizeof(::GlobalNamespace::PresetsSettingsController) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

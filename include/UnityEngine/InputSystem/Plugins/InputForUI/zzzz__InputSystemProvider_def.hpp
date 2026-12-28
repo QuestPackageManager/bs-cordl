@@ -184,8 +184,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::Plugins::InputForUI::InputSystemProvider_Actions) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Plugins::InputForUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -237,8 +239,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::Plugins::InputForUI::InputSystemProvider___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Plugins::InputForUI
 // Dependencies System.Object, UnityEngine.InputForUI.PointerState
 namespace UnityEngine::InputSystem::Plugins::InputForUI {
@@ -667,6 +671,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Plugins::InputForUI::InputSystemProvider, ___m_InputEventPartialProvider) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Plugins::InputForUI::InputSystemProvider, ___m_DefaultInputActions) == 0x18, "Offset mismatch!");
@@ -709,4 +714,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::Plugins::InputForUI::InputSys
 
 static_assert(sizeof(::UnityEngine::InputSystem::Plugins::InputForUI::InputSystemProvider) == 0x110, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Plugins::InputForUI

@@ -186,10 +186,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::NativeStream, m_Stream) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::NativeStream) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [BurstCompile]
 // Dependencies Unity.Collections.NativeStream
@@ -233,12 +235,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::NativeStream_ConstructJobList, Container) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::NativeStream_ConstructJobList, List) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::NativeStream_ConstructJobList) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [BurstCompile]
 // Dependencies Unity.Collections.NativeArray`1<T>, Unity.Collections.NativeStream
@@ -281,12 +285,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::NativeStream_ConstructJob, Container) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::NativeStream_ConstructJob, Length) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::NativeStream_ConstructJob) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [NativeContainer]
 // [NativeContainerSupportsMinMaxWriteRestriction]
@@ -364,10 +370,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::NativeStream_Writer, m_Writer) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::NativeStream_Writer) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [NativeContainer]
 // [NativeContainerIsReadOnly]
@@ -459,8 +467,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::NativeStream_Reader, m_Reader) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::NativeStream_Reader) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections

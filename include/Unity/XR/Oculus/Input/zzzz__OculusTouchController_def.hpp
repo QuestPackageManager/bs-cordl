@@ -488,6 +488,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::XR::Oculus::Input::OculusTouchController, ____thumbstick_k__BackingField) == 0x1a8, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::XR::Oculus::Input::OculusTouchController, ____trigger_k__BackingField) == 0x1b0, "Offset mismatch!");
@@ -524,4 +525,5 @@ static_assert(offsetof(::Unity::XR::Oculus::Input::OculusTouchController, ____de
 
 static_assert(sizeof(::Unity::XR::Oculus::Input::OculusTouchController) == 0x230, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::XR::Oculus::Input

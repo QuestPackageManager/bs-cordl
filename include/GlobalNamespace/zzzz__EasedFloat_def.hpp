@@ -77,6 +77,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::EasedFloat, _decay) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::EasedFloat, _current) == 0x4, "Offset mismatch!");
@@ -85,4 +86,5 @@ static_assert(offsetof(::GlobalNamespace::EasedFloat, _target) == 0x8, "Offset m
 
 static_assert(sizeof(::GlobalNamespace::EasedFloat) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

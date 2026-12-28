@@ -260,6 +260,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GridViewCellsEnumerator_GridView__GetEnumerator_d__1, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GridViewCellsEnumerator_GridView__GetEnumerator_d__1, _____2__current) == 0x18, "Offset mismatch!");
@@ -272,6 +273,7 @@ static_assert(offsetof(::GlobalNamespace::GridViewCellsEnumerator_GridView__GetE
 
 static_assert(sizeof(::GlobalNamespace::GridViewCellsEnumerator_GridView__GetEnumerator_d__1) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -338,10 +340,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GridView_GridViewCellsEnumerator, ____gridView) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::GridView_GridViewCellsEnumerator) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.Component, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -538,6 +542,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GridView, ____contentTransform) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GridView, ____columnCount) == 0x28, "Offset mismatch!");
@@ -556,4 +561,5 @@ static_assert(offsetof(::GlobalNamespace::GridView, ____cellsEnumerator_k__Backi
 
 static_assert(sizeof(::GlobalNamespace::GridView) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

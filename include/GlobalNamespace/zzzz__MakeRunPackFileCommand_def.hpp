@@ -111,6 +111,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MakeRunPackFileCommand___c__DisplayClass5_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MakeRunPackFileCommand___c__DisplayClass5_0, ___characteristic) == 0x18, "Offset mismatch!");
@@ -119,6 +120,7 @@ static_assert(offsetof(::GlobalNamespace::MakeRunPackFileCommand___c__DisplayCla
 
 static_assert(sizeof(::GlobalNamespace::MakeRunPackFileCommand___c__DisplayClass5_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [UsedImplicitly]
 // Dependencies MakeRunsongFileBaseCommand
@@ -182,8 +184,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MakeRunPackFileCommand, ____packId) == 0x70, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MakeRunPackFileCommand) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -151,6 +151,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::VisibleReflectionProbe, m_Bounds) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::VisibleReflectionProbe, m_LocalToWorldMatrix) == 0x18, "Offset mismatch!");
@@ -171,4 +172,5 @@ static_assert(offsetof(::UnityEngine::Rendering::VisibleReflectionProbe, m_Textu
 
 static_assert(sizeof(::UnityEngine::Rendering::VisibleReflectionProbe) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

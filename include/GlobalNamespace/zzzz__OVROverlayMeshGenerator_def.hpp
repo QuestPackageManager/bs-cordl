@@ -140,10 +140,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVROverlayMeshGenerator_CubeFace, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVROverlayMeshGenerator_CubeFace) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [RequireComponent(typeof(UnityEngine.MeshFilter))]
 // [RequireComponent(typeof(UnityEngine.MeshRenderer))]
@@ -470,6 +472,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVROverlayMeshGenerator, ____Tris) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVROverlayMeshGenerator, ____UV) == 0x28, "Offset mismatch!");
@@ -510,4 +513,5 @@ static_assert(offsetof(::GlobalNamespace::OVROverlayMeshGenerator, ____PreviewMa
 
 static_assert(sizeof(::GlobalNamespace::OVROverlayMeshGenerator) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

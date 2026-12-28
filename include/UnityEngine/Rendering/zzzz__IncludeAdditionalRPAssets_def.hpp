@@ -80,10 +80,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::IncludeAdditionalRPAssets_Version, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::IncludeAdditionalRPAssets_Version) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [SupportedOnRenderPipeline(new[] {  })]
 // [CategoryInfo(Name = "H: RP Assets Inclusion", Order = 990)]
@@ -210,6 +212,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::IncludeAdditionalRPAssets, ___m_version) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::IncludeAdditionalRPAssets, ___m_IncludeReferencedInScenes) == 0x14, "Offset mismatch!");
@@ -220,4 +223,5 @@ static_assert(offsetof(::UnityEngine::Rendering::IncludeAdditionalRPAssets, ___m
 
 static_assert(sizeof(::UnityEngine::Rendering::IncludeAdditionalRPAssets) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

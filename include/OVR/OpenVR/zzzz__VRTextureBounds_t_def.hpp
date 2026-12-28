@@ -49,6 +49,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVR::OpenVR::VRTextureBounds_t, uMin) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OVR::OpenVR::VRTextureBounds_t, vMin) == 0x4, "Offset mismatch!");
@@ -59,4 +60,5 @@ static_assert(offsetof(::OVR::OpenVR::VRTextureBounds_t, vMax) == 0xc, "Offset m
 
 static_assert(sizeof(::OVR::OpenVR::VRTextureBounds_t) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR

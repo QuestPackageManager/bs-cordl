@@ -172,6 +172,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Cryptography::HMAC, ___blockSizeValue) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Cryptography::HMAC, ___m_hashName) == 0x38, "Offset mismatch!");
@@ -188,4 +189,5 @@ static_assert(offsetof(::System::Security::Cryptography::HMAC, ___m_hashing) == 
 
 static_assert(sizeof(::System::Security::Cryptography::HMAC) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Cryptography

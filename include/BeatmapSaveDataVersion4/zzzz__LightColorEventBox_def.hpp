@@ -61,6 +61,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapSaveDataVersion4::LightColorEventBox, w) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatmapSaveDataVersion4::LightColorEventBox, d) == 0x4, "Offset mismatch!");
@@ -75,4 +76,5 @@ static_assert(offsetof(::BeatmapSaveDataVersion4::LightColorEventBox, e) == 0x14
 
 static_assert(sizeof(::BeatmapSaveDataVersion4::LightColorEventBox) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapSaveDataVersion4

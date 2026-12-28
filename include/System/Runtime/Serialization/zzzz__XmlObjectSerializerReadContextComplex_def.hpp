@@ -133,10 +133,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::XmlObjectSerializerReadContextComplex_TopLevelAssemblyTypeResolver, ___topLevelAssembly) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::Serialization::XmlObjectSerializerReadContextComplex_TopLevelAssemblyTypeResolver) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization
 // Dependencies System.Object
 namespace System::Runtime::Serialization {
@@ -204,12 +206,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::XmlObjectSerializerReadContextComplex_XmlObjectDataContractTypeInfo, ___assembly) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Serialization::XmlObjectSerializerReadContextComplex_XmlObjectDataContractTypeInfo, ___type) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::Serialization::XmlObjectSerializerReadContextComplex_XmlObjectDataContractTypeInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization
 // Dependencies System.Object
 namespace System::Runtime::Serialization {
@@ -273,12 +277,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::XmlObjectSerializerReadContextComplex_XmlObjectDataContractTypeKey, ___assemblyName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Serialization::XmlObjectSerializerReadContextComplex_XmlObjectDataContractTypeKey, ___typeName) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::Serialization::XmlObjectSerializerReadContextComplex_XmlObjectDataContractTypeKey) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization
 // Dependencies System.Runtime.Serialization.Formatters.FormatterAssemblyStyle, System.Runtime.Serialization.SerializationMode, System.Runtime.Serialization.XmlObjectSerializerReadContext
 namespace System::Runtime::Serialization {
@@ -474,6 +480,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::XmlObjectSerializerReadContextComplex, ___preserveObjectReferences) == 0xb1, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Serialization::XmlObjectSerializerReadContextComplex, ___dataContractSurrogate) == 0xb8, "Offset mismatch!");
@@ -490,4 +497,5 @@ static_assert(offsetof(::System::Runtime::Serialization::XmlObjectSerializerRead
 
 static_assert(sizeof(::System::Runtime::Serialization::XmlObjectSerializerReadContextComplex) == 0xe8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization

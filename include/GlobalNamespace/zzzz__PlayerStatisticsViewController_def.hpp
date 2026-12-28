@@ -101,12 +101,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerStatisticsViewController_StatsScopeData, _text_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerStatisticsViewController_StatsScopeData, _playerOverallStatsDataFunc_k__BackingField) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PlayerStatisticsViewController_StatsScopeData) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies HMUI.ViewController, PlayerStatisticsViewController::StatsScopeData
 namespace GlobalNamespace {
@@ -351,6 +353,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerStatisticsViewController, ____statsScopeSegmentedControl) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerStatisticsViewController, ____playedLevelsCountText) == 0x80, "Offset mismatch!");
@@ -379,4 +382,5 @@ static_assert(offsetof(::GlobalNamespace::PlayerStatisticsViewController, ____st
 
 static_assert(sizeof(::GlobalNamespace::PlayerStatisticsViewController) == 0xe0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

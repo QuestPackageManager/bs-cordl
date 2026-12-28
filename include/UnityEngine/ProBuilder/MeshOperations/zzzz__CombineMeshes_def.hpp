@@ -105,8 +105,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ProBuilder::MeshOperations::CombineMeshes___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::MeshOperations
 // Dependencies System.Object
 namespace UnityEngine::ProBuilder::MeshOperations {
@@ -171,6 +173,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ProBuilder::MeshOperations::CombineMeshes) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::MeshOperations

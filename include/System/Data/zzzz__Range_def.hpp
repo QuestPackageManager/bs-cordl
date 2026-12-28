@@ -67,6 +67,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::Range, _min) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::Range, _max) == 0x4, "Offset mismatch!");
@@ -75,4 +76,5 @@ static_assert(offsetof(::System::Data::Range, _isNotNull) == 0x8, "Offset mismat
 
 static_assert(sizeof(::System::Data::Range) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data

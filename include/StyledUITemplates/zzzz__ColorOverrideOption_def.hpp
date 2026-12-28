@@ -168,6 +168,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::StyledUITemplates::ColorOverrideOption, ____override) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::StyledUITemplates::ColorOverrideOption, ____useFixedColor) == 0x11, "Offset mismatch!");
@@ -178,4 +179,5 @@ static_assert(offsetof(::StyledUITemplates::ColorOverrideOption, ____scriptableO
 
 static_assert(sizeof(::StyledUITemplates::ColorOverrideOption) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace StyledUITemplates

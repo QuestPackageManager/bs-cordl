@@ -106,12 +106,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Internal::Cryptography::Pal::CertificateData_AlgorithmIdentifier, AlgorithmId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Internal::Cryptography::Pal::CertificateData_AlgorithmIdentifier, Parameters) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::Internal::Cryptography::Pal::CertificateData_AlgorithmIdentifier) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Internal::Cryptography::Pal
 // [CompilerGenerated]
 // Dependencies System.Collections.Generic.KeyValuePair`2<TKey, TValue>, System.Object
@@ -303,6 +305,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Internal::Cryptography::Pal::CertificateData__ReadReverseRdns_d__21, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Internal::Cryptography::Pal::CertificateData__ReadReverseRdns_d__21, _____2__current) == 0x18, "Offset mismatch!");
@@ -319,6 +322,7 @@ static_assert(offsetof(::Internal::Cryptography::Pal::CertificateData__ReadRever
 
 static_assert(sizeof(::Internal::Cryptography::Pal::CertificateData__ReadReverseRdns_d__21) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Internal::Cryptography::Pal
 // Dependencies Internal.Cryptography.Pal.CertificateData::AlgorithmIdentifier, System.DateTime
 namespace Internal::Cryptography::Pal {
@@ -428,6 +432,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Internal::Cryptography::Pal::CertificateData, RawData) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Internal::Cryptography::Pal::CertificateData, SubjectPublicKeyInfo) == 0x8, "Offset mismatch!");
@@ -462,4 +467,5 @@ static_assert(offsetof(::Internal::Cryptography::Pal::CertificateData, Signature
 
 static_assert(sizeof(::Internal::Cryptography::Pal::CertificateData) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Internal::Cryptography::Pal

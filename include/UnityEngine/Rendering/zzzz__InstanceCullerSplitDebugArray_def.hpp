@@ -74,6 +74,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceCullerSplitDebugArray_Info, viewType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceCullerSplitDebugArray_Info, viewInstanceID) == 0x4, "Offset mismatch!");
@@ -82,6 +83,7 @@ static_assert(offsetof(::UnityEngine::Rendering::InstanceCullerSplitDebugArray_I
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceCullerSplitDebugArray_Info) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies Unity.Collections.NativeArray`1<T>, Unity.Collections.NativeList`1<T>, Unity.Collections.NativeQueue`1<T>, Unity.Jobs.JobHandle,
 // UnityEngine.Rendering.InstanceCullerSplitDebugArray::Info
@@ -150,6 +152,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceCullerSplitDebugArray, m_Info) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceCullerSplitDebugArray, m_Counters) == 0x8, "Offset mismatch!");
@@ -158,4 +161,5 @@ static_assert(offsetof(::UnityEngine::Rendering::InstanceCullerSplitDebugArray, 
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceCullerSplitDebugArray) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

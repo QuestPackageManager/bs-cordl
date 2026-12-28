@@ -37,10 +37,10 @@ public:
 
   constexpr void __cordl_internal_set_NullableFlags(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x635cd10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ce508c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> _cordl_fixed_empty_name_whitespace);
 
-  /// @brief Method .ctor, addr 0x635cc98, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ce5014, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(uint8_t _cordl_fixed_empty_name_whitespace);
 
 protected:
@@ -58,7 +58,7 @@ public:
   NullableAttribute(NullableAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21066 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 5649 };
 
   /// @brief Field NullableFlags, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<uint8_t> ___NullableFlags;
@@ -66,8 +66,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::CompilerServices::NullableAttribute, ___NullableFlags) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::CompilerServices::NullableAttribute) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::CompilerServices

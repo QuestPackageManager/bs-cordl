@@ -70,8 +70,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BGLib::UnityExtension::SerializableHashSetBase_Storage) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::UnityExtension
 // Dependencies System.Collections.Generic.HashSet`1<T>
 namespace BGLib::UnityExtension {
@@ -155,6 +157,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BGLib::UnityExtension::SerializableHashSetBase) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::UnityExtension

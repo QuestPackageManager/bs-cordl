@@ -103,10 +103,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::AccessControl::AceEnumerator, ___owner) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::AccessControl::AceEnumerator, ___current) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Security::AccessControl::AceEnumerator) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::AccessControl

@@ -73,8 +73,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::RegularExpressions::MatchSparse, ____caps) == 0x78, "Offset mismatch!");
 
 static_assert(sizeof(::System::Text::RegularExpressions::MatchSparse) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text::RegularExpressions

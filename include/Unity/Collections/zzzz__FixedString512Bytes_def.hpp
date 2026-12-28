@@ -448,12 +448,14 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::FixedString512Bytes, utf8LengthInBytes) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::FixedString512Bytes, bytes) == 0x2, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::FixedString512Bytes) == 0x200, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // Dependencies Unity.Collections.FixedString512Bytes, Unity.Collections.Unicode::Rune
 namespace Unity::Collections {
@@ -516,6 +518,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::FixedString512Bytes_Enumerator, target) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::FixedString512Bytes_Enumerator, offset) == 0x200, "Offset mismatch!");
@@ -524,4 +527,5 @@ static_assert(offsetof(::Unity::Collections::FixedString512Bytes_Enumerator, cur
 
 static_assert(sizeof(::Unity::Collections::FixedString512Bytes_Enumerator) == 0x208, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections

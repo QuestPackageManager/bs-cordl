@@ -64,6 +64,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Audio::Handle_Node, Next) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Audio::Handle_Node, Id) == 0x8, "Offset mismatch!");
@@ -74,6 +75,7 @@ static_assert(offsetof(::Unity::Audio::Handle_Node, AllocationFlags) == 0x10, "O
 
 static_assert(sizeof(::Unity::Audio::Handle_Node) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Audio
 // [NativeType(Header = "Modules/Audio/Public/AudioHandle.h")]
 // [VisibleToOtherModules(new[] { "UnityEngine.DSPGraphModule" })]
@@ -150,10 +152,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Audio::Handle, m_Node) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Audio::Handle, Version) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Audio::Handle) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Audio

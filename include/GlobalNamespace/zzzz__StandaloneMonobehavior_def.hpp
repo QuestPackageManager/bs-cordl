@@ -219,6 +219,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::StandaloneMonobehavior__RunAsyncCoroutine_d__25, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::StandaloneMonobehavior__RunAsyncCoroutine_d__25, _____2__current) == 0x18, "Offset mismatch!");
@@ -231,6 +232,7 @@ static_assert(offsetof(::GlobalNamespace::StandaloneMonobehavior__RunAsyncCorout
 
 static_assert(sizeof(::GlobalNamespace::StandaloneMonobehavior__RunAsyncCoroutine_d__25) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -289,6 +291,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::StandaloneMonobehavior__WhenReady_d__20, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::StandaloneMonobehavior__WhenReady_d__20, __t__builder) == 0x8, "Offset mismatch!");
@@ -301,6 +304,7 @@ static_assert(offsetof(::GlobalNamespace::StandaloneMonobehavior__WhenReady_d__2
 
 static_assert(sizeof(::GlobalNamespace::StandaloneMonobehavior__WhenReady_d__20) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -363,6 +367,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::StandaloneMonobehavior__WhenReadyAsync_d__21, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::StandaloneMonobehavior__WhenReadyAsync_d__21, __t__builder) == 0x8, "Offset mismatch!");
@@ -377,6 +382,7 @@ static_assert(offsetof(::GlobalNamespace::StandaloneMonobehavior__WhenReadyAsync
 
 static_assert(sizeof(::GlobalNamespace::StandaloneMonobehavior__WhenReadyAsync_d__21) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.FrameTiming, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -546,6 +552,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::StandaloneMonobehavior, ____readyTcs) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::StandaloneMonobehavior, ____isRunning) == 0x28, "Offset mismatch!");
@@ -558,4 +565,5 @@ static_assert(offsetof(::GlobalNamespace::StandaloneMonobehavior, ____lastFrameT
 
 static_assert(sizeof(::GlobalNamespace::StandaloneMonobehavior) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

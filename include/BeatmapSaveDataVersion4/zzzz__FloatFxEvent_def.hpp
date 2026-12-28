@@ -48,6 +48,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapSaveDataVersion4::FloatFxEvent, p) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatmapSaveDataVersion4::FloatFxEvent, e) == 0x4, "Offset mismatch!");
@@ -56,4 +57,5 @@ static_assert(offsetof(::BeatmapSaveDataVersion4::FloatFxEvent, v) == 0x8, "Offs
 
 static_assert(sizeof(::BeatmapSaveDataVersion4::FloatFxEvent) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapSaveDataVersion4

@@ -227,6 +227,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PanelSettings_RuntimePanelAccess, ___m_Settings) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::PanelSettings_RuntimePanelAccess, ___m_RuntimePanel) == 0x18, "Offset mismatch!");
@@ -235,6 +236,7 @@ static_assert(offsetof(::UnityEngine::UIElements::PanelSettings_RuntimePanelAcce
 
 static_assert(sizeof(::UnityEngine::UIElements::PanelSettings_RuntimePanelAccess) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -285,10 +287,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PanelSettings___c__DisplayClass146_0, ___screenToPanelSpaceFunction) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::PanelSettings___c__DisplayClass146_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [HelpURL("UIE-Runtime-Panel-Settings")]
 // Dependencies UnityEngine.Color, UnityEngine.Rect, UnityEngine.ScriptableObject, UnityEngine.UIElements.BindingLogLevel, UnityEngine.UIElements.ColliderUpdateMode,
@@ -1180,6 +1184,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PanelSettings, ___themeUss) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::PanelSettings, ___m_DisableNoThemeWarning) == 0x20, "Offset mismatch!");
@@ -1266,4 +1271,5 @@ static_assert(offsetof(::UnityEngine::UIElements::PanelSettings, ___m_AssignedSc
 
 static_assert(sizeof(::UnityEngine::UIElements::PanelSettings) == 0x130, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

@@ -120,10 +120,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::GraphicRaycaster_BlockingObjects, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UI::GraphicRaycaster_BlockingObjects) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -175,8 +177,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UI::GraphicRaycaster___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // [AddComponentMenu("Event/Graphic Raycaster")]
 // [RequireComponent(typeof(UnityEngine.Canvas))]
@@ -344,6 +348,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::GraphicRaycaster, ___m_IgnoreReversedGraphics) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::GraphicRaycaster, ___m_BlockingObjects) == 0x2c, "Offset mismatch!");
@@ -356,4 +361,5 @@ static_assert(offsetof(::UnityEngine::UI::GraphicRaycaster, ___m_RaycastResults)
 
 static_assert(sizeof(::UnityEngine::UI::GraphicRaycaster) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI

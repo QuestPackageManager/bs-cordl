@@ -103,8 +103,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::Utilities::NameAndParameters___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Utilities
 // Dependencies UnityEngine.InputSystem.Utilities.NamedValue, UnityEngine.InputSystem.Utilities.ReadOnlyArray`1<TValue>
 namespace UnityEngine::InputSystem::Utilities {
@@ -187,10 +189,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Utilities::NameAndParameters, _name_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Utilities::NameAndParameters, _parameters_k__BackingField) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Utilities::NameAndParameters) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Utilities

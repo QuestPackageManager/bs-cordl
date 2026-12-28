@@ -87,12 +87,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AudioClipQueue_AudioClipWithDelay, ___audioClip) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AudioClipQueue_AudioClipWithDelay, ___delay) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::AudioClipQueue_AudioClipWithDelay) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -162,10 +164,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AudioClipQueue, ____audioSource) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AudioClipQueue, ____queue) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::AudioClipQueue) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -75,6 +75,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::FindDrawInstancesJob, instancesSorted) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::FindDrawInstancesJob, drawInstances) == 0x10, "Offset mismatch!");
@@ -83,4 +84,5 @@ static_assert(offsetof(::UnityEngine::Rendering::FindDrawInstancesJob, outDrawIn
 
 static_assert(sizeof(::UnityEngine::Rendering::FindDrawInstancesJob) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

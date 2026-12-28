@@ -130,10 +130,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::IndexFilter_IndexFilterRandomType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::IndexFilter_IndexFilterRandomType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Flags]
 // Dependencies
@@ -190,10 +192,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::IndexFilter_IndexFilterLimitAlsoAffectType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::IndexFilter_IndexFilterLimitAlsoAffectType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object, System.ValueTuple`3<T1, T2, T3>
@@ -376,6 +380,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::IndexFilter__GetEnumerator_d__23, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::IndexFilter__GetEnumerator_d__23, _____2__current) == 0x14, "Offset mismatch!");
@@ -394,6 +399,7 @@ static_assert(offsetof(::GlobalNamespace::IndexFilter__GetEnumerator_d__23, ____
 
 static_assert(sizeof(::GlobalNamespace::IndexFilter__GetEnumerator_d__23) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -563,6 +569,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::IndexFilter__GetValues_d__24, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::IndexFilter__GetValues_d__24, _____2__current) == 0x14, "Offset mismatch!");
@@ -577,6 +584,7 @@ static_assert(offsetof(::GlobalNamespace::IndexFilter__GetValues_d__24, ____i_5_
 
 static_assert(sizeof(::GlobalNamespace::IndexFilter__GetValues_d__24) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies IndexFilter::IndexFilterLimitAlsoAffectType, IndexFilter::IndexFilterRandomType, System.Object
 namespace GlobalNamespace {
@@ -792,6 +800,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::IndexFilter, ____random) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::IndexFilter, ____seed) == 0x14, "Offset mismatch!");
@@ -812,4 +821,5 @@ static_assert(offsetof(::GlobalNamespace::IndexFilter, ____count) == 0x30, "Offs
 
 static_assert(sizeof(::GlobalNamespace::IndexFilter) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

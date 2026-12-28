@@ -108,10 +108,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::CurvedCanvasSettings, ____radius) == 0xa4, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::CurvedCanvasSettings, ____useFlatInEditMode) == 0xa8, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::CurvedCanvasSettings) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

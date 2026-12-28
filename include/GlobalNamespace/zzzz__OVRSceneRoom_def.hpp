@@ -150,6 +150,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneRoom__LoadRoom_d__19, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneRoom__LoadRoom_d__19, __t__builder) == 0x8, "Offset mismatch!");
@@ -178,6 +179,7 @@ static_assert(offsetof(::GlobalNamespace::OVRSceneRoom__LoadRoom_d__19, __u__2) 
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneRoom__LoadRoom_d__19) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [DisallowMultipleComponent]
 // [RequireComponent(typeof(OVRSceneAnchor))]
@@ -380,6 +382,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneRoom, ____Floor_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneRoom, ____Ceiling_k__BackingField) == 0x28, "Offset mismatch!");
@@ -394,4 +397,5 @@ static_assert(offsetof(::GlobalNamespace::OVRSceneRoom, ____uuid) == 0x48, "Offs
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneRoom) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

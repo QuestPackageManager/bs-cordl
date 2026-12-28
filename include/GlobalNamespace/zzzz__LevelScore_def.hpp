@@ -54,6 +54,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelScore, multiplied) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelScore, modified) == 0x4, "Offset mismatch!");
@@ -64,4 +65,5 @@ static_assert(offsetof(::GlobalNamespace::LevelScore, maxModified) == 0xc, "Offs
 
 static_assert(sizeof(::GlobalNamespace::LevelScore) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

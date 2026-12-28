@@ -50,6 +50,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OSCE::Analytics::IdResponse, rid) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OSCE::Analytics::IdResponse, platform_rid) == 0x8, "Offset mismatch!");
@@ -60,4 +61,5 @@ static_assert(offsetof(::OSCE::Analytics::IdResponse, game_specific_id) == 0x18,
 
 static_assert(sizeof(::OSCE::Analytics::IdResponse) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OSCE::Analytics

@@ -147,6 +147,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::StandardLevelInfoSaveData_V100_DifficultyBeatmap, ____difficulty) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::StandardLevelInfoSaveData_V100_DifficultyBeatmap, ____difficultyRank) == 0x18, "Offset mismatch!");
@@ -159,6 +160,7 @@ static_assert(offsetof(::GlobalNamespace::StandardLevelInfoSaveData_V100_Difficu
 
 static_assert(sizeof(::GlobalNamespace::StandardLevelInfoSaveData_V100_DifficultyBeatmap) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies StandardLevelInfoSaveData_V100::DifficultyBeatmap, System.Object
 namespace GlobalNamespace {
@@ -471,6 +473,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::StandardLevelInfoSaveData_V100, ____version) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::StandardLevelInfoSaveData_V100, ____songName) == 0x18, "Offset mismatch!");
@@ -503,4 +506,5 @@ static_assert(offsetof(::GlobalNamespace::StandardLevelInfoSaveData_V100, ____di
 
 static_assert(sizeof(::GlobalNamespace::StandardLevelInfoSaveData_V100) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

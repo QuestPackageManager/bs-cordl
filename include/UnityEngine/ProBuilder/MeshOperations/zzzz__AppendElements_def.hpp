@@ -156,8 +156,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ProBuilder::MeshOperations::AppendElements___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::MeshOperations
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -207,10 +209,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::MeshOperations::AppendElements___c__DisplayClass17_0, ___delCount) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ProBuilder::MeshOperations::AppendElements___c__DisplayClass17_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::MeshOperations
 // [Extension]
 // Dependencies System.Object
@@ -344,6 +348,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ProBuilder::MeshOperations::AppendElements) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::MeshOperations

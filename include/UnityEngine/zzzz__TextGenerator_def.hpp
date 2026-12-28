@@ -116,8 +116,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::TextGenerator_BindingsMarshaller) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [UsedByNativeCode]
 // [NativeHeader("Modules/TextRendering/TextGenerator.h")]
@@ -429,6 +431,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextGenerator, ___m_Ptr) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextGenerator, ___m_LastString) == 0x18, "Offset mismatch!");
@@ -453,4 +456,5 @@ static_assert(offsetof(::UnityEngine::TextGenerator, ___m_CachedLines) == 0xa2, 
 
 static_assert(sizeof(::UnityEngine::TextGenerator) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

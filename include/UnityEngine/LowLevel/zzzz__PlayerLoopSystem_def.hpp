@@ -68,8 +68,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::LowLevel::PlayerLoopSystem_UpdateFunction) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevel
 // [MovedFrom("UnityEngine.Experimental.LowLevel")]
 // Dependencies System.IntPtr
@@ -119,6 +121,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevel::PlayerLoopSystem, type) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::LowLevel::PlayerLoopSystem, subSystemList) == 0x8, "Offset mismatch!");
@@ -131,4 +134,5 @@ static_assert(offsetof(::UnityEngine::LowLevel::PlayerLoopSystem, loopConditionF
 
 static_assert(sizeof(::UnityEngine::LowLevel::PlayerLoopSystem) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevel

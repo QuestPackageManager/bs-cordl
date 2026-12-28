@@ -109,6 +109,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::EntryProcessor_MaskMesh, vertices) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::EntryProcessor_MaskMesh, indices) == 0x10, "Offset mismatch!");
@@ -117,6 +118,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::EntryProcessor_MaskMesh, 
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::EntryProcessor_MaskMesh) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies System.Object, Unity.Collections.NativeSlice`1<T>, UnityEngine.Color32, UnityEngine.Matrix4x4, UnityEngine.Rect, UnityEngine.UIElements.UIR.BMPAlloc,
 // UnityEngine.UIElements.UIR.VertexFlags, UnityEngine.UIElements.Vertex
@@ -702,6 +704,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::EntryProcessor, ___m_PreProcessor) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::EntryProcessor, ___m_RenderTreeManager) == 0x18, "Offset mismatch!");
@@ -780,4 +783,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::EntryProcessor, ____lastT
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::EntryProcessor) == 0x148, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

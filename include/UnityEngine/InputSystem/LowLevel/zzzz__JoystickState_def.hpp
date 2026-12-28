@@ -90,10 +90,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::JoystickState_Button, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::LowLevel::JoystickState_Button) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::LowLevel
 // Dependencies UnityEngine.Vector2
 namespace UnityEngine::InputSystem::LowLevel {
@@ -143,10 +145,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::JoystickState, buttons) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::JoystickState, stick) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::LowLevel::JoystickState) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::LowLevel

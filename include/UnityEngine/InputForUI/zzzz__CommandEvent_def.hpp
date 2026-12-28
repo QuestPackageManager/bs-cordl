@@ -95,10 +95,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputForUI::CommandEvent_Type, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputForUI::CommandEvent_Type) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputForUI
 // Dependencies
 namespace UnityEngine::InputForUI {
@@ -238,10 +240,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputForUI::CommandEvent_Command, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputForUI::CommandEvent_Command) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputForUI
 // [VisibleToOtherModules(new[] { "UnityEngine.UIElementsModule" })]
 // Dependencies Unity.IntegerTime.DiscreteTime, UnityEngine.InputForUI.CommandEvent::Command, UnityEngine.InputForUI.CommandEvent::Type, UnityEngine.InputForUI.EventModifiers,
@@ -347,6 +351,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputForUI::CommandEvent, type) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputForUI::CommandEvent, command) == 0x4, "Offset mismatch!");
@@ -361,4 +366,5 @@ static_assert(offsetof(::UnityEngine::InputForUI::CommandEvent, _eventModifiers_
 
 static_assert(sizeof(::UnityEngine::InputForUI::CommandEvent) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputForUI

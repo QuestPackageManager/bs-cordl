@@ -112,10 +112,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::RenderTree_AllowedClasses, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::RenderTree_AllowedClasses) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies System.Object, Unity.Profiling.ProfilerMarker, UnityEngine.Rect, UnityEngine.RectInt, UnityEngine.UIElements.TextureId, UnityEngine.UIElements.UIR.DepthOrderedDirtyTracking,
 // UnityEngine.UIElements.UIR.RenderTree::AllowedClasses
@@ -390,6 +392,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::RenderTree, ___m_RenderTreeManager) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::RenderTree, ___m_DirtyTracker) == 0x18, "Offset mismatch!");
@@ -416,4 +419,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::RenderTree, ___m_AllowedD
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::RenderTree) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

@@ -53,6 +53,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::Text::TextVertex, position) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::Text::TextVertex, uv) == 0xc, "Offset mismatch!");
@@ -63,4 +64,5 @@ static_assert(offsetof(::UnityEngine::TextCore::Text::TextVertex, color) == 0x24
 
 static_assert(sizeof(::UnityEngine::TextCore::Text::TextVertex) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::Text

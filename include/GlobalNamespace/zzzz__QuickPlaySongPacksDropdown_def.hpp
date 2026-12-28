@@ -150,6 +150,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::QuickPlaySongPacksDropdown_SongPackMaskItem, ___serializedName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::QuickPlaySongPacksDropdown_SongPackMaskItem, ___localizedName) == 0x18, "Offset mismatch!");
@@ -160,6 +161,7 @@ static_assert(offsetof(::GlobalNamespace::QuickPlaySongPacksDropdown_SongPackMas
 
 static_assert(sizeof(::GlobalNamespace::QuickPlaySongPacksDropdown_SongPackMaskItem) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -235,8 +237,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::QuickPlaySongPacksDropdown___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -286,10 +290,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::QuickPlaySongPacksDropdown___c__DisplayClass13_0, ___serializedName) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::QuickPlaySongPacksDropdown___c__DisplayClass13_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -443,6 +449,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::QuickPlaySongPacksDropdown, ____simpleTextDropdown) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::QuickPlaySongPacksDropdown, ____songPackMasksModel) == 0x28, "Offset mismatch!");
@@ -457,4 +464,5 @@ static_assert(offsetof(::GlobalNamespace::QuickPlaySongPacksDropdown, ____data) 
 
 static_assert(sizeof(::GlobalNamespace::QuickPlaySongPacksDropdown) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

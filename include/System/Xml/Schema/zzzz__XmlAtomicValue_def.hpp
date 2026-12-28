@@ -207,8 +207,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Xml::Schema::XmlAtomicValue_Union) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.Object
 namespace System::Xml::Schema {
@@ -281,12 +283,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XmlAtomicValue_NamespacePrefixForQName, ___prefix) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XmlAtomicValue_NamespacePrefixForQName, ___ns) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::Schema::XmlAtomicValue_NamespacePrefixForQName) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.TypeCode, System.Xml.Schema.XmlAtomicValue::Union, System.Xml.XPath.XPathItem
 namespace System::Xml::Schema {
@@ -487,6 +491,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XmlAtomicValue, ___xmlType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XmlAtomicValue, ___objVal) == 0x18, "Offset mismatch!");
@@ -499,4 +504,5 @@ static_assert(offsetof(::System::Xml::Schema::XmlAtomicValue, ___nsPrefix) == 0x
 
 static_assert(sizeof(::System::Xml::Schema::XmlAtomicValue) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema

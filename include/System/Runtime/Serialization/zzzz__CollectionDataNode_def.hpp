@@ -144,6 +144,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::CollectionDataNode, ___items) == 0x50, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Serialization::CollectionDataNode, ___itemName) == 0x58, "Offset mismatch!");
@@ -154,4 +155,5 @@ static_assert(offsetof(::System::Runtime::Serialization::CollectionDataNode, ___
 
 static_assert(sizeof(::System::Runtime::Serialization::CollectionDataNode) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization

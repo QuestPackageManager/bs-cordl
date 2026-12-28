@@ -161,6 +161,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BTSCharacterSpawnController, ____characterSpawnAnimationController) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BTSCharacterSpawnController, ____btsCharacterSpawnEventEffect) == 0x28, "Offset mismatch!");
@@ -173,4 +174,5 @@ static_assert(offsetof(::GlobalNamespace::BTSCharacterSpawnController, ____chara
 
 static_assert(sizeof(::GlobalNamespace::BTSCharacterSpawnController) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

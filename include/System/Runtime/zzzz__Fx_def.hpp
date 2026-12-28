@@ -87,8 +87,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Runtime::Fx_InternalException) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime
 // Dependencies System.Runtime.Fx::InternalException
 namespace System::Runtime {
@@ -122,8 +124,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Runtime::Fx_FatalInternalException) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -175,8 +179,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Runtime::Fx___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime
 // Dependencies System.Object
 namespace System::Runtime {
@@ -243,6 +249,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Runtime::Fx) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime

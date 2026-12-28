@@ -56,6 +56,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVR::OpenVR::DistortionCoordinates_t, rfRed0) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OVR::OpenVR::DistortionCoordinates_t, rfRed1) == 0x4, "Offset mismatch!");
@@ -70,4 +71,5 @@ static_assert(offsetof(::OVR::OpenVR::DistortionCoordinates_t, rfBlue1) == 0x14,
 
 static_assert(sizeof(::OVR::OpenVR::DistortionCoordinates_t) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR

@@ -66,8 +66,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::Formatters::Binary::BinaryCrossAppDomainMap, ___crossAppDomainArrayIndex) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::Serialization::Formatters::Binary::BinaryCrossAppDomainMap) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization::Formatters::Binary

@@ -114,6 +114,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::RecPlay::PlayerPoseSampler, ___offsets) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::RecPlay::PlayerPoseSampler, ___frames) == 0x68, "Offset mismatch!");
@@ -126,4 +127,5 @@ static_assert(offsetof(::BeatSaber::RecPlay::PlayerPoseSampler, ____rightHandNea
 
 static_assert(sizeof(::BeatSaber::RecPlay::PlayerPoseSampler) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::RecPlay

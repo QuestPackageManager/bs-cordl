@@ -104,10 +104,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::TimeSpanFormat_Pattern, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Globalization::TimeSpanFormat_Pattern) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization
 // Dependencies
 namespace System::Globalization {
@@ -192,6 +194,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::TimeSpanFormat_FormatLiterals, AppCompatLiteral) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Globalization::TimeSpanFormat_FormatLiterals, dd) == 0x8, "Offset mismatch!");
@@ -208,6 +211,7 @@ static_assert(offsetof(::System::Globalization::TimeSpanFormat_FormatLiterals, _
 
 static_assert(sizeof(::System::Globalization::TimeSpanFormat_FormatLiterals) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization
 // Dependencies System.Globalization.TimeSpanFormat::FormatLiterals, System.Object
 namespace System::Globalization {
@@ -277,6 +281,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Globalization::TimeSpanFormat) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization

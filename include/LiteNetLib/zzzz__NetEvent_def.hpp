@@ -121,10 +121,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::LiteNetLib::NetEvent_EType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::LiteNetLib::NetEvent_EType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib
 // Dependencies LiteNetLib.DeliveryMethod, LiteNetLib.DisconnectReason, LiteNetLib.NetEvent::EType, System.Net.Sockets.SocketError, System.Object
 namespace LiteNetLib {
@@ -280,6 +282,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::LiteNetLib::NetEvent, ___Type) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::LiteNetLib::NetEvent, ___Peer) == 0x18, "Offset mismatch!");
@@ -302,4 +305,5 @@ static_assert(offsetof(::LiteNetLib::NetEvent, ___DataReader) == 0x50, "Offset m
 
 static_assert(sizeof(::LiteNetLib::NetEvent) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib

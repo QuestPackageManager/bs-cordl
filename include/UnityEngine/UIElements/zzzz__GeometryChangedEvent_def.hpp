@@ -69,8 +69,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::GeometryChangedEvent___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [EventCategory((UnityEngine.UIElements.EventCategory)7)]
 // Dependencies UnityEngine.Rect, UnityEngine.UIElements.EventBase`1<T>
@@ -189,6 +191,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::GeometryChangedEvent, ____oldRect_k__BackingField) == 0x64, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::GeometryChangedEvent, ____newRect_k__BackingField) == 0x74, "Offset mismatch!");
@@ -197,4 +200,5 @@ static_assert(offsetof(::UnityEngine::UIElements::GeometryChangedEvent, ____layo
 
 static_assert(sizeof(::UnityEngine::UIElements::GeometryChangedEvent) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

@@ -91,10 +91,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::LikeNode, ____kind) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::LikeNode, ____pattern) == 0x38, "Offset mismatch!");
 
 static_assert(sizeof(::System::Data::LikeNode) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data

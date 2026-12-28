@@ -174,6 +174,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_MaterialManager_FallbackMaterial, ___fallbackID) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_MaterialManager_FallbackMaterial, ___sourceMaterial) == 0x18, "Offset mismatch!");
@@ -186,6 +187,7 @@ static_assert(offsetof(::TMPro::TMP_MaterialManager_FallbackMaterial, ___count) 
 
 static_assert(sizeof(::TMPro::TMP_MaterialManager_FallbackMaterial) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies System.Object
 namespace TMPro {
@@ -267,6 +269,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_MaterialManager_MaskingMaterial, ___baseMaterial) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_MaterialManager_MaskingMaterial, ___stencilMaterial) == 0x18, "Offset mismatch!");
@@ -277,6 +280,7 @@ static_assert(offsetof(::TMPro::TMP_MaterialManager_MaskingMaterial, ___stencilI
 
 static_assert(sizeof(::TMPro::TMP_MaterialManager_MaskingMaterial) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -326,10 +330,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_MaterialManager___c__DisplayClass11_0, ___stencilMaterial) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::TMP_MaterialManager___c__DisplayClass11_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -379,10 +385,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_MaterialManager___c__DisplayClass12_0, ___stencilMaterial) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::TMP_MaterialManager___c__DisplayClass12_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -432,10 +440,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_MaterialManager___c__DisplayClass13_0, ___baseMaterial) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::TMP_MaterialManager___c__DisplayClass13_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -485,10 +495,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_MaterialManager___c__DisplayClass9_0, ___stencilMaterial) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::TMP_MaterialManager___c__DisplayClass9_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies System.Object
 namespace TMPro {
@@ -623,6 +635,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::TMPro::TMP_MaterialManager) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

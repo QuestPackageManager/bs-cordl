@@ -239,8 +239,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::DataTextReader, ____xmlreader) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Data::DataTextReader) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data

@@ -199,8 +199,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::CVRSystem__PollNextEventPacked) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // Dependencies
 namespace OVR::OpenVR {
@@ -278,8 +280,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::CVRSystem_PollNextEventUnion) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -324,8 +328,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::CVRSystem__GetControllerStatePacked) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // Dependencies
 namespace OVR::OpenVR {
@@ -405,8 +411,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::CVRSystem_GetControllerStateUnion) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)3)]
 // Dependencies System.MulticastDelegate
@@ -453,8 +461,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::CVRSystem__GetControllerStateWithPosePacked) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // Dependencies
 namespace OVR::OpenVR {
@@ -535,8 +545,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::CVRSystem_GetControllerStateWithPoseUnion) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // Dependencies OVR.OpenVR.IVRSystem, System.Object
 namespace OVR::OpenVR {
@@ -741,8 +753,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVR::OpenVR::CVRSystem, ___FnTable) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::OVR::OpenVR::CVRSystem) == 0x188, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR

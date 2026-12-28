@@ -98,6 +98,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::Text::Offset, m_Left) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::Text::Offset, m_Right) == 0x4, "Offset mismatch!");
@@ -108,4 +109,5 @@ static_assert(offsetof(::UnityEngine::TextCore::Text::Offset, m_Bottom) == 0xc, 
 
 static_assert(sizeof(::UnityEngine::TextCore::Text::Offset) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::Text

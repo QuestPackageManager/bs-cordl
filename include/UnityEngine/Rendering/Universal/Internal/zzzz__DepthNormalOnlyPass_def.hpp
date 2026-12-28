@@ -168,6 +168,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::DepthNormalOnlyPass_PassData, ___enableRenderingLayers) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::DepthNormalOnlyPass_PassData, ___maskSize) == 0x14, "Offset mismatch!");
@@ -176,6 +177,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::DepthNorma
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::DepthNormalOnlyPass_PassData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -232,8 +234,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::DepthNormalOnlyPass___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // Dependencies UnityEngine.Rendering.FilteringSettings, UnityEngine.Rendering.Universal.RenderingLayerUtils::MaskSize, UnityEngine.Rendering.Universal.ScriptableRenderPass
 namespace UnityEngine::Rendering::Universal::Internal {
@@ -434,6 +438,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::DepthNormalOnlyPass, ____shaderTagIds_k__BackingField) == 0x60, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::DepthNormalOnlyPass, ____enableRenderingLayers_k__BackingField) == 0x68, "Offset mismatch!");
@@ -444,4 +449,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::DepthNorma
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::DepthNormalOnlyPass) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal

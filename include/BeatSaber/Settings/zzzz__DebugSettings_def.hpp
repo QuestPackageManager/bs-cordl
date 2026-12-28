@@ -42,10 +42,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::DebugSettings, showBeatmapLevelVersion) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Settings::DebugSettings, disableVRTrackingInAutoplayPS4) == 0x1, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Settings::DebugSettings) == 0x2, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings

@@ -126,6 +126,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AsyncComputeManager, ____asyncComputeRequests) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AsyncComputeManager, ____computeThread) == 0x18, "Offset mismatch!");
@@ -134,4 +135,5 @@ static_assert(offsetof(::GlobalNamespace::AsyncComputeManager, ____disposed) == 
 
 static_assert(sizeof(::GlobalNamespace::AsyncComputeManager) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

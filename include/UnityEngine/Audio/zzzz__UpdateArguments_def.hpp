@@ -53,6 +53,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::UpdateArguments, ControlContext) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Audio::UpdateArguments, FirstElement) == 0x8, "Offset mismatch!");
@@ -61,4 +62,5 @@ static_assert(offsetof(::UnityEngine::Audio::UpdateArguments, Self) == 0x10, "Of
 
 static_assert(sizeof(::UnityEngine::Audio::UpdateArguments) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio

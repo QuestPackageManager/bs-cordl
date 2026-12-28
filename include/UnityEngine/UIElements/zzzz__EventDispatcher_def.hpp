@@ -92,12 +92,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::EventDispatcher_EventRecord, m_Event) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::EventDispatcher_EventRecord, m_Panel) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::EventDispatcher_EventRecord) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies
 namespace UnityEngine::UIElements {
@@ -129,12 +131,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::EventDispatcher_DispatchContext, m_GateCount) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::EventDispatcher_DispatchContext, m_Queue) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::EventDispatcher_DispatchContext) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -179,8 +183,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::EventDispatcher___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object
 namespace UnityEngine::UIElements {
@@ -404,6 +410,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::EventDispatcher, ___m_ClickDetector) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::EventDispatcher, ___m_Queue) == 0x18, "Offset mismatch!");
@@ -426,4 +433,5 @@ static_assert(offsetof(::UnityEngine::UIElements::EventDispatcher, ____processin
 
 static_assert(sizeof(::UnityEngine::UIElements::EventDispatcher) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

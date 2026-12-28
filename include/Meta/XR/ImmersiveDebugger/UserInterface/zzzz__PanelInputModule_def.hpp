@@ -96,8 +96,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::UserInterface::PanelInputModule_RaycastComparer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::UserInterface
 // Dependencies OVRInput::Controller, OVRPlugin::HandState, UnityEngine.EventSystems.OVRInputModule
 namespace Meta::XR::ImmersiveDebugger::UserInterface {
@@ -226,10 +228,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::PanelInputModule, ____debugInterface) == 0x108, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::PanelInputModule, ____controller) == 0x110, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::UserInterface::PanelInputModule) == 0x118, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::UserInterface

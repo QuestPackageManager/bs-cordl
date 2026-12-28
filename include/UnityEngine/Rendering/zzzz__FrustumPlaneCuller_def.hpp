@@ -104,6 +104,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::FrustumPlaneCuller_PlanePacket4, nx) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::FrustumPlaneCuller_PlanePacket4, ny) == 0x10, "Offset mismatch!");
@@ -120,6 +121,7 @@ static_assert(offsetof(::UnityEngine::Rendering::FrustumPlaneCuller_PlanePacket4
 
 static_assert(sizeof(::UnityEngine::Rendering::FrustumPlaneCuller_PlanePacket4) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -147,10 +149,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::FrustumPlaneCuller_SplitInfo, packetCount) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::FrustumPlaneCuller_SplitInfo) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies Unity.Collections.NativeList`1<T>, UnityEngine.Rendering.FrustumPlaneCuller::PlanePacket4, UnityEngine.Rendering.FrustumPlaneCuller::SplitInfo
 namespace UnityEngine::Rendering {
@@ -201,10 +205,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::FrustumPlaneCuller, planePackets) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::FrustumPlaneCuller, splitInfos) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::FrustumPlaneCuller) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

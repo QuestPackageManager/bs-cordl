@@ -58,6 +58,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::OccluderDerivedData, viewProjMatrix) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::OccluderDerivedData, viewOriginWorldSpace) == 0x40, "Offset mismatch!");
@@ -68,4 +69,5 @@ static_assert(offsetof(::UnityEngine::Rendering::OccluderDerivedData, facingDirW
 
 static_assert(sizeof(::UnityEngine::Rendering::OccluderDerivedData) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

@@ -232,10 +232,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlBinaryWriterSession_IntArray, ___array) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlBinaryWriterSession_IntArray) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Object
 namespace System::Xml {
@@ -318,6 +320,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlBinaryWriterSession, ___strings) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlBinaryWriterSession, ___maps) == 0x18, "Offset mismatch!");
@@ -326,4 +329,5 @@ static_assert(offsetof(::System::Xml::XmlBinaryWriterSession, ___nextKey) == 0x2
 
 static_assert(sizeof(::System::Xml::XmlBinaryWriterSession) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

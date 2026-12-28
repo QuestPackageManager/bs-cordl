@@ -42,6 +42,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::IO::Archive::ArchiveFileInterface) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::IO::Archive

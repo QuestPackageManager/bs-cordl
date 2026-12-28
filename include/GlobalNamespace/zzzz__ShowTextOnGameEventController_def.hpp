@@ -123,6 +123,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ShowTextOnGameEventController_EventTextBinding, ____signal) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ShowTextOnGameEventController_EventTextBinding, ____delay) == 0x18, "Offset mismatch!");
@@ -133,6 +134,7 @@ static_assert(offsetof(::GlobalNamespace::ShowTextOnGameEventController_EventTex
 
 static_assert(sizeof(::GlobalNamespace::ShowTextOnGameEventController_EventTextBinding) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/ShowTextOnGameEventController")]
 // Dependencies ShowTextOnGameEventController::EventTextBinding, UnityEngine.MonoBehaviour
@@ -202,10 +204,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ShowTextOnGameEventController, ____textFadeTransitions) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ShowTextOnGameEventController, ____eventTextBindings) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ShowTextOnGameEventController) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -97,12 +97,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LightProbes_Hash128IntPair, Hash) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::LightProbes_Hash128IntPair, Value) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::LightProbes_Hash128IntPair) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [NativeHeader("Runtime/Export/Graphics/Graphics.bindings.h")]
 // Dependencies UnityEngine.Object
@@ -485,6 +487,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::LightProbes) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

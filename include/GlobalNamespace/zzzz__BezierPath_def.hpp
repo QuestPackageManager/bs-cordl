@@ -94,10 +94,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BezierPath_ControlMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BezierPath_ControlMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [DefaultMember("Item")]
 // Dependencies BezierPath::ControlMode, System.Object
@@ -280,6 +282,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BezierPath, ___bezierPathWasModifiedEvent) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BezierPath, ____points) == 0x18, "Offset mismatch!");
@@ -292,4 +295,5 @@ static_assert(offsetof(::GlobalNamespace::BezierPath, ____neighbourDistances) ==
 
 static_assert(sizeof(::GlobalNamespace::BezierPath) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -361,6 +361,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::Face, ___m_Indexes) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::Face, ___m_SmoothingGroup) == 0x18, "Offset mismatch!");
@@ -383,4 +384,5 @@ static_assert(offsetof(::UnityEngine::ProBuilder::Face, ___m_Edges) == 0x60, "Of
 
 static_assert(sizeof(::UnityEngine::ProBuilder::Face) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder

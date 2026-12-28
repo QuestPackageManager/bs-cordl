@@ -83,10 +83,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TerrainUtils::TerrainUtility___c__DisplayClass2_0, ___onlyAutoConnectedTerrains) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::TerrainUtils::TerrainUtility___c__DisplayClass2_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TerrainUtils
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -148,12 +150,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TerrainUtils::TerrainUtility___c__DisplayClass2_1, ___t) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TerrainUtils::TerrainUtility___c__DisplayClass2_1, ___CS$__8__locals1) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::TerrainUtils::TerrainUtility___c__DisplayClass2_1) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TerrainUtils
 // [MovedFrom("UnityEngine.Experimental.TerrainAPI")]
 // Dependencies System.Object
@@ -200,6 +204,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::TerrainUtils::TerrainUtility) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TerrainUtils

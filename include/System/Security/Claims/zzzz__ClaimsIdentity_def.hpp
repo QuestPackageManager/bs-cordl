@@ -231,6 +231,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Claims::ClaimsIdentity__get_Claims_d__51, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Claims::ClaimsIdentity__get_Claims_d__51, _____2__current) == 0x18, "Offset mismatch!");
@@ -245,6 +246,7 @@ static_assert(offsetof(::System::Security::Claims::ClaimsIdentity__get_Claims_d_
 
 static_assert(sizeof(::System::Security::Claims::ClaimsIdentity__get_Claims_d__51) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Claims
 // [ComVisible(true)]
 // Dependencies System.Object
@@ -555,6 +557,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Claims::ClaimsIdentity, ___m_userSerializationData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Claims::ClaimsIdentity, ___m_instanceClaims) == 0x18, "Offset mismatch!");
@@ -583,4 +586,5 @@ static_assert(offsetof(::System::Security::Claims::ClaimsIdentity, ___m_serializ
 
 static_assert(sizeof(::System::Security::Claims::ClaimsIdentity) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Claims

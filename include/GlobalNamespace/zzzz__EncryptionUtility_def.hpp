@@ -311,6 +311,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::EncryptionUtility_EncryptionState, ____isValid) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::EncryptionUtility_EncryptionState, ____lastSentSequenceNum) == 0x14, "Offset mismatch!");
@@ -335,6 +336,7 @@ static_assert(offsetof(::GlobalNamespace::EncryptionUtility_EncryptionState, ___
 
 static_assert(sizeof(::GlobalNamespace::EncryptionUtility_EncryptionState) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -420,6 +422,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::EncryptionUtility___c__DisplayClass19_0, ___preMasterSecret) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::EncryptionUtility___c__DisplayClass19_0, ___serverSeed) == 0x18, "Offset mismatch!");
@@ -430,6 +433,7 @@ static_assert(offsetof(::GlobalNamespace::EncryptionUtility___c__DisplayClass19_
 
 static_assert(sizeof(::GlobalNamespace::EncryptionUtility___c__DisplayClass19_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -556,6 +560,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::EncryptionUtility) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

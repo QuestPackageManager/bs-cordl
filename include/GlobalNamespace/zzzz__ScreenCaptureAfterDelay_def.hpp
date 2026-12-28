@@ -140,6 +140,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ScreenCaptureAfterDelay_InitData, ___screenshotType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ScreenCaptureAfterDelay_InitData, ___screenCaptureTime) == 0x14, "Offset mismatch!");
@@ -150,6 +151,7 @@ static_assert(offsetof(::GlobalNamespace::ScreenCaptureAfterDelay_InitData, ___p
 
 static_assert(sizeof(::GlobalNamespace::ScreenCaptureAfterDelay_InitData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -263,6 +265,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ScreenCaptureAfterDelay__Start_d__6, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ScreenCaptureAfterDelay__Start_d__6, _____2__current) == 0x18, "Offset mismatch!");
@@ -271,6 +274,7 @@ static_assert(offsetof(::GlobalNamespace::ScreenCaptureAfterDelay__Start_d__6, _
 
 static_assert(sizeof(::GlobalNamespace::ScreenCaptureAfterDelay__Start_d__6) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -381,6 +385,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ScreenCaptureAfterDelay, ____mainEffectController) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ScreenCaptureAfterDelay, ____screenCaptureCache) == 0x28, "Offset mismatch!");
@@ -393,4 +398,5 @@ static_assert(offsetof(::GlobalNamespace::ScreenCaptureAfterDelay, ____captureRe
 
 static_assert(sizeof(::GlobalNamespace::ScreenCaptureAfterDelay) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

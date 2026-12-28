@@ -109,6 +109,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::LowLevel::GlyphPairAdjustmentRecord, m_FirstAdjustmentRecord) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::LowLevel::GlyphPairAdjustmentRecord, m_SecondAdjustmentRecord) == 0x14, "Offset mismatch!");
@@ -117,4 +118,5 @@ static_assert(offsetof(::UnityEngine::TextCore::LowLevel::GlyphPairAdjustmentRec
 
 static_assert(sizeof(::UnityEngine::TextCore::LowLevel::GlyphPairAdjustmentRecord) == 0x2c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::LowLevel

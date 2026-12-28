@@ -178,6 +178,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::SphericalHarmonicsL2, shr0) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::SphericalHarmonicsL2, shr1) == 0x4, "Offset mismatch!");
@@ -234,4 +235,5 @@ static_assert(offsetof(::UnityEngine::Rendering::SphericalHarmonicsL2, shb8) == 
 
 static_assert(sizeof(::UnityEngine::Rendering::SphericalHarmonicsL2) == 0x6c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

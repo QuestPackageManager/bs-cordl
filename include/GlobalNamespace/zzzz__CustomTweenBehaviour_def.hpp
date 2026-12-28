@@ -89,8 +89,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::CustomTweenBehaviour___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies EaseType, UnityEngine.Playables.PlayableBehaviour, UnityEngine.Transform, UnityEngine.Vector3
 namespace GlobalNamespace {
@@ -359,6 +361,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CustomTweenBehaviour, ____transforms) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CustomTweenBehaviour, ___startLocationCurrentPosition) == 0x18, "Offset mismatch!");
@@ -397,4 +400,5 @@ static_assert(offsetof(::GlobalNamespace::CustomTweenBehaviour, ____randomizedDu
 
 static_assert(sizeof(::GlobalNamespace::CustomTweenBehaviour) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

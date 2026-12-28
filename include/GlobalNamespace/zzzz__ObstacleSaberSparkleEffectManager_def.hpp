@@ -142,8 +142,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::ObstacleSaberSparkleEffectManager_BoxSideRotations) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/ObstacleSaberSparkleEffectManager")]
 // Dependencies ObstacleSaberSparkleEffect, Saber, UnityEngine.MonoBehaviour
@@ -366,6 +368,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ObstacleSaberSparkleEffectManager, ____obstacleSaberSparkleEffectPrefab) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ObstacleSaberSparkleEffectManager, ____rumblePreset) == 0x28, "Offset mismatch!");
@@ -390,4 +393,5 @@ static_assert(offsetof(::GlobalNamespace::ObstacleSaberSparkleEffectManager, ___
 
 static_assert(sizeof(::GlobalNamespace::ObstacleSaberSparkleEffectManager) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

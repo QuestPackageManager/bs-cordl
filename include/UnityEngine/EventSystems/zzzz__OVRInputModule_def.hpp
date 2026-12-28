@@ -137,10 +137,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::EventSystems::OVRInputModule_InputMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::EventSystems::OVRInputModule_InputMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::EventSystems
 // Dependencies
 namespace UnityEngine::EventSystems {
@@ -741,6 +743,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::EventSystems::OVRInputModule, ___rayTransform) == 0x68, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::EventSystems::OVRInputModule, ___m_Cursor) == 0x70, "Offset mismatch!");
@@ -797,4 +800,5 @@ static_assert(offsetof(::UnityEngine::EventSystems::OVRInputModule, ____trackedI
 
 static_assert(sizeof(::UnityEngine::EventSystems::OVRInputModule) == 0x108, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::EventSystems

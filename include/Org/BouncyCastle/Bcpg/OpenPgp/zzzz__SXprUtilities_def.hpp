@@ -82,10 +82,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Bcpg::OpenPgp::SXprUtilities_MyS2k, ___mIterationCount64) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Bcpg::OpenPgp::SXprUtilities_MyS2k) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Bcpg::OpenPgp
 // Dependencies System.Object
 namespace Org::BouncyCastle::Bcpg::OpenPgp {
@@ -139,6 +141,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Org::BouncyCastle::Bcpg::OpenPgp::SXprUtilities) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Bcpg::OpenPgp

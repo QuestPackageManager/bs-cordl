@@ -149,6 +149,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::HableCurve_Segment, ___offsetX) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::HableCurve_Segment, ___offsetY) == 0x14, "Offset mismatch!");
@@ -163,6 +164,7 @@ static_assert(offsetof(::UnityEngine::Rendering::HableCurve_Segment, ___B) == 0x
 
 static_assert(sizeof(::UnityEngine::Rendering::HableCurve_Segment) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -214,6 +216,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::HableCurve_DirectParams, x0) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::HableCurve_DirectParams, y0) == 0x4, "Offset mismatch!");
@@ -232,6 +235,7 @@ static_assert(offsetof(::UnityEngine::Rendering::HableCurve_DirectParams, gamma)
 
 static_assert(sizeof(::UnityEngine::Rendering::HableCurve_DirectParams) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -312,10 +316,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::HableCurve_Uniforms, ___parent) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::HableCurve_Uniforms) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.Rendering.HableCurve::Segment
 namespace UnityEngine::Rendering {
@@ -489,6 +495,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::HableCurve, ____whitePoint_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::HableCurve, ____inverseWhitePoint_k__BackingField) == 0x14, "Offset mismatch!");
@@ -503,4 +510,5 @@ static_assert(offsetof(::UnityEngine::Rendering::HableCurve, ___uniforms) == 0x2
 
 static_assert(sizeof(::UnityEngine::Rendering::HableCurve) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

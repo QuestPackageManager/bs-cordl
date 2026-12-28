@@ -147,10 +147,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::ResourceProviders::ContentCatalogProvider_DependencyHashIndex, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::ResourceProviders::ContentCatalogProvider_DependencyHashIndex) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets::ResourceProviders
 // Dependencies System.Object
 namespace UnityEngine::AddressableAssets::ResourceProviders {
@@ -350,6 +352,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::ResourceProviders::InternalOp_ContentCatalogProvider_BundledCatalog, ___m_BundlePath) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::ResourceProviders::InternalOp_ContentCatalogProvider_BundledCatalog, ___m_OpInProgress) == 0x18, "Offset mismatch!");
@@ -372,6 +375,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::ResourceProviders::Inte
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::ResourceProviders::InternalOp_ContentCatalogProvider_BundledCatalog) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets::ResourceProviders
 // Dependencies System.Object, UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle`1<TObject>, UnityEngine.ResourceManagement.ResourceProviders.ProvideHandle
 namespace UnityEngine::AddressableAssets::ResourceProviders {
@@ -570,6 +574,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::ResourceProviders::ContentCatalogProvider_InternalOp, ___m_LocalDataPath) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::ResourceProviders::ContentCatalogProvider_InternalOp, ___m_RemoteHashValue) == 0x18, "Offset mismatch!");
@@ -592,6 +597,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::ResourceProviders::Cont
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::ResourceProviders::ContentCatalogProvider_InternalOp) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets::ResourceProviders
 // [DisplayName("Content Catalog Provider")]
 // Dependencies UnityEngine.ResourceManagement.ResourceProviders.ResourceProviderBase
@@ -680,6 +686,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::ResourceProviders::ContentCatalogProvider, ___DisableCatalogUpdateOnStart) == 0x1c, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::ResourceProviders::ContentCatalogProvider, ___IsLocalCatalogInBundle) == 0x1d, "Offset mismatch!");
@@ -688,4 +695,5 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::ResourceProviders::Cont
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::ResourceProviders::ContentCatalogProvider) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets::ResourceProviders

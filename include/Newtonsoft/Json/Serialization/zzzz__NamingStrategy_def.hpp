@@ -146,6 +146,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Serialization::NamingStrategy, ____ProcessDictionaryKeys_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Serialization::NamingStrategy, ____ProcessExtensionDataNames_k__BackingField) == 0x11, "Offset mismatch!");
@@ -154,4 +155,5 @@ static_assert(offsetof(::Newtonsoft::Json::Serialization::NamingStrategy, ____Ov
 
 static_assert(sizeof(::Newtonsoft::Json::Serialization::NamingStrategy) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Serialization

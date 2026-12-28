@@ -112,6 +112,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::XR::Haptics::HapticCapabilities, _numChannels_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::XR::Haptics::HapticCapabilities, _supportsImpulse_k__BackingField) == 0x4, "Offset mismatch!");
@@ -126,4 +127,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::XR::Haptics::HapticCapabiliti
 
 static_assert(sizeof(::UnityEngine::InputSystem::XR::Haptics::HapticCapabilities) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::XR::Haptics

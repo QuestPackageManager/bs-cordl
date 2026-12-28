@@ -159,8 +159,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::LevelFilter___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -210,10 +212,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelFilter___c__DisplayClass14_0, ___characteristicFilter) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LevelFilter___c__DisplayClass14_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies BeatmapDifficultyMask, GameplayType, System.Object
@@ -289,6 +293,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelFilter___c__DisplayClass14_1, ___gameplayType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelFilter___c__DisplayClass14_1, ___difficultyFilter) == 0x14, "Offset mismatch!");
@@ -297,6 +302,7 @@ static_assert(offsetof(::GlobalNamespace::LevelFilter___c__DisplayClass14_1, ___
 
 static_assert(sizeof(::GlobalNamespace::LevelFilter___c__DisplayClass14_1) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapDifficultyMask, PlayerSensitivityFlag, SongPackMask
 namespace GlobalNamespace {
@@ -416,6 +422,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelFilter, songOwned) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelFilter, songNotOwned) == 0x1, "Offset mismatch!");
@@ -440,6 +447,7 @@ static_assert(offsetof(::GlobalNamespace::LevelFilter, limitIds) == 0x48, "Offse
 
 static_assert(sizeof(::GlobalNamespace::LevelFilter) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies EntitlementStatus, GameplayType, LevelFilter, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>,
@@ -530,6 +538,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelFilter__FilterLevelsAsync_d__14, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelFilter__FilterLevelsAsync_d__14, __t__builder) == 0x8, "Offset mismatch!");
@@ -556,4 +565,5 @@ static_assert(offsetof(::GlobalNamespace::LevelFilter__FilterLevelsAsync_d__14, 
 
 static_assert(sizeof(::GlobalNamespace::LevelFilter__FilterLevelsAsync_d__14) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

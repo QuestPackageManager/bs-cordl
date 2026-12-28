@@ -53,10 +53,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::NativeHashMapDispose, m_HashMapData) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::NativeHashMapDispose, m_Allocator) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::NativeHashMapDispose) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections

@@ -117,6 +117,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::TimeNotificationBehaviour_NotificationEntry, time) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Timeline::TimeNotificationBehaviour_NotificationEntry, payload) == 0x8, "Offset mismatch!");
@@ -127,6 +128,7 @@ static_assert(offsetof(::UnityEngine::Timeline::TimeNotificationBehaviour_Notifi
 
 static_assert(sizeof(::UnityEngine::Timeline::TimeNotificationBehaviour_NotificationEntry) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -178,8 +180,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Timeline::TimeNotificationBehaviour___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // Dependencies UnityEngine.Playables.Playable, UnityEngine.Playables.PlayableBehaviour
 namespace UnityEngine::Timeline {
@@ -307,6 +311,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::TimeNotificationBehaviour, ___m_Notifications) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Timeline::TimeNotificationBehaviour, ___m_PreviousTime) == 0x18, "Offset mismatch!");
@@ -317,4 +322,5 @@ static_assert(offsetof(::UnityEngine::Timeline::TimeNotificationBehaviour, ___m_
 
 static_assert(sizeof(::UnityEngine::Timeline::TimeNotificationBehaviour) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline

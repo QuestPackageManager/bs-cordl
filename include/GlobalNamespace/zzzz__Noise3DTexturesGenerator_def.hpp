@@ -72,12 +72,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Noise3DTexturesGenerator_MaterialPropertyNameCouple, texturePropertyName) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::Noise3DTexturesGenerator_MaterialPropertyNameCouple, material) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::Noise3DTexturesGenerator_MaterialPropertyNameCouple) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies Noise3DTexturesGenerator::MaterialPropertyNameCouple
 namespace GlobalNamespace {
@@ -110,12 +112,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Noise3DTexturesGenerator_MaterialTextureParamsCouple, globalPropertyName) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::Noise3DTexturesGenerator_MaterialTextureParamsCouple, materialPropertyNameCouples) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::Noise3DTexturesGenerator_MaterialTextureParamsCouple) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [ExecuteInEditMode]
 // Dependencies Noise3DTexturesGenerator::MaterialTextureParamsCouple, UnityEngine.MonoBehaviour
@@ -180,8 +184,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Noise3DTexturesGenerator, ____data) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::Noise3DTexturesGenerator) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

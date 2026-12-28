@@ -138,6 +138,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::HierarchyIcons::HierarchyIconAttribute, ___gameObjectTooltip) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::HierarchyIcons::HierarchyIconAttribute, ___gameObjectIconPath) == 0x18, "Offset mismatch!");
@@ -152,4 +153,5 @@ static_assert(offsetof(::OculusStudios::HierarchyIcons::HierarchyIconAttribute, 
 
 static_assert(sizeof(::OculusStudios::HierarchyIcons::HierarchyIconAttribute) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::HierarchyIcons

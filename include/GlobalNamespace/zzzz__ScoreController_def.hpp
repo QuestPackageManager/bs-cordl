@@ -127,8 +127,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::ScoreController_ApproximateFloatComparer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/ScoreController")]
 // Dependencies UnityEngine.MonoBehaviour
@@ -645,6 +647,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ScoreController, ____gameplayModifiersModel) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ScoreController, ____gameplayModifiers) == 0x28, "Offset mismatch!");
@@ -705,4 +708,5 @@ static_assert(offsetof(::GlobalNamespace::ScoreController, ____scoringElementsTo
 
 static_assert(sizeof(::GlobalNamespace::ScoreController) == 0xf0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -73,8 +73,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Threading::Tasks::ThreadPoolTaskScheduler___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading::Tasks
 // Dependencies System.Threading.Tasks.TaskScheduler
 namespace System::Threading::Tasks {
@@ -134,6 +136,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Threading::Tasks::ThreadPoolTaskScheduler) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading::Tasks

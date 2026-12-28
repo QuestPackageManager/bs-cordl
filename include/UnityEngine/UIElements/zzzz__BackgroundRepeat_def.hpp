@@ -112,12 +112,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BackgroundRepeat, x) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::BackgroundRepeat, y) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::BackgroundRepeat) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies Unity.Properties.Property`2<TContainer, TValue>, UnityEngine.UIElements.BackgroundRepeat, UnityEngine.UIElements.Repeat
 namespace UnityEngine::UIElements {
@@ -197,12 +199,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_BackgroundRepeat_XProperty, ____Name_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_BackgroundRepeat_XProperty, ____IsReadOnly_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::PropertyBag_BackgroundRepeat_XProperty) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies Unity.Properties.Property`2<TContainer, TValue>, UnityEngine.UIElements.BackgroundRepeat, UnityEngine.UIElements.Repeat
 namespace UnityEngine::UIElements {
@@ -282,12 +286,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_BackgroundRepeat_YProperty, ____Name_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_BackgroundRepeat_YProperty, ____IsReadOnly_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::PropertyBag_BackgroundRepeat_YProperty) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies Unity.Properties.ContainerPropertyBag`1<TContainer>, UnityEngine.UIElements.BackgroundRepeat
 namespace UnityEngine::UIElements {
@@ -325,6 +331,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::BackgroundRepeat_PropertyBag) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

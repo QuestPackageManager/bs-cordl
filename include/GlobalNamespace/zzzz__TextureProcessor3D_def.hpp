@@ -159,10 +159,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TextureProcessor3D_ComputeKernel, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::TextureProcessor3D_ComputeKernel) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies TextureProcessor3D::ComputeKernel
 namespace GlobalNamespace {
@@ -216,6 +218,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TextureProcessor3D_ChannelParams, _computeKernel) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TextureProcessor3D_ChannelParams, _inputTextureIndex) == 0x4, "Offset mismatch!");
@@ -234,6 +237,7 @@ static_assert(offsetof(::GlobalNamespace::TextureProcessor3D_ChannelParams, _out
 
 static_assert(sizeof(::GlobalNamespace::TextureProcessor3D_ChannelParams) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies TextureProcessor3D::ChannelParams
 namespace GlobalNamespace {
@@ -273,6 +277,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TextureProcessor3D_MotionPreset, channelA) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TextureProcessor3D_MotionPreset, channelB) == 0x20, "Offset mismatch!");
@@ -283,6 +288,7 @@ static_assert(offsetof(::GlobalNamespace::TextureProcessor3D_MotionPreset, chann
 
 static_assert(sizeof(::GlobalNamespace::TextureProcessor3D_MotionPreset) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Nullable`1<T>, TextureProcessor3D::ComputeKernel
 namespace GlobalNamespace {
@@ -338,6 +344,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TextureProcessor3D_ChannelParamsChangeIntention, _computeKernel) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TextureProcessor3D_ChannelParamsChangeIntention, _inputTextureIndex) == 0x8, "Offset mismatch!");
@@ -356,6 +363,7 @@ static_assert(offsetof(::GlobalNamespace::TextureProcessor3D_ChannelParamsChange
 
 static_assert(sizeof(::GlobalNamespace::TextureProcessor3D_ChannelParamsChangeIntention) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies TextureProcessor3D::ChannelParamsChangeIntention
 namespace GlobalNamespace {
@@ -398,6 +406,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TextureProcessor3D_MotionPresetChangeIntention, channelA) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TextureProcessor3D_MotionPresetChangeIntention, channelB) == 0x40, "Offset mismatch!");
@@ -408,6 +417,7 @@ static_assert(offsetof(::GlobalNamespace::TextureProcessor3D_MotionPresetChangeI
 
 static_assert(sizeof(::GlobalNamespace::TextureProcessor3D_MotionPresetChangeIntention) == 0x100, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [ExecuteInEditMode]
 // Dependencies TextureProcessor3D::MotionPreset, TextureProcessor3D::MotionPresetChangeIntention, UnityEngine.Material, UnityEngine.MonoBehaviour, UnityEngine.Texture2D
@@ -1167,6 +1177,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TextureProcessor3D, ____textureGenCompute) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TextureProcessor3D, ____writeTexturesCompute) == 0x28, "Offset mismatch!");
@@ -1207,4 +1218,5 @@ static_assert(offsetof(::GlobalNamespace::TextureProcessor3D, ____activePresetCh
 
 static_assert(sizeof(::GlobalNamespace::TextureProcessor3D) == 0x198, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -218,6 +218,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::RegularExpressions::Match, ____groupcoll) == 0x40, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::RegularExpressions::Match, ____regex) == 0x48, "Offset mismatch!");
@@ -238,4 +239,5 @@ static_assert(offsetof(::System::Text::RegularExpressions::Match, ____balancing)
 
 static_assert(sizeof(::System::Text::RegularExpressions::Match) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text::RegularExpressions

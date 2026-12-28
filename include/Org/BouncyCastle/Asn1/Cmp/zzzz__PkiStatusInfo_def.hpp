@@ -148,6 +148,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Asn1::Cmp::PkiStatusInfo, ___status) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Asn1::Cmp::PkiStatusInfo, ___statusString) == 0x18, "Offset mismatch!");
@@ -156,4 +157,5 @@ static_assert(offsetof(::Org::BouncyCastle::Asn1::Cmp::PkiStatusInfo, ___failInf
 
 static_assert(sizeof(::Org::BouncyCastle::Asn1::Cmp::PkiStatusInfo) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Asn1::Cmp

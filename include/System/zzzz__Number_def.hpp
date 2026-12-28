@@ -79,8 +79,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::NumberBuffer_Number_DigitsAndNullTerminator) == 0x66, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // [IsByRefLike]
 // [Obsolete("Types with embedded references are not supported in this version of your compiler.", true)]
@@ -141,6 +143,7 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Number_NumberBuffer, precision) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Number_NumberBuffer, scale) == 0x4, "Offset mismatch!");
@@ -153,6 +156,7 @@ static_assert(offsetof(::System::Number_NumberBuffer, _allDigits) == 0x72, "Offs
 
 static_assert(sizeof(::System::Number_NumberBuffer) == 0x7a, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies System.Object
 namespace System {
@@ -552,6 +556,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Number) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

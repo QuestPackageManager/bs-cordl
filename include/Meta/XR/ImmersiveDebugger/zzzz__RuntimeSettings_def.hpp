@@ -99,10 +99,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::RuntimeSettings_DistanceOption, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::RuntimeSettings_DistanceOption) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger
 // Dependencies Meta.XR.ImmersiveDebugger.RuntimeSettings::DistanceOption, OVRInput::Button, OVRRuntimeAssetsBase
 namespace Meta::XR::ImmersiveDebugger {
@@ -762,6 +764,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::RuntimeSettings, ___debugTypes) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::RuntimeSettings, ___debugTypesDict) == 0x20, "Offset mismatch!");
@@ -820,4 +823,5 @@ static_assert(offsetof(::Meta::XR::ImmersiveDebugger::RuntimeSettings, ___immers
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::RuntimeSettings) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger

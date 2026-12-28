@@ -96,10 +96,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::TrackDefinitions::EventTrackDefinitionSO_DataTransformationType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::TrackDefinitions::EventTrackDefinitionSO_DataTransformationType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::TrackDefinitions
 // Dependencies
 namespace BeatSaber::TrackDefinitions {
@@ -163,10 +165,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::TrackDefinitions::EventTrackDefinitionSO_MarkerType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::TrackDefinitions::EventTrackDefinitionSO_MarkerType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::TrackDefinitions
 // Dependencies BeatSaber.TrackDefinitions.EventTrackDefinitionSO::DataTransformationType, BeatSaber.TrackDefinitions.EventTrackDefinitionSO::MarkerType, PersistentScriptableObject
 namespace BeatSaber::TrackDefinitions {
@@ -277,6 +281,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::TrackDefinitions::EventTrackDefinitionSO, ____dataTransformationType) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::TrackDefinitions::EventTrackDefinitionSO, ____markerType) == 0x1c, "Offset mismatch!");
@@ -287,4 +292,5 @@ static_assert(offsetof(::BeatSaber::TrackDefinitions::EventTrackDefinitionSO, __
 
 static_assert(sizeof(::BeatSaber::TrackDefinitions::EventTrackDefinitionSO) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::TrackDefinitions

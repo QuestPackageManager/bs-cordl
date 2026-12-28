@@ -142,6 +142,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Input::Pose, _isTracked_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Input::Pose, _trackingState_k__BackingField) == 0x4, "Offset mismatch!");
@@ -156,4 +157,5 @@ static_assert(offsetof(::UnityEngine::XR::OpenXR::Input::Pose, _angularVelocity_
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Input::Pose) == 0x3c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Input

@@ -44,10 +44,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::RecPlay::PoseFrame, time) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::RecPlay::PoseFrame, pose) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::RecPlay::PoseFrame) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::RecPlay

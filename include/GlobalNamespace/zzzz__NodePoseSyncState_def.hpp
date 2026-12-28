@@ -98,10 +98,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NodePoseSyncState_NodePose, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::NodePoseSyncState_NodePose) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies PoseSerializable
 namespace GlobalNamespace {
@@ -193,6 +195,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NodePoseSyncState, _head) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::NodePoseSyncState, _leftController) == 0x18, "Offset mismatch!");
@@ -201,4 +204,5 @@ static_assert(offsetof(::GlobalNamespace::NodePoseSyncState, _rightController) =
 
 static_assert(sizeof(::GlobalNamespace::NodePoseSyncState) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

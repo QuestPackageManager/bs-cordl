@@ -164,6 +164,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TerminalController__TryExecuteCommand_d__22, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TerminalController__TryExecuteCommand_d__22, __t__builder) == 0x8, "Offset mismatch!");
@@ -182,6 +183,7 @@ static_assert(offsetof(::GlobalNamespace::TerminalController__TryExecuteCommand_
 
 static_assert(sizeof(::GlobalNamespace::TerminalController__TryExecuteCommand_d__22) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -240,6 +242,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TerminalController__TryExecuteCommands_d__14, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TerminalController__TryExecuteCommands_d__14, __t__builder) == 0x8, "Offset mismatch!");
@@ -252,6 +255,7 @@ static_assert(offsetof(::GlobalNamespace::TerminalController__TryExecuteCommands
 
 static_assert(sizeof(::GlobalNamespace::TerminalController__TryExecuteCommands_d__14) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -476,6 +480,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TerminalController, ___onNewMessageToOutput) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TerminalController, ___unityLogToConsole) == 0x18, "Offset mismatch!");
@@ -490,4 +495,5 @@ static_assert(offsetof(::GlobalNamespace::TerminalController, ____isDisposed) ==
 
 static_assert(sizeof(::GlobalNamespace::TerminalController) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

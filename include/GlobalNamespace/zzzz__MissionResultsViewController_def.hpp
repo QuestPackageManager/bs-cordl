@@ -172,6 +172,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionResultsViewController___c__DisplayClass31_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissionResultsViewController___c__DisplayClass31_0, ___levelCleared) == 0x18, "Offset mismatch!");
@@ -182,6 +183,7 @@ static_assert(offsetof(::GlobalNamespace::MissionResultsViewController___c__Disp
 
 static_assert(sizeof(::GlobalNamespace::MissionResultsViewController___c__DisplayClass31_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -307,6 +309,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionResultsViewController__StartFireworksAfterDelay_d__30, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissionResultsViewController__StartFireworksAfterDelay_d__30, _____2__current) == 0x18, "Offset mismatch!");
@@ -317,6 +320,7 @@ static_assert(offsetof(::GlobalNamespace::MissionResultsViewController__StartFir
 
 static_assert(sizeof(::GlobalNamespace::MissionResultsViewController__StartFireworksAfterDelay_d__30) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies HMUI.ViewController, UnityEngine.Color
 namespace GlobalNamespace {
@@ -685,6 +689,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionResultsViewController, ____failedBannerGo) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissionResultsViewController, ____clearedBannerGo) == 0x80, "Offset mismatch!");
@@ -731,4 +736,5 @@ static_assert(offsetof(::GlobalNamespace::MissionResultsViewController, ____star
 
 static_assert(sizeof(::GlobalNamespace::MissionResultsViewController) == 0x138, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -73,12 +73,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TextureIntSwitchEventEffect_TextureValueTuple, value) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TextureIntSwitchEventEffect_TextureValueTuple, texture) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::TextureIntSwitchEventEffect_TextureValueTuple) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BasicBeatmapEventType, TextureIntSwitchEventEffect::TextureValueTuple, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -249,6 +251,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TextureIntSwitchEventEffect, ____materialPropertyBlockController) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TextureIntSwitchEventEffect, ____texturePropertyName) == 0x28, "Offset mismatch!");
@@ -269,4 +272,5 @@ static_assert(offsetof(::GlobalNamespace::TextureIntSwitchEventEffect, ____value
 
 static_assert(sizeof(::GlobalNamespace::TextureIntSwitchEventEffect) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

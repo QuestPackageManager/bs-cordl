@@ -71,10 +71,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LightProbeOcclusion__m_Occlusion_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::LightProbeOcclusion__m_Occlusion_e__FixedBuffer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [CompilerGenerated]
 // [UnsafeValueType]
@@ -109,10 +111,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LightProbeOcclusion__m_OcclusionMaskChannel_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::LightProbeOcclusion__m_OcclusionMaskChannel_e__FixedBuffer) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [CompilerGenerated]
 // [UnsafeValueType]
@@ -147,10 +151,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LightProbeOcclusion__m_ProbeOcclusionLightIndex_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::LightProbeOcclusion__m_ProbeOcclusionLightIndex_e__FixedBuffer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [NativeType("Runtime/GI/SceneData.h")]
 // Dependencies UnityEngine.LightProbeOcclusion::<m_Occlusion>e__FixedBuffer, UnityEngine.LightProbeOcclusion::<m_OcclusionMaskChannel>e__FixedBuffer,
@@ -199,6 +205,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LightProbeOcclusion, m_ProbeOcclusionLightIndex) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::LightProbeOcclusion, m_Occlusion) == 0x10, "Offset mismatch!");
@@ -207,4 +214,5 @@ static_assert(offsetof(::UnityEngine::LightProbeOcclusion, m_OcclusionMaskChanne
 
 static_assert(sizeof(::UnityEngine::LightProbeOcclusion) == 0x24, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

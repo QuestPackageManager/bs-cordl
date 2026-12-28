@@ -279,6 +279,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::EnvironmentStartEndSongAudioEffect, ____playStartSongForNonZeroStartSongTime) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::EnvironmentStartEndSongAudioEffect, ____songFinishedAheadTime) == 0x24, "Offset mismatch!");
@@ -311,4 +312,5 @@ static_assert(offsetof(::GlobalNamespace::EnvironmentStartEndSongAudioEffect, __
 
 static_assert(sizeof(::GlobalNamespace::EnvironmentStartEndSongAudioEffect) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

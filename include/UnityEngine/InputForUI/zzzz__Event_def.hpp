@@ -161,10 +161,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputForUI::Event_Type, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputForUI::Event_Type) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputForUI
 // Dependencies UnityEngine.InputForUI.IEventProperties
 namespace UnityEngine::InputForUI {
@@ -227,8 +229,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputForUI::Event_MapAsObject) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputForUI
 // Dependencies UnityEngine.InputForUI.IEventProperties
 namespace UnityEngine::InputForUI {
@@ -266,8 +270,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputForUI::Event_MapAsEventSource) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputForUI
 // Dependencies UnityEngine.InputForUI.IEventProperties
 namespace UnityEngine::InputForUI {
@@ -305,8 +311,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputForUI::Event_MapAsEventModifiers) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputForUI
 // [VisibleToOtherModules(new[] { "UnityEngine.UIElementsModule" })]
 // Dependencies UnityEngine.InputForUI.CommandEvent, UnityEngine.InputForUI.Event::IMapFn`1<TOutputType>, UnityEngine.InputForUI.Event::Type, UnityEngine.InputForUI.KeyEvent,
@@ -616,6 +624,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputForUI::Event) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputForUI

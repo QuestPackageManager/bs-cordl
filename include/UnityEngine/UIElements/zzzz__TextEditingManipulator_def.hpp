@@ -172,6 +172,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TextEditingManipulator, ___m_TextElement) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TextEditingManipulator, ___m_TouchScreenEditingEventHandler) == 0x18, "Offset mismatch!");
@@ -184,4 +185,5 @@ static_assert(offsetof(::UnityEngine::UIElements::TextEditingManipulator, ___m_H
 
 static_assert(sizeof(::UnityEngine::UIElements::TextEditingManipulator) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

@@ -187,6 +187,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::DatatypeImplementation_SchemaDatatypeMap, ___name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::DatatypeImplementation_SchemaDatatypeMap, ___type) == 0x18, "Offset mismatch!");
@@ -195,6 +196,7 @@ static_assert(offsetof(::System::Xml::Schema::DatatypeImplementation_SchemaDatat
 
 static_assert(sizeof(::System::Xml::Schema::DatatypeImplementation_SchemaDatatypeMap) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.Xml.Schema.DatatypeImplementation::SchemaDatatypeMap, System.Xml.Schema.XmlSchemaDatatype, System.Xml.Schema.XmlSchemaDatatypeVariety, System.Xml.Schema.XmlSchemaSimpleType
 namespace System::Xml::Schema {
@@ -1046,6 +1048,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::DatatypeImplementation, ___variety) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::DatatypeImplementation, ___restriction) == 0x18, "Offset mismatch!");
@@ -1058,4 +1061,5 @@ static_assert(offsetof(::System::Xml::Schema::DatatypeImplementation, ___parentS
 
 static_assert(sizeof(::System::Xml::Schema::DatatypeImplementation) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema

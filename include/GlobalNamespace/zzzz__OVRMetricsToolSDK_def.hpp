@@ -315,6 +315,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRMetricsToolSDK_MetricsSnapshot, time) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRMetricsToolSDK_MetricsSnapshot, available_memory_MB) == 0x8, "Offset mismatch!");
@@ -453,6 +454,7 @@ static_assert(offsetof(::GlobalNamespace::OVRMetricsToolSDK_MetricsSnapshot, vrs
 
 static_assert(sizeof(::GlobalNamespace::OVRMetricsToolSDK_MetricsSnapshot) == 0x118, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -578,6 +580,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRMetricsToolSDK) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

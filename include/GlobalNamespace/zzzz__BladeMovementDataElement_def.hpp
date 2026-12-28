@@ -54,6 +54,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BladeMovementDataElement, time) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BladeMovementDataElement, segmentAngle) == 0x4, "Offset mismatch!");
@@ -66,4 +67,5 @@ static_assert(offsetof(::GlobalNamespace::BladeMovementDataElement, segmentNorma
 
 static_assert(sizeof(::GlobalNamespace::BladeMovementDataElement) == 0x2c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

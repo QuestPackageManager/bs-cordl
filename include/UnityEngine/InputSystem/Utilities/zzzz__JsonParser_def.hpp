@@ -144,10 +144,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Utilities::JsonParser_JsonValueType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Utilities::JsonParser_JsonValueType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Utilities
 // Dependencies UnityEngine.InputSystem.Utilities.Substring
 namespace UnityEngine::InputSystem::Utilities {
@@ -206,12 +208,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Utilities::JsonParser_JsonString, text) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Utilities::JsonParser_JsonString, hasEscapes) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Utilities::JsonParser_JsonString) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Utilities
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -275,8 +279,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::Utilities::JsonValue_JsonParser___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Utilities
 // Dependencies UnityEngine.InputSystem.Utilities.JsonParser::JsonString, UnityEngine.InputSystem.Utilities.JsonParser::JsonValueType
 namespace UnityEngine::InputSystem::Utilities {
@@ -399,6 +405,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Utilities::JsonParser_JsonValue, type) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Utilities::JsonParser_JsonValue, boolValue) == 0x4, "Offset mismatch!");
@@ -417,6 +424,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::Utilities::JsonParser_JsonVal
 
 static_assert(sizeof(::UnityEngine::InputSystem::Utilities::JsonParser_JsonValue) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Utilities
 // Dependencies
 namespace UnityEngine::InputSystem::Utilities {
@@ -520,6 +528,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Utilities::JsonParser, m_Text) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Utilities::JsonParser, m_Length) == 0x8, "Offset mismatch!");
@@ -532,4 +541,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::Utilities::JsonParser, m_DryR
 
 static_assert(sizeof(::UnityEngine::InputSystem::Utilities::JsonParser) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Utilities

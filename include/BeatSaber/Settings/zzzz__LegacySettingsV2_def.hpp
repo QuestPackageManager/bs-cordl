@@ -309,6 +309,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_MainSettings, ___audioSettings) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_MainSettings, ___smoothCameraSettings) == 0x18, "Offset mismatch!");
@@ -333,6 +334,7 @@ static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_MainSettings, ___
 
 static_assert(sizeof(::BeatSaber::Settings::LegacySettingsV2_MainSettings) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings
 // Dependencies System.Object
 namespace BeatSaber::Settings {
@@ -414,6 +416,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_AudioSettings, ___volume) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_AudioSettings, ___ambientVolumeScale) == 0x14, "Offset mismatch!");
@@ -424,6 +427,7 @@ static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_AudioSettings, __
 
 static_assert(sizeof(::BeatSaber::Settings::LegacySettingsV2_AudioSettings) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings
 // Dependencies System.Object, Unity.Mathematics.float3
 namespace BeatSaber::Settings {
@@ -541,6 +545,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_SmoothCameraSettings, ___enabled) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_SmoothCameraSettings, ___fov) == 0x14, "Offset mismatch!");
@@ -557,6 +562,7 @@ static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_SmoothCameraSetti
 
 static_assert(sizeof(::BeatSaber::Settings::LegacySettingsV2_SmoothCameraSettings) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings
 // Dependencies System.Object, Unity.Mathematics.float3
 namespace BeatSaber::Settings {
@@ -614,12 +620,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_ControllerSettings, ___positionOffset) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_ControllerSettings, ___rotationOffset) == 0x1c, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Settings::LegacySettingsV2_ControllerSettings) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings
 // Dependencies System.Object
 namespace BeatSaber::Settings {
@@ -678,12 +686,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_CustomServerSettings, ___useCustomServerEnvironment) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_CustomServerSettings, ___customServerHostName) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Settings::LegacySettingsV2_CustomServerSettings) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings
 // Dependencies System.Object
 namespace BeatSaber::Settings {
@@ -753,6 +763,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_DebugSettings, ___enableFpsCounter) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_DebugSettings, ___enableFpsRecorder) == 0x11, "Offset mismatch!");
@@ -761,6 +772,7 @@ static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_DebugSettings, __
 
 static_assert(sizeof(::BeatSaber::Settings::LegacySettingsV2_DebugSettings) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings
 // Dependencies
 namespace BeatSaber::Settings {
@@ -812,10 +824,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_WindowMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Settings::LegacySettingsV2_WindowMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -899,6 +913,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_GraphicSettings, ___performancePresetKey) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_GraphicSettings, ___customPreset) == 0x18, "Offset mismatch!");
@@ -909,6 +924,7 @@ static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_GraphicSettings, 
 
 static_assert(sizeof(::BeatSaber::Settings::LegacySettingsV2_GraphicSettings) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings
 // Dependencies
 namespace BeatSaber::Settings {
@@ -960,10 +976,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_BloomPrepassTextureEffectPreset, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Settings::LegacySettingsV2_BloomPrepassTextureEffectPreset) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings
 // Dependencies
 namespace BeatSaber::Settings {
@@ -1027,10 +1045,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_FoveatedRenderingLevel, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Settings::LegacySettingsV2_FoveatedRenderingLevel) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings
 // Dependencies
 namespace BeatSaber::Settings {
@@ -1086,10 +1106,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_MainEffectPreset, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Settings::LegacySettingsV2_MainEffectPreset) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings
 // Dependencies
 namespace BeatSaber::Settings {
@@ -1149,10 +1171,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_MirrorQualityPreset, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Settings::LegacySettingsV2_MirrorQualityPreset) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings
 // Dependencies
 namespace BeatSaber::Settings {
@@ -1212,10 +1236,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_ObstaclesQuality, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Settings::LegacySettingsV2_ObstaclesQuality) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings
 // Dependencies
 namespace BeatSaber::Settings {
@@ -1279,10 +1305,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_ProcessorPerformanceLevel, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Settings::LegacySettingsV2_ProcessorPerformanceLevel) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings
 // Dependencies BeatSaber.Settings.LegacySettingsV2::BloomPrepassTextureEffectPreset, BeatSaber.Settings.LegacySettingsV2::MainEffectPreset, BeatSaber.Settings.LegacySettingsV2::MirrorQualityPreset,
 // BeatSaber.Settings.LegacySettingsV2::ObstaclesQuality, System.Object
@@ -1535,6 +1563,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_PerformancePreset, ___presetNameLocalizationTag) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_PerformancePreset, ___renderViewportScale) == 0x18, "Offset mismatch!");
@@ -1573,6 +1602,7 @@ static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2_PerformancePreset
 
 static_assert(sizeof(::BeatSaber::Settings::LegacySettingsV2_PerformancePreset) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings
 // Dependencies System.Object
 namespace BeatSaber::Settings {
@@ -1665,10 +1695,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2, ___mainSettings) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV2, ___graphicSettings) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Settings::LegacySettingsV2) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings

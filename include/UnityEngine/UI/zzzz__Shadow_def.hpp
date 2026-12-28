@@ -142,6 +142,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::Shadow, ___m_EffectColor) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::Shadow, ___m_EffectDistance) == 0x38, "Offset mismatch!");
@@ -150,4 +151,5 @@ static_assert(offsetof(::UnityEngine::UI::Shadow, ___m_UseGraphicAlpha) == 0x40,
 
 static_assert(sizeof(::UnityEngine::UI::Shadow) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI

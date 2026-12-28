@@ -68,7 +68,7 @@ public:
   static ::Mono::Math::Prime::ConfidenceFactor const Provable;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 2291 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20073 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -79,8 +79,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Math::Prime::ConfidenceFactor, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Math::Prime::ConfidenceFactor) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Math::Prime

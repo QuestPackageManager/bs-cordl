@@ -65,8 +65,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::IMEEvent___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [EventCategory((UnityEngine.UIElements.EventCategory)6)]
 // Dependencies UnityEngine.UIElements.EventBase`1<T>
@@ -132,8 +134,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::IMEEvent, ____compositionString_k__BackingField) == 0x68, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::IMEEvent) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

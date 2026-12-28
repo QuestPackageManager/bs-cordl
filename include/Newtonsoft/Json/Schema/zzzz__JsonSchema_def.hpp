@@ -957,6 +957,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Schema::JsonSchema, ____Id_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Schema::JsonSchema, ____Title_k__BackingField) == 0x18, "Offset mismatch!");
@@ -1033,4 +1034,5 @@ static_assert(offsetof(::Newtonsoft::Json::Schema::JsonSchema, ____ReferencesRes
 
 static_assert(sizeof(::Newtonsoft::Json::Schema::JsonSchema) == 0x128, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Schema

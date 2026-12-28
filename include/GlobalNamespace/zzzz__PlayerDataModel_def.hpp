@@ -95,6 +95,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerDataModel__UndoUnsavedChangesAsync_d__12, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerDataModel__UndoUnsavedChangesAsync_d__12, __t__builder) == 0x8, "Offset mismatch!");
@@ -105,6 +106,7 @@ static_assert(offsetof(::GlobalNamespace::PlayerDataModel__UndoUnsavedChangesAsy
 
 static_assert(sizeof(::GlobalNamespace::PlayerDataModel__UndoUnsavedChangesAsync_d__12) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -222,6 +224,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerDataModel, ___autoSaveOnDisable) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerDataModel, ____playerData) == 0x28, "Offset mismatch!");
@@ -230,4 +233,5 @@ static_assert(offsetof(::GlobalNamespace::PlayerDataModel, ____playerDataFileMod
 
 static_assert(sizeof(::GlobalNamespace::PlayerDataModel) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

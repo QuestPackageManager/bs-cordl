@@ -178,6 +178,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::BuildingBlocks::SpatialAnchorSpawnerBuildingBlock, ____anchorPrefab) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::BuildingBlocks::SpatialAnchorSpawnerBuildingBlock, ____followHand) == 0x28, "Offset mismatch!");
@@ -194,4 +195,5 @@ static_assert(offsetof(::Meta::XR::BuildingBlocks::SpatialAnchorSpawnerBuildingB
 
 static_assert(sizeof(::Meta::XR::BuildingBlocks::SpatialAnchorSpawnerBuildingBlock) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::BuildingBlocks

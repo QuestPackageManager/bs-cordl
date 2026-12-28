@@ -116,8 +116,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::IO::FileStream_ReadDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO
 // Dependencies System.MulticastDelegate
 namespace System::IO {
@@ -160,8 +162,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::IO::FileStream_WriteDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO
 // [ComVisible(true)]
 // Dependencies System.IO.FileAccess, System.IO.Stream
@@ -564,6 +568,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::FileStream, ___buf) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::FileStream, ___name) == 0x30, "Offset mismatch!");
@@ -596,4 +601,5 @@ static_assert(offsetof(::System::IO::FileStream, ___buf_start) == 0x68, "Offset 
 
 static_assert(sizeof(::System::IO::FileStream) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO

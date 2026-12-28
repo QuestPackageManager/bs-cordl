@@ -127,12 +127,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OculusLevelProductCollectionModel_AdditionalSkus, ___checkAdditionalSkus) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OculusLevelProductCollectionModel_AdditionalSkus, ___noEnvironmentKeywordsSku) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OculusLevelProductCollectionModel_AdditionalSkus) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ProductDisplayMode, System.Object
 namespace GlobalNamespace {
@@ -244,6 +246,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OculusLevelProductCollectionModel_LevelProductData, ____levelId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OculusLevelProductCollectionModel_LevelProductData, ____sku) == 0x18, "Offset mismatch!");
@@ -254,6 +257,7 @@ static_assert(offsetof(::GlobalNamespace::OculusLevelProductCollectionModel_Leve
 
 static_assert(sizeof(::GlobalNamespace::OculusLevelProductCollectionModel_LevelProductData) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OculusLevelProductCollectionModel::LevelProductData, ProductDisplayMode, System.Object
 namespace GlobalNamespace {
@@ -386,6 +390,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OculusLevelProductCollectionModel_LevelPackProductData, ____levelPackId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OculusLevelProductCollectionModel_LevelPackProductData, ____sku) == 0x18, "Offset mismatch!");
@@ -398,6 +403,7 @@ static_assert(offsetof(::GlobalNamespace::OculusLevelProductCollectionModel_Leve
 
 static_assert(sizeof(::GlobalNamespace::OculusLevelProductCollectionModel_LevelPackProductData) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -504,6 +510,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OculusLevelProductCollectionModel_LevelPackRedirectionData, ____targetLevelPackId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OculusLevelProductCollectionModel_LevelPackRedirectionData, ____shouldOwnLevelPackId) == 0x18, "Offset mismatch!");
@@ -514,6 +521,7 @@ static_assert(offsetof(::GlobalNamespace::OculusLevelProductCollectionModel_Leve
 
 static_assert(sizeof(::GlobalNamespace::OculusLevelProductCollectionModel_LevelPackRedirectionData) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -631,6 +639,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OculusLevelProductCollectionModel, ____levelIdToProductData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OculusLevelProductCollectionModel, ____levelPackIdToProductData) == 0x18, "Offset mismatch!");
@@ -641,4 +650,5 @@ static_assert(offsetof(::GlobalNamespace::OculusLevelProductCollectionModel, ___
 
 static_assert(sizeof(::GlobalNamespace::OculusLevelProductCollectionModel) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

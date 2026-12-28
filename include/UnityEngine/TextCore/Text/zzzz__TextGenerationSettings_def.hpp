@@ -466,6 +466,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::Text::TextGenerationSettings, ___m_RenderedText) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::Text::TextGenerationSettings, ___m_CachedRenderedText) == 0x30, "Offset mismatch!");
@@ -516,4 +517,5 @@ static_assert(offsetof(::UnityEngine::TextCore::Text::TextGenerationSettings, __
 
 static_assert(sizeof(::UnityEngine::TextCore::Text::TextGenerationSettings) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::Text

@@ -186,8 +186,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::LobbyPlayersDataModel___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Collections.Generic.Dictionary`2::Enumerator<TKey, TValue>, System.Collections.Generic.KeyValuePair`2<TKey, TValue>, System.Object
@@ -324,6 +326,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LobbyPlayersDataModel__GetEnumerator_d__58, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LobbyPlayersDataModel__GetEnumerator_d__58, _____2__current) == 0x18, "Offset mismatch!");
@@ -334,6 +337,7 @@ static_assert(offsetof(::GlobalNamespace::LobbyPlayersDataModel__GetEnumerator_d
 
 static_assert(sizeof(::GlobalNamespace::LobbyPlayersDataModel__GetEnumerator_d__58) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies EntitlementStatus, SongPackMask, System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -403,6 +407,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LobbyPlayersDataModel__SetOwnedSongPacks_d__41, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LobbyPlayersDataModel__SetOwnedSongPacks_d__41, __t__builder) == 0x8, "Offset mismatch!");
@@ -419,6 +424,7 @@ static_assert(offsetof(::GlobalNamespace::LobbyPlayersDataModel__SetOwnedSongPac
 
 static_assert(sizeof(::GlobalNamespace::LobbyPlayersDataModel__SetOwnedSongPacks_d__41) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [DefaultMember("Item")]
 // Dependencies System.Object
@@ -795,6 +801,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LobbyPlayersDataModel, ____menuRpcManager) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LobbyPlayersDataModel, ____multiplayerSessionManager) == 0x18, "Offset mismatch!");
@@ -815,4 +822,5 @@ static_assert(offsetof(::GlobalNamespace::LobbyPlayersDataModel, ___didChangeEve
 
 static_assert(sizeof(::GlobalNamespace::LobbyPlayersDataModel) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

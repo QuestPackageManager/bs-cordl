@@ -152,10 +152,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::TableView_TableType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::TableView_TableType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies
 namespace HMUI {
@@ -211,10 +213,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::TableView_ScrollPositionType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::TableView_ScrollPositionType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies System.Object
 namespace HMUI {
@@ -284,12 +288,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::TableView_CellsGroup, ____reuseIdentifier) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::TableView_CellsGroup, ____cells) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::TableView_CellsGroup) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies
 namespace HMUI {
@@ -953,6 +959,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::TableView, ____scrollView) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::TableView, ____scrollToTopOnEnable) == 0x28, "Offset mismatch!");
@@ -1011,4 +1018,5 @@ static_assert(offsetof(::HMUI::TableView, ____refreshCellsOnEnable) == 0xc1, "Of
 
 static_assert(sizeof(::HMUI::TableView) == 0xc8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

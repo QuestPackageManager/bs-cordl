@@ -197,6 +197,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::TlsBlockCipher, ___context) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::TlsBlockCipher, ___randomData) == 0x18, "Offset mismatch!");
@@ -215,4 +216,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::TlsBlockCipher, ___mRea
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Tls::TlsBlockCipher) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Tls

@@ -116,6 +116,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MockPlayerEntitlementResolver__GetLevelEntitlementStatusAsync_d__4, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MockPlayerEntitlementResolver__GetLevelEntitlementStatusAsync_d__4, __t__builder) == 0x8, "Offset mismatch!");
@@ -130,6 +131,7 @@ static_assert(offsetof(::GlobalNamespace::MockPlayerEntitlementResolver__GetLeve
 
 static_assert(sizeof(::GlobalNamespace::MockPlayerEntitlementResolver__GetLevelEntitlementStatusAsync_d__4) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -215,6 +217,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MockPlayerEntitlementResolver, ____settings) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MockPlayerEntitlementResolver, ____beatmapLevelsModel) == 0x18, "Offset mismatch!");
@@ -223,4 +226,5 @@ static_assert(offsetof(::GlobalNamespace::MockPlayerEntitlementResolver, ____ent
 
 static_assert(sizeof(::GlobalNamespace::MockPlayerEntitlementResolver) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

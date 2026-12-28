@@ -142,6 +142,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Asn1::X509::DistributionPoint, ___distributionPoint) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Asn1::X509::DistributionPoint, ___reasons) == 0x18, "Offset mismatch!");
@@ -150,4 +151,5 @@ static_assert(offsetof(::Org::BouncyCastle::Asn1::X509::DistributionPoint, ___cR
 
 static_assert(sizeof(::Org::BouncyCastle::Asn1::X509::DistributionPoint) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Asn1::X509

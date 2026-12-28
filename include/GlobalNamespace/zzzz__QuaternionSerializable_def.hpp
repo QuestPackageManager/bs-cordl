@@ -141,6 +141,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::QuaternionSerializable, _a) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::QuaternionSerializable, _b) == 0x4, "Offset mismatch!");
@@ -149,4 +150,5 @@ static_assert(offsetof(::GlobalNamespace::QuaternionSerializable, _c) == 0x8, "O
 
 static_assert(sizeof(::GlobalNamespace::QuaternionSerializable) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

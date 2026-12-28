@@ -251,6 +251,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::UniqueConstraint, ____key) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::UniqueConstraint, ____constraintIndex) == 0x40, "Offset mismatch!");
@@ -263,4 +264,5 @@ static_assert(offsetof(::System::Data::UniqueConstraint, ____columnNames) == 0x5
 
 static_assert(sizeof(::System::Data::UniqueConstraint) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data

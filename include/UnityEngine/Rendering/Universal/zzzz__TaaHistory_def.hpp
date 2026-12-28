@@ -140,6 +140,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::TaaHistory, ___m_TaaAccumulationTextureIds) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::TaaHistory, ___m_TaaAccumulationVersions) == 0x28, "Offset mismatch!");
@@ -150,4 +151,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::TaaHistory, ___m_Des
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::TaaHistory) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

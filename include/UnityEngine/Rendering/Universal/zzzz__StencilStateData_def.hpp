@@ -119,6 +119,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::StencilStateData, ___overrideStencilState) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::StencilStateData, ___stencilReference) == 0x14, "Offset mismatch!");
@@ -133,4 +134,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::StencilStateData, __
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::StencilStateData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

@@ -63,6 +63,7 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVR::OpenVR::VREvent_t_Packed, eventType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OVR::OpenVR::VREvent_t_Packed, trackedDeviceIndex) == 0x4, "Offset mismatch!");
@@ -73,4 +74,5 @@ static_assert(offsetof(::OVR::OpenVR::VREvent_t_Packed, data) == 0xc, "Offset mi
 
 static_assert(sizeof(::OVR::OpenVR::VREvent_t_Packed) == 0x2c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR

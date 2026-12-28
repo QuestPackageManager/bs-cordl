@@ -100,10 +100,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::CullingJob_CrossFadeType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::CullingJob_CrossFadeType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [BurstCompile]
 // Dependencies System.IntPtr, Unity.Collections.NativeArray`1<T>, Unity.Collections.NativeList`1<T>, Unity.Mathematics.float3, Unity.Mathematics.float3x3, UnityEngine.Plane,
@@ -323,6 +325,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::CullingJob, binningConfig) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::CullingJob, viewType) == 0x8, "Offset mismatch!");
@@ -375,4 +378,5 @@ static_assert(offsetof(::UnityEngine::Rendering::CullingJob, rendererCrossFadeVa
 
 static_assert(sizeof(::UnityEngine::Rendering::CullingJob) == 0x2b0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

@@ -561,6 +561,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Android::AndroidConfiguration, ____colorMode_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Android::AndroidConfiguration, ____densityDpi_k__BackingField) == 0x14, "Offset mismatch!");
@@ -603,4 +604,5 @@ static_assert(offsetof(::UnityEngine::Android::AndroidConfiguration, ____primary
 
 static_assert(sizeof(::UnityEngine::Android::AndroidConfiguration) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Android

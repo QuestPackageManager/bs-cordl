@@ -417,10 +417,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlTextReaderImpl_ParsingFunction, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlTextReaderImpl_ParsingFunction) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies
 namespace System::Xml {
@@ -476,10 +478,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlTextReaderImpl_ParsingMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlTextReaderImpl_ParsingMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies
 namespace System::Xml {
@@ -555,10 +559,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlTextReaderImpl_EntityType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlTextReaderImpl_EntityType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies
 namespace System::Xml {
@@ -614,10 +620,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlTextReaderImpl_EntityExpandType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlTextReaderImpl_EntityExpandType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies
 namespace System::Xml {
@@ -721,10 +729,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlTextReaderImpl_IncrementalReadState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlTextReaderImpl_IncrementalReadState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies
 namespace System::Xml {
@@ -784,10 +794,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlTextReaderImpl_InitInputType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlTextReaderImpl_InitInputType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Object, System.Xml.XmlTextReaderImpl::InitInputType
 namespace System::Xml {
@@ -941,6 +953,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlTextReaderImpl_LaterInitParam, ___useAsync) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlTextReaderImpl_LaterInitParam, ___inputStream) == 0x18, "Offset mismatch!");
@@ -963,6 +976,7 @@ static_assert(offsetof(::System::Xml::XmlTextReaderImpl_LaterInitParam, ___initT
 
 static_assert(sizeof(::System::Xml::XmlTextReaderImpl_LaterInitParam) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies
 namespace System::Xml {
@@ -1079,6 +1093,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlTextReaderImpl_ParsingState, chars) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlTextReaderImpl_ParsingState, charPos) == 0x8, "Offset mismatch!");
@@ -1123,6 +1138,7 @@ static_assert(offsetof(::System::Xml::XmlTextReaderImpl_ParsingState, entityReso
 
 static_assert(sizeof(::System::Xml::XmlTextReaderImpl_ParsingState) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Object, System.Xml.XmlSpace
 namespace System::Xml {
@@ -1209,6 +1225,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlTextReaderImpl_XmlContext, ___xmlSpace) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlTextReaderImpl_XmlContext, ___xmlLang) == 0x18, "Offset mismatch!");
@@ -1219,6 +1236,7 @@ static_assert(offsetof(::System::Xml::XmlTextReaderImpl_XmlContext, ___previousC
 
 static_assert(sizeof(::System::Xml::XmlTextReaderImpl_XmlContext) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Xml.XmlNamespaceManager
 namespace System::Xml {
@@ -1281,8 +1299,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Xml::XmlTextReaderImpl_NoNamespaceManager) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Object
 namespace System::Xml {
@@ -1469,10 +1489,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlTextReaderImpl_DtdParserProxy, ___reader) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlTextReaderImpl_DtdParserProxy) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Object, System.Xml.LineInfo, System.Xml.XmlNodeType
 namespace System::Xml {
@@ -1843,6 +1865,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlTextReaderImpl_NodeData, ___type) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlTextReaderImpl_NodeData, ___localName) == 0x18, "Offset mismatch!");
@@ -1883,6 +1906,7 @@ static_assert(offsetof(::System::Xml::XmlTextReaderImpl_NodeData, ___typedValue)
 
 static_assert(sizeof(::System::Xml::XmlTextReaderImpl_NodeData) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Object
 namespace System::Xml {
@@ -1935,8 +1959,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Xml::XmlTextReaderImpl_DtdDefaultAttributeInfoToNodeDataComparer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.MulticastDelegate
 namespace System::Xml {
@@ -1973,8 +1999,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Xml::XmlTextReaderImpl_OnDefaultAttributeUseDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Xml.DtdProcessing, System.Xml.EntityHandling, System.Xml.LineInfo, System.Xml.ReadState, System.Xml.WhitespaceHandling, System.Xml.XmlCharType, System.Xml.XmlNodeType,
 // System.Xml.XmlReader, System.Xml.XmlTextReaderImpl::IncrementalReadState, System.Xml.XmlTextReaderImpl::NodeData, System.Xml.XmlTextReaderImpl::ParsingFunction,
@@ -3996,6 +4024,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlTextReaderImpl, ___useAsync) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlTextReaderImpl, ___laterInitParam) == 0x18, "Offset mismatch!");
@@ -4156,4 +4185,5 @@ static_assert(offsetof(::System::Xml::XmlTextReaderImpl, ___parseText_dummyTask)
 
 static_assert(sizeof(::System::Xml::XmlTextReaderImpl) == 0x260, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

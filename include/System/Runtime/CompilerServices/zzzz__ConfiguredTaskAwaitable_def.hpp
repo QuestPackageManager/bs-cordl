@@ -93,12 +93,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_ConfiguredTaskAwaiter, m_task) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_ConfiguredTaskAwaiter, m_continueOnCapturedContext) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_ConfiguredTaskAwaiter) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::CompilerServices
 // [IsReadOnly]
 // Dependencies System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter
@@ -136,8 +138,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::CompilerServices::ConfiguredTaskAwaitable, m_configuredTaskAwaiter) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::CompilerServices::ConfiguredTaskAwaitable) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::CompilerServices

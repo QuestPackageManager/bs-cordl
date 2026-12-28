@@ -62,10 +62,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Android::LowLevel::AndroidSensorState__data_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Android::LowLevel::AndroidSensorState__data_e__FixedBuffer) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Android::LowLevel
 // Dependencies UnityEngine.InputSystem.Android.LowLevel.AndroidSensorState::<data>e__FixedBuffer, UnityEngine.InputSystem.Utilities.FourCC
 namespace UnityEngine::InputSystem::Android::LowLevel {
@@ -133,8 +135,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Android::LowLevel::AndroidSensorState, data) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Android::LowLevel::AndroidSensorState) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Android::LowLevel

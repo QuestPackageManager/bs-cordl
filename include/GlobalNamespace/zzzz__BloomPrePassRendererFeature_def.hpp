@@ -112,10 +112,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomPrePassRendererFeature_IterationHandle, ___guid) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BloomPrePassRendererFeature_IterationHandle) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -228,12 +230,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomPrePassRendererFeature___c__DisplayClass6_0, ___currentGuid) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BloomPrePassRendererFeature___c__DisplayClass6_0, _____4__this) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BloomPrePassRendererFeature___c__DisplayClass6_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.Object, UnityEngine.Rendering.Universal.RenderPassEvent, UnityEngine.Rendering.Universal.ScriptableRendererFeature,
 // UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle`1<TObject>
@@ -362,6 +366,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomPrePassRendererFeature, ____renderPassEvent) == 0x1c, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BloomPrePassRendererFeature, ____effectOverrideRef) == 0x20, "Offset mismatch!");
@@ -374,4 +379,5 @@ static_assert(offsetof(::GlobalNamespace::BloomPrePassRendererFeature, ____effec
 
 static_assert(sizeof(::GlobalNamespace::BloomPrePassRendererFeature) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

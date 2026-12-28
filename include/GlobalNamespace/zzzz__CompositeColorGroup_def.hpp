@@ -81,10 +81,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CompositeColorGroup_AssignMethod, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::CompositeColorGroup_AssignMethod) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies LightWithIdMonoBehaviour, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -139,8 +141,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CompositeColorGroup, ____colorTargets) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::CompositeColorGroup) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -167,8 +167,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::IntegerTime::DiscreteTime, Value) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::IntegerTime::DiscreteTime) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::IntegerTime

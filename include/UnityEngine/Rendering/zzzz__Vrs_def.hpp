@@ -235,6 +235,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Vrs_ConversionPassData, ___sriTextureHandle) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Vrs_ConversionPassData, ___mainTexHandle) == 0x20, "Offset mismatch!");
@@ -257,6 +258,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Vrs_ConversionPassData, ___yFli
 
 static_assert(sizeof(::UnityEngine::Rendering::Vrs_ConversionPassData) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.BufferHandle, UnityEngine.Rendering.RenderGraphModule.TextureHandle, UnityEngine.Vector4
 namespace UnityEngine::Rendering {
@@ -350,6 +352,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Vrs_VisualizationPassData, ___material) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Vrs_VisualizationPassData, ___source) == 0x18, "Offset mismatch!");
@@ -362,6 +365,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Vrs_VisualizationPassData, ___v
 
 static_assert(sizeof(::UnityEngine::Rendering::Vrs_VisualizationPassData) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -431,8 +435,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Vrs___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -520,6 +526,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Vrs) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

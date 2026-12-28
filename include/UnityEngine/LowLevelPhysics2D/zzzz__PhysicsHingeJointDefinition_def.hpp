@@ -156,6 +156,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsHingeJointDefinition, m_BodyA) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsHingeJointDefinition, m_BodyB) == 0x8, "Offset mismatch!");
@@ -200,4 +201,5 @@ static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsHingeJointDefini
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::PhysicsHingeJointDefinition) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D

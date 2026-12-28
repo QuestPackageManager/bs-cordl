@@ -58,10 +58,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics::GeometryHolder__m_Data_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics::GeometryHolder__m_Data_e__FixedBuffer) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics
 // Dependencies UnityEngine.LowLevelPhysics.GeometryHolder::<m_Data>e__FixedBuffer, UnityEngine.LowLevelPhysics.IGeometry
 namespace UnityEngine::LowLevelPhysics {
@@ -102,8 +104,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics::GeometryHolder, m_Data) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics::GeometryHolder) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics

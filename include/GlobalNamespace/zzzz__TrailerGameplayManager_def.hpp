@@ -155,6 +155,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TrailerGameplayManager__Start_d__4, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TrailerGameplayManager__Start_d__4, _____2__current) == 0x18, "Offset mismatch!");
@@ -163,6 +164,7 @@ static_assert(offsetof(::GlobalNamespace::TrailerGameplayManager__Start_d__4, __
 
 static_assert(sizeof(::GlobalNamespace::TrailerGameplayManager__Start_d__4) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/TrailerGameplayManager")]
 // Dependencies UnityEngine.MonoBehaviour
@@ -255,6 +257,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TrailerGameplayManager, ____disableMainCamera) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TrailerGameplayManager, ____gameScenesManager) == 0x28, "Offset mismatch!");
@@ -265,4 +268,5 @@ static_assert(offsetof(::GlobalNamespace::TrailerGameplayManager, ____mainCamera
 
 static_assert(sizeof(::GlobalNamespace::TrailerGameplayManager) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

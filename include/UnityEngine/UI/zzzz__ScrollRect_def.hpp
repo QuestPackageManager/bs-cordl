@@ -156,10 +156,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::ScrollRect_MovementType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UI::ScrollRect_MovementType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies
 namespace UnityEngine::UI {
@@ -215,10 +217,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::ScrollRect_ScrollbarVisibility, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UI::ScrollRect_ScrollbarVisibility) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies UnityEngine.Events.UnityEvent`1<T0>, UnityEngine.Vector2
 namespace UnityEngine::UI {
@@ -252,8 +256,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UI::ScrollRect_ScrollRectEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // [AddComponentMenu("UI (Canvas)/Scroll Rect", 37)]
 // [SelectionBase]
@@ -1156,6 +1162,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::ScrollRect, ___m_Content) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::ScrollRect, ___m_Horizontal) == 0x28, "Offset mismatch!");
@@ -1232,4 +1239,5 @@ static_assert(offsetof(::UnityEngine::UI::ScrollRect, ___m_Corners) == 0x128, "O
 
 static_assert(sizeof(::UnityEngine::UI::ScrollRect) == 0x130, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI

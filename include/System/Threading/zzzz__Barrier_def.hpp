@@ -244,6 +244,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::Barrier, ___m_currentTotalCount) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Threading::Barrier, ___m_currentPhase) == 0x18, "Offset mismatch!");
@@ -264,4 +265,5 @@ static_assert(offsetof(::System::Threading::Barrier, ___m_actionCallerID) == 0x5
 
 static_assert(sizeof(::System::Threading::Barrier) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading

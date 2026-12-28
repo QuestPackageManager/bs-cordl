@@ -121,6 +121,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Remoting::Messaging::CADMethodRef, ___ctor) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Remoting::Messaging::CADMethodRef, ___typeName) == 0x18, "Offset mismatch!");
@@ -133,4 +134,5 @@ static_assert(offsetof(::System::Runtime::Remoting::Messaging::CADMethodRef, ___
 
 static_assert(sizeof(::System::Runtime::Remoting::Messaging::CADMethodRef) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Remoting::Messaging

@@ -205,6 +205,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelDataLoadRequest__LoadDataAsyncInternal_d__8, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelDataLoadRequest__LoadDataAsyncInternal_d__8, __t__builder) == 0x8, "Offset mismatch!");
@@ -221,6 +222,7 @@ static_assert(offsetof(::GlobalNamespace::BeatmapLevelDataLoadRequest__LoadDataA
 
 static_assert(sizeof(::GlobalNamespace::BeatmapLevelDataLoadRequest__LoadDataAsyncInternal_d__8) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -377,6 +379,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelDataLoadRequest, ____task) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelDataLoadRequest, ____assetBundlePath) == 0x18, "Offset mismatch!");
@@ -391,4 +394,5 @@ static_assert(offsetof(::GlobalNamespace::BeatmapLevelDataLoadRequest, ___assetB
 
 static_assert(sizeof(::GlobalNamespace::BeatmapLevelDataLoadRequest) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

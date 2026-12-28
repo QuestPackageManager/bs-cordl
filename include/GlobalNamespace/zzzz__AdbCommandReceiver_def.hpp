@@ -84,10 +84,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AdbCommandReceiver_CallbackProxy, ____onCommandReceived) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::AdbCommandReceiver_CallbackProxy) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -214,6 +216,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AdbCommandReceiver, ____terminalController) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AdbCommandReceiver, ____receiver) == 0x18, "Offset mismatch!");
@@ -226,4 +229,5 @@ static_assert(offsetof(::GlobalNamespace::AdbCommandReceiver, ____callbackProxy)
 
 static_assert(sizeof(::GlobalNamespace::AdbCommandReceiver) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -132,10 +132,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ObjectDispatcher_TransformTrackingType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ObjectDispatcher_TransformTrackingType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [Flags]
 // Dependencies
@@ -200,10 +202,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ObjectDispatcher_TypeTrackingFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ObjectDispatcher_TypeTrackingFlags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -253,8 +257,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ObjectDispatcher___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [RequiredByNativeCode]
 // [StaticAccessor("GetObjectDispatcher()", (UnityEngine.Bindings.StaticAccessorType)0)]
@@ -520,6 +526,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ObjectDispatcher, ___m_Ptr) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ObjectDispatcher, ___m_DispatchAllocator) == 0x18, "Offset mismatch!");
@@ -538,4 +545,5 @@ static_assert(offsetof(::UnityEngine::ObjectDispatcher, ___m_TransformComponentC
 
 static_assert(sizeof(::UnityEngine::ObjectDispatcher) == 0xc8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

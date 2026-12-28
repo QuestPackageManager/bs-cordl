@@ -65,6 +65,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Reflection::MonoPropertyInfo, parent) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Reflection::MonoPropertyInfo, declaring_type) == 0x8, "Offset mismatch!");
@@ -79,4 +80,5 @@ static_assert(offsetof(::System::Reflection::MonoPropertyInfo, attrs) == 0x28, "
 
 static_assert(sizeof(::System::Reflection::MonoPropertyInfo) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Reflection

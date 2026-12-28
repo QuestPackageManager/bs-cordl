@@ -174,10 +174,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::DecCalc_Decimal_RoundingMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::DecCalc_Decimal_RoundingMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies
 namespace System {
@@ -211,12 +213,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::DecCalc_Decimal_PowerOvfl, Hi) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::DecCalc_Decimal_PowerOvfl, MidLo) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::System::DecCalc_Decimal_PowerOvfl) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies
 namespace System {
@@ -380,8 +384,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::DecCalc_Decimal_Buf12) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies
 namespace System {
@@ -568,8 +574,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::DecCalc_Decimal_Buf16) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies
 namespace System {
@@ -829,8 +837,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::DecCalc_Decimal_Buf24) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies System.Decimal::DecCalc::PowerOvfl
 namespace System {
@@ -1140,8 +1150,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Decimal_DecCalc) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // [IsReadOnly]
 // Dependencies
@@ -1686,6 +1698,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Decimal) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

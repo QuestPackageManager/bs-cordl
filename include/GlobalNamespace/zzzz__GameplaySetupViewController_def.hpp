@@ -142,6 +142,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameplaySetupViewController_Panel, ___title) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameplaySetupViewController_Panel, ___refreshable) == 0x18, "Offset mismatch!");
@@ -150,6 +151,7 @@ static_assert(offsetof(::GlobalNamespace::GameplaySetupViewController_Panel, ___
 
 static_assert(sizeof(::GlobalNamespace::GameplaySetupViewController_Panel) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies HMUI.ViewController
 namespace GlobalNamespace {
@@ -449,6 +451,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameplaySetupViewController, ____selectionSegmentedControl) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameplaySetupViewController, ____playerSettingsPanelController) == 0x80, "Offset mismatch!");
@@ -481,4 +484,5 @@ static_assert(offsetof(::GlobalNamespace::GameplaySetupViewController, ____shoul
 
 static_assert(sizeof(::GlobalNamespace::GameplaySetupViewController) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

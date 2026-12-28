@@ -81,6 +81,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BezierSplineEvaluator_CubicSolveResult, numberOfSolutions) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BezierSplineEvaluator_CubicSolveResult, solution1) == 0x4, "Offset mismatch!");
@@ -91,6 +92,7 @@ static_assert(offsetof(::GlobalNamespace::BezierSplineEvaluator_CubicSolveResult
 
 static_assert(sizeof(::GlobalNamespace::BezierSplineEvaluator_CubicSolveResult) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -186,10 +188,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BezierSplineEvaluator, ____segments) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BezierSplineEvaluator, ____currentSegmentIndex) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BezierSplineEvaluator) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

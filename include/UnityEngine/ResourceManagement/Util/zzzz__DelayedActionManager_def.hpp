@@ -107,6 +107,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::DelayedActionManager_DelegateInfo, m_Id) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::DelayedActionManager_DelegateInfo, m_Delegate) == 0x8, "Offset mismatch!");
@@ -117,6 +118,7 @@ static_assert(offsetof(::UnityEngine::ResourceManagement::Util::DelayedActionMan
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::Util::DelayedActionManager_DelegateInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::Util
 // Dependencies System.Collections.Generic.List`1<T>, UnityEngine.ResourceManagement.Util.ComponentSingleton`1<T>, UnityEngine.ResourceManagement.Util.DelayedActionManager::DelegateInfo
 namespace UnityEngine::ResourceManagement::Util {
@@ -251,6 +253,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::DelayedActionManager, ___m_Actions) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::DelayedActionManager, ___m_DelayedActions) == 0x28, "Offset mismatch!");
@@ -263,4 +266,5 @@ static_assert(offsetof(::UnityEngine::ResourceManagement::Util::DelayedActionMan
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::Util::DelayedActionManager) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::Util

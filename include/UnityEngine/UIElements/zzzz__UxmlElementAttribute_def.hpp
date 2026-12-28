@@ -93,6 +93,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UxmlElementAttribute, ___name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UxmlElementAttribute, ___visibility) == 0x18, "Offset mismatch!");
@@ -101,4 +102,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UxmlElementAttribute, ___suppo
 
 static_assert(sizeof(::UnityEngine::UIElements::UxmlElementAttribute) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

@@ -71,8 +71,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Experimental::GlobalIllumination::LightMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Experimental::GlobalIllumination::LightMode) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Experimental::GlobalIllumination

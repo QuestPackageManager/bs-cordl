@@ -232,12 +232,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::LightCompiler_QuoteVisitor, ____definedParameters) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::LightCompiler_QuoteVisitor, ____hoistedParameters) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Linq::Expressions::Interpreter::LightCompiler_QuoteVisitor) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions::Interpreter
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -310,8 +312,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Interpreter::LightCompiler___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions::Interpreter
 // Dependencies System.Linq.Expressions.Interpreter.LocalDefinition, System.Object
 namespace System::Linq::Expressions::Interpreter {
@@ -738,6 +742,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::LightCompiler, ____instructions) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::LightCompiler, ____locals) == 0x18, "Offset mismatch!");
@@ -756,4 +761,5 @@ static_assert(offsetof(::System::Linq::Expressions::Interpreter::LightCompiler, 
 
 static_assert(sizeof(::System::Linq::Expressions::Interpreter::LightCompiler) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions::Interpreter

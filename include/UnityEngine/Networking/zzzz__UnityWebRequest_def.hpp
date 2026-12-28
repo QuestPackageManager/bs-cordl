@@ -134,10 +134,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Networking::UnityWebRequest_UnityWebRequestMethod, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Networking::UnityWebRequest_UnityWebRequestMethod) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Networking
 // Dependencies
 namespace UnityEngine::Networking {
@@ -345,10 +347,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Networking::UnityWebRequest_UnityWebRequestError, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Networking::UnityWebRequest_UnityWebRequestError) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Networking
 // Dependencies
 namespace UnityEngine::Networking {
@@ -412,10 +416,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Networking::UnityWebRequest_Result, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Networking::UnityWebRequest_Result) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Networking
 // Dependencies System.Object
 namespace UnityEngine::Networking {
@@ -447,8 +453,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Networking::UnityWebRequest_BindingsMarshaller) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Networking
 // [NativeHeader("Modules/UnityWebRequest/Public/UnityWebRequest.h")]
 // Dependencies System.IntPtr, System.Object
@@ -928,6 +936,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Networking::UnityWebRequest, ___m_Ptr) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Networking::UnityWebRequest, ___m_DownloadHandler) == 0x18, "Offset mismatch!");
@@ -946,4 +955,5 @@ static_assert(offsetof(::UnityEngine::Networking::UnityWebRequest, ____disposeUp
 
 static_assert(sizeof(::UnityEngine::Networking::UnityWebRequest) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Networking

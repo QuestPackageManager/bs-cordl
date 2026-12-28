@@ -134,6 +134,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::LiteNetLib::Utils::NtpRequest, ____socket) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::LiteNetLib::Utils::NtpRequest, ____onRequestComplete) == 0x18, "Offset mismatch!");
@@ -142,4 +143,5 @@ static_assert(offsetof(::LiteNetLib::Utils::NtpRequest, ____ntpEndPoint) == 0x20
 
 static_assert(sizeof(::LiteNetLib::Utils::NtpRequest) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib::Utils

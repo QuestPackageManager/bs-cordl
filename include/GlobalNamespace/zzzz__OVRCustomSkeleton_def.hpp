@@ -83,10 +83,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRCustomSkeleton_RetargetingType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRCustomSkeleton_RetargetingType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [HelpURL("https://developer.oculus.com/documentation/unity/move-samples/")]
 // [Feature((Meta.XR.Util.Feature)1)]
@@ -179,10 +181,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRCustomSkeleton, ____customBones_V2) == 0xc0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRCustomSkeleton, ___retargetingType) == 0xc8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRCustomSkeleton) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

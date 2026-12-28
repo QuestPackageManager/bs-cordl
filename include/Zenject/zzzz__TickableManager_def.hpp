@@ -192,8 +192,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Zenject::TickableManager___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -250,10 +252,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::TickableManager___c__DisplayClass17_0, ___tickable) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::TickableManager___c__DisplayClass17_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -310,10 +314,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::TickableManager___c__DisplayClass18_0, ___tickable) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::TickableManager___c__DisplayClass18_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -370,10 +376,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::TickableManager___c__DisplayClass19_0, ___tickable) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::TickableManager___c__DisplayClass19_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // Dependencies System.Object
 namespace Zenject {
@@ -636,6 +644,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::TickableManager, ____tickables) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::TickableManager, ____fixedTickables) == 0x18, "Offset mismatch!");
@@ -658,4 +667,5 @@ static_assert(offsetof(::Zenject::TickableManager, ____isPaused) == 0x58, "Offse
 
 static_assert(sizeof(::Zenject::TickableManager) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

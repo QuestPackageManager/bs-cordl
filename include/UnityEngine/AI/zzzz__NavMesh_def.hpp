@@ -62,8 +62,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::AI::NavMesh_OnNavMeshPreUpdate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AI
 // [MovedFrom("UnityEngine")]
 // [StaticAccessor("NavMeshBindings", (UnityEngine.Bindings.StaticAccessorType)2)]
@@ -109,6 +111,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::AI::NavMesh) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AI

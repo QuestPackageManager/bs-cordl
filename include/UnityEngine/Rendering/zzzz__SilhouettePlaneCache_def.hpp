@@ -73,6 +73,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::SilhouettePlaneCache_Slot, isActive) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::SilhouettePlaneCache_Slot, viewInstanceID) == 0x4, "Offset mismatch!");
@@ -83,6 +84,7 @@ static_assert(offsetof(::UnityEngine::Rendering::SilhouettePlaneCache_Slot, last
 
 static_assert(sizeof(::UnityEngine::Rendering::SilhouettePlaneCache_Slot) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies Unity.Collections.NativeList`1<T>, Unity.Collections.NativeParallelHashMap`2<TKey, TValue>, UnityEngine.Plane, UnityEngine.Rendering.SilhouettePlaneCache::Slot
 namespace UnityEngine::Rendering {
@@ -150,6 +152,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::SilhouettePlaneCache, m_SubviewIDToIndexMap) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::SilhouettePlaneCache, m_SlotFreeList) == 0x10, "Offset mismatch!");
@@ -160,4 +163,5 @@ static_assert(offsetof(::UnityEngine::Rendering::SilhouettePlaneCache, m_PlaneSt
 
 static_assert(sizeof(::UnityEngine::Rendering::SilhouettePlaneCache) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

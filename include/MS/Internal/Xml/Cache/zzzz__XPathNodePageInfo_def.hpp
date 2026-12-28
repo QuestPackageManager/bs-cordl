@@ -96,6 +96,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::MS::Internal::Xml::Cache::XPathNodePageInfo, ____pageNum) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::MS::Internal::Xml::Cache::XPathNodePageInfo, ____nodeCount) == 0x14, "Offset mismatch!");
@@ -104,4 +105,5 @@ static_assert(offsetof(::MS::Internal::Xml::Cache::XPathNodePageInfo, ____pageNe
 
 static_assert(sizeof(::MS::Internal::Xml::Cache::XPathNodePageInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace MS::Internal::Xml::Cache

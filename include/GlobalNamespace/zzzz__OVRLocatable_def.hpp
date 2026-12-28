@@ -225,6 +225,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRLocatable_TrackingSpacePose, _Position_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRLocatable_TrackingSpacePose, _Rotation_k__BackingField) == 0x10, "Offset mismatch!");
@@ -233,6 +234,7 @@ static_assert(offsetof(::GlobalNamespace::OVRLocatable_TrackingSpacePose, Flags)
 
 static_assert(sizeof(::GlobalNamespace::OVRLocatable_TrackingSpacePose) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [IsReadOnly]
 // Dependencies
@@ -378,10 +380,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRLocatable, _Handle_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRLocatable) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRLocatable, OVRLocatable::TrackingSpacePose, Unity.Collections.NativeArray`1<T>
 namespace GlobalNamespace {
@@ -425,12 +429,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRLocatable_GetSceneAnchorPosesJob, Locatables) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRLocatable_GetSceneAnchorPosesJob, Poses) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRLocatable_GetSceneAnchorPosesJob) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRLocatable, OVRLocatable::TrackingSpacePose, Unity.Collections.NativeArray`1<T>
 namespace GlobalNamespace {
@@ -474,12 +480,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRLocatable_GetSpatialAnchorPosesJob, Locatables) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRLocatable_GetSpatialAnchorPosesJob, Poses) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRLocatable_GetSpatialAnchorPosesJob) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRLocatable::TrackingSpacePose, Unity.Collections.NativeArray`1<T>, UnityEngine.Matrix4x4, UnityEngine.Quaternion
 namespace GlobalNamespace {
@@ -525,6 +533,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRLocatable_TransformPosesJob, Poses) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRLocatable_TransformPosesJob, Transform) == 0x10, "Offset mismatch!");
@@ -533,6 +542,7 @@ static_assert(offsetof(::GlobalNamespace::OVRLocatable_TransformPosesJob, Rotati
 
 static_assert(sizeof(::GlobalNamespace::OVRLocatable_TransformPosesJob) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRLocatable::TrackingSpacePose, Unity.Collections.NativeArray`1<T>
 namespace GlobalNamespace {
@@ -570,10 +580,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRLocatable_SetWorldSpaceTransformsJob, Poses) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRLocatable_SetWorldSpaceTransformsJob) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRLocatable::TrackingSpacePose, Unity.Collections.NativeArray`1<T>
 namespace GlobalNamespace {
@@ -611,10 +623,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRLocatable_SetLocalSpaceTransformsJob, Poses) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRLocatable_SetLocalSpaceTransformsJob) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRLocatable::TrackingSpacePose, Unity.Collections.NativeArray`1<T>
 namespace GlobalNamespace {
@@ -658,10 +672,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRLocatable_CopyPosesJob, PosesIn) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRLocatable_CopyPosesJob, PosesOut) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRLocatable_CopyPosesJob) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

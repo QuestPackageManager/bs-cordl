@@ -116,6 +116,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MockBeatmapLoader__GetBeatmapData_d__4, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MockBeatmapLoader__GetBeatmapData_d__4, __t__builder) == 0x8, "Offset mismatch!");
@@ -128,6 +129,7 @@ static_assert(offsetof(::GlobalNamespace::MockBeatmapLoader__GetBeatmapData_d__4
 
 static_assert(sizeof(::GlobalNamespace::MockBeatmapLoader__GetBeatmapData_d__4) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -221,6 +223,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MockBeatmapLoader, ____beatmapLevelsModel) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MockBeatmapLoader, ____beatmapDataLoader) == 0x18, "Offset mismatch!");
@@ -229,4 +232,5 @@ static_assert(offsetof(::GlobalNamespace::MockBeatmapLoader, ____environmentsLis
 
 static_assert(sizeof(::GlobalNamespace::MockBeatmapLoader) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

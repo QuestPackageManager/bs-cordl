@@ -105,6 +105,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Analytics::Settings::AudioSettingsTracker, ____sender) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Analytics::Settings::AudioSettingsTracker, ____hasSnapshot) == 0x18, "Offset mismatch!");
@@ -115,4 +116,5 @@ static_assert(offsetof(::BeatSaber::Analytics::Settings::AudioSettingsTracker, _
 
 static_assert(sizeof(::BeatSaber::Analytics::Settings::AudioSettingsTracker) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Analytics::Settings

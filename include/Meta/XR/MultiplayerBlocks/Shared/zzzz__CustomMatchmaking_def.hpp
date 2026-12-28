@@ -168,6 +168,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking_RoomCreationOptions, RoomPassword) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking_RoomCreationOptions, MaxPlayersPerRoom) == 0x8, "Offset mismatch!");
@@ -178,6 +179,7 @@ static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking_
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking_RoomCreationOptions) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared
 // Dependencies
 namespace Meta::XR::MultiplayerBlocks::Shared {
@@ -217,6 +219,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking_RoomOperationResult, ErrorMessage) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking_RoomOperationResult, RoomToken) == 0x8, "Offset mismatch!");
@@ -225,6 +228,7 @@ static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking_
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking_RoomOperationResult) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared
 // [CompilerGenerated]
 // Dependencies Meta.XR.MultiplayerBlocks.Shared.CustomMatchmaking::RoomOperationResult, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>,
@@ -282,6 +286,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking__CreateRoom_d__25, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking__CreateRoom_d__25, __t__builder) == 0x8, "Offset mismatch!");
@@ -292,6 +297,7 @@ static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking_
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking__CreateRoom_d__25) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared
 // [CompilerGenerated]
 // Dependencies Meta.XR.MultiplayerBlocks.Shared.CustomMatchmaking::RoomCreationOptions, Meta.XR.MultiplayerBlocks.Shared.CustomMatchmaking::RoomOperationResult,
@@ -353,6 +359,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking__CreateRoom_d__26, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking__CreateRoom_d__26, __t__builder) == 0x8, "Offset mismatch!");
@@ -365,6 +372,7 @@ static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking_
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking__CreateRoom_d__26) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared
 // [CompilerGenerated]
 // Dependencies Meta.XR.MultiplayerBlocks.Shared.CustomMatchmaking::RoomOperationResult, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>,
@@ -426,6 +434,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking__JoinOpenRoom_d__28, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking__JoinOpenRoom_d__28, __t__builder) == 0x8, "Offset mismatch!");
@@ -438,6 +447,7 @@ static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking_
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking__JoinOpenRoom_d__28) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared
 // [CompilerGenerated]
 // Dependencies Meta.XR.MultiplayerBlocks.Shared.CustomMatchmaking::RoomOperationResult, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>,
@@ -502,6 +512,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking__JoinRoom_d__27, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking__JoinRoom_d__27, __t__builder) == 0x8, "Offset mismatch!");
@@ -516,6 +527,7 @@ static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking_
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking__JoinRoom_d__27) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared
 // [ExecuteAlways]
 // Dependencies UnityEngine.MonoBehaviour
@@ -762,6 +774,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking, ___onRoomCreationFinished) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking, ___onRoomJoinFinished) == 0x28, "Offset mismatch!");
@@ -780,4 +793,5 @@ static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking,
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared

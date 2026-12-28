@@ -132,10 +132,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SelectLevelCategoryViewController_LevelCategory, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::SelectLevelCategoryViewController_LevelCategory) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies SelectLevelCategoryViewController::LevelCategory, System.Object
 namespace GlobalNamespace {
@@ -205,6 +207,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SelectLevelCategoryViewController_LevelCategoryInfo, ___levelCategory) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SelectLevelCategoryViewController_LevelCategoryInfo, ___localizedKey) == 0x18, "Offset mismatch!");
@@ -213,6 +216,7 @@ static_assert(offsetof(::GlobalNamespace::SelectLevelCategoryViewController_Leve
 
 static_assert(sizeof(::GlobalNamespace::SelectLevelCategoryViewController_LevelCategoryInfo) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -277,8 +281,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::SelectLevelCategoryViewController___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies SelectLevelCategoryViewController::LevelCategory, System.Object
@@ -330,10 +336,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SelectLevelCategoryViewController___c__DisplayClass12_0, ___enabledLevelCategories) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::SelectLevelCategoryViewController___c__DisplayClass12_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies HMUI.ViewController, SelectLevelCategoryViewController::LevelCategory, SelectLevelCategoryViewController::LevelCategoryInfo
 namespace GlobalNamespace {
@@ -489,6 +497,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SelectLevelCategoryViewController, ____allLevelCategoryInfos) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SelectLevelCategoryViewController, ____levelFilterCategoryIconSegmentedControl) == 0x80, "Offset mismatch!");
@@ -503,4 +512,5 @@ static_assert(offsetof(::GlobalNamespace::SelectLevelCategoryViewController, ___
 
 static_assert(sizeof(::GlobalNamespace::SelectLevelCategoryViewController) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

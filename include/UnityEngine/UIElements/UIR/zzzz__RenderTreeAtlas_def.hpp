@@ -76,6 +76,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::RenderTreeAtlas_AtlasBlock, width) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::RenderTreeAtlas_AtlasBlock, height) == 0x4, "Offset mismatch!");
@@ -88,6 +89,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::RenderTreeAtlas_AtlasBloc
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::RenderTreeAtlas_AtlasBlock) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies System.Object
 namespace UnityEngine::UIElements::UIR {
@@ -124,6 +126,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::UIR::RenderTreeAtlas) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

@@ -213,6 +213,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::AudioPlayableAsset__get_outputs_d__16, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Timeline::AudioPlayableAsset__get_outputs_d__16, _____2__current) == 0x18, "Offset mismatch!");
@@ -223,6 +224,7 @@ static_assert(offsetof(::UnityEngine::Timeline::AudioPlayableAsset__get_outputs_
 
 static_assert(sizeof(::UnityEngine::Timeline::AudioPlayableAsset__get_outputs_d__16) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // Dependencies UnityEngine.Playables.PlayableAsset
 namespace UnityEngine::Timeline {
@@ -360,6 +362,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::AudioPlayableAsset, ___m_Clip) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Timeline::AudioPlayableAsset, ___m_Loop) == 0x20, "Offset mismatch!");
@@ -370,4 +373,5 @@ static_assert(offsetof(::UnityEngine::Timeline::AudioPlayableAsset, ___m_ClipPro
 
 static_assert(sizeof(::UnityEngine::Timeline::AudioPlayableAsset) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline

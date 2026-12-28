@@ -124,10 +124,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPollingTransport___c__DisplayClass15_0, ___liveQuery) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::OculusStudios::GraphQL::Client::HttpPollingTransport___c__DisplayClass15_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::GraphQL::Client
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -198,6 +200,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPollingTransport__ExecuteAsync_d__15, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPollingTransport__ExecuteAsync_d__15, __t__builder) == 0x8, "Offset mismatch!");
@@ -214,6 +217,7 @@ static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPollingTransport__E
 
 static_assert(sizeof(::OculusStudios::GraphQL::Client::HttpPollingTransport__ExecuteAsync_d__15) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::GraphQL::Client
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -296,6 +300,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPollingTransport__StartHttpPollingAsync_d__16, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPollingTransport__StartHttpPollingAsync_d__16, __t__builder) == 0x8, "Offset mismatch!");
@@ -318,6 +323,7 @@ static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPollingTransport__S
 
 static_assert(sizeof(::OculusStudios::GraphQL::Client::HttpPollingTransport__StartHttpPollingAsync_d__16) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::GraphQL::Client
 // Dependencies System.Object
 namespace OculusStudios::GraphQL::Client {
@@ -472,6 +478,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPollingTransport, ____Endpoint_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPollingTransport, ____AccessToken_k__BackingField) == 0x18, "Offset mismatch!");
@@ -482,4 +489,5 @@ static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPollingTransport, _
 
 static_assert(sizeof(::OculusStudios::GraphQL::Client::HttpPollingTransport) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::GraphQL::Client

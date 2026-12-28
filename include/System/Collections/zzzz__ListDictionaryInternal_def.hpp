@@ -188,6 +188,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Collections::ListDictionaryInternal_NodeEnumerator, ___list) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Collections::ListDictionaryInternal_NodeEnumerator, ___current) == 0x18, "Offset mismatch!");
@@ -198,6 +199,7 @@ static_assert(offsetof(::System::Collections::ListDictionaryInternal_NodeEnumera
 
 static_assert(sizeof(::System::Collections::ListDictionaryInternal_NodeEnumerator) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections
 // Dependencies System.Object
 namespace System::Collections {
@@ -308,6 +310,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Collections::NodeKeyValueCollection_ListDictionaryInternal_NodeKeyValueEnumerator, ___list) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Collections::NodeKeyValueCollection_ListDictionaryInternal_NodeKeyValueEnumerator, ___current) == 0x18, "Offset mismatch!");
@@ -320,6 +323,7 @@ static_assert(offsetof(::System::Collections::NodeKeyValueCollection_ListDiction
 
 static_assert(sizeof(::System::Collections::NodeKeyValueCollection_ListDictionaryInternal_NodeKeyValueEnumerator) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections
 // Dependencies System.Object
 namespace System::Collections {
@@ -412,12 +416,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Collections::ListDictionaryInternal_NodeKeyValueCollection, ___list) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Collections::ListDictionaryInternal_NodeKeyValueCollection, ___isKeys) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Collections::ListDictionaryInternal_NodeKeyValueCollection) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections
 // Dependencies System.Object
 namespace System::Collections {
@@ -487,6 +493,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Collections::ListDictionaryInternal_DictionaryNode, ___key) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Collections::ListDictionaryInternal_DictionaryNode, ___value) == 0x18, "Offset mismatch!");
@@ -495,6 +502,7 @@ static_assert(offsetof(::System::Collections::ListDictionaryInternal_DictionaryN
 
 static_assert(sizeof(::System::Collections::ListDictionaryInternal_DictionaryNode) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections
 // [DefaultMember("Item")]
 // Dependencies System.Object
@@ -665,6 +673,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Collections::ListDictionaryInternal, ___head) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Collections::ListDictionaryInternal, ___version) == 0x18, "Offset mismatch!");
@@ -675,4 +684,5 @@ static_assert(offsetof(::System::Collections::ListDictionaryInternal, ____syncRo
 
 static_assert(sizeof(::System::Collections::ListDictionaryInternal) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections

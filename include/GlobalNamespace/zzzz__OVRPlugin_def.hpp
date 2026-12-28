@@ -3086,6 +3086,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_GUID, ___a) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_GUID, ___b) == 0x14, "Offset mismatch!");
@@ -3110,6 +3111,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_GUID, ___d7) == 0x1f, "Offse
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_GUID) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -3161,10 +3163,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Bool, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Bool) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -3220,10 +3224,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_OptionalBool, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OptionalBool) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [OVRResultStatus]
 // Dependencies
@@ -3432,10 +3438,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Result, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Result) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -3491,10 +3499,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_LogLevel, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_LogLevel) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.MulticastDelegate
 namespace GlobalNamespace {
@@ -3537,8 +3547,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_LogCallback2DelegateType) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -3610,10 +3622,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_CameraStatus, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_CameraStatus) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -3673,10 +3687,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_CameraAnchorType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_CameraAnchorType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -3740,10 +3756,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_XrApi, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_XrApi) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -3803,10 +3821,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Eye, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Eye) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -3874,10 +3894,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Tracker, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Tracker) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -3985,10 +4007,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Node, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Node) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -4052,10 +4076,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_ActionTypes, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_ActionTypes) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -4143,10 +4169,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Controller, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Controller) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -4206,10 +4234,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_InteractionProfile, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_InteractionProfile) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -4265,10 +4295,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Handedness, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Handedness) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -4332,10 +4364,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_TrackingOrigin, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_TrackingOrigin) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -4387,10 +4421,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpaceFlags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -4446,10 +4482,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_RecenterFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_RecenterFlags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -4513,10 +4551,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_BatteryStatus, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_BatteryStatus) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -4596,10 +4636,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_EyeTextureFormat, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_EyeTextureFormat) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -4655,10 +4697,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_PlatformUI, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_PlatformUI) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -4714,10 +4758,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SystemRegion, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SystemRegion) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -4889,10 +4935,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SystemHeadset, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SystemHeadset) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -4976,10 +5024,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_OverlayShape, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OverlayShape) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -5035,10 +5085,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_LayerSuperSamplingType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_LayerSuperSamplingType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -5098,10 +5150,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_LayerSharpenType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_LayerSharpenType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -5153,10 +5207,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Step, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Step) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -5216,10 +5272,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_CameraDevice, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_CameraDevice) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -5271,10 +5329,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_CameraDeviceDepthSensingMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_CameraDeviceDepthSensingMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -5330,10 +5390,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_CameraDeviceDepthQuality, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_CameraDeviceDepthQuality) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -5401,10 +5463,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FoveatedRenderingLevel, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_FoveatedRenderingLevel) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Obsolete("Please use FoveatedRenderingLevel instead", false)]
 // Dependencies
@@ -5473,10 +5537,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FixedFoveatedRenderingLevel, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_FixedFoveatedRenderingLevel) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Obsolete("Please use FixedFoveatedRenderingLevel instead", false)]
 // Dependencies
@@ -5545,10 +5611,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_TiledMultiResLevel, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_TiledMultiResLevel) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -5684,10 +5752,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_PerfMetrics, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_PerfMetrics) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -5751,10 +5821,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_ProcessorPerformanceLevel, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_ProcessorPerformanceLevel) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -5834,10 +5906,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FeatureType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_FeatureType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -5911,6 +5985,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_CameraDeviceIntrinsicsParameters, fx) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_CameraDeviceIntrinsicsParameters, fy) == 0x4, "Offset mismatch!");
@@ -5941,6 +6016,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_CameraDeviceIntrinsicsParame
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_CameraDeviceIntrinsicsParameters) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -6056,10 +6132,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_OverlayFlag, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OverlayFlag) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -6090,12 +6168,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Vector2f, x) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Vector2f, y) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Vector2f) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -6140,6 +6220,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Vector3f, x) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Vector3f, y) == 0x4, "Offset mismatch!");
@@ -6148,6 +6229,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_Vector3f, z) == 0x8, "Offset
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Vector3f) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -6195,6 +6277,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Vector4f, x) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Vector4f, y) == 0x4, "Offset mismatch!");
@@ -6205,6 +6288,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_Vector4f, w) == 0xc, "Offset
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Vector4f) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -6252,6 +6336,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Vector4s, x) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Vector4s, y) == 0x2, "Offset mismatch!");
@@ -6262,6 +6347,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_Vector4s, w) == 0x6, "Offset
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Vector4s) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -6312,6 +6398,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Quatf, x) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Quatf, y) == 0x4, "Offset mismatch!");
@@ -6322,6 +6409,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_Quatf, w) == 0xc, "Offset mi
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Quatf) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Quatf, OVRPlugin::Vector3f
 namespace GlobalNamespace {
@@ -6363,12 +6451,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Posef, Orientation) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Posef, Position) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Posef) == 0x1c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.Rect, UnityEngine.Vector4
 namespace GlobalNamespace {
@@ -6417,6 +6507,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_TextureRectMatrixf, leftRect) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_TextureRectMatrixf, rightRect) == 0x10, "Offset mismatch!");
@@ -6427,6 +6518,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_TextureRectMatrixf, rightSca
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_TextureRectMatrixf) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Posef, OVRPlugin::Vector3f
 namespace GlobalNamespace {
@@ -6482,6 +6574,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_PoseStatef, Pose) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_PoseStatef, Velocity) == 0x1c, "Offset mismatch!");
@@ -6496,6 +6589,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_PoseStatef, Time) == 0x50, "
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_PoseStatef) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -6555,10 +6649,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_HapticsLocation, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_HapticsLocation) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Vector2f
 namespace GlobalNamespace {
@@ -6685,6 +6781,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_ControllerState6, ConnectedControllers) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_ControllerState6, Buttons) == 0x4, "Offset mismatch!");
@@ -6739,6 +6836,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_ControllerState6, RIndexTrig
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_ControllerState6) == 0x6c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Vector2f
 namespace GlobalNamespace {
@@ -6857,6 +6955,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_ControllerState5, ConnectedControllers) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_ControllerState5, Buttons) == 0x4, "Offset mismatch!");
@@ -6907,6 +7006,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_ControllerState5, RIndexTrig
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_ControllerState5) == 0x64, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Vector2f
 namespace GlobalNamespace {
@@ -7097,6 +7197,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_ControllerState4, ConnectedControllers) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_ControllerState4, Buttons) == 0x4, "Offset mismatch!");
@@ -7187,6 +7288,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_ControllerState4, Reserved_0
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_ControllerState4) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Vector2f
 namespace GlobalNamespace {
@@ -7258,6 +7360,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_ControllerState2, ConnectedControllers) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_ControllerState2, Buttons) == 0x4, "Offset mismatch!");
@@ -7284,6 +7387,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_ControllerState2, RTouchpad)
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_ControllerState2) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Vector2f
 namespace GlobalNamespace {
@@ -7344,6 +7448,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_ControllerState, ConnectedControllers) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_ControllerState, Buttons) == 0x4, "Offset mismatch!");
@@ -7366,6 +7471,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_ControllerState, RThumbstick
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_ControllerState) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.IntPtr
 namespace GlobalNamespace {
@@ -7397,12 +7503,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_HapticsBuffer, Samples) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_HapticsBuffer, SamplesCount) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_HapticsBuffer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -7434,12 +7542,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_HapticsState, SamplesAvailable) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_HapticsState, SamplesQueued) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_HapticsState) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -7486,6 +7596,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_HapticsDesc, SampleRateHz) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_HapticsDesc, SampleSizeInBytes) == 0x4, "Offset mismatch!");
@@ -7500,6 +7611,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_HapticsDesc, MaximumBufferSa
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_HapticsDesc) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.IntPtr
 namespace GlobalNamespace {
@@ -7534,6 +7646,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_HapticsAmplitudeEnvelopeVibration, Duration) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_HapticsAmplitudeEnvelopeVibration, AmplitudeCount) == 0x4, "Offset mismatch!");
@@ -7542,6 +7655,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_HapticsAmplitudeEnvelopeVibr
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_HapticsAmplitudeEnvelopeVibration) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Bool, System.IntPtr
 namespace GlobalNamespace {
@@ -7583,6 +7697,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_HapticsPcmVibration, BufferSize) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_HapticsPcmVibration, Buffer) == 0x8, "Offset mismatch!");
@@ -7595,6 +7710,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_HapticsPcmVibration, Samples
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_HapticsPcmVibration) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -7642,10 +7758,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_HapticsConstants, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_HapticsConstants) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -7722,6 +7840,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_AppPerfFrameStats, HmdVsyncIndex) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_AppPerfFrameStats, AppFrameIndex) == 0x4, "Offset mismatch!");
@@ -7752,6 +7871,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_AppPerfFrameStats, Composito
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_AppPerfFrameStats) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::AppPerfFrameStats, OVRPlugin::Bool
 namespace GlobalNamespace {
@@ -7791,6 +7911,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_AppPerfStats, FrameStats) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_AppPerfStats, FrameStatsCount) == 0x8, "Offset mismatch!");
@@ -7801,6 +7922,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_AppPerfStats, AdaptiveGpuPer
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_AppPerfStats) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -7853,12 +7975,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Sizei, w) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Sizei, h) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Sizei) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -7896,12 +8020,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Sizef, w) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Sizef, h) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Sizef) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -7943,6 +8069,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Size3f, w) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Size3f, h) == 0x4, "Offset mismatch!");
@@ -7951,6 +8078,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_Size3f, d) == 0x8, "Offset m
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Size3f) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -7981,12 +8109,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Vector2i, x) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Vector2i, y) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Vector2i) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Sizei, OVRPlugin::Vector2i
 namespace GlobalNamespace {
@@ -8018,12 +8148,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Recti, Pos) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Recti, Size) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Recti) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [DefaultMember("Item")]
 // Dependencies OVRPlugin::Recti
@@ -8064,12 +8196,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_RectiPair, Rect0) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_RectiPair, Rect1) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_RectiPair) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Sizef, OVRPlugin::Vector2f
 namespace GlobalNamespace {
@@ -8101,12 +8235,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Rectf, Pos) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Rectf, Size) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Rectf) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [DefaultMember("Item")]
 // Dependencies OVRPlugin::Rectf
@@ -8147,12 +8283,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_RectfPair, Rect0) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_RectfPair, Rect1) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_RectfPair) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Size3f, OVRPlugin::Vector3f
 namespace GlobalNamespace {
@@ -8184,12 +8322,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Boundsf, Pos) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Boundsf, Size) == 0xc, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Boundsf) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -8227,6 +8367,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Frustumf, zNear) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Frustumf, zFar) == 0x4, "Offset mismatch!");
@@ -8237,6 +8378,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_Frustumf, fovY) == 0xc, "Off
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Frustumf) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -8274,6 +8416,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Fovf, UpTan) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Fovf, DownTan) == 0x4, "Offset mismatch!");
@@ -8284,6 +8427,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_Fovf, RightTan) == 0xc, "Off
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Fovf) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Fovf
 namespace GlobalNamespace {
@@ -8318,6 +8462,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Frustumf2, zNear) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Frustumf2, zFar) == 0x4, "Offset mismatch!");
@@ -8326,6 +8471,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_Frustumf2, Fov) == 0x8, "Off
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Frustumf2) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -8377,10 +8523,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_BoundaryType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_BoundaryType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Obsolete("Deprecated. This struct will not be supported in OpenXR", false)]
 // Dependencies OVRPlugin::Bool, OVRPlugin::Vector3f
@@ -8421,6 +8569,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_BoundaryTestResult, IsTriggering) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_BoundaryTestResult, ClosestDistance) == 0x4, "Offset mismatch!");
@@ -8431,6 +8580,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_BoundaryTestResult, ClosestP
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_BoundaryTestResult) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::BoundaryType, OVRPlugin::Vector3f
 namespace GlobalNamespace {
@@ -8465,6 +8615,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_BoundaryGeometry, BoundaryType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_BoundaryGeometry, Points) == 0x8, "Offset mismatch!");
@@ -8473,6 +8624,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_BoundaryGeometry, PointsCoun
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_BoundaryGeometry) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -8513,6 +8665,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Colorf, r) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Colorf, g) == 0x4, "Offset mismatch!");
@@ -8523,6 +8676,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_Colorf, a) == 0xc, "Offset m
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Colorf) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [DefaultMember("Item")]
 // Dependencies OVRPlugin::Fovf
@@ -8563,12 +8717,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FovfPair, Fov0) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FovfPair, Fov1) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_FovfPair) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Bool, OVRPlugin::Fovf, OVRPlugin::Sizei
 namespace GlobalNamespace {
@@ -8615,6 +8771,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_CameraIntrinsics, IsValid) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_CameraIntrinsics, LastChangedTimeSeconds) == 0x8, "Offset mismatch!");
@@ -8629,6 +8786,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_CameraIntrinsics, ImageSenso
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_CameraIntrinsics) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Bool, OVRPlugin::CameraStatus, OVRPlugin::Node, OVRPlugin::Posef
 namespace GlobalNamespace {
@@ -8672,6 +8830,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_CameraExtrinsics, IsValid) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_CameraExtrinsics, LastChangedTimeSeconds) == 0x8, "Offset mismatch!");
@@ -8684,6 +8843,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_CameraExtrinsics, RelativePo
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_CameraExtrinsics) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -8747,10 +8907,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_LayerLayout, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_LayerLayout) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -8830,10 +8992,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_LayerFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_LayerFlags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::EyeTextureFormat, OVRPlugin::FovfPair, OVRPlugin::LayerLayout, OVRPlugin::OverlayShape, OVRPlugin::RectfPair, OVRPlugin::Sizei
 namespace GlobalNamespace {
@@ -8916,6 +9080,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_LayerDesc, Shape) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_LayerDesc, Layout) == 0x4, "Offset mismatch!");
@@ -8946,6 +9111,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_LayerDesc, MotionVectorTextu
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_LayerDesc) == 0x7c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -9013,10 +9179,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_BlendFactor, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_BlendFactor) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Posef, OVRPlugin::RectiPair
 namespace GlobalNamespace {
@@ -9059,6 +9227,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_LayerSubmit, LayerId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_LayerSubmit, TextureStage) == 0x4, "Offset mismatch!");
@@ -9071,6 +9240,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_LayerSubmit, LayerSubmitFlag
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_LayerSubmit) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -9122,10 +9292,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_TrackingConfidence, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_TrackingConfidence) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -9181,10 +9353,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Hand, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Hand) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Flags]
 // Dependencies
@@ -9249,10 +9423,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_HandStatus, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_HandStatus) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -10164,10 +10340,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_BoneId, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_BoneId) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -10235,10 +10413,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_HandFinger, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_HandFinger) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -10310,10 +10490,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_MicrogestureType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_MicrogestureType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Flags]
 // Dependencies
@@ -10378,10 +10560,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_HandFingerPinch, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_HandFingerPinch) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::HandFingerPinch, OVRPlugin::HandStatus, OVRPlugin::Posef, OVRPlugin::Quatf, OVRPlugin::TrackingConfidence, OVRPlugin::Vector3f
 namespace GlobalNamespace {
@@ -10452,6 +10636,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_HandState, Status) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_HandState, RootPose) == 0x4, "Offset mismatch!");
@@ -10478,6 +10663,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_HandState, SampleTimeStamp) 
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_HandState) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::MicrogestureType
 namespace GlobalNamespace {
@@ -10505,10 +10691,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_HandTrackingState, Microgesture) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_HandTrackingState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::MicrogestureType
 namespace GlobalNamespace {
@@ -10536,10 +10724,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_HandTrackingStateInternal, Microgesture) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_HandTrackingStateInternal) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::HandFingerPinch, OVRPlugin::HandStatus, OVRPlugin::Posef, OVRPlugin::Quatf, OVRPlugin::TrackingConfidence
 namespace GlobalNamespace {
@@ -10730,6 +10920,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_HandStateInternal, Status) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_HandStateInternal, RootPose) == 0x4, "Offset mismatch!");
@@ -10816,6 +11007,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_HandStateInternal, SampleTim
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_HandStateInternal) == 0x200, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::HandFingerPinch, OVRPlugin::HandStatus, OVRPlugin::Posef, OVRPlugin::TrackingConfidence
 namespace GlobalNamespace {
@@ -11014,6 +11206,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_HandState3Internal, Status) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_HandState3Internal, RootPose) == 0x4, "Offset mismatch!");
@@ -11104,6 +11297,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_HandState3Internal, SampleTi
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_HandState3Internal) == 0x358, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Vector3f
 namespace GlobalNamespace {
@@ -11142,6 +11336,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_BoneCapsule, BoneIndex) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_BoneCapsule, StartPoint) == 0x4, "Offset mismatch!");
@@ -11152,6 +11347,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_BoneCapsule, Radius) == 0x1c
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_BoneCapsule) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::BoneId, OVRPlugin::Posef
 namespace GlobalNamespace {
@@ -11186,6 +11382,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Bone, Id) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Bone, ParentBoneIndex) == 0x4, "Offset mismatch!");
@@ -11194,6 +11391,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_Bone, Pose) == 0x8, "Offset 
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Bone) == 0x24, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -11257,10 +11455,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SkeletonConstants, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SkeletonConstants) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -11332,10 +11532,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SkeletonType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SkeletonType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Bone, OVRPlugin::BoneCapsule, OVRPlugin::SkeletonType
 namespace GlobalNamespace {
@@ -11379,6 +11581,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Skeleton, Type) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Skeleton, NumBones) == 0x4, "Offset mismatch!");
@@ -11391,6 +11594,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_Skeleton, BoneCapsules) == 0
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Skeleton) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Bone, OVRPlugin::BoneCapsule, OVRPlugin::SkeletonType
 namespace GlobalNamespace {
@@ -11434,6 +11638,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Skeleton2, Type) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Skeleton2, NumBones) == 0x4, "Offset mismatch!");
@@ -11446,6 +11651,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_Skeleton2, BoneCapsules) == 
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Skeleton2) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Bone, OVRPlugin::BoneCapsule, OVRPlugin::SkeletonType
 namespace GlobalNamespace {
@@ -11833,6 +12039,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Skeleton2Internal, Type) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Skeleton2Internal, NumBones) == 0x4, "Offset mismatch!");
@@ -12019,6 +12226,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_Skeleton2Internal, BoneCapsu
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Skeleton2Internal) == 0xc44, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Bone, OVRPlugin::BoneCapsule, OVRPlugin::SkeletonType
 namespace GlobalNamespace {
@@ -12460,6 +12668,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Skeleton3Internal, Type) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Skeleton3Internal, NumBones) == 0x4, "Offset mismatch!");
@@ -12674,6 +12883,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_Skeleton3Internal, BoneCapsu
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Skeleton3Internal) == 0xe3c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -12725,10 +12935,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_MeshConstants, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_MeshConstants) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -12792,10 +13004,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_MeshType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_MeshType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::MeshType, OVRPlugin::Vector2f, OVRPlugin::Vector3f, OVRPlugin::Vector4f, OVRPlugin::Vector4s, System.Object
 namespace GlobalNamespace {
@@ -12937,6 +13151,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Mesh, ___Type) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_Mesh, ___NumVertices) == 0x14, "Offset mismatch!");
@@ -12957,6 +13172,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_Mesh, ___BlendWeights) == 0x
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Mesh) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Flags]
 // Dependencies
@@ -13017,10 +13233,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceLocationFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpaceLocationFlags) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Posef, OVRPlugin::SpaceLocationFlags
 namespace GlobalNamespace {
@@ -13052,12 +13270,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceLocationf, locationFlags) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceLocationf, pose) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpaceLocationf) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -13113,10 +13333,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_BodyJointSet, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_BodyJointSet) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -13168,10 +13390,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_BodyTrackingFidelity2, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_BodyTrackingFidelity2) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -13227,10 +13451,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_BodyTrackingCalibrationState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_BodyTrackingCalibrationState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -13258,10 +13484,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_BodyTrackingCalibrationInfo, BodyHeight) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_BodyTrackingCalibrationInfo) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Posef, OVRPlugin::SpaceLocationFlags
 namespace GlobalNamespace {
@@ -13320,12 +13548,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_BodyJointLocation, LocationFlags) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_BodyJointLocation, Pose) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_BodyJointLocation) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::BodyJointLocation, OVRPlugin::BodyJointSet, OVRPlugin::BodyTrackingCalibrationState, OVRPlugin::BodyTrackingFidelity2
 namespace GlobalNamespace {
@@ -13377,6 +13607,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_BodyState, JointLocations) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_BodyState, Confidence) == 0x8, "Offset mismatch!");
@@ -13393,6 +13624,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_BodyState, Fidelity) == 0x20
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_BodyState) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::BodyJointLocation, OVRPlugin::Bool
 namespace GlobalNamespace {
@@ -13718,6 +13950,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_BodyStateInternal, IsActive) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_BodyStateInternal, Confidence) == 0x4, "Offset mismatch!");
@@ -13868,6 +14101,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_BodyStateInternal, JointLoca
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_BodyStateInternal) == 0xb08, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::BodyJointLocation, OVRPlugin::BodyTrackingCalibrationState, OVRPlugin::BodyTrackingFidelity2, OVRPlugin::Bool
 namespace GlobalNamespace {
@@ -14258,6 +14492,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_BodyState4Internal, IsActive) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_BodyState4Internal, Confidence) == 0x4, "Offset mismatch!");
@@ -14440,6 +14675,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_BodyState4Internal, Fidelity
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_BodyState4Internal) == 0xd40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Bool, OVRPlugin::PoseStatef, OVRPlugin::Vector4f
 namespace GlobalNamespace {
@@ -14491,6 +14727,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_KeyboardState, IsActive) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_KeyboardState, OrientationValid) == 0x4, "Offset mismatch!");
@@ -14507,6 +14744,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_KeyboardState, ContrastParam
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_KeyboardState) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -14554,10 +14792,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_KeyboardDescriptionConstants, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_KeyboardDescriptionConstants) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -14613,10 +14853,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_TrackedKeyboardPresentationStyles, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_TrackedKeyboardPresentationStyles) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -14676,10 +14918,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_TrackedKeyboardFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_TrackedKeyboardFlags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -14731,10 +14975,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_TrackedKeyboardQueryFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_TrackedKeyboardQueryFlags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::TrackedKeyboardFlags, OVRPlugin::TrackedKeyboardPresentationStyles, OVRPlugin::Vector3f
 namespace GlobalNamespace {
@@ -14779,6 +15025,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_KeyboardDescription, Name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_KeyboardDescription, TrackedKeyboardId) == 0x8, "Offset mismatch!");
@@ -14791,6 +15038,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_KeyboardDescription, Support
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_KeyboardDescription) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -14822,12 +15070,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceExpressionStatus, IsValid) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceExpressionStatus, IsEyeFollowingBlendshapesValid) == 0x1, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_FaceExpressionStatus) == 0x2, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -14862,6 +15112,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceVisemesState, IsValid) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceVisemesState, Visemes) == 0x8, "Offset mismatch!");
@@ -14870,6 +15121,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceVisemesState, Time) == 0
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_FaceVisemesState) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -14925,10 +15177,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceTrackingDataSource, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_FaceTrackingDataSource) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::FaceExpressionStatus, OVRPlugin::FaceTrackingDataSource
 namespace GlobalNamespace {
@@ -14972,6 +15226,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceState, ExpressionWeights) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceState, ExpressionWeightConfidences) == 0x8, "Offset mismatch!");
@@ -14984,6 +15239,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceState, Time) == 0x18, "O
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_FaceState) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Bool
 namespace GlobalNamespace {
@@ -15018,12 +15274,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceExpressionStatusInternal, IsValid) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceExpressionStatusInternal, IsEyeFollowingBlendshapesValid) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_FaceExpressionStatusInternal) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::FaceExpressionStatusInternal
 namespace GlobalNamespace {
@@ -15299,6 +15557,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceStateInternal, ExpressionWeights_0) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceStateInternal, ExpressionWeights_1) == 0x4, "Offset mismatch!");
@@ -15435,6 +15694,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceStateInternal, Time) == 
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_FaceStateInternal) == 0x118, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::FaceExpressionStatusInternal, OVRPlugin::FaceTrackingDataSource
 namespace GlobalNamespace {
@@ -15740,6 +16000,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceState2Internal, ExpressionWeights_0) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceState2Internal, ExpressionWeights_1) == 0x4, "Offset mismatch!");
@@ -15892,6 +16153,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceState2Internal, Time) ==
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_FaceState2Internal) == 0x138, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Bool
 namespace GlobalNamespace {
@@ -15977,6 +16239,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceVisemesStateInternal, IsValid) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceVisemesStateInternal, Visemes_0) == 0x4, "Offset mismatch!");
@@ -16013,6 +16276,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceVisemesStateInternal, Ti
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_FaceVisemesStateInternal) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -16068,10 +16332,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceRegionConfidence, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_FaceRegionConfidence) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -16375,10 +16641,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceExpression, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_FaceExpression) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -16710,10 +16978,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceExpression2, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_FaceExpression2) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -16825,10 +17095,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceViseme, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_FaceViseme) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -16888,10 +17160,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FaceConstants, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_FaceConstants) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Bool, OVRPlugin::Posef
 namespace GlobalNamespace {
@@ -16931,6 +17205,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_EyeGazeState, Pose) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_EyeGazeState, Confidence) == 0x1c, "Offset mismatch!");
@@ -16939,6 +17214,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_EyeGazeState, _isValid) == 0
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_EyeGazeState) == 0x24, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::EyeGazeState
 namespace GlobalNamespace {
@@ -16970,12 +17246,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_EyeGazesState, EyeGazes) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_EyeGazesState, Time) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_EyeGazesState) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::EyeGazeState
 namespace GlobalNamespace {
@@ -17010,6 +17288,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_EyeGazesStateInternal, EyeGazes_0) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_EyeGazesStateInternal, EyeGazes_1) == 0x24, "Offset mismatch!");
@@ -17018,6 +17297,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_EyeGazesStateInternal, Time)
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_EyeGazesStateInternal) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -17097,10 +17377,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_ColorSpace, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_ColorSpace) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -17272,10 +17554,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_EventType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_EventType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::EventType
 namespace GlobalNamespace {
@@ -17307,12 +17591,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_EventDataBuffer, EventType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_EventDataBuffer, EventData) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_EventDataBuffer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -17351,6 +17637,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_RenderModelProperties, ModelName) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_RenderModelProperties, ModelKey) == 0x8, "Offset mismatch!");
@@ -17361,6 +17648,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_RenderModelProperties, Model
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_RenderModelProperties) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -17399,6 +17687,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_RenderModelPropertiesInternal, ModelName) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_RenderModelPropertiesInternal, ModelKey) == 0x8, "Offset mismatch!");
@@ -17409,6 +17698,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_RenderModelPropertiesInterna
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_RenderModelPropertiesInternal) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Flags]
 // Dependencies
@@ -17461,10 +17751,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_RenderModelFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_RenderModelFlags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -17520,10 +17812,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardLocationType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_VirtualKeyboardLocationType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Posef, OVRPlugin::TrackingOrigin, OVRPlugin::VirtualKeyboardLocationType
 namespace GlobalNamespace {
@@ -17560,6 +17854,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardSpaceCreateInfo, locationType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardSpaceCreateInfo, pose) == 0x4, "Offset mismatch!");
@@ -17568,6 +17863,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardSpaceCreateIn
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_VirtualKeyboardSpaceCreateInfo) == 0x24, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Posef, OVRPlugin::TrackingOrigin, OVRPlugin::VirtualKeyboardLocationType
 namespace GlobalNamespace {
@@ -17607,6 +17903,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardLocationInfo, locationType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardLocationInfo, pose) == 0x4, "Offset mismatch!");
@@ -17617,6 +17914,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardLocationInfo,
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_VirtualKeyboardLocationInfo) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -17641,8 +17939,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_VirtualKeyboardCreateInfo) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -17726,10 +18026,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardInputSource, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_VirtualKeyboardInputSource) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Flags]
 // Dependencies
@@ -17778,10 +18080,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardInputStateFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_VirtualKeyboardInputStateFlags) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Posef, OVRPlugin::TrackingOrigin, OVRPlugin::VirtualKeyboardInputSource, OVRPlugin::VirtualKeyboardInputStateFlags
 namespace GlobalNamespace {
@@ -17821,6 +18125,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardInputInfo, inputSource) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardInputInfo, inputPose) == 0x4, "Offset mismatch!");
@@ -17831,6 +18136,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardInputInfo, in
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_VirtualKeyboardInputInfo) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -17862,12 +18168,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardModelAnimationState, AnimationIndex) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardModelAnimationState, Fraction) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_VirtualKeyboardModelAnimationState) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::VirtualKeyboardModelAnimationState
 namespace GlobalNamespace {
@@ -17895,10 +18203,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardModelAnimationStates, States) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_VirtualKeyboardModelAnimationStates) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.IntPtr
 namespace GlobalNamespace {
@@ -17933,6 +18243,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardModelAnimationStatesInternal, StateCapacityInput) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardModelAnimationStatesInternal, StateCountOutput) == 0x4, "Offset mismatch!");
@@ -17941,6 +18252,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardModelAnimatio
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_VirtualKeyboardModelAnimationStatesInternal) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -17968,10 +18280,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardTextureIds, TextureIds) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_VirtualKeyboardTextureIds) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.IntPtr
 namespace GlobalNamespace {
@@ -18006,6 +18320,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardTextureIdsInternal, TextureIdCapacityInput) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardTextureIdsInternal, TextureIdCountOutput) == 0x4, "Offset mismatch!");
@@ -18014,6 +18329,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardTextureIdsInt
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_VirtualKeyboardTextureIdsInternal) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.IntPtr
 namespace GlobalNamespace {
@@ -18055,6 +18371,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardTextureData, TextureWidth) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardTextureData, TextureHeight) == 0x4, "Offset mismatch!");
@@ -18067,6 +18384,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardTextureData, 
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_VirtualKeyboardTextureData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Bool
 namespace GlobalNamespace {
@@ -18102,10 +18420,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_VirtualKeyboardModelVisibility, _visible) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_VirtualKeyboardModelVisibility) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -18173,10 +18493,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_InsightPassthroughColorMapType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_InsightPassthroughColorMapType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -18232,10 +18554,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_InsightPassthroughStyleFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_InsightPassthroughStyleFlags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Colorf, OVRPlugin::InsightPassthroughColorMapType, OVRPlugin::InsightPassthroughStyleFlags, System.IntPtr
 namespace GlobalNamespace {
@@ -18284,6 +18608,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_InsightPassthroughStyle, Flags) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_InsightPassthroughStyle, TextureOpacityFactor) == 0x4, "Offset mismatch!");
@@ -18298,6 +18623,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_InsightPassthroughStyle, Tex
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_InsightPassthroughStyle) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Colorf, OVRPlugin::InsightPassthroughColorMapType, OVRPlugin::InsightPassthroughStyleFlags, System.IntPtr
 namespace GlobalNamespace {
@@ -18359,6 +18685,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_InsightPassthroughStyle2, Flags) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_InsightPassthroughStyle2, TextureOpacityFactor) == 0x4, "Offset mismatch!");
@@ -18379,6 +18706,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_InsightPassthroughStyle2, Lu
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_InsightPassthroughStyle2) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -18430,10 +18758,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_PassthroughColorLutChannels, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_PassthroughColorLutChannels) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.IntPtr
 namespace GlobalNamespace {
@@ -18465,12 +18795,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_PassthroughColorLutData, BufferSize) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_PassthroughColorLutData, Buffer) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_PassthroughColorLutData) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -18502,12 +18834,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_InsightPassthroughKeyboardHandsIntensity, LeftHandIntensity) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_InsightPassthroughKeyboardHandsIntensity, RightHandIntensity) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_InsightPassthroughKeyboardHandsIntensity) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -18563,10 +18897,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_PassthroughCapabilityFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_PassthroughCapabilityFlags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -18618,10 +18954,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_PassthroughCapabilityFields, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_PassthroughCapabilityFields) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::PassthroughCapabilityFields, OVRPlugin::PassthroughCapabilityFlags
 namespace GlobalNamespace {
@@ -18658,6 +18996,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_PassthroughCapabilities, Fields) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_PassthroughCapabilities, Flags) == 0x4, "Offset mismatch!");
@@ -18666,6 +19005,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_PassthroughCapabilities, Max
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_PassthroughCapabilities) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -18749,10 +19089,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceComponentType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpaceComponentType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -18808,10 +19150,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceStorageLocation, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpaceStorageLocation) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -18863,10 +19207,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceStoragePersistenceMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpaceStoragePersistenceMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -18914,10 +19260,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceQueryActionType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpaceQueryActionType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -18965,10 +19313,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceQueryType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpaceQueryType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -19028,10 +19378,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceQueryFilterType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpaceQueryFilterType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Posef, OVRPlugin::TrackingOrigin
 namespace GlobalNamespace {
@@ -19066,6 +19418,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpatialAnchorCreateInfo, BaseTracking) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpatialAnchorCreateInfo, PoseInSpace) == 0x4, "Offset mismatch!");
@@ -19074,6 +19427,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpatialAnchorCreateInfo, Tim
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpatialAnchorCreateInfo) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Guid
 namespace GlobalNamespace {
@@ -19105,12 +19459,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceFilterInfoIds, Ids) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceFilterInfoIds, NumIds) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpaceFilterInfoIds) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::SpaceComponentType
 namespace GlobalNamespace {
@@ -19142,12 +19498,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceFilterInfoComponents, Components) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceFilterInfoComponents, NumComponents) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpaceFilterInfoComponents) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::SpaceFilterInfoComponents, OVRPlugin::SpaceFilterInfoIds, OVRPlugin::SpaceQueryActionType, OVRPlugin::SpaceQueryFilterType, OVRPlugin::SpaceQueryType,
 // OVRPlugin::SpaceStorageLocation
@@ -19204,6 +19562,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceQueryInfo, QueryType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceQueryInfo, MaxQuerySpaces) == 0x4, "Offset mismatch!");
@@ -19222,6 +19581,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceQueryInfo, ComponentsIn
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpaceQueryInfo) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::SpaceFilterInfoComponents, OVRPlugin::SpaceFilterInfoIds, OVRPlugin::SpaceQueryActionType, OVRPlugin::SpaceQueryFilterType, OVRPlugin::SpaceQueryType,
 // OVRPlugin::SpaceStorageLocation, System.Guid
@@ -19283,6 +19643,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceQueryInfo2, QueryType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceQueryInfo2, MaxQuerySpaces) == 0x4, "Offset mismatch!");
@@ -19303,6 +19664,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceQueryInfo2, GroupUuidIn
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpaceQueryInfo2) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Guid
 namespace GlobalNamespace {
@@ -19334,12 +19696,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceQueryResult, space) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceQueryResult, uuid) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpaceQueryResult) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -19371,12 +19735,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_ColocationSessionStartAdvertisementInfo, PeerMetadataCount) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_ColocationSessionStartAdvertisementInfo, GroupMetadata) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_ColocationSessionStartAdvertisementInfo) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -19424,10 +19790,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_ShareSpacesRecipientType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_ShareSpacesRecipientType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -19452,8 +19820,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_ShareSpacesRecipientInfoBase) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::ShareSpacesRecipientType
 namespace GlobalNamespace {
@@ -19493,6 +19863,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_ShareSpacesInfo, RecipientType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_ShareSpacesInfo, RecipientInfo) == 0x8, "Offset mismatch!");
@@ -19503,6 +19874,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_ShareSpacesInfo, Spaces) == 
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_ShareSpacesInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -19534,12 +19906,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_ShareSpacesGroupRecipientInfo, GroupCount) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_ShareSpacesGroupRecipientInfo, GroupUuids) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_ShareSpacesGroupRecipientInfo) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -19595,10 +19969,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceDiscoveryFilterType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpaceDiscoveryFilterType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -19654,10 +20030,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Media_OVRPlugin_MrcActivationMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::Media_OVRPlugin_MrcActivationMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -19741,10 +20119,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Media_OVRPlugin_PlatformCameraMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::Media_OVRPlugin_PlatformCameraMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -19800,10 +20180,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Media_OVRPlugin_InputVideoBufferType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::Media_OVRPlugin_InputVideoBufferType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -19931,8 +20313,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Media) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.MulticastDelegate
 namespace GlobalNamespace {
@@ -19975,8 +20359,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_GetBoneSkeleton2Delegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.MulticastDelegate
 namespace GlobalNamespace {
@@ -20019,8 +20405,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_GetBoneSkeleton3Delegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.MulticastDelegate
 namespace GlobalNamespace {
@@ -20063,8 +20451,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_VirtualKeyboardModelAnimationStateBufferProvider) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.MulticastDelegate
 namespace GlobalNamespace {
@@ -20107,8 +20497,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_VirtualKeyboardModelAnimationStateHandler) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.IntPtr
 namespace GlobalNamespace {
@@ -20143,6 +20535,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceContainerInternal, uuidCapacityInput) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceContainerInternal, uuidCountOutput) == 0x4, "Offset mismatch!");
@@ -20151,6 +20544,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceContainerInternal, uuid
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpaceContainerInternal) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.IntPtr
 namespace GlobalNamespace {
@@ -20185,6 +20579,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceSemanticLabelInternal, byteCapacityInput) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceSemanticLabelInternal, byteCountOutput) == 0x4, "Offset mismatch!");
@@ -20193,6 +20588,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceSemanticLabelInternal, 
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpaceSemanticLabelInternal) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Guid
 namespace GlobalNamespace {
@@ -20227,6 +20623,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_RoomLayout, floorUuid) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_RoomLayout, ceilingUuid) == 0x10, "Offset mismatch!");
@@ -20235,6 +20632,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_RoomLayout, wallUuids) == 0x
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_RoomLayout) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Guid, System.IntPtr
 namespace GlobalNamespace {
@@ -20276,6 +20674,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_RoomLayoutInternal, floorUuid) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_RoomLayoutInternal, ceilingUuid) == 0x10, "Offset mismatch!");
@@ -20288,6 +20687,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_RoomLayoutInternal, wallUuid
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_RoomLayoutInternal) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.IntPtr
 namespace GlobalNamespace {
@@ -20322,6 +20722,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_PolygonalBoundary2DInternal, vertexCapacityInput) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_PolygonalBoundary2DInternal, vertexCountOutput) == 0x4, "Offset mismatch!");
@@ -20330,6 +20731,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_PolygonalBoundary2DInternal,
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_PolygonalBoundary2DInternal) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -20361,12 +20763,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SceneCaptureRequestInternal, requestByteCount) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SceneCaptureRequestInternal, request) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SceneCaptureRequestInternal) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Runtime.InteropServices.GCHandle
 namespace GlobalNamespace {
@@ -20442,12 +20846,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceDiscoveryResult, Space) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceDiscoveryResult, Uuid) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpaceDiscoveryResult) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -20482,6 +20888,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceDiscoveryResults, ResultCapacityInput) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceDiscoveryResults, ResultCountOutput) == 0x4, "Offset mismatch!");
@@ -20490,6 +20897,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceDiscoveryResults, Resul
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpaceDiscoveryResults) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::SpaceDiscoveryFilterType
 namespace GlobalNamespace {
@@ -20517,10 +20925,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceDiscoveryFilterInfoHeader, Type) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpaceDiscoveryFilterInfoHeader) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::SpaceDiscoveryFilterType
 namespace GlobalNamespace {
@@ -20555,6 +20965,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceDiscoveryFilterInfoIds, Type) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceDiscoveryFilterInfoIds, NumIds) == 0x4, "Offset mismatch!");
@@ -20563,6 +20974,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceDiscoveryFilterInfoIds,
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpaceDiscoveryFilterInfoIds) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::SpaceComponentType, OVRPlugin::SpaceDiscoveryFilterType
 namespace GlobalNamespace {
@@ -20594,12 +21006,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceDiscoveryFilterInfoComponents, Type) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceDiscoveryFilterInfoComponents, Component) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpaceDiscoveryFilterInfoComponents) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -20631,12 +21045,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceDiscoveryInfo, NumFilters) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_SpaceDiscoveryInfo, Filters) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_SpaceDiscoveryInfo) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.IntPtr
 namespace GlobalNamespace {
@@ -20683,6 +21099,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_TriangleMeshInternal, vertexCapacityInput) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_TriangleMeshInternal, vertexCountOutput) == 0x4, "Offset mismatch!");
@@ -20697,6 +21114,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin_TriangleMeshInternal, indice
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_TriangleMeshInternal) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Flags]
 // Dependencies
@@ -20745,10 +21163,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_PassthroughPreferenceFields, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_PassthroughPreferenceFields) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Flags]
 // Dependencies
@@ -20797,10 +21217,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_PassthroughPreferenceFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_PassthroughPreferenceFlags) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::PassthroughPreferenceFields, OVRPlugin::PassthroughPreferenceFlags
 namespace GlobalNamespace {
@@ -20832,12 +21254,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_PassthroughPreferences, Fields) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_PassthroughPreferences, Flags) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_PassthroughPreferences) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -20892,8 +21316,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Ktx) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -20945,10 +21371,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_BoundaryVisibility, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_BoundaryVisibility) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -21000,10 +21428,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_DynamicObjectClass, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_DynamicObjectClass) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -21035,12 +21465,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_DynamicObjectTrackedClassesSetInfo, Classes) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_DynamicObjectTrackedClassesSetInfo, ClassCount) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_DynamicObjectTrackedClassesSetInfo) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::DynamicObjectClass
 namespace GlobalNamespace {
@@ -21068,10 +21500,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_DynamicObjectData, ClassType) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_DynamicObjectData) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -21148,8 +21582,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_UnityOpenXR) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -21201,10 +21637,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin_FutureState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_FutureState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -21260,10 +21698,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Qpl_OVRPlugin_ResultType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::Qpl_OVRPlugin_ResultType) == 0x2, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -21343,10 +21783,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Qpl_OVRPlugin_VariantType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::Qpl_OVRPlugin_VariantType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Bool, OVRPlugin::Qpl::VariantType
 namespace GlobalNamespace {
@@ -21638,8 +22080,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::Qpl_OVRPlugin_Variant) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Qpl::Variant, System.IntPtr
 namespace GlobalNamespace {
@@ -21671,12 +22115,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Builder_Annotation_Qpl_OVRPlugin_Entry, Key) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::Builder_Annotation_Qpl_OVRPlugin_Entry, Value) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::Builder_Annotation_Qpl_OVRPlugin_Entry) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -21764,12 +22210,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Annotation_Qpl_OVRPlugin_Builder, _entries) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::Annotation_Qpl_OVRPlugin_Builder, _ownedStrings) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::Annotation_Qpl_OVRPlugin_Builder) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [IsReadOnly]
 // Dependencies OVRPlugin::Qpl::Variant
@@ -21812,12 +22260,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Qpl_OVRPlugin_Annotation, Key) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::Qpl_OVRPlugin_Annotation, Value) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::Qpl_OVRPlugin_Annotation) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -21897,8 +22347,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_Qpl) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -21963,8 +22415,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_UnifiedConsent) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -22003,8 +22457,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_0_1_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -22044,8 +22500,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_0_1_1) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -22087,8 +22545,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_0_1_2) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -22131,8 +22591,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_0_1_3) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -22168,8 +22630,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_0_5_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -22217,8 +22681,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_0_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -22402,8 +22868,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_1_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -22445,8 +22913,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_2_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -22491,8 +22961,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_3_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -22531,8 +23003,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_5_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -22596,8 +23070,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_6_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -22639,8 +23115,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_7_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -22714,8 +23192,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_8_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -22769,8 +23249,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_9_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -22806,8 +23288,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_10_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -22849,8 +23333,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_11_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -22895,8 +23381,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_12_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -22988,8 +23476,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_15_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -23058,8 +23548,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_16_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -23095,8 +23587,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_17_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -23141,8 +23635,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_18_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -23178,8 +23674,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_19_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -23242,8 +23740,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_21_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -23288,8 +23788,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_28_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -23340,8 +23842,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_29_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -23395,8 +23899,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_30_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -23439,8 +23945,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_31_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -23479,8 +23987,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_32_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -23524,8 +24034,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_34_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -23561,8 +24073,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_35_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -23598,8 +24112,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_36_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -23635,8 +24151,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_37_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -23748,8 +24266,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_38_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -23785,8 +24305,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_39_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -23822,8 +24344,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_40_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -23859,8 +24383,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_41_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -23899,8 +24425,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_42_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -23936,8 +24464,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_43_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -24010,8 +24540,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_44_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -24053,8 +24585,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_45_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -24096,8 +24630,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_46_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -24133,8 +24669,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_47_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -24174,8 +24712,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_48_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -24266,8 +24806,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_49_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -24303,8 +24845,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_50_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -24340,8 +24884,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_51_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -24377,8 +24923,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_52_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -24414,8 +24962,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_53_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -24454,8 +25004,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_54_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -24503,8 +25055,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_55_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -24543,8 +25097,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_55_1) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -24580,8 +25136,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_56_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -24632,8 +25190,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_57_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -24669,8 +25229,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_58_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -24706,8 +25268,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_59_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -24743,8 +25307,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_60_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -24780,8 +25346,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_61_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -24817,8 +25385,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_62_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -24883,8 +25453,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_63_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -24924,8 +25496,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_64_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -24985,8 +25559,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_65_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -25028,8 +25604,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_66_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -25065,8 +25643,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_67_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -25134,8 +25714,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_68_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -25174,8 +25756,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_69_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -25214,8 +25798,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_70_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -25299,8 +25885,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_71_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -25390,8 +25978,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_72_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -25427,8 +26017,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_73_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -25493,8 +26085,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_74_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -25530,8 +26124,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_75_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -25571,8 +26167,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_76_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -25697,8 +26295,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_78_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -25756,8 +26356,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_79_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -25793,8 +26395,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_81_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -25833,8 +26437,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_82_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -25885,8 +26491,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_83_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -25962,8 +26570,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_84_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -26005,8 +26615,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_85_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -26066,8 +26678,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_86_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -26115,8 +26729,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_87_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -26155,8 +26771,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_88_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -26192,8 +26810,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_89_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -26229,8 +26849,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_90_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -26266,8 +26888,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_91_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -26341,8 +26965,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_92_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -26384,8 +27010,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_93_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -26421,8 +27049,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_94_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -26470,8 +27100,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_95_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -26515,8 +27147,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_96_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -26564,8 +27198,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_97_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -26607,8 +27243,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_98_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -26650,8 +27288,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_99_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -26696,8 +27336,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_100_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -26733,8 +27375,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_101_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -26770,8 +27414,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_102_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -26839,8 +27485,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_103_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -26908,8 +27556,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_104_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -26949,8 +27599,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_105_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27041,8 +27693,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_106_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27078,8 +27732,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_107_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27115,8 +27771,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_108_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27152,8 +27810,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_109_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27189,8 +27849,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_110_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27226,8 +27888,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_111_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27263,8 +27927,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_112_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27300,8 +27966,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_113_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27337,8 +28005,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_114_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27374,8 +28044,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_115_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27411,8 +28083,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_116_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27448,8 +28122,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_117_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27485,8 +28161,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_118_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27522,8 +28200,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_119_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27559,8 +28239,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_120_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27596,8 +28278,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_121_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27633,8 +28317,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_122_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27670,8 +28356,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_123_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27707,8 +28395,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_124_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27744,8 +28434,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_125_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27781,8 +28473,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_126_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27818,8 +28512,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_127_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27855,8 +28551,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_128_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -27892,8 +28590,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin_OVRP_1_129_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -28397,8 +29097,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRPlugin::VirtualKeyboardModelAnimationState, System.IntPtr, System.Object
@@ -28475,6 +29177,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPlugin___c__DisplayClass537_0, ___buffer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPlugin___c__DisplayClass537_0, ___states) == 0x18, "Offset mismatch!");
@@ -28483,6 +29186,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPlugin___c__DisplayClass537_0, ___i
 
 static_assert(sizeof(::GlobalNamespace::OVRPlugin___c__DisplayClass537_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Extension]
 // Dependencies OVRHandSkeletonVersion, OVRPlugin::BodyJointSet, OVRPlugin::EyeGazesStateInternal, OVRPlugin::FaceState2Internal, OVRPlugin::FaceStateInternal, OVRPlugin::FaceVisemesStateInternal,
@@ -30567,6 +31271,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPlugin) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

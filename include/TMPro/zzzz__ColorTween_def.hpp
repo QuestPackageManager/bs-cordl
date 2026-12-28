@@ -95,10 +95,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::ColorTween_ColorTweenMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::ColorTween_ColorTweenMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies UnityEngine.Color, UnityEngine.Events.UnityEvent`1<T0>
 namespace TMPro {
@@ -132,8 +134,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::TMPro::ColorTween_ColorTweenCallback) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies TMPro.ColorTween::ColorTweenMode, UnityEngine.Color
 namespace TMPro {
@@ -245,6 +249,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::ColorTween, m_Target) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::ColorTween, m_StartColor) == 0x8, "Offset mismatch!");
@@ -259,4 +264,5 @@ static_assert(offsetof(::TMPro::ColorTween, m_IgnoreTimeScale) == 0x30, "Offset 
 
 static_assert(sizeof(::TMPro::ColorTween) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

@@ -130,6 +130,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::InternalDecoderBestFitFallbackBuffer, ____cBestFit) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::InternalDecoderBestFitFallbackBuffer, ____iCount) == 0x24, "Offset mismatch!");
@@ -140,4 +141,5 @@ static_assert(offsetof(::System::Text::InternalDecoderBestFitFallbackBuffer, ___
 
 static_assert(sizeof(::System::Text::InternalDecoderBestFitFallbackBuffer) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text

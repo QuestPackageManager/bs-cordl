@@ -151,6 +151,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MainSettingsMenuViewController, ___didSelectSettingsSubMenuEvent) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MainSettingsMenuViewController, ____settingsSubMenuInfos) == 0x80, "Offset mismatch!");
@@ -163,4 +164,5 @@ static_assert(offsetof(::GlobalNamespace::MainSettingsMenuViewController, ____se
 
 static_assert(sizeof(::GlobalNamespace::MainSettingsMenuViewController) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -70,6 +70,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_DynamicFontAssetUtilities_FontReference, familyName) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_DynamicFontAssetUtilities_FontReference, styleName) == 0x8, "Offset mismatch!");
@@ -82,6 +83,7 @@ static_assert(offsetof(::TMPro::TMP_DynamicFontAssetUtilities_FontReference, has
 
 static_assert(sizeof(::TMPro::TMP_DynamicFontAssetUtilities_FontReference) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies System.Object
 namespace TMPro {
@@ -173,6 +175,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_DynamicFontAssetUtilities, ___s_SystemFontLookup) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_DynamicFontAssetUtilities, ___s_SystemFontPaths) == 0x18, "Offset mismatch!");
@@ -181,4 +184,5 @@ static_assert(offsetof(::TMPro::TMP_DynamicFontAssetUtilities, ___s_RegularStyle
 
 static_assert(sizeof(::TMPro::TMP_DynamicFontAssetUtilities) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

@@ -191,10 +191,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlEventCache_XmlEventType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlEventCache_XmlEventType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Xml.XmlEventCache::XmlEventType
 namespace System::Xml {
@@ -279,6 +281,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlEventCache_XmlEvent, eventType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlEventCache_XmlEvent, s1) == 0x8, "Offset mismatch!");
@@ -291,6 +294,7 @@ static_assert(offsetof(::System::Xml::XmlEventCache_XmlEvent, o) == 0x20, "Offse
 
 static_assert(sizeof(::System::Xml::XmlEventCache_XmlEvent) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Xml.XmlEventCache::XmlEvent, System.Xml.XmlRawWriter, System.Xml.Xsl.Runtime.StringConcat
 namespace System::Xml {
@@ -517,6 +521,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlEventCache, ___pages) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlEventCache, ___pageCurr) == 0x30, "Offset mismatch!");
@@ -531,4 +536,5 @@ static_assert(offsetof(::System::Xml::XmlEventCache, ___baseUri) == 0x78, "Offse
 
 static_assert(sizeof(::System::Xml::XmlEventCache) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

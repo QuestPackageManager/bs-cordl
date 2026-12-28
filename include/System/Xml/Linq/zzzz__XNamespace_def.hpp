@@ -176,6 +176,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Linq::XNamespace, ____namespaceName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Linq::XNamespace, ____hashCode) == 0x18, "Offset mismatch!");
@@ -184,4 +185,5 @@ static_assert(offsetof(::System::Xml::Linq::XNamespace, ____names) == 0x20, "Off
 
 static_assert(sizeof(::System::Xml::Linq::XNamespace) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Linq

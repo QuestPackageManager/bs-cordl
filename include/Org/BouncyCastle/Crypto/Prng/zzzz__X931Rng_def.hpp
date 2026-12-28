@@ -169,6 +169,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Prng::X931Rng, ___mEngine) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Prng::X931Rng, ___mEntropySource) == 0x18, "Offset mismatch!");
@@ -185,4 +186,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Prng::X931Rng, ___mReseedCou
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Prng::X931Rng) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Prng

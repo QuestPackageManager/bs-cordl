@@ -142,8 +142,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::WebRequest_DesignerWebRequestCreate) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -205,12 +207,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebRequest___c__DisplayClass78_0, ___currentUser) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::WebRequest___c__DisplayClass78_0, _____4__this) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::WebRequest___c__DisplayClass78_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -272,12 +276,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebRequest___c__DisplayClass79_0, ___currentUser) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::WebRequest___c__DisplayClass79_0, _____4__this) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::WebRequest___c__DisplayClass79_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.MarshalByRefObject, System.Net.Security.AuthenticationLevel, System.Security.Principal.TokenImpersonationLevel
 namespace System::Net {
@@ -577,6 +583,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebRequest, ___m_AuthenticationLevel) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::WebRequest, ___m_ImpersonationLevel) == 0x1c, "Offset mismatch!");
@@ -589,4 +596,5 @@ static_assert(offsetof(::System::Net::WebRequest, ___m_CacheBinding) == 0x30, "O
 
 static_assert(sizeof(::System::Net::WebRequest) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

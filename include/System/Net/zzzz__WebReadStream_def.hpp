@@ -134,6 +134,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebReadStream__ReadAsync_d__28, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::WebReadStream__ReadAsync_d__28, __t__builder) == 0x8, "Offset mismatch!");
@@ -154,6 +155,7 @@ static_assert(offsetof(::System::Net::WebReadStream__ReadAsync_d__28, __u__2) ==
 
 static_assert(sizeof(::System::Net::WebReadStream__ReadAsync_d__28) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.IO.Stream
 namespace System::Net {
@@ -304,6 +306,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebReadStream, ____Operation_k__BackingField) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::WebReadStream, ____InnerStream_k__BackingField) == 0x30, "Offset mismatch!");
@@ -312,4 +315,5 @@ static_assert(offsetof(::System::Net::WebReadStream, ___disposed) == 0x38, "Offs
 
 static_assert(sizeof(::System::Net::WebReadStream) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

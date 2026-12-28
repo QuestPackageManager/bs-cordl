@@ -120,8 +120,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::Tab_UxmlFactory) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", false)]
 // Dependencies UnityEngine.UIElements.VisualElement::UxmlTraits
@@ -195,6 +197,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Tab_UxmlTraits, ___m_Label) == 0x88, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Tab_UxmlTraits, ___m_IconImage) == 0x90, "Offset mismatch!");
@@ -203,6 +206,7 @@ static_assert(offsetof(::UnityEngine::UIElements::Tab_UxmlTraits, ___m_Closeable
 
 static_assert(sizeof(::UnityEngine::UIElements::Tab_UxmlTraits) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -254,8 +258,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::Tab___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.Background, UnityEngine.UIElements.BindingId, UnityEngine.UIElements.VisualElement
 namespace UnityEngine::UIElements {
@@ -700,6 +706,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Tab, ___selected) == 0x2c8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Tab, ___closing) == 0x2d0, "Offset mismatch!");
@@ -730,4 +737,5 @@ static_assert(offsetof(::UnityEngine::UIElements::Tab, ____index_k__BackingField
 
 static_assert(sizeof(::UnityEngine::UIElements::Tab) == 0x350, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

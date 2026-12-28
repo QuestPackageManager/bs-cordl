@@ -101,10 +101,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Principal::WindowsImpersonationContext, ____token) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Principal::WindowsImpersonationContext, ___undo) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Security::Principal::WindowsImpersonationContext) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Principal

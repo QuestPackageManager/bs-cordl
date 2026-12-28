@@ -438,6 +438,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDebugInfo, ___debugUIManager) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDebugInfo, ___debugUIObject) == 0x28, "Offset mismatch!");
@@ -496,4 +497,5 @@ static_assert(offsetof(::GlobalNamespace::OVRDebugInfo, ___showVRVars) == 0xd4, 
 
 static_assert(sizeof(::GlobalNamespace::OVRDebugInfo) == 0xd8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

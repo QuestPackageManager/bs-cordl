@@ -81,10 +81,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::IMECompositionString__buffer_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::LowLevel::IMECompositionString__buffer_e__FixedBuffer) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::LowLevel
 // [DefaultMember("Item")]
 // Dependencies UnityEngine.InputSystem.LowLevel.IMECompositionString::<buffer>e__FixedBuffer
@@ -205,8 +207,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::LowLevel::IMECompositionString) == 0x84, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::LowLevel
 // Dependencies UnityEngine.InputSystem.LowLevel.IMECompositionString
 namespace UnityEngine::InputSystem::LowLevel {
@@ -281,6 +285,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::IMECompositionString_Enumerator, m_CompositionString) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::IMECompositionString_Enumerator, m_CurrentCharacter) == 0x84, "Offset mismatch!");
@@ -289,4 +294,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::IMECompositionStrin
 
 static_assert(sizeof(::UnityEngine::InputSystem::LowLevel::IMECompositionString_Enumerator) == 0x8c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::LowLevel

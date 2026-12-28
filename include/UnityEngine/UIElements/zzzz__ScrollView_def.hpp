@@ -178,8 +178,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::ScrollView_UxmlFactory) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", false)]
 // Dependencies UnityEngine.UIElements.VisualElement::UxmlTraits
@@ -372,6 +374,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::ScrollView_UxmlTraits, ___m_ScrollViewMode) == 0x88, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::ScrollView_UxmlTraits, ___m_NestedInteractionKind) == 0x90, "Offset mismatch!");
@@ -398,6 +401,7 @@ static_assert(offsetof(::UnityEngine::UIElements::ScrollView_UxmlTraits, ___m_El
 
 static_assert(sizeof(::UnityEngine::UIElements::ScrollView_UxmlTraits) == 0xe8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies
 namespace UnityEngine::UIElements {
@@ -453,10 +457,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::ScrollView_TouchScrollBehavior, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::ScrollView_TouchScrollBehavior) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies
 namespace UnityEngine::UIElements {
@@ -512,10 +518,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::ScrollView_NestedInteractionKind, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::ScrollView_NestedInteractionKind) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies
 namespace UnityEngine::UIElements {
@@ -571,10 +579,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::ScrollView_TouchScrollingResult, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::ScrollView_TouchScrollingResult) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -626,8 +636,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::ScrollView___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.BindingId, UnityEngine.UIElements.ScrollView::NestedInteractionKind, UnityEngine.UIElements.ScrollView::TouchScrollBehavior,
 // UnityEngine.UIElements.ScrollViewMode, UnityEngine.UIElements.ScrollerVisibility, UnityEngine.UIElements.VisualElement, UnityEngine.Vector2
@@ -1839,6 +1851,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::ScrollView, ___m_DeferredScrollToElement) == 0x2c8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::ScrollView, ___m_DeferredScrollTo) == 0x2d0, "Offset mismatch!");
@@ -1937,4 +1950,5 @@ static_assert(offsetof(::UnityEngine::UIElements::ScrollView, ___m_PostPointerUp
 
 static_assert(sizeof(::UnityEngine::UIElements::ScrollView) == 0x3e0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

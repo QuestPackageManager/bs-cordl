@@ -55,6 +55,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::ENet::ENetEvent, type) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::ENet::ENetEvent, peer) == 0x8, "Offset mismatch!");
@@ -67,4 +68,5 @@ static_assert(offsetof(::ENet::ENetEvent, packet) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::ENet::ENetEvent) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace ENet

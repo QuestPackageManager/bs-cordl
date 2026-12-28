@@ -144,6 +144,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Android::AndroidAssetPackInfo, ____name_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Android::AndroidAssetPackInfo, ____status_k__BackingField) == 0x18, "Offset mismatch!");
@@ -158,4 +159,5 @@ static_assert(offsetof(::UnityEngine::Android::AndroidAssetPackInfo, ____error_k
 
 static_assert(sizeof(::UnityEngine::Android::AndroidAssetPackInfo) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Android

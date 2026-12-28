@@ -62,6 +62,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::MetaQuestSupport::MetaQuestFeature_TargetDevice, visibleName) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::MetaQuestSupport::MetaQuestFeature_TargetDevice, manifestName) == 0x8, "Offset mismatch!");
@@ -72,6 +73,7 @@ static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::MetaQuestSupport::Me
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::MetaQuestSupport::MetaQuestFeature_TargetDevice) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features::MetaQuestSupport
 // Dependencies UnityEngine.XR.OpenXR.Features.OpenXRFeature
 namespace UnityEngine::XR::OpenXR::Features::MetaQuestSupport {
@@ -125,6 +127,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::MetaQuestSupport::MetaQuestFeature) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features::MetaQuestSupport

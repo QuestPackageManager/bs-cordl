@@ -142,10 +142,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::HttpConnection_InputState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::HttpConnection_InputState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies
 namespace System::Net {
@@ -201,10 +203,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::HttpConnection_LineState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::HttpConnection_LineState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Net.HttpConnection::InputState, System.Net.HttpConnection::LineState, System.Object
 namespace System::Net {
@@ -620,6 +624,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::HttpConnection, ___sock) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::HttpConnection, ___stream) == 0x18, "Offset mismatch!");
@@ -672,4 +677,5 @@ static_assert(offsetof(::System::Net::HttpConnection, ___position) == 0xb8, "Off
 
 static_assert(sizeof(::System::Net::HttpConnection) == 0xc0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

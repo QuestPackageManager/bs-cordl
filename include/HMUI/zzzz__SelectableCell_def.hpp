@@ -108,10 +108,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::SelectableCell_TransitionType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::SelectableCell_TransitionType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [RequireComponent(typeof(UnityEngine.RectTransform))]
 // Dependencies HMUI.Interactable
@@ -341,6 +343,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::SelectableCell, ____wasPressedSignal) == 0x40, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::SelectableCell, ___selectionDidChangeEvent) == 0x48, "Offset mismatch!");
@@ -355,4 +358,5 @@ static_assert(offsetof(::HMUI::SelectableCell, ____selected_k__BackingField) == 
 
 static_assert(sizeof(::HMUI::SelectableCell) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

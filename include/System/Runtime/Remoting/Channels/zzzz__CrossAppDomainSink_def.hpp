@@ -77,12 +77,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Remoting::Channels::CrossAppDomainSink_ProcessMessageRes, arrResponse) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Remoting::Channels::CrossAppDomainSink_ProcessMessageRes, cadMrm) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::Remoting::Channels::CrossAppDomainSink_ProcessMessageRes) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Remoting::Channels
 // [MonoTODO("Handle domain unloading?")]
 // Dependencies System.Object
@@ -177,8 +179,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Remoting::Channels::CrossAppDomainSink, ____domainID) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::Remoting::Channels::CrossAppDomainSink) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Remoting::Channels

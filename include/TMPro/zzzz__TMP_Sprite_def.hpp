@@ -110,6 +110,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_Sprite, ___name) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_Sprite, ___hashCode) == 0x40, "Offset mismatch!");
@@ -122,4 +123,5 @@ static_assert(offsetof(::TMPro::TMP_Sprite, ___sprite) == 0x50, "Offset mismatch
 
 static_assert(sizeof(::TMPro::TMP_Sprite) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

@@ -66,8 +66,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BurstSliderNoteDisappearingArrowController, ____burstSliderNoteController) == 0x58, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BurstSliderNoteDisappearingArrowController) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

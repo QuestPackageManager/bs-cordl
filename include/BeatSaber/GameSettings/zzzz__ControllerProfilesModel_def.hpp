@@ -177,8 +177,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatSaber::GameSettings::ControllerProfilesModel___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::GameSettings
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -315,6 +317,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::GameSettings::ControllerProfilesModel__GetBuiltInProfiles_d__31, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::GameSettings::ControllerProfilesModel__GetBuiltInProfiles_d__31, _____2__current) == 0x18, "Offset mismatch!");
@@ -323,6 +326,7 @@ static_assert(offsetof(::BeatSaber::GameSettings::ControllerProfilesModel__GetBu
 
 static_assert(sizeof(::BeatSaber::GameSettings::ControllerProfilesModel__GetBuiltInProfiles_d__31) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::GameSettings
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -378,6 +382,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::GameSettings::ControllerProfilesModel__Initialize_d__23, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::GameSettings::ControllerProfilesModel__Initialize_d__23, __t__builder) == 0x8, "Offset mismatch!");
@@ -388,6 +393,7 @@ static_assert(offsetof(::BeatSaber::GameSettings::ControllerProfilesModel__Initi
 
 static_assert(sizeof(::BeatSaber::GameSettings::ControllerProfilesModel__Initialize_d__23) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::GameSettings
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -454,6 +460,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::GameSettings::ControllerProfilesModel__LoadChainedAsync_d__25, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::GameSettings::ControllerProfilesModel__LoadChainedAsync_d__25, __t__builder) == 0x8, "Offset mismatch!");
@@ -468,6 +475,7 @@ static_assert(offsetof(::BeatSaber::GameSettings::ControllerProfilesModel__LoadC
 
 static_assert(sizeof(::BeatSaber::GameSettings::ControllerProfilesModel__LoadChainedAsync_d__25) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::GameSettings
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -710,6 +718,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::GameSettings::ControllerProfilesModel, ____fileModel) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::GameSettings::ControllerProfilesModel, ____xrSystemState) == 0x18, "Offset mismatch!");
@@ -728,4 +737,5 @@ static_assert(offsetof(::BeatSaber::GameSettings::ControllerProfilesModel, ____l
 
 static_assert(sizeof(::BeatSaber::GameSettings::ControllerProfilesModel) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::GameSettings

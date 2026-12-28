@@ -166,6 +166,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::GBufferPass_PassData, ___deferredLights) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::GBufferPass_PassData, ___rendererListHdl) == 0x18, "Offset mismatch!");
@@ -176,6 +177,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::GBufferPas
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::GBufferPass_PassData) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -232,8 +234,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::GBufferPass___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // Dependencies UnityEngine.Rendering.FilteringSettings, UnityEngine.Rendering.RenderStateBlock, UnityEngine.Rendering.ShaderTagId, UnityEngine.Rendering.Universal.ScriptableRenderPass
 namespace UnityEngine::Rendering::Universal::Internal {
@@ -399,6 +403,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::GBufferPass, ___m_DeferredLights) == 0x60, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::GBufferPass, ___m_FilteringSettings) == 0x68, "Offset mismatch!");
@@ -407,4 +412,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::GBufferPas
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::GBufferPass) == 0xf8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal

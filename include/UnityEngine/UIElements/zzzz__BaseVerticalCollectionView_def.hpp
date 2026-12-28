@@ -383,6 +383,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BaseVerticalCollectionView_UxmlTraits, ___m_VirtualizationMethod) == 0x90, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::BaseVerticalCollectionView_UxmlTraits, ___m_FixedItemHeight) == 0x98, "Offset mismatch!");
@@ -399,6 +400,7 @@ static_assert(offsetof(::UnityEngine::UIElements::BaseVerticalCollectionView_Uxm
 
 static_assert(sizeof(::UnityEngine::UIElements::BaseVerticalCollectionView_UxmlTraits) == 0xc8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object
 namespace UnityEngine::UIElements {
@@ -593,6 +595,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BaseVerticalCollectionView_Selection, ___m_IndexLookup) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::BaseVerticalCollectionView_Selection, ___m_IdLookup) == 0x18, "Offset mismatch!");
@@ -609,6 +612,7 @@ static_assert(offsetof(::UnityEngine::UIElements::BaseVerticalCollectionView_Sel
 
 static_assert(sizeof(::UnityEngine::UIElements::BaseVerticalCollectionView_Selection) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies
 namespace UnityEngine::UIElements {
@@ -664,10 +668,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BaseVerticalCollectionView_RangeSelectionDirection, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::BaseVerticalCollectionView_RangeSelectionDirection) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [VisibleToOtherModules(new[] { "UnityEngine.HierarchyModule" })]
 // Dependencies
@@ -720,10 +726,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BaseVerticalCollectionView_pointerProcessingStateEnum, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::BaseVerticalCollectionView_pointerProcessingStateEnum) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -775,8 +783,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::BaseVerticalCollectionView___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -826,10 +836,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BaseVerticalCollectionView___c__DisplayClass194_0, ___id) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::BaseVerticalCollectionView___c__DisplayClass194_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies
@@ -866,6 +878,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BaseVerticalCollectionView___c__DisplayClass205_0, selectedIndicesChanged) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::BaseVerticalCollectionView___c__DisplayClass205_0, __4__this) == 0x8, "Offset mismatch!");
@@ -874,6 +887,7 @@ static_assert(offsetof(::UnityEngine::UIElements::BaseVerticalCollectionView___c
 
 static_assert(sizeof(::UnityEngine::UIElements::BaseVerticalCollectionView___c__DisplayClass205_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies
@@ -906,12 +920,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BaseVerticalCollectionView___c__DisplayClass216_0, __4__this) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::BaseVerticalCollectionView___c__DisplayClass216_0, shiftKey) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::BaseVerticalCollectionView___c__DisplayClass216_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Collections.Generic.List`1::Enumerator<T>, System.Object
@@ -1096,6 +1112,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BaseVerticalCollectionView__get_selectedItems_d__88, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::BaseVerticalCollectionView__get_selectedItems_d__88, _____2__current) == 0x18, "Offset mismatch!");
@@ -1112,6 +1129,7 @@ static_assert(offsetof(::UnityEngine::UIElements::BaseVerticalCollectionView__ge
 
 static_assert(sizeof(::UnityEngine::UIElements::BaseVerticalCollectionView__get_selectedItems_d__88) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies Unity.Profiling.ProfilerMarker, UnityEngine.UIElements.AlternatingRowBackground, UnityEngine.UIElements.BaseVerticalCollectionView::RangeSelectionDirection,
 // UnityEngine.UIElements.BaseVerticalCollectionView::pointerProcessingStateEnum, UnityEngine.UIElements.BindableElement, UnityEngine.UIElements.BindingId,
@@ -2212,6 +2230,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BaseVerticalCollectionView, ___itemsChosen) == 0x2d8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::BaseVerticalCollectionView, ___selectionChanged) == 0x2e0, "Offset mismatch!");
@@ -2286,4 +2305,5 @@ static_assert(offsetof(::UnityEngine::UIElements::BaseVerticalCollectionView, __
 
 static_assert(sizeof(::UnityEngine::UIElements::BaseVerticalCollectionView) == 0x3c8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

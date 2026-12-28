@@ -115,6 +115,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapEditorSceneSetupData, ___goStraightToEditor) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapEditorSceneSetupData, ___projectPath) == 0x18, "Offset mismatch!");
@@ -125,4 +126,5 @@ static_assert(offsetof(::GlobalNamespace::BeatmapEditorSceneSetupData, ___startL
 
 static_assert(sizeof(::GlobalNamespace::BeatmapEditorSceneSetupData) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

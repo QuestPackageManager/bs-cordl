@@ -488,6 +488,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ScriptableRenderPass, ____renderPassEvent_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ScriptableRenderPass, ____requiresIntermediateTexture_k__BackingField) == 0x14, "Offset mismatch!");
@@ -510,4 +511,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::ScriptableRenderPass
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::ScriptableRenderPass) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

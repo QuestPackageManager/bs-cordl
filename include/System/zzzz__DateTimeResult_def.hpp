@@ -147,6 +147,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::DateTimeResult, Year) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::DateTimeResult, Month) == 0x4, "Offset mismatch!");
@@ -185,4 +186,5 @@ static_assert(offsetof(::System::DateTimeResult, failedFormatSpecifier) == 0x70,
 
 static_assert(sizeof(::System::DateTimeResult) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

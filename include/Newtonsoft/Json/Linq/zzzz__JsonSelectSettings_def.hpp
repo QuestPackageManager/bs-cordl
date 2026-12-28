@@ -99,10 +99,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JsonSelectSettings, ____RegexMatchTimeout_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JsonSelectSettings, ____ErrorWhenNoMatch_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JsonSelectSettings) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq

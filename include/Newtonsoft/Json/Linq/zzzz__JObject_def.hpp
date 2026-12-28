@@ -259,8 +259,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Newtonsoft::Json::Linq::JObjectDynamicProxy_JObject___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq
 // [Nullable(new[] { 0, 1 })]
 // Dependencies Newtonsoft.Json.Utilities.DynamicProxy`1<T>
@@ -306,8 +308,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Newtonsoft::Json::Linq::JObject_JObjectDynamicProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq
 // [CompilerGenerated]
 // Dependencies Newtonsoft.Json.JsonConverter, System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -387,6 +391,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JObject___WriteToAsync_g__AwaitProperties_0_0_d, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JObject___WriteToAsync_g__AwaitProperties_0_0_d, __t__builder) == 0x8, "Offset mismatch!");
@@ -407,6 +412,7 @@ static_assert(offsetof(::Newtonsoft::Json::Linq::JObject___WriteToAsync_g__Await
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JObject___WriteToAsync_g__AwaitProperties_0_0_d) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -459,8 +465,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Newtonsoft::Json::Linq::JObject___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq
 // [CompilerGenerated]
 // Dependencies System.Collections.Generic.KeyValuePair`2<TKey, TValue>, System.Object
@@ -598,6 +606,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JObject__GetEnumerator_d__64, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JObject__GetEnumerator_d__64, _____2__current) == 0x18, "Offset mismatch!");
@@ -608,6 +617,7 @@ static_assert(offsetof(::Newtonsoft::Json::Linq::JObject__GetEnumerator_d__64, _
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JObject__GetEnumerator_d__64) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -685,6 +695,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JObject__LoadAsync_d__2, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JObject__LoadAsync_d__2, __t__builder) == 0x8, "Offset mismatch!");
@@ -703,6 +714,7 @@ static_assert(offsetof(::Newtonsoft::Json::Linq::JObject__LoadAsync_d__2, __u__2
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JObject__LoadAsync_d__2) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -1107,6 +1119,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JObject, ____properties) == 0x58, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JObject, ___PropertyChanged) == 0x60, "Offset mismatch!");
@@ -1115,4 +1128,5 @@ static_assert(offsetof(::Newtonsoft::Json::Linq::JObject, ___PropertyChanging) =
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JObject) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq

@@ -97,10 +97,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Parameters::Gost3410KeyGenerationParameters, ___parameters) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Parameters::Gost3410KeyGenerationParameters, ___publicKeyParamSet) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Parameters::Gost3410KeyGenerationParameters) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Parameters

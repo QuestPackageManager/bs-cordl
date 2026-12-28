@@ -67,8 +67,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Meta::XR::Samples::Telemetry::SampleTelemetryEvents_EventTypes) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::Samples::Telemetry
 // Dependencies System.Object
 namespace Meta::XR::Samples::Telemetry {
@@ -115,8 +117,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Meta::XR::Samples::Telemetry::SampleTelemetryEvents_AnnotationTypes) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::Samples::Telemetry
 // Dependencies System.Object
 namespace Meta::XR::Samples::Telemetry {
@@ -149,6 +153,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Meta::XR::Samples::Telemetry::SampleTelemetryEvents) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::Samples::Telemetry

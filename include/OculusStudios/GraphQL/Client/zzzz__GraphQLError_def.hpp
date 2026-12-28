@@ -414,6 +414,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::GraphQL::Client::GraphQLError, ____Message_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::GraphQL::Client::GraphQLError, ____Severity_k__BackingField) == 0x18, "Offset mismatch!");
@@ -446,4 +447,5 @@ static_assert(offsetof(::OculusStudios::GraphQL::Client::GraphQLError, ____Excep
 
 static_assert(sizeof(::OculusStudios::GraphQL::Client::GraphQLError) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::GraphQL::Client

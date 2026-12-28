@@ -129,8 +129,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::MirrorRendererFeature_ShaderStatics) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Guid, System.Object
 namespace GlobalNamespace {
@@ -176,10 +178,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MirrorRendererFeature_IterationHandle, ___guid) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MirrorRendererFeature_IterationHandle) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Guid, System.Object
@@ -244,12 +248,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MirrorRendererFeature___c__DisplayClass17_0, ___currentGuid) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MirrorRendererFeature___c__DisplayClass17_0, _____4__this) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MirrorRendererFeature___c__DisplayClass17_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -563,6 +569,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MirrorRendererFeature, ____renderPassEvent) == 0x1c, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MirrorRendererFeature, ____mirrorRendererRef) == 0x20, "Offset mismatch!");
@@ -595,4 +602,5 @@ static_assert(offsetof(::GlobalNamespace::MirrorRendererFeature, ____eyePlanesRi
 
 static_assert(sizeof(::GlobalNamespace::MirrorRendererFeature) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

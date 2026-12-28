@@ -197,6 +197,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::CleanBundleCacheOperation, ___m_Addressables) == 0x98, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::CleanBundleCacheOperation, ___m_DepOp) == 0xa0, "Offset mismatch!");
@@ -211,4 +212,5 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::CleanBundleCacheOperati
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::CleanBundleCacheOperation) == 0xd8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets

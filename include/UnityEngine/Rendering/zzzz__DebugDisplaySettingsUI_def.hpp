@@ -105,12 +105,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugDisplaySettingsUI___c__DisplayClass3_0, ___debugManager) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugDisplaySettingsUI___c__DisplayClass3_0, ___panels) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugDisplaySettingsUI___c__DisplayClass3_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -190,10 +192,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugDisplaySettingsUI, ___m_DisposablePanels) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugDisplaySettingsUI, ___m_Settings) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugDisplaySettingsUI) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

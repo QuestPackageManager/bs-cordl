@@ -169,10 +169,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRFaceExpressions_FaceRegionConfidence, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRFaceExpressions_FaceRegionConfidence) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -228,10 +230,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRFaceExpressions_FaceTrackingDataSource, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRFaceExpressions_FaceTrackingDataSource) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -563,10 +567,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRFaceExpressions_FaceExpression, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRFaceExpressions_FaceExpression) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -641,6 +647,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator, _faceExpressions) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator, _index) == 0x8, "Offset mismatch!");
@@ -649,6 +656,7 @@ static_assert(offsetof(::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnum
 
 static_assert(sizeof(::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -760,10 +768,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRFaceExpressions_FaceViseme, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRFaceExpressions_FaceViseme) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [DefaultMember("Item")]
 // [HelpURL("https://developer.oculus.com/documentation/unity/move-face-tracking/")]
@@ -1036,6 +1046,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRFaceExpressions, ____ValidExpressions_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRFaceExpressions, ____EyeFollowingBlendshapesValid_k__BackingField) == 0x21, "Offset mismatch!");
@@ -1050,4 +1061,5 @@ static_assert(offsetof(::GlobalNamespace::OVRFaceExpressions, ____onPermissionGr
 
 static_assert(sizeof(::GlobalNamespace::OVRFaceExpressions) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

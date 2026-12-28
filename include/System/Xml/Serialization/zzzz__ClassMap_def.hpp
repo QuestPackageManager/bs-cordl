@@ -363,6 +363,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Serialization::ClassMap, ____elements) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Serialization::ClassMap, ____elementMembers) == 0x18, "Offset mismatch!");
@@ -397,4 +398,5 @@ static_assert(offsetof(::System::Xml::Serialization::ClassMap, ____isOrderDepend
 
 static_assert(sizeof(::System::Xml::Serialization::ClassMap) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Serialization

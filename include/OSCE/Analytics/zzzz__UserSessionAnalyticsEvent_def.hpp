@@ -121,6 +121,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OSCE::Analytics::UserSessionAnalyticsEvent, ___user_id) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::OSCE::Analytics::UserSessionAnalyticsEvent, ___session_id) == 0x30, "Offset mismatch!");
@@ -131,4 +132,5 @@ static_assert(offsetof(::OSCE::Analytics::UserSessionAnalyticsEvent, ___session_
 
 static_assert(sizeof(::OSCE::Analytics::UserSessionAnalyticsEvent) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OSCE::Analytics

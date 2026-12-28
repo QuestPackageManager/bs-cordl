@@ -211,6 +211,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::BeatAvatarEditorViewController___c__DisplayClass57_0, ___currentColorGetter) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::BeatAvatarEditorViewController___c__DisplayClass57_0, _____4__this) == 0x18, "Offset mismatch!");
@@ -223,6 +224,7 @@ static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::BeatAvatarE
 
 static_assert(sizeof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::BeatAvatarEditorViewController___c__DisplayClass57_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::BeatAvatarAdapter::AvatarEditor
 // [CompilerGenerated]
 // Dependencies BeatSaber.BeatAvatarSDK.AvatarPart, System.Object
@@ -365,6 +367,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::BeatAvatarEditorViewController__HandleCancelButtonWasPressed_d__54, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::BeatAvatarEditorViewController__HandleCancelButtonWasPressed_d__54, __t__builder) == 0x8, "Offset mismatch!");
@@ -375,6 +378,7 @@ static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::BeatAvatarE
 
 static_assert(sizeof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::BeatAvatarEditorViewController__HandleCancelButtonWasPressed_d__54) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::BeatAvatarAdapter::AvatarEditor
 // Dependencies BeatSaber.BeatAvatarSDK.IAvatarPart, HMUI.ViewController, UnityEngine.Object
 namespace BeatSaber::BeatAvatarAdapter::AvatarEditor {
@@ -969,6 +973,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::BeatAvatarEditorViewController, ____skinColorValuePicker) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::BeatAvatarEditorViewController, ____headTopValuePicker) == 0x80, "Offset mismatch!");
@@ -1027,4 +1032,5 @@ static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::BeatAvatarE
 
 static_assert(sizeof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::BeatAvatarEditorViewController) == 0x158, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::BeatAvatarAdapter::AvatarEditor

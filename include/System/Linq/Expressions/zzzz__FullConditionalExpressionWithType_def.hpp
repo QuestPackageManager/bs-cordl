@@ -70,8 +70,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Linq::Expressions::FullConditionalExpressionWithType, ____Type_k__BackingField) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::System::Linq::Expressions::FullConditionalExpressionWithType) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions

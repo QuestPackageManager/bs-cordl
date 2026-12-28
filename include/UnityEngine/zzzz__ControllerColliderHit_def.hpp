@@ -203,6 +203,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ControllerColliderHit, ___m_Controller) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ControllerColliderHit, ___m_Collider) == 0x18, "Offset mismatch!");
@@ -219,4 +220,5 @@ static_assert(offsetof(::UnityEngine::ControllerColliderHit, ___m_Push) == 0x48,
 
 static_assert(sizeof(::UnityEngine::ControllerColliderHit) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

@@ -228,6 +228,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAuthoringUpdater, ___m_RegisteredProcessors) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAuthoringUpdater, ___m_ProcessorRegistrationList) == 0x30, "Offset mismatch!");
@@ -248,4 +249,5 @@ static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAuthoringUpdater, __
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualTreeAuthoringUpdater) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

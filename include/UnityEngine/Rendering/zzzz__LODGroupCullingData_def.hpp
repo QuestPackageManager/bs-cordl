@@ -72,10 +72,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::LODGroupCullingData__percentageFlags_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::LODGroupCullingData__percentageFlags_e__FixedBuffer) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // [UnsafeValueType]
@@ -110,10 +112,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::LODGroupCullingData__sqrDistances_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::LODGroupCullingData__sqrDistances_e__FixedBuffer) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // [UnsafeValueType]
@@ -148,10 +152,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::LODGroupCullingData__transitionDistances_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::LODGroupCullingData__transitionDistances_e__FixedBuffer) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies Unity.Mathematics.float3, UnityEngine.Rendering.LODGroupCullingData::<percentageFlags>e__FixedBuffer, UnityEngine.Rendering.LODGroupCullingData::<sqrDistances>e__FixedBuffer,
 // UnityEngine.Rendering.LODGroupCullingData::<transitionDistances>e__FixedBuffer
@@ -214,6 +220,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::LODGroupCullingData, worldSpaceReferencePoint) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::LODGroupCullingData, lodCount) == 0xc, "Offset mismatch!");
@@ -230,4 +237,5 @@ static_assert(offsetof(::UnityEngine::Rendering::LODGroupCullingData, forceLODMa
 
 static_assert(sizeof(::UnityEngine::Rendering::LODGroupCullingData) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

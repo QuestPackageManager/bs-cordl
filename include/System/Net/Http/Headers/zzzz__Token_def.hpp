@@ -104,10 +104,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Http::Headers::Token_Type, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::Http::Headers::Token_Type) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http::Headers
 // Dependencies System.Net.Http.Headers.Token::Type
 namespace System::Net::Http::Headers {
@@ -189,6 +191,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Http::Headers::Token, type) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Http::Headers::Token, _StartPosition_k__BackingField) == 0x4, "Offset mismatch!");
@@ -197,4 +200,5 @@ static_assert(offsetof(::System::Net::Http::Headers::Token, _EndPosition_k__Back
 
 static_assert(sizeof(::System::Net::Http::Headers::Token) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http::Headers

@@ -85,10 +85,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::LocalDataStoreElement, ___m_value) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::LocalDataStoreElement, ___m_cookie) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::LocalDataStoreElement) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

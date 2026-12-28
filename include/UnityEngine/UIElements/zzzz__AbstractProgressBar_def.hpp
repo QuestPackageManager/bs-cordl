@@ -131,6 +131,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::AbstractProgressBar_UxmlTraits, ___m_LowValue) == 0x90, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::AbstractProgressBar_UxmlTraits, ___m_HighValue) == 0x98, "Offset mismatch!");
@@ -141,6 +142,7 @@ static_assert(offsetof(::UnityEngine::UIElements::AbstractProgressBar_UxmlTraits
 
 static_assert(sizeof(::UnityEngine::UIElements::AbstractProgressBar_UxmlTraits) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.BindableElement, UnityEngine.UIElements.BindingId
 namespace UnityEngine::UIElements {
@@ -372,6 +374,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::AbstractProgressBar, ___m_Background) == 0x2d8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::AbstractProgressBar, ___m_Progress) == 0x2e0, "Offset mismatch!");
@@ -386,4 +389,5 @@ static_assert(offsetof(::UnityEngine::UIElements::AbstractProgressBar, ___m_Valu
 
 static_assert(sizeof(::UnityEngine::UIElements::AbstractProgressBar) == 0x300, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

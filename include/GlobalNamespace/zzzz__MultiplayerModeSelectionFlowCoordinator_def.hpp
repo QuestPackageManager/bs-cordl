@@ -252,12 +252,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinator___c__DisplayClass46_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinator___c__DisplayClass46_0, ___code) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinator___c__DisplayClass46_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies CreateServerFormData, System.Object
@@ -319,12 +321,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinator___c__DisplayClass47_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinator___c__DisplayClass47_0, ___data) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinator___c__DisplayClass47_0) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -386,12 +390,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinator___c__DisplayClass55_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinator___c__DisplayClass55_0, ___lobbyDestination) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinator___c__DisplayClass55_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies MultiplayerAvatarsData, System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -451,6 +457,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinator__HandleConnectedPlayerManagerCreated_d__50, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinator__HandleConnectedPlayerManagerCreated_d__50, __t__builder) == 0x8, "Offset mismatch!");
@@ -463,6 +470,7 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinato
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinator__HandleConnectedPlayerManagerCreated_d__50) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter, System.Threading.CancellationToken
@@ -526,6 +534,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinator__ResolveAndPresentNextFlowCoordinator_d__52, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinator__ResolveAndPresentNextFlowCoordinator_d__52, __t__builder) == 0x8, "Offset mismatch!");
@@ -540,6 +549,7 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinato
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinator__ResolveAndPresentNextFlowCoordinator_d__52) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>, System.Threading.CancellationToken
@@ -618,6 +628,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinator__TryShowModeSelection_d__51, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinator__TryShowModeSelection_d__51, __t__builder) == 0x8, "Offset mismatch!");
@@ -638,6 +649,7 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinato
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinator__TryShowModeSelection_d__51) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies HMUI.FlowCoordinator
 namespace GlobalNamespace {
@@ -1174,6 +1186,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinator, ____ambienceAudioClip) == 0xa8, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinator, ____songPackMasksModel) == 0xb0, "Offset mismatch!");
@@ -1232,4 +1245,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinato
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerModeSelectionFlowCoordinator) == 0x188, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

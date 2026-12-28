@@ -179,6 +179,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::VFXController__MainCoroutine_d__9, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::VFXController__MainCoroutine_d__9, _____2__current) == 0x18, "Offset mismatch!");
@@ -191,6 +192,7 @@ static_assert(offsetof(::GlobalNamespace::VFXController__MainCoroutine_d__9, ___
 
 static_assert(sizeof(::GlobalNamespace::VFXController__MainCoroutine_d__9) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour, UnityEngine.ParticleSystem
 namespace GlobalNamespace {
@@ -287,6 +289,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::VFXController, ____particleSystems) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::VFXController, ____animation) == 0x28, "Offset mismatch!");
@@ -295,4 +298,5 @@ static_assert(offsetof(::GlobalNamespace::VFXController, ____deactivateAfterAnim
 
 static_assert(sizeof(::GlobalNamespace::VFXController) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

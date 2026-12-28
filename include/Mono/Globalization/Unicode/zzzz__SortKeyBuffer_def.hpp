@@ -348,6 +348,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Globalization::Unicode::SortKeyBuffer, ___l1b) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Globalization::Unicode::SortKeyBuffer, ___l2b) == 0x18, "Offset mismatch!");
@@ -394,4 +395,5 @@ static_assert(offsetof(::Mono::Globalization::Unicode::SortKeyBuffer, ___frenchS
 
 static_assert(sizeof(::Mono::Globalization::Unicode::SortKeyBuffer) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Globalization::Unicode

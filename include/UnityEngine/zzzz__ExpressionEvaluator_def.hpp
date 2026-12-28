@@ -146,12 +146,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ExpressionEvaluator_Expression, ___rpnTokens) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ExpressionEvaluator_Expression, ___hasVariables) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ExpressionEvaluator_Expression) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -198,12 +200,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ExpressionEvaluator_PcgRandom, increment) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ExpressionEvaluator_PcgRandom, state) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ExpressionEvaluator_PcgRandom) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -311,10 +315,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ExpressionEvaluator_Op, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ExpressionEvaluator_Op) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -366,10 +372,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ExpressionEvaluator_Associativity, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ExpressionEvaluator_Associativity) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies System.Object, UnityEngine.ExpressionEvaluator::Associativity, UnityEngine.ExpressionEvaluator::Op
 namespace UnityEngine {
@@ -452,6 +460,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ExpressionEvaluator_Operator, ___op) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ExpressionEvaluator_Operator, ___precedence) == 0x14, "Offset mismatch!");
@@ -462,6 +471,7 @@ static_assert(offsetof(::UnityEngine::ExpressionEvaluator_Operator, ___inputs) =
 
 static_assert(sizeof(::UnityEngine::ExpressionEvaluator_Operator) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -513,8 +523,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ExpressionEvaluator___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [MovedFrom(true, "UnityEditor", "UnityEditor", null)]
 // Dependencies System.Object, UnityEngine.ExpressionEvaluator::PcgRandom
@@ -615,6 +627,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ExpressionEvaluator) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

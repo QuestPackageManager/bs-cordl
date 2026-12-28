@@ -131,10 +131,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextSelectingUtilities_CharacterType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::TextSelectingUtilities_CharacterType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -186,10 +188,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextSelectingUtilities_Direction, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::TextSelectingUtilities_Direction) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [VisibleToOtherModules(new[] { "UnityEngine.UIElementsModule", "UnityEditor.UIBuilderModule" })]
 // Dependencies System.Object, UnityEngine.TextEditor::DblClickSnapping
@@ -675,6 +679,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextSelectingUtilities, ___dblClickSnap) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextSelectingUtilities, ___iAltCursorPos) == 0x14, "Offset mismatch!");
@@ -705,4 +710,5 @@ static_assert(offsetof(::UnityEngine::TextSelectingUtilities, ___OnRevealCursorC
 
 static_assert(sizeof(::UnityEngine::TextSelectingUtilities) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

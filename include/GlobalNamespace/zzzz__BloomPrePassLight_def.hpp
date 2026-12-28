@@ -95,12 +95,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomPrePassLight_LightsDataItem, ___lightType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BloomPrePassLight_LightsDataItem, ___lights) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BloomPrePassLight_LightsDataItem) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [ExecuteAlways]
 // Dependencies UnityEngine.MonoBehaviour
@@ -238,6 +240,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomPrePassLight, ____lightType) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BloomPrePassLight, ____registeredWithLightType) == 0x28, "Offset mismatch!");
@@ -248,4 +251,5 @@ static_assert(offsetof(::GlobalNamespace::BloomPrePassLight, ____isBeingDestroye
 
 static_assert(sizeof(::GlobalNamespace::BloomPrePassLight) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -95,6 +95,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::Compute_DT_EventArgs, ___EventType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::Compute_DT_EventArgs, ___ProgressPercentage) == 0x14, "Offset mismatch!");
@@ -103,4 +104,5 @@ static_assert(offsetof(::TMPro::Compute_DT_EventArgs, ___Colors) == 0x18, "Offse
 
 static_assert(sizeof(::TMPro::Compute_DT_EventArgs) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

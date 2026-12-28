@@ -99,10 +99,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::Utility::VFXPositionBinder, ___m_Property) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::VFX::Utility::VFXPositionBinder, ___Target) == 0x38, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::VFX::Utility::VFXPositionBinder) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX::Utility

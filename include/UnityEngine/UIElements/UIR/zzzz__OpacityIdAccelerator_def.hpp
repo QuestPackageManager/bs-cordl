@@ -89,6 +89,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::OpacityIdAccelerator_OpacityIdUpdateJob, oldVerts) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::OpacityIdAccelerator_OpacityIdUpdateJob, newVerts) == 0x10, "Offset mismatch!");
@@ -97,6 +98,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::OpacityIdAccelerator_Opac
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::OpacityIdAccelerator_OpacityIdUpdateJob) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies System.Object, Unity.Collections.MemoryLabel, Unity.Collections.NativeArray`1<T>, Unity.Jobs.JobHandle
 namespace UnityEngine::UIElements::UIR {
@@ -212,6 +214,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::OpacityIdAccelerator, ___m_Jobs) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::OpacityIdAccelerator, ___m_NextJobIndex) == 0x20, "Offset mismatch!");
@@ -220,4 +223,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::OpacityIdAccelerator, ___
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::OpacityIdAccelerator) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

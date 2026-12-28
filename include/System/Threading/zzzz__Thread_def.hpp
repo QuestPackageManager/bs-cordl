@@ -473,6 +473,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::Thread, ___internal_thread) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Threading::Thread, ___m_ThreadStartArg) == 0x18, "Offset mismatch!");
@@ -491,4 +492,5 @@ static_assert(offsetof(::System::Threading::Thread, ___principal_version) == 0x4
 
 static_assert(sizeof(::System::Threading::Thread) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading

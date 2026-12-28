@@ -124,6 +124,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Security::Interface::MonoTlsConnectionInfo, ____CipherSuiteCode_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Security::Interface::MonoTlsConnectionInfo, ____ProtocolVersion_k__BackingField) == 0x14, "Offset mismatch!");
@@ -132,4 +133,5 @@ static_assert(offsetof(::Mono::Security::Interface::MonoTlsConnectionInfo, ____P
 
 static_assert(sizeof(::Mono::Security::Interface::MonoTlsConnectionInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security::Interface

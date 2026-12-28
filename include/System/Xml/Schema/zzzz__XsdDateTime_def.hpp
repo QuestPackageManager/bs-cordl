@@ -131,10 +131,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XsdDateTime_DateTimeTypeCode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::Schema::XsdDateTime_DateTimeTypeCode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies
 namespace System::Xml::Schema {
@@ -194,10 +196,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XsdDateTime_XsdDateTimeKind, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::Schema::XsdDateTime_XsdDateTimeKind) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.Xml.Schema.XsdDateTime::DateTimeTypeCode, System.Xml.Schema.XsdDateTime::XsdDateTimeKind
 namespace System::Xml::Schema {
@@ -305,6 +309,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XsdDateTime_Parser, typeCode) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XsdDateTime_Parser, year) == 0x4, "Offset mismatch!");
@@ -333,6 +338,7 @@ static_assert(offsetof(::System::Xml::Schema::XsdDateTime_Parser, length) == 0x3
 
 static_assert(sizeof(::System::Xml::Schema::XsdDateTime_Parser) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.DateTime, System.Xml.Schema.XmlTypeCode
 namespace System::Xml::Schema {
@@ -631,10 +637,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XsdDateTime, dt) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XsdDateTime, extra) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::Schema::XsdDateTime) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema

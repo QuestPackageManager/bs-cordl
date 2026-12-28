@@ -218,6 +218,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::GregorianCalendarHelper, ___m_maxYear) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Globalization::GregorianCalendarHelper, ___m_minYear) == 0x14, "Offset mismatch!");
@@ -232,4 +233,5 @@ static_assert(offsetof(::System::Globalization::GregorianCalendarHelper, ___m_mi
 
 static_assert(sizeof(::System::Globalization::GregorianCalendarHelper) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization

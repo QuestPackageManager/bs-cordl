@@ -141,8 +141,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::AddressablesInternalBridge::Runtime::Extensions___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace AddressablesInternalBridge::Runtime
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -192,10 +194,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::AddressablesInternalBridge::Runtime::Extensions___c__DisplayClass2_0, ___taskSource) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::AddressablesInternalBridge::Runtime::Extensions___c__DisplayClass2_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace AddressablesInternalBridge::Runtime
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -276,6 +280,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::AddressablesInternalBridge::Runtime::Extensions___c__DisplayClass4_0, ___addressables) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::AddressablesInternalBridge::Runtime::Extensions___c__DisplayClass4_0, ___cachedCatalogLocation) == 0x18, "Offset mismatch!");
@@ -284,6 +289,7 @@ static_assert(offsetof(::AddressablesInternalBridge::Runtime::Extensions___c__Di
 
 static_assert(sizeof(::AddressablesInternalBridge::Runtime::Extensions___c__DisplayClass4_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace AddressablesInternalBridge::Runtime
 // Dependencies System.Object
 namespace AddressablesInternalBridge::Runtime {
@@ -334,6 +340,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::AddressablesInternalBridge::Runtime::Extensions) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace AddressablesInternalBridge::Runtime

@@ -124,6 +124,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Policy::Evidence_EvidenceEnumerator, ___currentEnum) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Policy::Evidence_EvidenceEnumerator, ___hostEnum) == 0x18, "Offset mismatch!");
@@ -132,6 +133,7 @@ static_assert(offsetof(::System::Security::Policy::Evidence_EvidenceEnumerator, 
 
 static_assert(sizeof(::System::Security::Policy::Evidence_EvidenceEnumerator) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Policy
 // [ComVisible(true)]
 // [MonoTODO("Serialization format not compatible with .NET")]
@@ -241,6 +243,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Policy::Evidence, ____locked) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Policy::Evidence, ___hostEvidenceList) == 0x18, "Offset mismatch!");
@@ -249,4 +252,5 @@ static_assert(offsetof(::System::Security::Policy::Evidence, ___assemblyEvidence
 
 static_assert(sizeof(::System::Security::Policy::Evidence) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Policy

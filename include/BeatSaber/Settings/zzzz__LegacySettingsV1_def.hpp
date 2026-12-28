@@ -631,6 +631,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV1, ___roomCenterX) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV1, ___roomCenterY) == 0x14, "Offset mismatch!");
@@ -729,4 +730,5 @@ static_assert(offsetof(::BeatSaber::Settings::LegacySettingsV1, ___enableFPSReco
 
 static_assert(sizeof(::BeatSaber::Settings::LegacySettingsV1) == 0xd8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings

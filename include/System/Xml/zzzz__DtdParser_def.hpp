@@ -337,10 +337,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::DtdParser_Token, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::DtdParser_Token) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies
 namespace System::Xml {
@@ -520,10 +522,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::DtdParser_ScanningFunction, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::DtdParser_ScanningFunction) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies
 namespace System::Xml {
@@ -579,10 +583,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::DtdParser_LiteralType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::DtdParser_LiteralType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Object
 namespace System::Xml {
@@ -664,6 +670,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::DtdParser_UndeclaredNotation, ___name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::DtdParser_UndeclaredNotation, ___lineNo) == 0x18, "Offset mismatch!");
@@ -674,6 +681,7 @@ static_assert(offsetof(::System::Xml::DtdParser_UndeclaredNotation, ___next) == 
 
 static_assert(sizeof(::System::Xml::DtdParser_UndeclaredNotation) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Object, System.Xml.DtdParser::Token
 namespace System::Xml {
@@ -731,12 +739,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::DtdParser_ParseElementOnlyContent_LocalFrame, ___startParenEntityId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::DtdParser_ParseElementOnlyContent_LocalFrame, ___parsingSchema) == 0x14, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::DtdParser_ParseElementOnlyContent_LocalFrame) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Object, System.Xml.DtdParser::ScanningFunction, System.Xml.LineInfo, System.Xml.XmlCharType
 namespace System::Xml {
@@ -1512,6 +1522,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::DtdParser, ___readerAdapter) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::DtdParser, ___readerAdapterWithValidation) == 0x18, "Offset mismatch!");
@@ -1580,4 +1591,5 @@ static_assert(offsetof(::System::Xml::DtdParser, ___condSectionEntityIds) == 0xc
 
 static_assert(sizeof(::System::Xml::DtdParser) == 0xc8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

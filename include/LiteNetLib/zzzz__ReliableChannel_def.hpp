@@ -77,6 +77,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::LiteNetLib::ReliableChannel_PendingPacket, _packet) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::LiteNetLib::ReliableChannel_PendingPacket, _timeStamp) == 0x8, "Offset mismatch!");
@@ -85,6 +86,7 @@ static_assert(offsetof(::LiteNetLib::ReliableChannel_PendingPacket, _isSent) == 
 
 static_assert(sizeof(::LiteNetLib::ReliableChannel_PendingPacket) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib
 // Dependencies LiteNetLib.BaseChannel, LiteNetLib.DeliveryMethod, LiteNetLib.NetPacket, LiteNetLib.ReliableChannel::PendingPacket
 namespace LiteNetLib {
@@ -288,6 +290,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::LiteNetLib::ReliableChannel, ____outgoingAcks) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::LiteNetLib::ReliableChannel, ____pendingPackets) == 0x30, "Offset mismatch!");
@@ -316,4 +319,5 @@ static_assert(offsetof(::LiteNetLib::ReliableChannel, ____id) == 0x60, "Offset m
 
 static_assert(sizeof(::LiteNetLib::ReliableChannel) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib

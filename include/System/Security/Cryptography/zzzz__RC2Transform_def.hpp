@@ -131,6 +131,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Cryptography::RC2Transform, ___R0) == 0x58, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Cryptography::RC2Transform, ___R1) == 0x5a, "Offset mismatch!");
@@ -145,4 +146,5 @@ static_assert(offsetof(::System::Security::Cryptography::RC2Transform, ___j) == 
 
 static_assert(sizeof(::System::Security::Cryptography::RC2Transform) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Cryptography

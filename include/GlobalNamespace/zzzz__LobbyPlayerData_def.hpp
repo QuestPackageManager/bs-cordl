@@ -154,6 +154,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LobbyPlayerData, ____isPartyOwner_k__BackingField) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LobbyPlayerData, ____isActive_k__BackingField) == 0x31, "Offset mismatch!");
@@ -164,4 +165,5 @@ static_assert(offsetof(::GlobalNamespace::LobbyPlayerData, ____isInLobby_k__Back
 
 static_assert(sizeof(::GlobalNamespace::LobbyPlayerData) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

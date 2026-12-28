@@ -99,10 +99,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::Common::SqlUdtStorage___c__DisplayClass6_0, ___type) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Data::Common::SqlUdtStorage___c__DisplayClass6_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data::Common
 // Dependencies System.Data.Common.DataStorage, System.Object
 namespace System::Data::Common {
@@ -234,6 +236,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::Common::SqlUdtStorage, ____values) == 0x50, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::Common::SqlUdtStorage, ____implementsIXmlSerializable) == 0x58, "Offset mismatch!");
@@ -242,4 +245,5 @@ static_assert(offsetof(::System::Data::Common::SqlUdtStorage, ____implementsICom
 
 static_assert(sizeof(::System::Data::Common::SqlUdtStorage) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data::Common

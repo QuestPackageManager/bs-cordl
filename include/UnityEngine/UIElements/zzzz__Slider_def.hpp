@@ -94,8 +94,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::Slider_UxmlFactory) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", false)]
 // Dependencies UnityEngine.UIElements.BaseSlider`1::UxmlTraits`1<TValueType, TValueUxmlAttributeType>
@@ -206,6 +208,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Slider_UxmlTraits, ___m_LowValue) == 0xa0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Slider_UxmlTraits, ___m_HighValue) == 0xa8, "Offset mismatch!");
@@ -220,6 +223,7 @@ static_assert(offsetof(::UnityEngine::UIElements::Slider_UxmlTraits, ___m_Invert
 
 static_assert(sizeof(::UnityEngine::UIElements::Slider_UxmlTraits) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.BaseSlider`1<TValueType>
 namespace UnityEngine::UIElements {
@@ -306,6 +310,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::Slider) == 0x3c8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

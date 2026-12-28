@@ -192,6 +192,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Resources::ResourceReader_ResourceEnumerator, ____reader) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Resources::ResourceReader_ResourceEnumerator, ____currentIsValid) == 0x18, "Offset mismatch!");
@@ -202,6 +203,7 @@ static_assert(offsetof(::System::Resources::ResourceReader_ResourceEnumerator, _
 
 static_assert(sizeof(::System::Resources::ResourceReader_ResourceEnumerator) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Resources
 // [ComVisible(true)]
 // Dependencies System.Object, System.RuntimeType
@@ -500,6 +502,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Resources::ResourceReader, ____store) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Resources::ResourceReader, ____resCache) == 0x18, "Offset mismatch!");
@@ -530,4 +533,5 @@ static_assert(offsetof(::System::Resources::ResourceReader, ____version) == 0x78
 
 static_assert(sizeof(::System::Resources::ResourceReader) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Resources

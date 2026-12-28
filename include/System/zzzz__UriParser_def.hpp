@@ -95,10 +95,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::UriParser_UriQuirksVersion, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::UriParser_UriQuirksVersion) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies System.Object, System.UriParser::UriQuirksVersion, System.UriSyntaxFlags
 namespace System {
@@ -473,6 +475,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::UriParser, ___m_Flags) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::UriParser, ___m_UpdatableFlags) == 0x14, "Offset mismatch!");
@@ -485,4 +488,5 @@ static_assert(offsetof(::System::UriParser, ___m_Scheme) == 0x20, "Offset mismat
 
 static_assert(sizeof(::System::UriParser) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

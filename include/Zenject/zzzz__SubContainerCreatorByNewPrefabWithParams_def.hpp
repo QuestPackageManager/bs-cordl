@@ -114,10 +114,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::SubContainerCreatorByNewPrefabWithParams___c__DisplayClass7_0, ___argPair) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::SubContainerCreatorByNewPrefabWithParams___c__DisplayClass7_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [NoReflectionBaking]
 // Dependencies System.Object
@@ -220,6 +222,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::SubContainerCreatorByNewPrefabWithParams, ____container) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::SubContainerCreatorByNewPrefabWithParams, ____prefabProvider) == 0x18, "Offset mismatch!");
@@ -230,4 +233,5 @@ static_assert(offsetof(::Zenject::SubContainerCreatorByNewPrefabWithParams, ____
 
 static_assert(sizeof(::Zenject::SubContainerCreatorByNewPrefabWithParams) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

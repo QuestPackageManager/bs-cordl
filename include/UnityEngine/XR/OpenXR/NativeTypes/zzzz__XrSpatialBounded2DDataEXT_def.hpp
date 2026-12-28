@@ -90,10 +90,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBounded2DDataEXT, _center_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBounded2DDataEXT, _extents_k__BackingField) == 0x1c, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBounded2DDataEXT) == 0x24, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::NativeTypes

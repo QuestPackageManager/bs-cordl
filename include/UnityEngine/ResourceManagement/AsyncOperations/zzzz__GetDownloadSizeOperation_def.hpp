@@ -92,10 +92,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::AsyncOperations::GetDownloadSizeOperation, ___m_Locations) == 0x98, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::AsyncOperations::GetDownloadSizeOperation, ___m_Started) == 0xa0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::AsyncOperations::GetDownloadSizeOperation) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::AsyncOperations

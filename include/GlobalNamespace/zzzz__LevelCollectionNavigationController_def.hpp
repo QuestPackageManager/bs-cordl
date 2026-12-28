@@ -134,10 +134,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelCollectionNavigationController_AlphaAnimationType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LevelCollectionNavigationController_AlphaAnimationType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -199,12 +201,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelCollectionNavigationController___c__DisplayClass53_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelCollectionNavigationController___c__DisplayClass53_0, ___viewController) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LevelCollectionNavigationController___c__DisplayClass53_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapCharacteristic, BeatmapDifficultyMask, HMUI.NavigationController
 namespace GlobalNamespace {
@@ -653,6 +657,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelCollectionNavigationController, ____loadingControl) == 0xa0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelCollectionNavigationController, ____levelCollectionViewController) == 0xa8, "Offset mismatch!");
@@ -695,4 +700,5 @@ static_assert(offsetof(::GlobalNamespace::LevelCollectionNavigationController, _
 
 static_assert(sizeof(::GlobalNamespace::LevelCollectionNavigationController) == 0x138, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

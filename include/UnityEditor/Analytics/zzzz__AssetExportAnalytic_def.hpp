@@ -113,6 +113,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEditor::Analytics::AssetExportAnalytic, ___package_name) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEditor::Analytics::AssetExportAnalytic, ___error_message) == 0x38, "Offset mismatch!");
@@ -125,4 +126,5 @@ static_assert(offsetof(::UnityEditor::Analytics::AssetExportAnalytic, ___include
 
 static_assert(sizeof(::UnityEditor::Analytics::AssetExportAnalytic) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEditor::Analytics

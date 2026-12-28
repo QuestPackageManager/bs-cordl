@@ -244,6 +244,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::Utility::VFXInputMouseBinder, ___m_MouseLeftClickProperty) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::VFX::Utility::VFXInputMouseBinder, ___m_MouseRightClickProperty) == 0x30, "Offset mismatch!");
@@ -266,4 +267,5 @@ static_assert(offsetof(::UnityEngine::VFX::Utility::VFXInputMouseBinder, ___m_Pr
 
 static_assert(sizeof(::UnityEngine::VFX::Utility::VFXInputMouseBinder) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX::Utility

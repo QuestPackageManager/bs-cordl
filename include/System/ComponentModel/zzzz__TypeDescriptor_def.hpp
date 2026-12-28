@@ -231,12 +231,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::TypeDescriptor_AttributeFilterCacheItem, ____filter) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::ComponentModel::TypeDescriptor_AttributeFilterCacheItem, ___FilteredMembers) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::ComponentModel::TypeDescriptor_AttributeFilterCacheItem) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel
 // Dependencies System.Object
 namespace System::ComponentModel {
@@ -298,12 +300,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::TypeDescriptor_FilterCacheItem, ____filterService) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::ComponentModel::TypeDescriptor_FilterCacheItem, ___FilteredMembers) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::ComponentModel::TypeDescriptor_FilterCacheItem) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel
 // Dependencies
 namespace System::ComponentModel {
@@ -371,8 +375,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::ComponentModel::TypeDescriptor_MemberDescriptorComparer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel
 // Dependencies System.Object
 namespace System::ComponentModel {
@@ -473,12 +479,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::TypeDescriptor_MergedTypeDescriptor, ____primary) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::ComponentModel::TypeDescriptor_MergedTypeDescriptor, ____secondary) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::ComponentModel::TypeDescriptor_MergedTypeDescriptor) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel
 // Dependencies
 namespace System::ComponentModel {
@@ -555,12 +563,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::TypeDescriptionNode_TypeDescriptor_DefaultExtendedTypeDescriptor, _node) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::ComponentModel::TypeDescriptionNode_TypeDescriptor_DefaultExtendedTypeDescriptor, _instance) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::System::ComponentModel::TypeDescriptionNode_TypeDescriptor_DefaultExtendedTypeDescriptor) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel
 // Dependencies
 namespace System::ComponentModel {
@@ -641,6 +651,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::TypeDescriptionNode_TypeDescriptor_DefaultTypeDescriptor, _node) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::ComponentModel::TypeDescriptionNode_TypeDescriptor_DefaultTypeDescriptor, _objectType) == 0x8, "Offset mismatch!");
@@ -649,6 +660,7 @@ static_assert(offsetof(::System::ComponentModel::TypeDescriptionNode_TypeDescrip
 
 static_assert(sizeof(::System::ComponentModel::TypeDescriptionNode_TypeDescriptor_DefaultTypeDescriptor) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel
 // Dependencies System.ComponentModel.TypeDescriptionProvider
 namespace System::ComponentModel {
@@ -728,12 +740,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::TypeDescriptor_TypeDescriptionNode, ___Next) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::System::ComponentModel::TypeDescriptor_TypeDescriptionNode, ___Provider) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::System::ComponentModel::TypeDescriptor_TypeDescriptionNode) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel
 // [TypeDescriptionProvider("System.Windows.Forms.ComponentModel.Com2Interop.ComNativeDescriptor, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089")]
 // Dependencies System.Object
@@ -763,8 +777,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::ComponentModel::TypeDescriptor_TypeDescriptorComObject) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel
 // Dependencies System.Object
 namespace System::ComponentModel {
@@ -793,8 +809,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::ComponentModel::TypeDescriptor_TypeDescriptorInterface) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel
 // Dependencies System.Guid, System.Object
 namespace System::ComponentModel {
@@ -1063,6 +1081,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::ComponentModel::TypeDescriptor) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel

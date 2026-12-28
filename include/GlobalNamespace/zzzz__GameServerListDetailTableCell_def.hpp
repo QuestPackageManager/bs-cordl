@@ -106,6 +106,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameServerListDetailTableCell, ____joinServerButton) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameServerListDetailTableCell, ___joinServerButtonWasPressedEvent) == 0x80, "Offset mismatch!");
@@ -114,4 +115,5 @@ static_assert(offsetof(::GlobalNamespace::GameServerListDetailTableCell, ____but
 
 static_assert(sizeof(::GlobalNamespace::GameServerListDetailTableCell) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

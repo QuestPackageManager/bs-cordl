@@ -227,6 +227,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlEntity, ___publicId) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlEntity, ___systemId) == 0x20, "Offset mismatch!");
@@ -245,4 +246,5 @@ static_assert(offsetof(::System::Xml::XmlEntity, ___childrenFoliating) == 0x50, 
 
 static_assert(sizeof(::System::Xml::XmlEntity) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

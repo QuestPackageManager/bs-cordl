@@ -122,6 +122,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Utilities::Encoders::Base64Encoder, ___encodingTable) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Utilities::Encoders::Base64Encoder, ___padding) == 0x18, "Offset mismatch!");
@@ -130,4 +131,5 @@ static_assert(offsetof(::Org::BouncyCastle::Utilities::Encoders::Base64Encoder, 
 
 static_assert(sizeof(::Org::BouncyCastle::Utilities::Encoders::Base64Encoder) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Utilities::Encoders

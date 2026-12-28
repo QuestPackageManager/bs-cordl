@@ -134,12 +134,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Multiplier::WNafUtilities_ConfigureBasepointCallback, ___m_curve) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Multiplier::WNafUtilities_ConfigureBasepointCallback, ___m_confWidth) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::Multiplier::WNafUtilities_ConfigureBasepointCallback) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC::Multiplier
 // Dependencies System.Object
 namespace Org::BouncyCastle::Math::EC::Multiplier {
@@ -219,6 +221,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Multiplier::WNafUtilities_MapPointCallback, ___m_infoP) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Multiplier::WNafUtilities_MapPointCallback, ___m_includeNegated) == 0x18, "Offset mismatch!");
@@ -227,6 +230,7 @@ static_assert(offsetof(::Org::BouncyCastle::Math::EC::Multiplier::WNafUtilities_
 
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::Multiplier::WNafUtilities_MapPointCallback) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC::Multiplier
 // Dependencies System.Object
 namespace Org::BouncyCastle::Math::EC::Multiplier {
@@ -311,6 +315,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Multiplier::WNafUtilities_PrecomputeCallback, ___m_p) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Multiplier::WNafUtilities_PrecomputeCallback, ___m_minWidth) == 0x18, "Offset mismatch!");
@@ -319,6 +324,7 @@ static_assert(offsetof(::Org::BouncyCastle::Math::EC::Multiplier::WNafUtilities_
 
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::Multiplier::WNafUtilities_PrecomputeCallback) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC::Multiplier
 // Dependencies System.Object
 namespace Org::BouncyCastle::Math::EC::Multiplier {
@@ -419,6 +425,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Multiplier::WNafUtilities_PrecomputeWithPointMapCallback, ___m_point) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Multiplier::WNafUtilities_PrecomputeWithPointMapCallback, ___m_pointMap) == 0x18, "Offset mismatch!");
@@ -429,6 +436,7 @@ static_assert(offsetof(::Org::BouncyCastle::Math::EC::Multiplier::WNafUtilities_
 
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::Multiplier::WNafUtilities_PrecomputeWithPointMapCallback) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC::Multiplier
 // Dependencies Org.BouncyCastle.Math.EC.ECPoint, System.Object
 namespace Org::BouncyCastle::Math::EC::Multiplier {
@@ -558,6 +566,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::Multiplier::WNafUtilities) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC::Multiplier

@@ -343,10 +343,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlWellFormedWriter_State, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlWellFormedWriter_State) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies
 namespace System::Xml {
@@ -450,10 +452,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlWellFormedWriter_Token, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlWellFormedWriter_Token) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Object
 namespace System::Xml {
@@ -514,10 +518,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlWellFormedWriter_NamespaceResolverProxy, ___wfWriter) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlWellFormedWriter_NamespaceResolverProxy) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Xml.XmlSpace
 namespace System::Xml {
@@ -572,6 +578,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlWellFormedWriter_ElementScope, prevNSTop) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlWellFormedWriter_ElementScope, prefix) == 0x8, "Offset mismatch!");
@@ -586,6 +593,7 @@ static_assert(offsetof(::System::Xml::XmlWellFormedWriter_ElementScope, xmlLang)
 
 static_assert(sizeof(::System::Xml::XmlWellFormedWriter_ElementScope) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies
 namespace System::Xml {
@@ -645,10 +653,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlWellFormedWriter_NamespaceKind, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlWellFormedWriter_NamespaceKind) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Xml.XmlWellFormedWriter::NamespaceKind
 namespace System::Xml {
@@ -693,6 +703,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlWellFormedWriter_Namespace, prefix) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlWellFormedWriter_Namespace, namespaceUri) == 0x8, "Offset mismatch!");
@@ -703,6 +714,7 @@ static_assert(offsetof(::System::Xml::XmlWellFormedWriter_Namespace, prevNsIndex
 
 static_assert(sizeof(::System::Xml::XmlWellFormedWriter_Namespace) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies
 namespace System::Xml {
@@ -747,6 +759,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlWellFormedWriter_AttrName, prefix) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlWellFormedWriter_AttrName, namespaceUri) == 0x8, "Offset mismatch!");
@@ -757,6 +770,7 @@ static_assert(offsetof(::System::Xml::XmlWellFormedWriter_AttrName, prev) == 0x1
 
 static_assert(sizeof(::System::Xml::XmlWellFormedWriter_AttrName) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies
 namespace System::Xml {
@@ -820,10 +834,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlWellFormedWriter_SpecialAttribute, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlWellFormedWriter_SpecialAttribute) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies
 namespace System::Xml {
@@ -903,10 +919,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::AttributeValueCache_XmlWellFormedWriter_ItemType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::AttributeValueCache_XmlWellFormedWriter_ItemType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Object, System.Xml.XmlWellFormedWriter::AttributeValueCache::ItemType
 namespace System::Xml {
@@ -967,12 +985,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::AttributeValueCache_XmlWellFormedWriter_Item, ___type) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::AttributeValueCache_XmlWellFormedWriter_Item, ___data) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::AttributeValueCache_XmlWellFormedWriter_Item) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Object
 namespace System::Xml {
@@ -1042,6 +1062,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::AttributeValueCache_XmlWellFormedWriter_BufferChunk, ___buffer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::AttributeValueCache_XmlWellFormedWriter_BufferChunk, ___index) == 0x18, "Offset mismatch!");
@@ -1050,6 +1071,7 @@ static_assert(offsetof(::System::Xml::AttributeValueCache_XmlWellFormedWriter_Bu
 
 static_assert(sizeof(::System::Xml::AttributeValueCache_XmlWellFormedWriter_BufferChunk) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Object, System.Xml.XmlWellFormedWriter::AttributeValueCache::Item
 namespace System::Xml {
@@ -1196,6 +1218,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlWellFormedWriter_AttributeValueCache, ___stringValue) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlWellFormedWriter_AttributeValueCache, ___singleStringValue) == 0x18, "Offset mismatch!");
@@ -1208,6 +1231,7 @@ static_assert(offsetof(::System::Xml::XmlWellFormedWriter_AttributeValueCache, _
 
 static_assert(sizeof(::System::Xml::XmlWellFormedWriter_AttributeValueCache) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Xml.ConformanceLevel, System.Xml.WriteState, System.Xml.XmlCharType, System.Xml.XmlWellFormedWriter::AttrName, System.Xml.XmlWellFormedWriter::ElementScope,
 // System.Xml.XmlWellFormedWriter::Namespace, System.Xml.XmlWellFormedWriter::SpecialAttribute, System.Xml.XmlWellFormedWriter::State, System.Xml.XmlWriter
@@ -1798,6 +1822,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlWellFormedWriter, ___writer) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlWellFormedWriter, ___rawWriter) == 0x20, "Offset mismatch!");
@@ -1850,4 +1875,5 @@ static_assert(offsetof(::System::Xml::XmlWellFormedWriter, ___hasher) == 0xb0, "
 
 static_assert(sizeof(::System::Xml::XmlWellFormedWriter) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

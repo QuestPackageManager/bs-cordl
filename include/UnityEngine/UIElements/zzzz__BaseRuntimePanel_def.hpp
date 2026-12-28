@@ -90,8 +90,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::BaseRuntimePanel___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [VisibleToOtherModules(new[] { "UnityEditor.UIToolkitAuthoringModule", "UnityEditor.VectorGraphicsModule" })]
 // Dependencies UnityEngine.UIElements.Panel
@@ -391,6 +393,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BaseRuntimePanel, ___m_SelectableGameObject) == 0x1d8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::BaseRuntimePanel, ___m_RuntimePanelCreationIndex) == 0x1e0, "Offset mismatch!");
@@ -415,4 +418,5 @@ static_assert(offsetof(::UnityEngine::UIElements::BaseRuntimePanel, ___m_ScreenT
 
 static_assert(sizeof(::UnityEngine::UIElements::BaseRuntimePanel) == 0x220, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

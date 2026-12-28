@@ -188,6 +188,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Collections::ArrayList_ArrayListEnumeratorSimple, ____list) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Collections::ArrayList_ArrayListEnumeratorSimple, ____index) == 0x18, "Offset mismatch!");
@@ -200,6 +201,7 @@ static_assert(offsetof(::System::Collections::ArrayList_ArrayListEnumeratorSimpl
 
 static_assert(sizeof(::System::Collections::ArrayList_ArrayListEnumeratorSimple) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections
 // Dependencies System.Object
 namespace System::Collections {
@@ -228,8 +230,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Collections::ArrayList_ArrayListDebugView) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections
 // [DebuggerDisplay("Count = {Count}")]
 // [DefaultMember("Item")]
@@ -466,6 +470,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Collections::ArrayList, ____items) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Collections::ArrayList, ____size) == 0x18, "Offset mismatch!");
@@ -476,4 +481,5 @@ static_assert(offsetof(::System::Collections::ArrayList, ____syncRoot) == 0x20, 
 
 static_assert(sizeof(::System::Collections::ArrayList) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections

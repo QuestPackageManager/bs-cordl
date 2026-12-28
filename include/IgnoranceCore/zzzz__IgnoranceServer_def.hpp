@@ -120,6 +120,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::IgnoranceCore::IgnoranceServer_ThreadParamInfo, IsFruityDevice) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::IgnoranceCore::IgnoranceServer_ThreadParamInfo, BindAllInterfaces) == 0x1, "Offset mismatch!");
@@ -150,6 +151,7 @@ static_assert(offsetof(::IgnoranceCore::IgnoranceServer_ThreadParamInfo, Private
 
 static_assert(sizeof(::IgnoranceCore::IgnoranceServer_ThreadParamInfo) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace IgnoranceCore
 // Dependencies System.Object
 namespace IgnoranceCore {
@@ -505,6 +507,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::IgnoranceCore::IgnoranceServer, ___BindAddress) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::IgnoranceCore::IgnoranceServer, ___BindPort) == 0x18, "Offset mismatch!");
@@ -557,4 +560,5 @@ static_assert(offsetof(::IgnoranceCore::IgnoranceServer, ___WorkerThread) == 0xa
 
 static_assert(sizeof(::IgnoranceCore::IgnoranceServer) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace IgnoranceCore

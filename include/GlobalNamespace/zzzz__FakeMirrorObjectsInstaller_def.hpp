@@ -95,8 +95,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::FakeMirrorObjectsInstaller___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies Zenject.MonoInstaller
 namespace GlobalNamespace {
@@ -259,6 +261,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FakeMirrorObjectsInstaller, ____mirroredGameNoteControllerPrefab) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FakeMirrorObjectsInstaller, ____mirroredBurstSliderHeadGameNoteControllerPrefab) == 0x30, "Offset mismatch!");
@@ -277,4 +280,5 @@ static_assert(offsetof(::GlobalNamespace::FakeMirrorObjectsInstaller, ____settin
 
 static_assert(sizeof(::GlobalNamespace::FakeMirrorObjectsInstaller) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

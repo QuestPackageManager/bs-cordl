@@ -165,6 +165,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Security::Cryptography::PKCS8_PrivateKeyInfo, ____version) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Security::Cryptography::PKCS8_PrivateKeyInfo, ____algorithm) == 0x18, "Offset mismatch!");
@@ -175,6 +176,7 @@ static_assert(offsetof(::Mono::Security::Cryptography::PKCS8_PrivateKeyInfo, ___
 
 static_assert(sizeof(::Mono::Security::Cryptography::PKCS8_PrivateKeyInfo) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security::Cryptography
 // Dependencies System.Object
 namespace Mono::Security::Cryptography {
@@ -284,6 +286,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Security::Cryptography::PKCS8_EncryptedPrivateKeyInfo, ____algorithm) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Security::Cryptography::PKCS8_EncryptedPrivateKeyInfo, ____salt) == 0x18, "Offset mismatch!");
@@ -294,6 +297,7 @@ static_assert(offsetof(::Mono::Security::Cryptography::PKCS8_EncryptedPrivateKey
 
 static_assert(sizeof(::Mono::Security::Cryptography::PKCS8_EncryptedPrivateKeyInfo) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security::Cryptography
 // Dependencies System.Object
 namespace Mono::Security::Cryptography {
@@ -326,6 +330,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Security::Cryptography::PKCS8) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security::Cryptography

@@ -119,6 +119,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FlyingCar, ____startZ) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FlyingCar, ____endZ) == 0x24, "Offset mismatch!");
@@ -131,4 +132,5 @@ static_assert(offsetof(::GlobalNamespace::FlyingCar, ____pos) == 0x30, "Offset m
 
 static_assert(sizeof(::GlobalNamespace::FlyingCar) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

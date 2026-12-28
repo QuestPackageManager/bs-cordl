@@ -124,6 +124,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::ColocationSessionEventHandler__OnSessionCreated_d__7, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::ColocationSessionEventHandler__OnSessionCreated_d__7, __t__builder) == 0x8, "Offset mismatch!");
@@ -138,6 +139,7 @@ static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::ColocationSessionE
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::ColocationSessionEventHandler__OnSessionCreated_d__7) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared
 // [CompilerGenerated]
 // Dependencies System.Guid, System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -198,6 +200,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::ColocationSessionEventHandler__OnSessionDiscovered_d__8, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::ColocationSessionEventHandler__OnSessionDiscovered_d__8, __t__builder) == 0x8, "Offset mismatch!");
@@ -210,6 +213,7 @@ static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::ColocationSessionE
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::ColocationSessionEventHandler__OnSessionDiscovered_d__8) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared
 // Dependencies UnityEngine.MonoBehaviour
 namespace Meta::XR::MultiplayerBlocks::Shared {
@@ -328,6 +332,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::ColocationSessionEventHandler, ___AnchorPrefab) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::ColocationSessionEventHandler, ____colocationController) == 0x28, "Offset mismatch!");
@@ -340,4 +345,5 @@ static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::ColocationSessionE
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::ColocationSessionEventHandler) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared

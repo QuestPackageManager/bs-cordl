@@ -195,6 +195,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionDataSO, ____levelId) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissionDataSO, ____songName) == 0x20, "Offset mismatch!");
@@ -211,4 +212,5 @@ static_assert(offsetof(::GlobalNamespace::MissionDataSO, ____missionHelp) == 0x4
 
 static_assert(sizeof(::GlobalNamespace::MissionDataSO) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

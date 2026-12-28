@@ -370,6 +370,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::LiteNetLib::Utils::NetDataReader, ____data) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::LiteNetLib::Utils::NetDataReader, ____position) == 0x18, "Offset mismatch!");
@@ -380,4 +381,5 @@ static_assert(offsetof(::LiteNetLib::Utils::NetDataReader, ____offset) == 0x20, 
 
 static_assert(sizeof(::LiteNetLib::Utils::NetDataReader) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib::Utils

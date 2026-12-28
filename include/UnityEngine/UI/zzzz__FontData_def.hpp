@@ -340,6 +340,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::FontData, ___m_Font) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::FontData, ___m_FontSize) == 0x18, "Offset mismatch!");
@@ -366,4 +367,5 @@ static_assert(offsetof(::UnityEngine::UI::FontData, ___m_LineSpacing) == 0x3c, "
 
 static_assert(sizeof(::UnityEngine::UI::FontData) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI

@@ -145,6 +145,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelSearchViewController__RefreshAsync_d__40, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelSearchViewController__RefreshAsync_d__40, __t__builder) == 0x8, "Offset mismatch!");
@@ -155,6 +156,7 @@ static_assert(offsetof(::GlobalNamespace::LevelSearchViewController__RefreshAsyn
 
 static_assert(sizeof(::GlobalNamespace::LevelSearchViewController__RefreshAsync_d__40) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapCharacteristic, BeatmapDifficulty, BeatmapLevelPack, HMUI.ViewController, LevelFilter, System.Nullable`1<T>
 namespace GlobalNamespace {
@@ -533,6 +535,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelSearchViewController, ____searchButton) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelSearchViewController, ____clearFiltersButton) == 0x80, "Offset mismatch!");
@@ -573,4 +576,5 @@ static_assert(offsetof(::GlobalNamespace::LevelSearchViewController, ____beatmap
 
 static_assert(sizeof(::GlobalNamespace::LevelSearchViewController) == 0x158, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

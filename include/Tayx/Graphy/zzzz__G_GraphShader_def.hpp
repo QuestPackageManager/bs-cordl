@@ -280,6 +280,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::G_GraphShader, ___ArrayMaxSize) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Tayx::Graphy::G_GraphShader, ___ShaderArrayValues) == 0x18, "Offset mismatch!");
@@ -316,4 +317,5 @@ static_assert(offsetof(::Tayx::Graphy::G_GraphShader, ___m_criticalColorProperty
 
 static_assert(sizeof(::Tayx::Graphy::G_GraphShader) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy

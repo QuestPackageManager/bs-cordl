@@ -333,6 +333,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::XR::OpenVR::OpenVRControllerWMR, ____deviceVelocity_k__BackingField) == 0x1a8, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::XR::OpenVR::OpenVRControllerWMR, ____deviceAngularVelocity_k__BackingField) == 0x1b0, "Offset mismatch!");
@@ -357,4 +358,5 @@ static_assert(offsetof(::Unity::XR::OpenVR::OpenVRControllerWMR, ____joystick_k_
 
 static_assert(sizeof(::Unity::XR::OpenVR::OpenVRControllerWMR) == 0x200, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::XR::OpenVR

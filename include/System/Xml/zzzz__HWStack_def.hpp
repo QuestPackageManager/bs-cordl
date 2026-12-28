@@ -157,6 +157,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::HWStack, ___stack) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::HWStack, ___growthRate) == 0x18, "Offset mismatch!");
@@ -169,4 +170,5 @@ static_assert(offsetof(::System::Xml::HWStack, ___limit) == 0x24, "Offset mismat
 
 static_assert(sizeof(::System::Xml::HWStack) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

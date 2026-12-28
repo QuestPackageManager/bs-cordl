@@ -126,10 +126,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebHeaderCollection_RfcChar, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::WebHeaderCollection_RfcChar) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [DefaultMember("Item")]
 // [ComVisible(true)]
@@ -358,6 +360,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebHeaderCollection, ___m_CommonHeaders) == 0x60, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::WebHeaderCollection, ___m_NumCommonHeaders) == 0x68, "Offset mismatch!");
@@ -368,4 +371,5 @@ static_assert(offsetof(::System::Net::WebHeaderCollection, ___m_Type) == 0x78, "
 
 static_assert(sizeof(::System::Net::WebHeaderCollection) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

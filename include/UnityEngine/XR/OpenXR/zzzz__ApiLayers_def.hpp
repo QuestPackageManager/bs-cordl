@@ -216,6 +216,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::ApiLayers_ApiLayerJson, name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::ApiLayers_ApiLayerJson, library_path) == 0x8, "Offset mismatch!");
@@ -228,6 +229,7 @@ static_assert(offsetof(::UnityEngine::XR::OpenXR::ApiLayers_ApiLayerJson, descri
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::ApiLayers_ApiLayerJson) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // Dependencies System.Runtime.InteropServices.Architecture, UnityEngine.XR.OpenXR.ApiLayers::ApiLayerJson
 namespace UnityEngine::XR::OpenXR {
@@ -317,6 +319,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer, m_Json) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer, m_JsonFileName) == 0x28, "Offset mismatch!");
@@ -327,6 +330,7 @@ static_assert(offsetof(::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer, m_IsEnable
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // Dependencies UnityEngine.XR.OpenXR.ApiLayers::ApiLayerJson
 namespace UnityEngine::XR::OpenXR {
@@ -358,12 +362,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::ApiLayers_ApiLayerManifestJson, file_format_version) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::ApiLayers_ApiLayerManifestJson, api_layer) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::ApiLayers_ApiLayerManifestJson) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // Dependencies System.Object
 namespace UnityEngine::XR::OpenXR {
@@ -402,8 +408,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::OpenXR::ApiLayers_FileProcessor) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // Dependencies System.Object, System.Runtime.InteropServices.Architecture
 namespace UnityEngine::XR::OpenXR {
@@ -496,8 +504,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::OpenXR::ApiLayers_AndroidPlatformSupport) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // Dependencies
 namespace UnityEngine::XR::OpenXR {
@@ -636,10 +646,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::ApiLayers_WindowsPlatformSupport, ___m_OriginalEnabledLayersPath) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::ApiLayers_WindowsPlatformSupport) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // Dependencies System.Object
 namespace UnityEngine::XR::OpenXR {
@@ -728,10 +740,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::ApiLayers_LogSupport, ___m_LogFilePath) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::ApiLayers_LogSupport) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // Dependencies UnityEngine.XR.OpenXR.ApiLayers::LogSupport
 namespace UnityEngine::XR::OpenXR {
@@ -806,8 +820,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::OpenXR::ApiLayers_ApiDumpLogSupport) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // Dependencies UnityEngine.XR.OpenXR.ApiLayers::LogSupport
 namespace UnityEngine::XR::OpenXR {
@@ -882,8 +898,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::OpenXR::ApiLayers_CoreValidationLogSupport) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // Dependencies
 namespace UnityEngine::XR::OpenXR {
@@ -959,8 +977,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::OpenXR::ApiLayers___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // [CompilerGenerated]
 // Dependencies System.Object, System.Runtime.InteropServices.Architecture
@@ -1022,12 +1042,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass19_0, ___layerName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass19_0, ___libraryArchitecture) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass19_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1077,10 +1099,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass20_0, ___layerName) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass20_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // [CompilerGenerated]
 // Dependencies System.Object, System.Runtime.InteropServices.Architecture
@@ -1142,12 +1166,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass21_0, ___layerName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass21_0, ___libraryArchitecture) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass21_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1197,10 +1223,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass23_0, ___layerName) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass23_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // [CompilerGenerated]
 // Dependencies System.Object, System.Runtime.InteropServices.Architecture
@@ -1262,12 +1290,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass25_0, ___layerName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass25_0, ___libraryArchitecture) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass25_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // [CompilerGenerated]
 // Dependencies System.Object, System.Runtime.InteropServices.Architecture
@@ -1329,12 +1359,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass27_0, ___layerName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass27_0, ___libraryArchitecture) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass27_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // Dependencies System.Object
 namespace UnityEngine::XR::OpenXR {
@@ -1490,8 +1522,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::ApiLayers, ___m_Collection) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::ApiLayers) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR

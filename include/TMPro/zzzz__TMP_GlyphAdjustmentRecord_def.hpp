@@ -74,10 +74,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_GlyphAdjustmentRecord, m_GlyphIndex) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_GlyphAdjustmentRecord, m_GlyphValueRecord) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::TMP_GlyphAdjustmentRecord) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

@@ -99,6 +99,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ButtonSpriteSwapToggle, ____resetToggleOnEnable) == 0x51, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ButtonSpriteSwapToggle, ____ignoreHighlight) == 0x52, "Offset mismatch!");
@@ -107,4 +108,5 @@ static_assert(offsetof(::HMUI::ButtonSpriteSwapToggle, ____isToggled) == 0x53, "
 
 static_assert(sizeof(::HMUI::ButtonSpriteSwapToggle) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

@@ -130,12 +130,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneVolumeMeshFilter_GetTriangleMeshCountsJob, Space) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneVolumeMeshFilter_GetTriangleMeshCountsJob, Results) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneVolumeMeshFilter_GetTriangleMeshCountsJob) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRSpace, Unity.Collections.NativeArray`1<T>, UnityEngine.Vector3
 namespace GlobalNamespace {
@@ -183,6 +185,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneVolumeMeshFilter_GetTriangleMeshJob, Space) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneVolumeMeshFilter_GetTriangleMeshJob, Vertices) == 0x8, "Offset mismatch!");
@@ -191,6 +194,7 @@ static_assert(offsetof(::GlobalNamespace::OVRSceneVolumeMeshFilter_GetTriangleMe
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneVolumeMeshFilter_GetTriangleMeshJob) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies Unity.Collections.NativeArray`1<T>, UnityEngine.Mesh::MeshData, UnityEngine.Vector3
 namespace GlobalNamespace {
@@ -239,6 +243,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneVolumeMeshFilter_PopulateMeshDataJob, Vertices) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneVolumeMeshFilter_PopulateMeshDataJob, Triangles) == 0x10, "Offset mismatch!");
@@ -247,6 +252,7 @@ static_assert(offsetof(::GlobalNamespace::OVRSceneVolumeMeshFilter_PopulateMeshD
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneVolumeMeshFilter_PopulateMeshDataJob) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -286,12 +292,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneVolumeMeshFilter_BakeMeshJob, MeshID) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneVolumeMeshFilter_BakeMeshJob, Convex) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneVolumeMeshFilter_BakeMeshJob) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object, Unity.Collections.NativeArray`1<T>, Unity.Jobs.JobHandle, UnityEngine.Mesh::MeshDataArray
@@ -480,6 +488,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneVolumeMeshFilter__CreateVolumeMesh_d__7, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneVolumeMeshFilter__CreateVolumeMesh_d__7, _____2__current) == 0x18, "Offset mismatch!");
@@ -500,6 +509,7 @@ static_assert(offsetof(::GlobalNamespace::OVRSceneVolumeMeshFilter__CreateVolume
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneVolumeMeshFilter__CreateVolumeMesh_d__7) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [HelpURL("https://developer.oculus.com/documentation/unity/unity-scene-use-scene-anchors/#further-scene-model-unity-components")]
 // [RequireComponent(typeof(UnityEngine.MeshFilter))]
@@ -604,6 +614,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneVolumeMeshFilter, ____IsCompleted_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneVolumeMeshFilter, ____mesh) == 0x28, "Offset mismatch!");
@@ -612,4 +623,5 @@ static_assert(offsetof(::GlobalNamespace::OVRSceneVolumeMeshFilter, ____meshFilt
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneVolumeMeshFilter) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

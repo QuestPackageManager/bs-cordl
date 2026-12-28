@@ -122,6 +122,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NoteWaiting, ____waitingPosition) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::NoteWaiting, ____variableMovementDataProvider) == 0x30, "Offset mismatch!");
@@ -132,4 +133,5 @@ static_assert(offsetof(::GlobalNamespace::NoteWaiting, ____beatTime) == 0x40, "O
 
 static_assert(sizeof(::GlobalNamespace::NoteWaiting) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

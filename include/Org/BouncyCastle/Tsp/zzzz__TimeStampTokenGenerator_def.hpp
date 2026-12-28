@@ -262,6 +262,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Tsp::TimeStampTokenGenerator, ___accuracySeconds) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Tsp::TimeStampTokenGenerator, ___accuracyMillis) == 0x14, "Offset mismatch!");
@@ -290,4 +291,5 @@ static_assert(offsetof(::Org::BouncyCastle::Tsp::TimeStampTokenGenerator, ___x50
 
 static_assert(sizeof(::Org::BouncyCastle::Tsp::TimeStampTokenGenerator) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Tsp

@@ -81,10 +81,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::TimeSlider_TimeType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::TimeSlider_TimeType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies HMUI.RangeValuesTextSlider, HMUI.TimeSlider::TimeType
 namespace HMUI {
@@ -178,6 +180,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::TimeSlider, ____timeType) == 0x170, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::TimeSlider, ____valuesValid) == 0x174, "Offset mismatch!");
@@ -188,4 +191,5 @@ static_assert(offsetof(::HMUI::TimeSlider, ____upperValue) == 0x17c, "Offset mis
 
 static_assert(sizeof(::HMUI::TimeSlider) == 0x180, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

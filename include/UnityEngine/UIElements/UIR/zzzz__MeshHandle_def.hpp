@@ -121,6 +121,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshHandle, ___allocVerts) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshHandle, ___allocIndices) == 0x30, "Offset mismatch!");
@@ -135,4 +136,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshHandle, ___updateAllo
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::MeshHandle) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

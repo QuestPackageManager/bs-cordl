@@ -170,6 +170,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapDataStrobeFilterTransform_StrobeStreakData, ___isActive) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapDataStrobeFilterTransform_StrobeStreakData, ___strobeStartTime) == 0x14, "Offset mismatch!");
@@ -188,6 +189,7 @@ static_assert(offsetof(::GlobalNamespace::BeatmapDataStrobeFilterTransform_Strob
 
 static_assert(sizeof(::GlobalNamespace::BeatmapDataStrobeFilterTransform_StrobeStreakData) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -231,6 +233,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::BeatmapDataStrobeFilterTransform) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

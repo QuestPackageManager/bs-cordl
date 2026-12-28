@@ -183,6 +183,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::Bounds2D, ___center) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::Bounds2D, ___m_Size) == 0x18, "Offset mismatch!");
@@ -191,4 +192,5 @@ static_assert(offsetof(::UnityEngine::ProBuilder::Bounds2D, ___m_Extents) == 0x2
 
 static_assert(sizeof(::UnityEngine::ProBuilder::Bounds2D) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder

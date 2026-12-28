@@ -723,6 +723,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TextMeshPro, ____SortingLayer) == 0x6e8, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TextMeshPro, ____SortingLayerID) == 0x6ec, "Offset mismatch!");
@@ -759,4 +760,5 @@ static_assert(offsetof(::TMPro::TextMeshPro, ___materialIndexPairs) == 0x788, "O
 
 static_assert(sizeof(::TMPro::TextMeshPro) == 0x790, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

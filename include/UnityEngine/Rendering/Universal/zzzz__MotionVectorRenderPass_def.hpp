@@ -203,6 +203,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::MotionVectorRenderPass_PassData, ___camera) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::MotionVectorRenderPass_PassData, ___xr) == 0x18, "Offset mismatch!");
@@ -217,6 +218,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::MotionVectorRenderPa
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::MotionVectorRenderPass_PassData) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object
 namespace UnityEngine::Rendering::Universal {
@@ -274,12 +276,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::MotionVectorRenderPass_MotionMatrixPassData, ___motionData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::MotionVectorRenderPass_MotionMatrixPassData, ___xr) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::MotionVectorRenderPass_MotionMatrixPassData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -352,8 +356,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::MotionVectorRenderPass___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies UnityEngine.Experimental.Rendering.GraphicsFormat, UnityEngine.Rendering.FilteringSettings, UnityEngine.Rendering.Universal.ScriptableRenderPass
 namespace UnityEngine::Rendering::Universal {
@@ -483,10 +489,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::MotionVectorRenderPass, ___m_CameraMaterial) == 0x60, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::MotionVectorRenderPass, ___m_FilteringSettings) == 0x68, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::MotionVectorRenderPass) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

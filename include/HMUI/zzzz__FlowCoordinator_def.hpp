@@ -219,6 +219,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass38_0, ___finishedCallback) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass38_0, ___flowCoordinator) == 0x18, "Offset mismatch!");
@@ -227,6 +228,7 @@ static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass38_0, _____4__th
 
 static_assert(sizeof(::HMUI::FlowCoordinator___c__DisplayClass38_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -324,6 +326,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass39_0, ___immediately) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass39_0, _____4__this) == 0x18, "Offset mismatch!");
@@ -336,6 +339,7 @@ static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass39_0, ___flowCoo
 
 static_assert(sizeof(::HMUI::FlowCoordinator___c__DisplayClass39_0) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -421,6 +425,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass42_0, ___finishedCallback) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass42_0, ___flowCoordinator) == 0x18, "Offset mismatch!");
@@ -431,6 +436,7 @@ static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass42_0, ___flowCoo
 
 static_assert(sizeof(::HMUI::FlowCoordinator___c__DisplayClass42_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -516,6 +522,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass43_0, ___immediately) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass43_0, _____4__this) == 0x18, "Offset mismatch!");
@@ -526,6 +533,7 @@ static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass43_0, ___topView
 
 static_assert(sizeof(::HMUI::FlowCoordinator___c__DisplayClass43_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -624,6 +632,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass44_0, ___immediately) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass44_0, _____4__this) == 0x18, "Offset mismatch!");
@@ -636,6 +645,7 @@ static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass44_0, ___taskCom
 
 static_assert(sizeof(::HMUI::FlowCoordinator___c__DisplayClass44_0) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies HMUI.ViewController::AnimationType, System.Object
@@ -721,6 +731,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass46_0, ___animationType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass46_0, _____4__this) == 0x18, "Offset mismatch!");
@@ -731,6 +742,7 @@ static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass46_0, ___origina
 
 static_assert(sizeof(::HMUI::FlowCoordinator___c__DisplayClass46_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -816,6 +828,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass47_0, ___immediately) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass47_0, _____4__this) == 0x18, "Offset mismatch!");
@@ -826,6 +839,7 @@ static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass47_0, ___viewCon
 
 static_assert(sizeof(::HMUI::FlowCoordinator___c__DisplayClass47_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -911,6 +925,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass50_0, ___immediately) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass50_0, _____4__this) == 0x18, "Offset mismatch!");
@@ -921,6 +936,7 @@ static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass50_0, ___navigat
 
 static_assert(sizeof(::HMUI::FlowCoordinator___c__DisplayClass50_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1006,6 +1022,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass51_0, ___immediately) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass51_0, _____4__this) == 0x18, "Offset mismatch!");
@@ -1016,6 +1033,7 @@ static_assert(offsetof(::HMUI::FlowCoordinator___c__DisplayClass51_0, ___navigat
 
 static_assert(sizeof(::HMUI::FlowCoordinator___c__DisplayClass51_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -1074,6 +1092,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::FlowCoordinator__DismissChildFlowCoordinatorsRecursively_d__40, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::FlowCoordinator__DismissChildFlowCoordinatorsRecursively_d__40, __t__builder) == 0x8, "Offset mismatch!");
@@ -1086,6 +1105,7 @@ static_assert(offsetof(::HMUI::FlowCoordinator__DismissChildFlowCoordinatorsRecu
 
 static_assert(sizeof(::HMUI::FlowCoordinator__DismissChildFlowCoordinatorsRecursively_d__40) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -1144,6 +1164,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::FlowCoordinator__DismissChildViewControllersRecursively_d__41, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::FlowCoordinator__DismissChildViewControllersRecursively_d__41, __t__builder) == 0x8, "Offset mismatch!");
@@ -1156,6 +1177,7 @@ static_assert(offsetof(::HMUI::FlowCoordinator__DismissChildViewControllersRecur
 
 static_assert(sizeof(::HMUI::FlowCoordinator__DismissChildViewControllersRecursively_d__41) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies UnityEngine.MonoBehaviour
 namespace HMUI {
@@ -1633,6 +1655,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::FlowCoordinator, ____baseInputModule) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::FlowCoordinator, ____screenSystem) == 0x28, "Offset mismatch!");
@@ -1677,4 +1700,5 @@ static_assert(offsetof(::HMUI::FlowCoordinator, ____showBackButton) == 0xa4, "Of
 
 static_assert(sizeof(::HMUI::FlowCoordinator) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

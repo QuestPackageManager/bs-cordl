@@ -211,6 +211,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightWithIds_LightWithId, ____lightId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightWithIds_LightWithId, ____usesCompositeId) == 0x14, "Offset mismatch!");
@@ -227,6 +228,7 @@ static_assert(offsetof(::GlobalNamespace::LightWithIds_LightWithId, ____parentLi
 
 static_assert(sizeof(::GlobalNamespace::LightWithIds_LightWithId) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [ExecuteAlways]
 // Dependencies UnityEngine.MonoBehaviour
@@ -351,6 +353,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightWithIds, ____lightManager) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightWithIds, ____lightWithIds) == 0x28, "Offset mismatch!");
@@ -361,4 +364,5 @@ static_assert(offsetof(::GlobalNamespace::LightWithIds, ____childrenColorWasSet)
 
 static_assert(sizeof(::GlobalNamespace::LightWithIds) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

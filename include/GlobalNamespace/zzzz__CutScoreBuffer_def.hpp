@@ -296,6 +296,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CutScoreBuffer, ____saberSwingRatingCounter) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CutScoreBuffer, ____noteCutInfo) == 0x18, "Offset mismatch!");
@@ -318,4 +319,5 @@ static_assert(offsetof(::GlobalNamespace::CutScoreBuffer, ____didChangeEvent) ==
 
 static_assert(sizeof(::GlobalNamespace::CutScoreBuffer) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

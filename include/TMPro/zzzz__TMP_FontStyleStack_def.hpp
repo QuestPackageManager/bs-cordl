@@ -83,6 +83,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_FontStyleStack, bold) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_FontStyleStack, italic) == 0x1, "Offset mismatch!");
@@ -105,4 +106,5 @@ static_assert(offsetof(::TMPro::TMP_FontStyleStack, smallcaps) == 0x9, "Offset m
 
 static_assert(sizeof(::TMPro::TMP_FontStyleStack) == 0xa, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

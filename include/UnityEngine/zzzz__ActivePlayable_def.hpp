@@ -48,10 +48,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ActivePlayable, _settings_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ActivePlayable, _clipPlayableHandle_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ActivePlayable) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

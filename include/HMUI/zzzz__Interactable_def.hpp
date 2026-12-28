@@ -127,6 +127,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::Interactable, ____interactable) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::Interactable, ___interactableChangeEvent) == 0x28, "Offset mismatch!");
@@ -137,4 +138,5 @@ static_assert(offsetof(::HMUI::Interactable, ____canvasGroupCache) == 0x38, "Off
 
 static_assert(sizeof(::HMUI::Interactable) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

@@ -99,12 +99,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::ResourceLocators::ContentCatalogData_Bucket, dataOffset) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::ResourceLocators::ContentCatalogData_Bucket, entries) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::ResourceLocators::ContentCatalogData_Bucket) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets::ResourceLocators
 // Dependencies System.Object
 namespace UnityEngine::AddressableAssets::ResourceLocators {
@@ -304,6 +306,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::ResourceLocators::ContentCatalogData_CompactLocation, ___m_Locator) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::ResourceLocators::ContentCatalogData_CompactLocation, ___m_InternalId) == 0x18, "Offset mismatch!");
@@ -324,6 +327,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::ResourceLocators::Conte
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::ResourceLocators::ContentCatalogData_CompactLocation) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets::ResourceLocators
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -375,8 +379,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::AddressableAssets::ResourceLocators::ContentCatalogData___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets::ResourceLocators
 // Dependencies System.Object, UnityEngine.ResourceManagement.Util.ObjectInitializationData, UnityEngine.ResourceManagement.Util.SerializedType
 namespace UnityEngine::AddressableAssets::ResourceLocators {
@@ -725,6 +731,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::ResourceLocators::ContentCatalogData, ___LocalHash) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::ResourceLocators::ContentCatalogData, ___location) == 0x18, "Offset mismatch!");
@@ -759,4 +766,5 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::ResourceLocators::Conte
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::ResourceLocators::ContentCatalogData) == 0xe0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets::ResourceLocators

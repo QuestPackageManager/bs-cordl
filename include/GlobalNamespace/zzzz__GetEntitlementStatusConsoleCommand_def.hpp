@@ -101,6 +101,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GetEntitlementStatusConsoleCommand__ExecuteAsync_d__9, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GetEntitlementStatusConsoleCommand__ExecuteAsync_d__9, __t__builder) == 0x8, "Offset mismatch!");
@@ -111,6 +112,7 @@ static_assert(offsetof(::GlobalNamespace::GetEntitlementStatusConsoleCommand__Ex
 
 static_assert(sizeof(::GlobalNamespace::GetEntitlementStatusConsoleCommand__ExecuteAsync_d__9) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [UsedImplicitly]
 // Dependencies ConsoleCommandBase
@@ -214,6 +216,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GetEntitlementStatusConsoleCommand, ____entitlementModel) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GetEntitlementStatusConsoleCommand, ____beatmapLevelsModel) == 0x40, "Offset mismatch!");
@@ -224,4 +227,5 @@ static_assert(offsetof(::GlobalNamespace::GetEntitlementStatusConsoleCommand, __
 
 static_assert(sizeof(::GlobalNamespace::GetEntitlementStatusConsoleCommand) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

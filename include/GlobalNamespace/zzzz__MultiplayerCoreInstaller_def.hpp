@@ -115,6 +115,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerCoreInstaller, ____scoreSyncStateManagerPrefab) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerCoreInstaller, ____multiplayerBadgesModel) == 0x30, "Offset mismatch!");
@@ -125,4 +126,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerCoreInstaller, ____multipla
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerCoreInstaller) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

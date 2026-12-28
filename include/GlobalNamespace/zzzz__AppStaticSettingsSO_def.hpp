@@ -80,6 +80,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AppStaticSettingsSO, ___requirePrivacyPolicy) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AppStaticSettingsSO, ___enable360DegreeLevels) == 0x19, "Offset mismatch!");
@@ -88,4 +89,5 @@ static_assert(offsetof(::GlobalNamespace::AppStaticSettingsSO, ___enableCustomLe
 
 static_assert(sizeof(::GlobalNamespace::AppStaticSettingsSO) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

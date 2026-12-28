@@ -238,6 +238,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::DropdownWithTableView, ____button) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::DropdownWithTableView, ____tableView) == 0x28, "Offset mismatch!");
@@ -256,4 +257,5 @@ static_assert(offsetof(::HMUI::DropdownWithTableView, ____selectedIndex_k__Backi
 
 static_assert(sizeof(::HMUI::DropdownWithTableView) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

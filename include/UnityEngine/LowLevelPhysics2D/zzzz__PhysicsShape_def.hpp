@@ -136,10 +136,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::SurfaceMaterial_PhysicsShape_MixingMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::SurfaceMaterial_PhysicsShape_MixingMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D
 // Dependencies UnityEngine.Color32, UnityEngine.LowLevelPhysics2D.PhysicsShape::SurfaceMaterial::MixingMode
 namespace UnityEngine::LowLevelPhysics2D {
@@ -222,6 +224,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsShape_SurfaceMaterial, m_Friction) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsShape_SurfaceMaterial, m_Bounciness) == 0x4, "Offset mismatch!");
@@ -242,6 +245,7 @@ static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsShape_SurfaceMat
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::PhysicsShape_SurfaceMaterial) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D
 // Dependencies
 namespace UnityEngine::LowLevelPhysics2D {
@@ -305,10 +309,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsShape_ShapeType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::PhysicsShape_ShapeType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D
 // [IsReadOnly]
 // Dependencies
@@ -356,6 +362,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsShape_ContactId, m_IndexId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsShape_ContactId, m_WorldId) == 0x4, "Offset mismatch!");
@@ -366,6 +373,7 @@ static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsShape_ContactId,
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::PhysicsShape_ContactId) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D
 // Dependencies UnityEngine.LowLevelPhysics2D.PhysicsMask
 namespace UnityEngine::LowLevelPhysics2D {
@@ -434,6 +442,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsShape_ContactFilter, m_Categories) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsShape_ContactFilter, m_Contacts) == 0x8, "Offset mismatch!");
@@ -442,6 +451,7 @@ static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsShape_ContactFil
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::PhysicsShape_ContactFilter) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D
 // Dependencies
 namespace UnityEngine::LowLevelPhysics2D {
@@ -479,12 +489,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsShape_MoverData, m_PushLimit) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsShape_MoverData, m_ClipVelocity) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::PhysicsShape_MoverData) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D
 // [IsReadOnly]
 // Dependencies
@@ -563,6 +575,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsShape, m_Index1) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsShape, m_World0) == 0x4, "Offset mismatch!");
@@ -571,4 +584,5 @@ static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsShape, m_Generat
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::PhysicsShape) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D

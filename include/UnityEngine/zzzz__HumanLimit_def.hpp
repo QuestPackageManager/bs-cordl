@@ -58,6 +58,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::HumanLimit, m_Min) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::HumanLimit, m_Max) == 0xc, "Offset mismatch!");
@@ -70,4 +71,5 @@ static_assert(offsetof(::UnityEngine::HumanLimit, m_UseDefaultValues) == 0x28, "
 
 static_assert(sizeof(::UnityEngine::HumanLimit) == 0x2c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

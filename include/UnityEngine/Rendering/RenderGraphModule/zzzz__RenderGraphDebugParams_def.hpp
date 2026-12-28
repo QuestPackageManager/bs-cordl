@@ -130,8 +130,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugParams_Strings) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::RenderGraphModule
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -183,8 +185,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugParams___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::RenderGraphModule
 // Dependencies System.Object, UnityEngine.Rendering.DebugUI::Widget
 namespace UnityEngine::Rendering::RenderGraphModule {
@@ -416,6 +420,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugParams, ___m_DebugItems) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugParams, ___m_DebugPanel) == 0x18, "Offset mismatch!");
@@ -436,4 +441,5 @@ static_assert(offsetof(::UnityEngine::Rendering::RenderGraphModule::RenderGraphD
 
 static_assert(sizeof(::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugParams) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::RenderGraphModule

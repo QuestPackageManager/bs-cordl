@@ -88,6 +88,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::Number_FormatProvider_NumberBuffer, precision) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Globalization::Number_FormatProvider_NumberBuffer, scale) == 0x4, "Offset mismatch!");
@@ -98,6 +99,7 @@ static_assert(offsetof(::System::Globalization::Number_FormatProvider_NumberBuff
 
 static_assert(sizeof(::System::Globalization::Number_FormatProvider_NumberBuffer) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization
 // Dependencies System.Object
 namespace System::Globalization {
@@ -242,8 +244,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Globalization::FormatProvider_Number) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization
 // Dependencies System.Object
 namespace System::Globalization {
@@ -282,6 +286,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Globalization::FormatProvider) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization

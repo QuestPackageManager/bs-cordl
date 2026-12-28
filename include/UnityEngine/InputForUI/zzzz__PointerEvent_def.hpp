@@ -130,10 +130,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputForUI::PointerEvent_Type, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputForUI::PointerEvent_Type) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputForUI
 // [Flags]
 // Dependencies
@@ -222,10 +224,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputForUI::PointerEvent_Button, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputForUI::PointerEvent_Button) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputForUI
 // Dependencies
 namespace UnityEngine::InputForUI {
@@ -265,10 +269,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputForUI::PointerEvent_ButtonsState, _state) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputForUI::PointerEvent_ButtonsState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputForUI
 // [VisibleToOtherModules(new[] { "UnityEngine.UIElementsModule" })]
 // Dependencies Unity.IntegerTime.DiscreteTime, UnityEngine.InputForUI.EventModifiers, UnityEngine.InputForUI.EventSource, UnityEngine.InputForUI.PointerEvent::Button,
@@ -456,6 +462,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputForUI::PointerEvent, type) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputForUI::PointerEvent, pointerIndex) == 0x4, "Offset mismatch!");
@@ -498,4 +505,5 @@ static_assert(offsetof(::UnityEngine::InputForUI::PointerEvent, _eventModifiers_
 
 static_assert(sizeof(::UnityEngine::InputForUI::PointerEvent) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputForUI

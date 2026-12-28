@@ -211,6 +211,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Diagnostics::TraceListener, ___indentLevel) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::System::Diagnostics::TraceListener, ___indentSize) == 0x1c, "Offset mismatch!");
@@ -225,4 +226,5 @@ static_assert(offsetof(::System::Diagnostics::TraceListener, ___filter) == 0x30,
 
 static_assert(sizeof(::System::Diagnostics::TraceListener) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Diagnostics

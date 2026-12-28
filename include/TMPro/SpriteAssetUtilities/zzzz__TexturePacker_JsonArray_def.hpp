@@ -98,6 +98,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::SpriteAssetUtilities::TexturePacker_JsonArray_SpriteFrame, x) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::SpriteAssetUtilities::TexturePacker_JsonArray_SpriteFrame, y) == 0x4, "Offset mismatch!");
@@ -108,6 +109,7 @@ static_assert(offsetof(::TMPro::SpriteAssetUtilities::TexturePacker_JsonArray_Sp
 
 static_assert(sizeof(::TMPro::SpriteAssetUtilities::TexturePacker_JsonArray_SpriteFrame) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro::SpriteAssetUtilities
 // Dependencies
 namespace TMPro::SpriteAssetUtilities {
@@ -141,12 +143,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::SpriteAssetUtilities::TexturePacker_JsonArray_SpriteSize, w) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::SpriteAssetUtilities::TexturePacker_JsonArray_SpriteSize, h) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::SpriteAssetUtilities::TexturePacker_JsonArray_SpriteSize) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro::SpriteAssetUtilities
 // Dependencies TMPro.SpriteAssetUtilities.TexturePacker_JsonArray::SpriteFrame, TMPro.SpriteAssetUtilities.TexturePacker_JsonArray::SpriteSize, UnityEngine.Vector2
 namespace TMPro::SpriteAssetUtilities {
@@ -199,6 +203,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::SpriteAssetUtilities::TexturePacker_JsonArray_Frame, filename) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::SpriteAssetUtilities::TexturePacker_JsonArray_Frame, frame) == 0x8, "Offset mismatch!");
@@ -215,6 +220,7 @@ static_assert(offsetof(::TMPro::SpriteAssetUtilities::TexturePacker_JsonArray_Fr
 
 static_assert(sizeof(::TMPro::SpriteAssetUtilities::TexturePacker_JsonArray_Frame) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro::SpriteAssetUtilities
 // Dependencies TMPro.SpriteAssetUtilities.TexturePacker_JsonArray::SpriteSize
 namespace TMPro::SpriteAssetUtilities {
@@ -264,6 +270,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::SpriteAssetUtilities::TexturePacker_JsonArray_Meta, app) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::SpriteAssetUtilities::TexturePacker_JsonArray_Meta, version) == 0x8, "Offset mismatch!");
@@ -280,6 +287,7 @@ static_assert(offsetof(::TMPro::SpriteAssetUtilities::TexturePacker_JsonArray_Me
 
 static_assert(sizeof(::TMPro::SpriteAssetUtilities::TexturePacker_JsonArray_Meta) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro::SpriteAssetUtilities
 // Dependencies System.Object, TMPro.SpriteAssetUtilities.TexturePacker_JsonArray::Meta
 namespace TMPro::SpriteAssetUtilities {
@@ -338,12 +346,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::SpriteAssetUtilities::TexturePacker_JsonArray_SpriteDataObject, ___frames) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::SpriteAssetUtilities::TexturePacker_JsonArray_SpriteDataObject, ___meta) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::SpriteAssetUtilities::TexturePacker_JsonArray_SpriteDataObject) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro::SpriteAssetUtilities
 // Dependencies System.Object
 namespace TMPro::SpriteAssetUtilities {
@@ -387,6 +397,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::TMPro::SpriteAssetUtilities::TexturePacker_JsonArray) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro::SpriteAssetUtilities

@@ -112,6 +112,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::GUISettings, ___m_DoubleClickSelectsWord) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::GUISettings, ___m_TripleClickSelectsLine) == 0x11, "Offset mismatch!");
@@ -124,4 +125,5 @@ static_assert(offsetof(::UnityEngine::GUISettings, ___m_SelectionColor) == 0x28,
 
 static_assert(sizeof(::UnityEngine::GUISettings) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

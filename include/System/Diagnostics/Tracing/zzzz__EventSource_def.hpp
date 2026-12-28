@@ -97,6 +97,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Diagnostics::Tracing::EventSource_EventData, _DataPointer_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Diagnostics::Tracing::EventSource_EventData, _Size_k__BackingField) == 0x8, "Offset mismatch!");
@@ -105,6 +106,7 @@ static_assert(offsetof(::System::Diagnostics::Tracing::EventSource_EventData, _R
 
 static_assert(sizeof(::System::Diagnostics::Tracing::EventSource_EventData) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Diagnostics::Tracing
 // Dependencies System.Object
 namespace System::Diagnostics::Tracing {
@@ -221,8 +223,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Diagnostics::Tracing::EventSource, ____Name_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Diagnostics::Tracing::EventSource) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Diagnostics::Tracing

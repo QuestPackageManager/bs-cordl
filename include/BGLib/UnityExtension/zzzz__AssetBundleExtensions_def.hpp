@@ -110,12 +110,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::UnityExtension::AssetBundleExtensions___c__DisplayClass0_0, ___loadAssetBundleTaskSource) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::UnityExtension::AssetBundleExtensions___c__DisplayClass0_0, ___assetBundleCreateRequest) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::BGLib::UnityExtension::AssetBundleExtensions___c__DisplayClass0_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::UnityExtension
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -178,12 +180,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::UnityExtension::AssetBundleExtensions___c__DisplayClass1_0, ___loadResourceTaskSource) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::UnityExtension::AssetBundleExtensions___c__DisplayClass1_0, ___resourceRequest) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::BGLib::UnityExtension::AssetBundleExtensions___c__DisplayClass1_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::UnityExtension
 // [Extension]
 // Dependencies System.Object
@@ -225,6 +229,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BGLib::UnityExtension::AssetBundleExtensions) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::UnityExtension

@@ -104,6 +104,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapSaveDataVersion3::WaypointData, ___x) == 0x14, "Offset mismatch!");
 
 static_assert(offsetof(::BeatmapSaveDataVersion3::WaypointData, ___y) == 0x18, "Offset mismatch!");
@@ -112,4 +113,5 @@ static_assert(offsetof(::BeatmapSaveDataVersion3::WaypointData, ___d) == 0x1c, "
 
 static_assert(sizeof(::BeatmapSaveDataVersion3::WaypointData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapSaveDataVersion3

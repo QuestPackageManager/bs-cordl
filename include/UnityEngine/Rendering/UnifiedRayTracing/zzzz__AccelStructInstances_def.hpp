@@ -138,6 +138,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::AccelStructInstances_RTInstance, localToWorld) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::AccelStructInstances_RTInstance, previousLocalToWorld) == 0x40, "Offset mismatch!");
@@ -154,6 +155,7 @@ static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::AccelStructI
 
 static_assert(sizeof(::UnityEngine::Rendering::UnifiedRayTracing::AccelStructInstances_RTInstance) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UnifiedRayTracing
 // Dependencies System.Object, UnityEngine.Rendering.UnifiedRayTracing.BlockAllocator::Allocation, UnityEngine.Rendering.UnifiedRayTracing.GeometryPoolHandle
 namespace UnityEngine::Rendering::UnifiedRayTracing {
@@ -248,6 +250,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::AccelStructInstances_InstanceEntry, ___geometryPoolHandle) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::AccelStructInstances_InstanceEntry, ___indexInInstanceBuffer) == 0x14, "Offset mismatch!");
@@ -260,6 +263,7 @@ static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::AccelStructI
 
 static_assert(sizeof(::UnityEngine::Rendering::UnifiedRayTracing::AccelStructInstances_InstanceEntry) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UnifiedRayTracing
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -314,8 +318,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::UnifiedRayTracing::AccelStructInstances___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UnifiedRayTracing
 // Dependencies System.Object
 namespace UnityEngine::Rendering::UnifiedRayTracing {
@@ -504,6 +510,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::AccelStructInstances, ___m_GeometryPool) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::AccelStructInstances, ___m_InstanceBuffer) == 0x18, "Offset mismatch!");
@@ -516,4 +523,5 @@ static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::AccelStructI
 
 static_assert(sizeof(::UnityEngine::Rendering::UnifiedRayTracing::AccelStructInstances) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UnifiedRayTracing

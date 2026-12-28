@@ -137,10 +137,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DownloadSongConsoleCommand_AssetLookup, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::DownloadSongConsoleCommand_AssetLookup) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies BeatmapLevelDataVersion, DownloadSongConsoleCommand::AssetLookup, EntitlementStatus, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>,
@@ -233,6 +235,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DownloadSongConsoleCommand__ExecuteAsync_d__12, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DownloadSongConsoleCommand__ExecuteAsync_d__12, __t__builder) == 0x8, "Offset mismatch!");
@@ -259,6 +262,7 @@ static_assert(offsetof(::GlobalNamespace::DownloadSongConsoleCommand__ExecuteAsy
 
 static_assert(sizeof(::GlobalNamespace::DownloadSongConsoleCommand__ExecuteAsync_d__12) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies DownloadSongConsoleCommand::AssetLookup, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>,
@@ -322,6 +326,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DownloadSongConsoleCommand__FindAssetByBundleNameAsync_d__13, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DownloadSongConsoleCommand__FindAssetByBundleNameAsync_d__13, __t__builder) == 0x8, "Offset mismatch!");
@@ -334,6 +339,7 @@ static_assert(offsetof(::GlobalNamespace::DownloadSongConsoleCommand__FindAssetB
 
 static_assert(sizeof(::GlobalNamespace::DownloadSongConsoleCommand__FindAssetByBundleNameAsync_d__13) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [UsedImplicitly]
 // Dependencies ConsoleCommandBase
@@ -455,6 +461,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DownloadSongConsoleCommand, ____beatmapLevelsModel) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DownloadSongConsoleCommand, ____downloadError) == 0x40, "Offset mismatch!");
@@ -465,4 +472,5 @@ static_assert(offsetof(::GlobalNamespace::DownloadSongConsoleCommand, ____levelI
 
 static_assert(sizeof(::GlobalNamespace::DownloadSongConsoleCommand) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

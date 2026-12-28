@@ -221,6 +221,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Internal::ColumnResizer, ___m_Start) == 0x24, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Internal::ColumnResizer, ___m_Active) == 0x2c, "Offset mismatch!");
@@ -239,4 +240,5 @@ static_assert(offsetof(::UnityEngine::UIElements::Internal::ColumnResizer, ____p
 
 static_assert(sizeof(::UnityEngine::UIElements::Internal::ColumnResizer) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Internal

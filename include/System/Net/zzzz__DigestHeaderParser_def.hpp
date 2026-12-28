@@ -139,6 +139,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::DigestHeaderParser, ___header) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::DigestHeaderParser, ___length) == 0x18, "Offset mismatch!");
@@ -149,4 +150,5 @@ static_assert(offsetof(::System::Net::DigestHeaderParser, ___values) == 0x20, "O
 
 static_assert(sizeof(::System::Net::DigestHeaderParser) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

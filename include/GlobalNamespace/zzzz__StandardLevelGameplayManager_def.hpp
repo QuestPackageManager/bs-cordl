@@ -138,10 +138,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::StandardLevelGameplayManager_InitData, ___continueGameplayWith0Energy) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::StandardLevelGameplayManager_InitData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -209,10 +211,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::StandardLevelGameplayManager_GameState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::StandardLevelGameplayManager_GameState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -326,6 +330,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::StandardLevelGameplayManager__Start_d__27, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::StandardLevelGameplayManager__Start_d__27, _____2__current) == 0x18, "Offset mismatch!");
@@ -334,6 +339,7 @@ static_assert(offsetof(::GlobalNamespace::StandardLevelGameplayManager__Start_d_
 
 static_assert(sizeof(::GlobalNamespace::StandardLevelGameplayManager__Start_d__27) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/StandardLevelGameplayManager")]
 // Dependencies LevelCompletionResultsBase::LevelEndStateType, StandardLevelGameplayManager::GameState, UnityEngine.MonoBehaviour
@@ -647,6 +653,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::StandardLevelGameplayManager, ____gameScenesManager) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::StandardLevelGameplayManager, ____gameSongController) == 0x28, "Offset mismatch!");
@@ -679,4 +686,5 @@ static_assert(offsetof(::GlobalNamespace::StandardLevelGameplayManager, ____preP
 
 static_assert(sizeof(::GlobalNamespace::StandardLevelGameplayManager) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

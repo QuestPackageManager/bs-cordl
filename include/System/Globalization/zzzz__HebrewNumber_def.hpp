@@ -132,10 +132,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::HebrewNumber_HebrewToken, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Globalization::HebrewNumber_HebrewToken) == 0x2, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization
 // Dependencies System.Globalization.HebrewNumber::HebrewToken
 namespace System::Globalization {
@@ -170,12 +172,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::HebrewNumber_HebrewValue, token) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Globalization::HebrewNumber_HebrewValue, value) == 0x2, "Offset mismatch!");
 
 static_assert(sizeof(::System::Globalization::HebrewNumber_HebrewValue) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization
 // Dependencies
 namespace System::Globalization {
@@ -295,10 +299,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::HebrewNumber_HS, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Globalization::HebrewNumber_HS) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization
 // Dependencies System.Globalization.HebrewNumber::HS, System.Globalization.HebrewNumber::HebrewValue, System.Object
 namespace System::Globalization {
@@ -363,6 +369,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Globalization::HebrewNumber) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization

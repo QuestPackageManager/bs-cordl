@@ -103,10 +103,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Net::Security::Private::CallbackHelpers___c__DisplayClass0_0, ___callback) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Net::Security::Private::CallbackHelpers___c__DisplayClass0_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Net::Security::Private
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -157,10 +159,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Net::Security::Private::CallbackHelpers___c__DisplayClass6_0, ___callback) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Net::Security::Private::CallbackHelpers___c__DisplayClass6_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Net::Security::Private
 // Dependencies System.Object
 namespace Mono::Net::Security::Private {
@@ -199,6 +203,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Net::Security::Private::CallbackHelpers) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Net::Security::Private

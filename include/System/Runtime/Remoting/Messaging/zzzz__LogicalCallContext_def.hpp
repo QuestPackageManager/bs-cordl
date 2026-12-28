@@ -94,10 +94,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Remoting::Messaging::LogicalCallContext_Reader, m_ctx) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::Remoting::Messaging::LogicalCallContext_Reader) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Remoting::Messaging
 // [ComVisible(true)]
 // Dependencies System.Object
@@ -249,6 +251,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Remoting::Messaging::LogicalCallContext, ___m_Datastore) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Remoting::Messaging::LogicalCallContext, ___m_RemotingData) == 0x18, "Offset mismatch!");
@@ -261,4 +264,5 @@ static_assert(offsetof(::System::Runtime::Remoting::Messaging::LogicalCallContex
 
 static_assert(sizeof(::System::Runtime::Remoting::Messaging::LogicalCallContext) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Remoting::Messaging

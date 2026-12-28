@@ -60,8 +60,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::SpawnRotationChevron_Pool) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies LightWithIdMonoBehaviour, TubeBloomPrePassLight, UnityEngine.Color
 namespace GlobalNamespace {
@@ -143,6 +145,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SpawnRotationChevron, ____lights) == 0x40, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SpawnRotationChevron, ____color) == 0x48, "Offset mismatch!");
@@ -151,4 +154,5 @@ static_assert(offsetof(::GlobalNamespace::SpawnRotationChevron, ____lightAmount)
 
 static_assert(sizeof(::GlobalNamespace::SpawnRotationChevron) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

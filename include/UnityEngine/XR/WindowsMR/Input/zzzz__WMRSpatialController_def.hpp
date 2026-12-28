@@ -486,6 +486,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::WindowsMR::Input::WMRSpatialController, ____joystick_k__BackingField) == 0x1a8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::WindowsMR::Input::WMRSpatialController, ____touchpad_k__BackingField) == 0x1b0, "Offset mismatch!");
@@ -522,4 +523,5 @@ static_assert(offsetof(::UnityEngine::XR::WindowsMR::Input::WMRSpatialController
 
 static_assert(sizeof(::UnityEngine::XR::WindowsMR::Input::WMRSpatialController) == 0x230, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::WindowsMR::Input

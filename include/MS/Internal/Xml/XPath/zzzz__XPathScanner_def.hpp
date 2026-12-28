@@ -191,10 +191,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::MS::Internal::Xml::XPath::XPathScanner_LexKind, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::MS::Internal::Xml::XPath::XPathScanner_LexKind) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace MS::Internal::Xml::XPath
 // Dependencies MS.Internal.Xml.XPath.XPathScanner::LexKind, System.Object, System.Xml.XmlCharType
 namespace MS::Internal::Xml::XPath {
@@ -411,6 +413,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::MS::Internal::Xml::XPath::XPathScanner, ____xpathExpr) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::MS::Internal::Xml::XPath::XPathScanner, ____xpathExprIndex) == 0x18, "Offset mismatch!");
@@ -433,4 +436,5 @@ static_assert(offsetof(::MS::Internal::Xml::XPath::XPathScanner, ____xmlCharType
 
 static_assert(sizeof(::MS::Internal::Xml::XPath::XPathScanner) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace MS::Internal::Xml::XPath

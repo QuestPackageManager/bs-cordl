@@ -105,8 +105,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Hierarchy::Hierarchy_BindingsMarshaller) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Hierarchy
 // [VisibleToOtherModules(new[] { "UnityEngine.HierarchyModule" })]
 // Dependencies System.MulticastDelegate
@@ -144,8 +146,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Hierarchy::Hierarchy_HandlerCreatedEventHandler) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Hierarchy
 // [RequiredByNativeCode]
 // [NativeHeader("Modules/HierarchyCore/Public/HierarchyNodeTypeHandlerBase.h")]
@@ -444,6 +448,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Hierarchy::Hierarchy, ___m_Ptr) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Hierarchy::Hierarchy, ___m_RootPtr) == 0x18, "Offset mismatch!");
@@ -456,4 +461,5 @@ static_assert(offsetof(::Unity::Hierarchy::Hierarchy, ___HandlerCreated) == 0x30
 
 static_assert(sizeof(::Unity::Hierarchy::Hierarchy) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Hierarchy

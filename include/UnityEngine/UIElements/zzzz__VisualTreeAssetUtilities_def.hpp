@@ -229,6 +229,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAssetUtilities__EnumerateEnclosingNamespaces_d__0, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAssetUtilities__EnumerateEnclosingNamespaces_d__0, _____2__current) == 0x18, "Offset mismatch!");
@@ -245,6 +246,7 @@ static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAssetUtilities__Enum
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualTreeAssetUtilities__EnumerateEnclosingNamespaces_d__0) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [Extension]
 // [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule" })]
@@ -286,6 +288,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::VisualTreeAssetUtilities) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

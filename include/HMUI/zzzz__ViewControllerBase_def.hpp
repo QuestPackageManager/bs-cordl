@@ -82,8 +82,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::HMUI::ViewControllerBase_DidActivateDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies System.MulticastDelegate
 namespace HMUI {
@@ -126,8 +128,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::HMUI::ViewControllerBase_DidDeactivateDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies UnityEngine.MonoBehaviour
 namespace HMUI {
@@ -213,10 +217,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ViewControllerBase, ___didActivateEvent) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ViewControllerBase, ___didDeactivateEvent) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::ViewControllerBase) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

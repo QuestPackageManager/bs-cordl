@@ -81,10 +81,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerConnectedPlayerObstacleController_Pool, ____settingsManager) == 0x40, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerConnectedPlayerObstacleController_Pool) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ObstacleController
 namespace GlobalNamespace {
@@ -138,8 +140,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerConnectedPlayerObstacleController, ____multiplayerConnectedPlayerObstacleClippingController) == 0x138, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerConnectedPlayerObstacleController) == 0x140, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

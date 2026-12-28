@@ -977,6 +977,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalCameraData, ___m_ViewMatrix) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalCameraData, ___m_ProjectionMatrix) == 0x50, "Offset mismatch!");
@@ -1099,4 +1100,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalCameraData,
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalCameraData) == 0x248, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

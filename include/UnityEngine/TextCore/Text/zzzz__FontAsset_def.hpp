@@ -185,8 +185,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::TextCore::Text::FontAsset___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::Text
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -237,10 +239,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::Text::FontAsset___c__DisplayClass231_0, ___successfullyAddedGlyphIndices) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::TextCore::Text::FontAsset___c__DisplayClass231_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::Text
 // [NativeHeader("Modules/TextCoreTextEngine/Native/FontAsset.h")]
 // [ExcludeFromPreset]
@@ -1751,6 +1755,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::Text::FontAsset, ___m_SourceFontFileGUID) == 0x40, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::Text::FontAsset, ___m_fontAssetCreationEditorSettings) == 0x48, "Offset mismatch!");
@@ -1853,4 +1858,5 @@ static_assert(offsetof(::UnityEngine::TextCore::Text::FontAsset, ___m_IsClone) =
 
 static_assert(sizeof(::UnityEngine::TextCore::Text::FontAsset) == 0x218, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::Text

@@ -125,6 +125,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::Scan, ___shaderScan) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::Scan, ___kernelScan) == 0x18, "Offset mismatch!");
@@ -135,4 +136,5 @@ static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::Scan, ___kernelRedu
 
 static_assert(sizeof(::UnityEngine::Rendering::RadeonRays::Scan) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::RadeonRays

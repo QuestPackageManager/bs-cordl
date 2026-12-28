@@ -213,10 +213,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerController_State, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerController_State) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -268,8 +270,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::MultiplayerController___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -331,12 +335,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerController___c__DisplayClass45_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerController___c__DisplayClass45_0, ___introAnimationStartSyncTime) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerController___c__DisplayClass45_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies MultiplayerPlayerStartState, System.Object
@@ -474,6 +480,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerController__PerformSongStartSync_d__39, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerController__PerformSongStartSync_d__39, _____2__current) == 0x18, "Offset mismatch!");
@@ -486,6 +493,7 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerController__PerformSongStar
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerController__PerformSongStartSync_d__39) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies MultiplayerController::State, MultiplayerPlayerStartState, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -944,6 +952,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerController, ____loadingEnvironment) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerController, ____multiplayerLevelSceneSetupData) == 0x28, "Offset mismatch!");
@@ -994,4 +1003,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerController, ____timeoutGetG
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerController) == 0xd8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

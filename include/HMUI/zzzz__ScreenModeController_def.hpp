@@ -114,6 +114,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ScreenModeController, ____curvedCanvases) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ScreenModeController, ____vrPlatformHelper) == 0x28, "Offset mismatch!");
@@ -124,4 +125,5 @@ static_assert(offsetof(::HMUI::ScreenModeController, ____transform) == 0x38, "Of
 
 static_assert(sizeof(::HMUI::ScreenModeController) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

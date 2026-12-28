@@ -132,6 +132,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::ForwardAxis, ____topNode) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::ForwardAxis, ____rootNode) == 0x18, "Offset mismatch!");
@@ -144,4 +145,5 @@ static_assert(offsetof(::System::Xml::Schema::ForwardAxis, ____isSelfAxis) == 0x
 
 static_assert(sizeof(::System::Xml::Schema::ForwardAxis) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema

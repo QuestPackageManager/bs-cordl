@@ -60,8 +60,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::TMPro::FloatTween_FloatTweenCallback) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies
 namespace TMPro {
@@ -158,6 +160,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::FloatTween, m_Target) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::FloatTween, m_StartValue) == 0x8, "Offset mismatch!");
@@ -170,4 +173,5 @@ static_assert(offsetof(::TMPro::FloatTween, m_IgnoreTimeScale) == 0x14, "Offset 
 
 static_assert(sizeof(::TMPro::FloatTween) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

@@ -107,12 +107,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Multiplier::WTauNafMultiplier_WTauNafCallback, ___m_p) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Multiplier::WTauNafMultiplier_WTauNafCallback, ___m_a) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::Multiplier::WTauNafMultiplier_WTauNafCallback) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC::Multiplier
 // Dependencies Org.BouncyCastle.Math.EC.Multiplier.AbstractECMultiplier
 namespace Org::BouncyCastle::Math::EC::Multiplier {
@@ -165,6 +167,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::Multiplier::WTauNafMultiplier) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC::Multiplier

@@ -155,6 +155,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapCallbacksController_InitData, ___beatmapData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapCallbacksController_InitData, ___startFilterTime) == 0x18, "Offset mismatch!");
@@ -163,6 +164,7 @@ static_assert(offsetof(::GlobalNamespace::BeatmapCallbacksController_InitData, _
 
 static_assert(sizeof(::GlobalNamespace::BeatmapCallbacksController_InitData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -232,8 +234,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::BeatmapCallbacksController_CallCallbacksBehavior) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -293,10 +297,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapCallbacksController_CallCallbacksBehaviorWithLastState, ____replayState) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BeatmapCallbacksController_CallCallbacksBehaviorWithLastState) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapDataItem, System.Object
 namespace GlobalNamespace {
@@ -548,6 +554,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapCallbacksController, ___willStartProcessingCallbacksThisFrameEvent) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapCallbacksController, ___didProcessAllCallbacksThisFrameEvent) == 0x18, "Offset mismatch!");
@@ -570,4 +577,5 @@ static_assert(offsetof(::GlobalNamespace::BeatmapCallbacksController, ____proces
 
 static_assert(sizeof(::GlobalNamespace::BeatmapCallbacksController) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

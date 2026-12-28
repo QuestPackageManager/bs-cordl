@@ -103,6 +103,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::LoopAndDelay_InputProperties, ___LoopCount) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::VFX::LoopAndDelay_InputProperties, ___LoopDuration) == 0x14, "Offset mismatch!");
@@ -111,6 +112,7 @@ static_assert(offsetof(::UnityEngine::VFX::LoopAndDelay_InputProperties, ___Dela
 
 static_assert(sizeof(::UnityEngine::VFX::LoopAndDelay_InputProperties) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX
 // Dependencies UnityEngine.VFX.VFXSpawnerCallbacks
 namespace UnityEngine::VFX {
@@ -212,6 +214,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::LoopAndDelay, ___m_LoopMaxCount) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::VFX::LoopAndDelay, ___m_LoopCurrentIndex) == 0x1c, "Offset mismatch!");
@@ -220,4 +223,5 @@ static_assert(offsetof(::UnityEngine::VFX::LoopAndDelay, ___m_WaitingForTotalTim
 
 static_assert(sizeof(::UnityEngine::VFX::LoopAndDelay) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX

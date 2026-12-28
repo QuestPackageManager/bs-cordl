@@ -121,6 +121,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboardHands_HandBoneMapping, LeftHandTransform) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboardHands_HandBoneMapping, LeftPresenceTransform) == 0x8, "Offset mismatch!");
@@ -137,6 +138,7 @@ static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboardHands_HandBoneMappin
 
 static_assert(sizeof(::GlobalNamespace::OVRTrackedKeyboardHands_HandBoneMapping) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -168,12 +170,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboardHands_TrackedKeyboardHandsVisibilityChangedEvent, leftVisible) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboardHands_TrackedKeyboardHandsVisibilityChangedEvent, rightVisible) == 0x1, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRTrackedKeyboardHands_TrackedKeyboardHandsVisibilityChangedEvent) == 0x2, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Feature((Meta.XR.Util.Feature)8)]
 // [HelpURL("https://developer.oculus.com/documentation/unity/tk-overview/")]
@@ -649,6 +653,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboardHands, ___LeftHandPresence) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboardHands, ___RightHandPresence) == 0x28, "Offset mismatch!");
@@ -705,4 +710,5 @@ static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboardHands, ___keyboardSc
 
 static_assert(sizeof(::GlobalNamespace::OVRTrackedKeyboardHands) == 0xe0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

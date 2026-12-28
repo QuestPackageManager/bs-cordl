@@ -93,8 +93,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TabDragLocationPreview, ___m_Preview) == 0x2c8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::TabDragLocationPreview) == 0x2d0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

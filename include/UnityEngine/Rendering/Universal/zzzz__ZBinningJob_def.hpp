@@ -112,6 +112,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ZBinningJob, bins) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ZBinningJob, minMaxZs) == 0x10, "Offset mismatch!");
@@ -136,4 +137,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::ZBinningJob, isOrtho
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::ZBinningJob) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

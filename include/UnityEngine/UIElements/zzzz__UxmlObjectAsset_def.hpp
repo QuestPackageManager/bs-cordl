@@ -101,10 +101,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UxmlObjectAsset, ___m_ParentId) == 0x58, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UxmlObjectAsset, ___m_IsField) == 0x5c, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::UxmlObjectAsset) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

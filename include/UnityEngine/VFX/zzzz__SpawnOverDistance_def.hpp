@@ -113,6 +113,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::SpawnOverDistance_InputProperties, ___Position) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::VFX::SpawnOverDistance_InputProperties, ___RatePerUnit) == 0x1c, "Offset mismatch!");
@@ -123,6 +124,7 @@ static_assert(offsetof(::UnityEngine::VFX::SpawnOverDistance_InputProperties, __
 
 static_assert(sizeof(::UnityEngine::VFX::SpawnOverDistance_InputProperties) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX
 // Dependencies UnityEngine.VFX.VFXSpawnerCallbacks, UnityEngine.Vector3
 namespace UnityEngine::VFX {
@@ -221,8 +223,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::SpawnOverDistance, ___m_OldPosition) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::VFX::SpawnOverDistance) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX

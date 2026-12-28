@@ -110,10 +110,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::VisualEffectControlTrack_ReinitMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::VFX::VisualEffectControlTrack_ReinitMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -165,8 +167,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::VFX::VisualEffectControlTrack___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX
 // [TrackColor(0.5990566, 0.9038978, 1)]
 // [TrackClipType(typeof(UnityEngine.VFX.VisualEffectControlClip))]
@@ -250,10 +254,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::VisualEffectControlTrack, ___m_VFXVersion) == 0xa0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::VFX::VisualEffectControlTrack, ___reinit) == 0xa4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::VFX::VisualEffectControlTrack) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX

@@ -159,6 +159,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::BoneWeight, m_Weight0) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::BoneWeight, m_Weight1) == 0x4, "Offset mismatch!");
@@ -177,4 +178,5 @@ static_assert(offsetof(::UnityEngine::BoneWeight, m_BoneIndex3) == 0x1c, "Offset
 
 static_assert(sizeof(::UnityEngine::BoneWeight) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

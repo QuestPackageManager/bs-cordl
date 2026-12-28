@@ -97,8 +97,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::GUIStyle_BindingsMarshaller) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [RequiredByNativeCode]
 // [NativeHeader("Modules/IMGUI/GUIStyle.bindings.h")]
@@ -654,6 +656,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::GUIStyle, ___m_Ptr) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::GUIStyle, ___m_Normal) == 0x18, "Offset mismatch!");
@@ -684,4 +687,5 @@ static_assert(offsetof(::UnityEngine::GUIStyle, ___m_Name) == 0x78, "Offset mism
 
 static_assert(sizeof(::UnityEngine::GUIStyle) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

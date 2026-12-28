@@ -114,10 +114,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CellInfo_NetworkPlayersTableView_CellType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::CellInfo_NetworkPlayersTableView_CellType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies NetworkPlayersTableView::CellInfo::CellType, System.Object
 namespace GlobalNamespace {
@@ -201,6 +203,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NetworkPlayersTableView_CellInfo, ___type) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::NetworkPlayersTableView_CellInfo, ___headerString) == 0x18, "Offset mismatch!");
@@ -211,6 +214,7 @@ static_assert(offsetof(::GlobalNamespace::NetworkPlayersTableView_CellInfo, ___l
 
 static_assert(sizeof(::GlobalNamespace::NetworkPlayersTableView_CellInfo) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -397,6 +401,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NetworkPlayersTableView, ____tableView) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::NetworkPlayersTableView, ____playerCellPrefab) == 0x28, "Offset mismatch!");
@@ -417,4 +422,5 @@ static_assert(offsetof(::GlobalNamespace::NetworkPlayersTableView, ____selectedC
 
 static_assert(sizeof(::GlobalNamespace::NetworkPlayersTableView) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

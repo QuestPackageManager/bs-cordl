@@ -59,6 +59,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::GlyphValueRecord_Legacy, xPlacement) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::GlyphValueRecord_Legacy, yPlacement) == 0x4, "Offset mismatch!");
@@ -69,4 +70,5 @@ static_assert(offsetof(::TMPro::GlyphValueRecord_Legacy, yAdvance) == 0xc, "Offs
 
 static_assert(sizeof(::TMPro::GlyphValueRecord_Legacy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

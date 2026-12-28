@@ -90,12 +90,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionHelpViewController_MissionHelpGameObjectPair, ___missionHelp) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissionHelpViewController_MissionHelpGameObjectPair, ___gameObject) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MissionHelpViewController_MissionHelpGameObjectPair) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies HMUI.ViewController, MissionHelpViewController::MissionHelpGameObjectPair
 namespace GlobalNamespace {
@@ -204,6 +206,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionHelpViewController, ____okButton) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissionHelpViewController, ____missionHelpGameObjectPairs) == 0x80, "Offset mismatch!");
@@ -214,4 +217,5 @@ static_assert(offsetof(::GlobalNamespace::MissionHelpViewController, ____mission
 
 static_assert(sizeof(::GlobalNamespace::MissionHelpViewController) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

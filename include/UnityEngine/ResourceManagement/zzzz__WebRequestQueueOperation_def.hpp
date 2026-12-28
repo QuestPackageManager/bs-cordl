@@ -117,6 +117,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::WebRequestQueueOperation, ___m_Completed) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::WebRequestQueueOperation, ___Result) == 0x18, "Offset mismatch!");
@@ -127,4 +128,5 @@ static_assert(offsetof(::UnityEngine::ResourceManagement::WebRequestQueueOperati
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::WebRequestQueueOperation) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement

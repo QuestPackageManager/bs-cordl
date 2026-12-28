@@ -68,8 +68,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::Profiling::BundleOptions, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::Profiling::BundleOptions) == 0x2, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::Profiling

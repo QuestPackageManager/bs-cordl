@@ -101,10 +101,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerScoreDiffText_HorizontalPosition, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerScoreDiffText_HorizontalPosition) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -164,10 +166,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerScoreDiffText_State, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerScoreDiffText_State) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies MultiplayerScoreDiffText::State, UnityEngine.Color, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -392,6 +396,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerScoreDiffText, ____activeTextColor) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerScoreDiffText, ____normalBackgroundColor) == 0x30, "Offset mismatch!");
@@ -418,4 +423,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerScoreDiffText, ____onPlatfo
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerScoreDiffText) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

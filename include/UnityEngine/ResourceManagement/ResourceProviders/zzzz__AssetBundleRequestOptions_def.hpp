@@ -326,6 +326,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::AssetBundleRequestOptions, ___m_Hash) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::AssetBundleRequestOptions, ___m_Crc) == 0x18, "Offset mismatch!");
@@ -352,4 +353,5 @@ static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::Ass
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::ResourceProviders::AssetBundleRequestOptions) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::ResourceProviders

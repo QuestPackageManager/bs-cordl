@@ -173,6 +173,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::SafeSerializationManager, ___m_serializedStates) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Serialization::SafeSerializationManager, ___m_savedSerializationInfo) == 0x18, "Offset mismatch!");
@@ -185,4 +186,5 @@ static_assert(offsetof(::System::Runtime::Serialization::SafeSerializationManage
 
 static_assert(sizeof(::System::Runtime::Serialization::SafeSerializationManager) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization

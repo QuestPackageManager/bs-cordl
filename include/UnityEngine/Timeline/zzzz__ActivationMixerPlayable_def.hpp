@@ -120,6 +120,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::ActivationMixerPlayable, ___m_PostPlaybackState) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Timeline::ActivationMixerPlayable, ___m_BoundGameObjectInitialStateIsActive) == 0x14, "Offset mismatch!");
@@ -128,4 +129,5 @@ static_assert(offsetof(::UnityEngine::Timeline::ActivationMixerPlayable, ___m_Bo
 
 static_assert(sizeof(::UnityEngine::Timeline::ActivationMixerPlayable) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline

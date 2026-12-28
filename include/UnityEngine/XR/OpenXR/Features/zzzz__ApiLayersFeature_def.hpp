@@ -101,8 +101,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::ApiLayersFeature___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features
 // [CompilerGenerated]
 // Dependencies System.Object, System.Runtime.InteropServices.Architecture
@@ -152,10 +154,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::ApiLayersFeature___c__DisplayClass10_0, ___targetArchitecture) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::ApiLayersFeature___c__DisplayClass10_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features
 // Dependencies UnityEngine.XR.OpenXR.Features.OpenXRFeature
 namespace UnityEngine::XR::OpenXR::Features {
@@ -243,8 +247,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::ApiLayersFeature, ___m_ApiLayers) == 0x70, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::ApiLayersFeature) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features

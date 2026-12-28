@@ -162,10 +162,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugManager_UIMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugManager_UIMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.Rendering.DebugManager::UIMode
 namespace UnityEngine::Rendering {
@@ -232,12 +234,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugManager_UIState, ___mode) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugManager_UIState, ___m_Open) == 0x14, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugManager_UIState) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -312,8 +316,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::DebugManager___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -363,10 +369,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugManager___c__DisplayClass88_0, ___displayName) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugManager___c__DisplayClass88_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Nullable`1<T>, System.Object, UnityEngine.Rendering.DebugActionDesc, UnityEngine.Rendering.DebugActionState
 namespace UnityEngine::Rendering {
@@ -854,6 +862,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugManager, ___m_DebugActions) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugManager, ___m_DebugActionStates) == 0x18, "Offset mismatch!");
@@ -890,4 +899,5 @@ static_assert(offsetof(::UnityEngine::Rendering::DebugManager, ___m_RootUIPersis
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugManager) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

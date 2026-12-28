@@ -157,6 +157,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MainEffectPostRenderPass_PassData, ___effectContainer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MainEffectPostRenderPass_PassData, ___fadeValue) == 0x18, "Offset mismatch!");
@@ -171,6 +172,7 @@ static_assert(offsetof(::GlobalNamespace::MainEffectPostRenderPass_PassData, ___
 
 static_assert(sizeof(::GlobalNamespace::MainEffectPostRenderPass_PassData) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -240,8 +242,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::MainEffectPostRenderPass___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.Rendering.Universal.ScriptableRenderPass
 namespace GlobalNamespace {
@@ -288,6 +292,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::MainEffectPostRenderPass) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

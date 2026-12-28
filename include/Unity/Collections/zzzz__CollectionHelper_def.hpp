@@ -134,8 +134,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::CollectionHelper_LongDoubleUnion) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [BurstCompile]
 // Dependencies
@@ -172,8 +174,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::CollectionHelper_DummyJob) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [GenerateTestsForBurstCompatibility]
 // Dependencies System.IEquatable`1<T>, System.Object, Unity.Collections.AllocatorManager::IAllocator
@@ -375,6 +379,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::CollectionHelper) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections

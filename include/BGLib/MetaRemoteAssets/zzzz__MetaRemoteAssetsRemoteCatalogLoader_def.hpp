@@ -101,8 +101,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BGLib::MetaRemoteAssets::MetaRemoteAssetsRemoteCatalogLoader___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::MetaRemoteAssets
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -153,6 +155,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::MetaRemoteAssets::MetaRemoteAssetsRemoteCatalogLoader__LoadRemoteCatalogAsync_d__0, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::MetaRemoteAssets::MetaRemoteAssetsRemoteCatalogLoader__LoadRemoteCatalogAsync_d__0, __t__builder) == 0x8, "Offset mismatch!");
@@ -161,6 +164,7 @@ static_assert(offsetof(::BGLib::MetaRemoteAssets::MetaRemoteAssetsRemoteCatalogL
 
 static_assert(sizeof(::BGLib::MetaRemoteAssets::MetaRemoteAssetsRemoteCatalogLoader__LoadRemoteCatalogAsync_d__0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::MetaRemoteAssets
 // Dependencies System.Object
 namespace BGLib::MetaRemoteAssets {
@@ -209,6 +213,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BGLib::MetaRemoteAssets::MetaRemoteAssetsRemoteCatalogLoader) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::MetaRemoteAssets

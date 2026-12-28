@@ -95,10 +95,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Gizmo::DebugGizmos_ColorScope, _savedColor) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Gizmo::DebugGizmos_ColorScope) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::Gizmo
 // [ExecuteAlways]
 // Dependencies UnityEngine.Color, UnityEngine.MonoBehaviour
@@ -317,6 +319,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Gizmo::DebugGizmos, ____points) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Gizmo::DebugGizmos, ____colors) == 0x28, "Offset mismatch!");
@@ -329,4 +332,5 @@ static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Gizmo::DebugGizmos, ____po
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Gizmo::DebugGizmos) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::Gizmo

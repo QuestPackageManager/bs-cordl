@@ -148,6 +148,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Binding, ___m_Dirty) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Binding, ___m_UpdateTrigger) == 0x14, "Offset mismatch!");
@@ -156,4 +157,5 @@ static_assert(offsetof(::UnityEngine::UIElements::Binding, ____property_k__Backi
 
 static_assert(sizeof(::UnityEngine::UIElements::Binding) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

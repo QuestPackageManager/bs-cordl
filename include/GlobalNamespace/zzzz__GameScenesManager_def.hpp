@@ -327,10 +327,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameScenesManager_SceneTransitionType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::GameScenesManager_SceneTransitionType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -402,12 +404,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameScenesManager_ScenesStackData, ___sceneNames) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameScenesManager_ScenesStackData, ____container_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::GameScenesManager_ScenesStackData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -467,10 +471,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameScenesManager_ScenePresentType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::GameScenesManager_ScenePresentType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -526,10 +532,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameScenesManager_SceneDismissType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::GameScenesManager_SceneDismissType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -584,8 +592,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::GameScenesManager___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -635,10 +645,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass46_0, ___tcs) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::GameScenesManager___c__DisplayClass46_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -728,6 +740,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass47_0, ___scenesStackData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass47_0, ___scenesTransitionSetupData) == 0x18, "Offset mismatch!");
@@ -738,6 +751,7 @@ static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass47_
 
 static_assert(sizeof(::GlobalNamespace::GameScenesManager___c__DisplayClass47_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -799,12 +813,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass48_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass48_0, ___finishCallback) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::GameScenesManager___c__DisplayClass48_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -854,10 +870,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass49_0, ___tcs) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::GameScenesManager___c__DisplayClass49_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -991,6 +1009,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass50_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass50_0, ___scenesTransitionSetupData) == 0x18, "Offset mismatch!");
@@ -1007,6 +1026,7 @@ static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass50_
 
 static_assert(sizeof(::GlobalNamespace::GameScenesManager___c__DisplayClass50_0) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1148,6 +1168,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass51_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass51_0, ___scenesTransitionSetupData) == 0x18, "Offset mismatch!");
@@ -1166,6 +1187,7 @@ static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass51_
 
 static_assert(sizeof(::GlobalNamespace::GameScenesManager___c__DisplayClass51_0) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1255,6 +1277,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass52_0, ___scenesStackData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass52_0, ___scenesTransitionSetupData) == 0x18, "Offset mismatch!");
@@ -1265,6 +1288,7 @@ static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass52_
 
 static_assert(sizeof(::GlobalNamespace::GameScenesManager___c__DisplayClass52_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1341,6 +1365,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass53_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass53_0, ___finishCallback) == 0x18, "Offset mismatch!");
@@ -1349,6 +1374,7 @@ static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass53_
 
 static_assert(sizeof(::GlobalNamespace::GameScenesManager___c__DisplayClass53_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1423,6 +1449,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass54_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass54_0, ___scenesTransitionSetupData) == 0x18, "Offset mismatch!");
@@ -1431,6 +1458,7 @@ static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass54_
 
 static_assert(sizeof(::GlobalNamespace::GameScenesManager___c__DisplayClass54_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1505,6 +1533,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass55_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass55_0, ___scenesTransitionSetupData) == 0x18, "Offset mismatch!");
@@ -1513,6 +1542,7 @@ static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass55_
 
 static_assert(sizeof(::GlobalNamespace::GameScenesManager___c__DisplayClass55_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1562,10 +1592,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameScenesManager___c__DisplayClass63_0, ___task) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::GameScenesManager___c__DisplayClass63_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1691,6 +1723,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameScenesManager__LoadOneScene_d__58, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameScenesManager__LoadOneScene_d__58, _____2__current) == 0x18, "Offset mismatch!");
@@ -1701,6 +1734,7 @@ static_assert(offsetof(::GlobalNamespace::GameScenesManager__LoadOneScene_d__58,
 
 static_assert(sizeof(::GlobalNamespace::GameScenesManager__LoadOneScene_d__58) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies GameScenesManager::SceneDismissType, GameScenesManager::ScenePresentType, System.Object, UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle`1<TObject>,
@@ -2032,6 +2066,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameScenesManager__ScenesTransitionCoroutine_d__60, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameScenesManager__ScenesTransitionCoroutine_d__60, _____2__current) == 0x18, "Offset mismatch!");
@@ -2074,6 +2109,7 @@ static_assert(offsetof(::GlobalNamespace::GameScenesManager__ScenesTransitionCor
 
 static_assert(sizeof(::GlobalNamespace::GameScenesManager__ScenesTransitionCoroutine_d__60) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -2199,6 +2235,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameScenesManager__UnloadOneScene_d__59, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameScenesManager__UnloadOneScene_d__59, _____2__current) == 0x18, "Offset mismatch!");
@@ -2209,6 +2246,7 @@ static_assert(offsetof(::GlobalNamespace::GameScenesManager__UnloadOneScene_d__5
 
 static_assert(sizeof(::GlobalNamespace::GameScenesManager__UnloadOneScene_d__59) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -2334,6 +2372,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameScenesManager__WaitUntilTaskCompleted_d__63, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameScenesManager__WaitUntilTaskCompleted_d__63, _____2__current) == 0x18, "Offset mismatch!");
@@ -2344,6 +2383,7 @@ static_assert(offsetof(::GlobalNamespace::GameScenesManager__WaitUntilTaskComple
 
 static_assert(sizeof(::GlobalNamespace::GameScenesManager__WaitUntilTaskCompleted_d__63) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies GameScenesManager::SceneTransitionType, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -2795,6 +2835,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameScenesManager, ____zenjectSceneLoader) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameScenesManager, ___transitionDidStartEvent) == 0x28, "Offset mismatch!");
@@ -2819,4 +2860,5 @@ static_assert(offsetof(::GlobalNamespace::GameScenesManager, ____preloadedSceneO
 
 static_assert(sizeof(::GlobalNamespace::GameScenesManager) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

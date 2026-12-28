@@ -252,8 +252,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::LightCookieManager_ShaderProperty) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies
 namespace UnityEngine::Rendering::Universal {
@@ -313,10 +315,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::LightCookieManager_LightCookieShaderFormat, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::LightCookieManager_LightCookieShaderFormat) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies UnityEngine.Experimental.Rendering.GraphicsFormat, UnityEngine.Vector2Int
 namespace UnityEngine::Rendering::Universal {
@@ -358,12 +362,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Settings_LightCookieManager_AtlasSettings, resolution) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Settings_LightCookieManager_AtlasSettings, format) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Settings_LightCookieManager_AtlasSettings) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies UnityEngine.Rendering.Universal.LightCookieManager::Settings::AtlasSettings
 namespace UnityEngine::Rendering::Universal {
@@ -408,6 +414,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::LightCookieManager_Settings, atlas) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::LightCookieManager_Settings, maxAdditionalLights) == 0xc, "Offset mismatch!");
@@ -418,6 +425,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::LightCookieManager_S
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::LightCookieManager_Settings) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -465,8 +473,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::LightCookieMapping_LightCookieManager___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies
 namespace UnityEngine::Rendering::Universal {
@@ -525,6 +535,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::LightCookieManager_LightCookieMapping, visibleLightIndex) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::LightCookieManager_LightCookieMapping, lightBufferIndex) == 0x2, "Offset mismatch!");
@@ -533,6 +544,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::LightCookieManager_L
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::LightCookieManager_LightCookieMapping) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [IsReadOnly]
 // [DefaultMember("Item")]
@@ -659,12 +671,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::LightCookieManager_WorkMemory, ___lightMappings) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::LightCookieManager_WorkMemory, ___uvRects) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::LightCookieManager_WorkMemory) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Matrix4x4, UnityEngine.Rendering.Universal.ShaderBitArray, UnityEngine.Vector4
 namespace UnityEngine::Rendering::Universal {
@@ -868,6 +882,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::LightCookieManager_LightCookieShaderData, ___m_Size) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::LightCookieManager_LightCookieShaderData, ___m_UseStructuredBuffer) == 0x14, "Offset mismatch!");
@@ -890,6 +905,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::LightCookieManager_L
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::LightCookieManager_LightCookieShaderData) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Matrix4x4, UnityEngine.Rendering.Universal.LightCookieManager::Settings
 namespace UnityEngine::Rendering::Universal {
@@ -1152,6 +1168,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::LightCookieManager, ___m_AdditionalLightsCookieAtlas) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::LightCookieManager, ___m_AdditionalLightsCookieShaderData) == 0x18, "Offset mismatch!");
@@ -1172,4 +1189,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::LightCookieManager, 
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::LightCookieManager) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

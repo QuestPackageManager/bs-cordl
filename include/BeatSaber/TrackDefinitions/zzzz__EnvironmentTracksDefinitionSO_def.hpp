@@ -136,10 +136,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::TrackDefinitions::EnvironmentTracksDefinitionSO_BasicEventTrackPage, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::TrackDefinitions::EnvironmentTracksDefinitionSO_BasicEventTrackPage) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::TrackDefinitions
 // [NullableContext(0)]
 // Dependencies
@@ -200,10 +202,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::TrackDefinitions::EnvironmentTracksDefinitionSO_OverrideDefaultLightAxis, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::TrackDefinitions::EnvironmentTracksDefinitionSO_OverrideDefaultLightAxis) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::TrackDefinitions
 // [Nullable(0)]
 // Dependencies BasicBeatmapEventType, BeatSaber.TrackDefinitions.DataModels.TrackToolbarType, BeatSaber.TrackDefinitions.EnvironmentTracksDefinitionSO::BasicEventTrackPage, System.Object
@@ -329,6 +333,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::TrackDefinitions::EnvironmentTracksDefinitionSO_BasicEventTrackInfo, ____trackName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::TrackDefinitions::EnvironmentTracksDefinitionSO_BasicEventTrackInfo, ____beatmapEventType) == 0x18, "Offset mismatch!");
@@ -341,6 +346,7 @@ static_assert(offsetof(::BeatSaber::TrackDefinitions::EnvironmentTracksDefinitio
 
 static_assert(sizeof(::BeatSaber::TrackDefinitions::EnvironmentTracksDefinitionSO_BasicEventTrackInfo) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::TrackDefinitions
 // [Nullable(0)]
 // Dependencies System.Object
@@ -413,12 +419,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::TrackDefinitions::EnvironmentTracksDefinitionSO_EventBoxGroupPageInfo, ____eventBoxGroupPageName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::TrackDefinitions::EnvironmentTracksDefinitionSO_EventBoxGroupPageInfo, ____eventBoxGroupTrackInfos) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::TrackDefinitions::EnvironmentTracksDefinitionSO_EventBoxGroupPageInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::TrackDefinitions
 // [Nullable(0)]
 // Dependencies BeatSaber.TrackDefinitions.EnvironmentTracksDefinitionSO::OverrideDefaultLightAxis, LightGroupSO, System.Object
@@ -744,6 +752,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::TrackDefinitions::EnvironmentTracksDefinitionSO_EventBoxGroupTrackInfo, ____groupName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::TrackDefinitions::EnvironmentTracksDefinitionSO_EventBoxGroupTrackInfo, ____lightGroup) == 0x18, "Offset mismatch!");
@@ -776,6 +785,7 @@ static_assert(offsetof(::BeatSaber::TrackDefinitions::EnvironmentTracksDefinitio
 
 static_assert(sizeof(::BeatSaber::TrackDefinitions::EnvironmentTracksDefinitionSO_EventBoxGroupTrackInfo) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::TrackDefinitions
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -882,6 +892,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::TrackDefinitions::EnvironmentTracksDefinitionSO, ____environmentInfo) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::TrackDefinitions::EnvironmentTracksDefinitionSO, ____basicEventTrackInfos) == 0x20, "Offset mismatch!");
@@ -890,4 +901,5 @@ static_assert(offsetof(::BeatSaber::TrackDefinitions::EnvironmentTracksDefinitio
 
 static_assert(sizeof(::BeatSaber::TrackDefinitions::EnvironmentTracksDefinitionSO) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::TrackDefinitions

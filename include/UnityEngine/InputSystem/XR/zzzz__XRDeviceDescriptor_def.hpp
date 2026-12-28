@@ -132,6 +132,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::XR::XRDeviceDescriptor, ___deviceName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::XR::XRDeviceDescriptor, ___manufacturer) == 0x18, "Offset mismatch!");
@@ -146,4 +147,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::XR::XRDeviceDescriptor, ___in
 
 static_assert(sizeof(::UnityEngine::InputSystem::XR::XRDeviceDescriptor) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::XR

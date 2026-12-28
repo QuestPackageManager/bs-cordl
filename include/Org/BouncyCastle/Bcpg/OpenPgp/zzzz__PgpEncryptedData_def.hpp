@@ -130,6 +130,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpEncryptedData_TruncatedStream, ___inStr) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpEncryptedData_TruncatedStream, ___lookAhead) == 0x38, "Offset mismatch!");
@@ -140,6 +141,7 @@ static_assert(offsetof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpEncryptedData_Trun
 
 static_assert(sizeof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpEncryptedData_TruncatedStream) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Bcpg::OpenPgp
 // Dependencies System.Object
 namespace Org::BouncyCastle::Bcpg::OpenPgp {
@@ -220,6 +222,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpEncryptedData, ___encData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpEncryptedData, ___encStream) == 0x18, "Offset mismatch!");
@@ -228,4 +231,5 @@ static_assert(offsetof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpEncryptedData, ___
 
 static_assert(sizeof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpEncryptedData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Bcpg::OpenPgp

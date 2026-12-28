@@ -118,8 +118,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Manager::DebugManager_ShouldRetrieveInstanceDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::Manager
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -171,8 +173,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Manager::DebugManager___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::Manager
 // Dependencies Meta.XR.ImmersiveDebugger.Manager.IDebugManager, UnityEngine.MonoBehaviour
 namespace Meta::XR::ImmersiveDebugger::Manager {
@@ -456,6 +460,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::DebugManager, ___OnFocusLostAction) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::DebugManager, ___OnDisableAction) == 0x28, "Offset mismatch!");
@@ -478,4 +483,5 @@ static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::DebugManager, ___
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Manager::DebugManager) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::Manager

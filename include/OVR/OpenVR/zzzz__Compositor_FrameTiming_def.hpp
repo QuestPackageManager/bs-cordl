@@ -127,6 +127,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVR::OpenVR::Compositor_FrameTiming, m_nSize) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OVR::OpenVR::Compositor_FrameTiming, m_nFrameIndex) == 0x4, "Offset mismatch!");
@@ -177,4 +178,5 @@ static_assert(offsetof(::OVR::OpenVR::Compositor_FrameTiming, m_HmdPose) == 0x60
 
 static_assert(sizeof(::OVR::OpenVR::Compositor_FrameTiming) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR

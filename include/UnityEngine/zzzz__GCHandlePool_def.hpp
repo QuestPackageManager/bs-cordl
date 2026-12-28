@@ -89,10 +89,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::GCHandlePool, ___m_handles) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::GCHandlePool, ___m_current) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::GCHandlePool) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

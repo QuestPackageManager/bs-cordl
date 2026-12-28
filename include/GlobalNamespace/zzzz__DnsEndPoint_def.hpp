@@ -134,6 +134,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DnsEndPoint, ___hostName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DnsEndPoint, ___port) == 0x18, "Offset mismatch!");
@@ -142,4 +143,5 @@ static_assert(offsetof(::GlobalNamespace::DnsEndPoint, ____getEndPointTask) == 0
 
 static_assert(sizeof(::GlobalNamespace::DnsEndPoint) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

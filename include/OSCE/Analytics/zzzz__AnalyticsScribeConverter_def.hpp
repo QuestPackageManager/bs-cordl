@@ -98,10 +98,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OSCE::Analytics::AnalyticsScribeConverter___c__DisplayClass4_0, ___type) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::OSCE::Analytics::AnalyticsScribeConverter___c__DisplayClass4_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OSCE::Analytics
 // Dependencies Newtonsoft.Json.JsonConverter
 namespace OSCE::Analytics {
@@ -162,6 +164,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OSCE::Analytics::AnalyticsScribeConverter) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OSCE::Analytics

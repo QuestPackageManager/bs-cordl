@@ -86,10 +86,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AppInitScenesTransitionSetupData_AppInitOverrideStartType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::AppInitScenesTransitionSetupData_AppInitOverrideStartType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies AppInitScenesTransitionSetupData::AppInitOverrideStartType, SceneSetupData
 namespace GlobalNamespace {
@@ -149,10 +151,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AppInitScenesTransitionSetupData_AppInitSceneSetupData, ____appInitOverrideStartType_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::AppInitScenesTransitionSetupData_AppInitSceneSetupData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ScenesTransitionSetupData
 namespace GlobalNamespace {
@@ -202,6 +206,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::AppInitScenesTransitionSetupData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

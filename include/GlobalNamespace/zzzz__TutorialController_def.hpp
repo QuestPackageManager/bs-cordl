@@ -173,6 +173,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TutorialController__OutroCoroutine_d__15, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TutorialController__OutroCoroutine_d__15, _____2__current) == 0x18, "Offset mismatch!");
@@ -181,6 +182,7 @@ static_assert(offsetof(::GlobalNamespace::TutorialController__OutroCoroutine_d__
 
 static_assert(sizeof(::GlobalNamespace::TutorialController__OutroCoroutine_d__15) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/TutorialController")]
 // Dependencies UnityEngine.MonoBehaviour
@@ -372,6 +374,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TutorialController, ____tutorialSongController) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TutorialController, ____introTutorialController) == 0x28, "Offset mismatch!");
@@ -392,4 +395,5 @@ static_assert(offsetof(::GlobalNamespace::TutorialController, ____doingOutroTran
 
 static_assert(sizeof(::GlobalNamespace::TutorialController) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

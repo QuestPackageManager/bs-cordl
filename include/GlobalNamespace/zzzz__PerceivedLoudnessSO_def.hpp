@@ -130,6 +130,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PerceivedLoudnessSO_PerceivedLevelLoudnessPair, ____levelId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PerceivedLoudnessSO_PerceivedLevelLoudnessPair, ____perceivedLoudness) == 0x18, "Offset mismatch!");
@@ -138,6 +139,7 @@ static_assert(offsetof(::GlobalNamespace::PerceivedLoudnessSO_PerceivedLevelLoud
 
 static_assert(sizeof(::GlobalNamespace::PerceivedLoudnessSO_PerceivedLevelLoudnessPair) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -187,10 +189,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PerceivedLoudnessSO___c__DisplayClass6_0, ___levelId) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PerceivedLoudnessSO___c__DisplayClass6_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies PerceivedLoudnessSO::PerceivedLevelLoudnessPair, UnityEngine.ScriptableObject
 namespace GlobalNamespace {
@@ -257,8 +261,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PerceivedLoudnessSO, ____perceivedLoudnessPerLevel) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PerceivedLoudnessSO) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

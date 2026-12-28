@@ -303,6 +303,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVR::OpenVR::OpenVR_COpenVRContext, ___m_pVRSystem) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::OVR::OpenVR::OpenVR_COpenVRContext, ___m_pVRChaperone) == 0x18, "Offset mismatch!");
@@ -331,6 +332,7 @@ static_assert(offsetof(::OVR::OpenVR::OpenVR_COpenVRContext, ___m_pVRSpatialAnch
 
 static_assert(sizeof(::OVR::OpenVR::OpenVR_COpenVRContext) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR
 // Dependencies System.Object
 namespace OVR::OpenVR {
@@ -1123,6 +1125,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVR::OpenVR::OpenVR) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR

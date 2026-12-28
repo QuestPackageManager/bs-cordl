@@ -523,8 +523,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::VisualElement_UxmlFactory) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", false)]
 // Dependencies UnityEngine.UIElements.UxmlTraits
@@ -751,6 +753,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualElement_UxmlTraits, ___m_Name) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::VisualElement_UxmlTraits, ___m_EnabledSelf) == 0x20, "Offset mismatch!");
@@ -781,6 +784,7 @@ static_assert(offsetof(::UnityEngine::UIElements::VisualElement_UxmlTraits, ___m
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualElement_UxmlTraits) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies
 namespace UnityEngine::UIElements {
@@ -836,10 +840,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualElement_MeasureMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualElement_MeasureMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [DefaultMember("Item")]
 // Dependencies
@@ -954,10 +960,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualElement_Hierarchy, m_Owner) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualElement_Hierarchy) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.ScheduledItem
 namespace UnityEngine::UIElements {
@@ -1158,6 +1166,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualElement_BaseVisualElementScheduledItem, ____element_k__BackingField) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::VisualElement_BaseVisualElementScheduledItem, ___scheduler) == 0x40, "Offset mismatch!");
@@ -1172,6 +1181,7 @@ static_assert(offsetof(::UnityEngine::UIElements::VisualElement_BaseVisualElemen
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualElement_BaseVisualElementScheduledItem) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.VisualElement::BaseVisualElementScheduledItem
 namespace UnityEngine::UIElements {
@@ -1256,8 +1266,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::VisualElement_TimerStateScheduledItem) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.VisualElement::VisualElementScheduledItem`1<ActionType>
 namespace UnityEngine::UIElements {
@@ -1294,8 +1306,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::VisualElement_SimpleScheduledItem) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object
 namespace UnityEngine::UIElements {
@@ -1391,12 +1405,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualElement_CustomStyleAccess, ___m_CustomProperties) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::VisualElement_CustomStyleAccess, ___m_DpiScaling) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualElement_CustomStyleAccess) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [VisibleToOtherModules(new[] { "UnityEditor.UIToolkitAuthoringModule" })]
 // Dependencies System.Object
@@ -1485,6 +1501,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualElement_TypeData, ____type_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::VisualElement_TypeData, ___m_FullTypeName) == 0x18, "Offset mismatch!");
@@ -1493,6 +1510,7 @@ static_assert(offsetof(::UnityEngine::UIElements::VisualElement_TypeData, ___m_T
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualElement_TypeData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.UIElements.Experimental.StyleValues
@@ -1554,12 +1572,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualElement___c__DisplayClass562_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::VisualElement___c__DisplayClass562_0, ___to) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualElement___c__DisplayClass562_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [DefaultMember("Item")]
 // Dependencies Unity.Profiling.ProfilerMarker, UnityEngine.Matrix4x4, UnityEngine.PropertyName, UnityEngine.Rect, UnityEngine.UIElements.BindingId, UnityEngine.UIElements.ComputedStyle,
@@ -4340,6 +4360,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualElement, ____UnityEngine_UIElements_IStylePropertyAnimations_runningAnimationCount_k__BackingField) == 0x2c, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::VisualElement, ____UnityEngine_UIElements_IStylePropertyAnimations_completedAnimationCount_k__BackingField) == 0x30, "Offset mismatch!");
@@ -4460,4 +4481,5 @@ static_assert(offsetof(::UnityEngine::UIElements::VisualElement, ___m_TypeData) 
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualElement) == 0x2c8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

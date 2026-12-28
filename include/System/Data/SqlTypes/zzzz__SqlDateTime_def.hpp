@@ -374,6 +374,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::SqlTypes::SqlDateTime, m_fNotNull) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::SqlTypes::SqlDateTime, m_day) == 0x4, "Offset mismatch!");
@@ -382,4 +383,5 @@ static_assert(offsetof(::System::Data::SqlTypes::SqlDateTime, m_time) == 0x8, "O
 
 static_assert(sizeof(::System::Data::SqlTypes::SqlDateTime) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data::SqlTypes

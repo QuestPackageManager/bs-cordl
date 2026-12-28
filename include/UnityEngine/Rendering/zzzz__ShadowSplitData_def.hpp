@@ -69,10 +69,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ShadowSplitData__m_CullingPlanes_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::ShadowSplitData__m_CullingPlanes_e__FixedBuffer) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [UsedByNativeCode]
 // Dependencies UnityEngine.Matrix4x4, UnityEngine.Rendering.ShadowSplitData::<m_CullingPlanes>e__FixedBuffer, UnityEngine.Vector4
@@ -167,6 +169,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ShadowSplitData, m_CullingPlaneCount) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ShadowSplitData, m_CullingPlanes) == 0x4, "Offset mismatch!");
@@ -181,4 +184,5 @@ static_assert(offsetof(::UnityEngine::Rendering::ShadowSplitData, m_CullingMatri
 
 static_assert(sizeof(::UnityEngine::Rendering::ShadowSplitData) == 0xfc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

@@ -116,6 +116,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_LineInfo, controlCharacterCount) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_LineInfo, characterCount) == 0x4, "Offset mismatch!");
@@ -160,4 +161,5 @@ static_assert(offsetof(::TMPro::TMP_LineInfo, lineExtents) == 0x50, "Offset mism
 
 static_assert(sizeof(::TMPro::TMP_LineInfo) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

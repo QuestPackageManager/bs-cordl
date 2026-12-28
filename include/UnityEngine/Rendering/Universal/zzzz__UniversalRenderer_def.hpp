@@ -318,6 +318,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderer_RenderPassInputSummary, requiresDepthTexture) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderer_RenderPassInputSummary, requiresDepthPrepass) == 0x1, "Offset mismatch!");
@@ -334,6 +335,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderer_Re
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalRenderer_RenderPassInputSummary) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.TextureHandle
 namespace UnityEngine::Rendering::Universal {
@@ -391,12 +393,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderer_CopyToDebugTexturePassData, ___src) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderer_CopyToDebugTexturePassData, ___dest) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalRenderer_CopyToDebugTexturePassData) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [IsReadOnly]
 // Dependencies UnityEngine.Color
@@ -435,6 +439,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderer_ClearCameraParams, mustClearColor) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderer_ClearCameraParams, mustClearDepth) == 0x1, "Offset mismatch!");
@@ -443,6 +448,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderer_Cl
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalRenderer_ClearCameraParams) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies
 namespace UnityEngine::Rendering::Universal {
@@ -502,10 +508,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderer_OccluderPass, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalRenderer_OccluderPass) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies
 namespace UnityEngine::Rendering::Universal {
@@ -577,10 +585,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderer_DepthCopySchedule, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalRenderer_DepthCopySchedule) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies
 namespace UnityEngine::Rendering::Universal {
@@ -632,10 +642,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderer_ColorCopySchedule, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalRenderer_ColorCopySchedule) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies UnityEngine.Rendering.Universal.UniversalRenderer::ColorCopySchedule, UnityEngine.Rendering.Universal.UniversalRenderer::DepthCopySchedule
 namespace UnityEngine::Rendering::Universal {
@@ -668,12 +680,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderer_TextureCopySchedules, depth) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderer_TextureCopySchedules, color) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalRenderer_TextureCopySchedules) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -741,8 +755,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalRenderer___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies UnityEngine.LayerMask, UnityEngine.Rendering.RTHandle, UnityEngine.Rendering.StencilState, UnityEngine.Rendering.Universal.CopyDepthMode, UnityEngine.Rendering.Universal.DepthFormat,
 // UnityEngine.Rendering.Universal.DepthPrimingMode, UnityEngine.Rendering.Universal.IntermediateTextureMode, UnityEngine.Rendering.Universal.RenderingLayerUtils::Event,
@@ -2014,6 +2030,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderer, ___m_DepthPrepass) == 0x80, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderer, ___m_DepthNormalPrepass) == 0x88, "Offset mismatch!");
@@ -2136,4 +2153,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderer, _
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalRenderer) == 0x228, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

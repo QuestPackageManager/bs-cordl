@@ -94,10 +94,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::Generic::LayoutStyle_Layout, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::UserInterface::Generic::LayoutStyle_Layout) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::UserInterface::Generic
 // Dependencies
 namespace Meta::XR::ImmersiveDebugger::UserInterface::Generic {
@@ -157,10 +159,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::Generic::LayoutStyle_Direction, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::UserInterface::Generic::LayoutStyle_Direction) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::UserInterface::Generic
 // Dependencies Meta.XR.ImmersiveDebugger.UserInterface.Generic.LayoutStyle::Direction, Meta.XR.ImmersiveDebugger.UserInterface.Generic.LayoutStyle::Layout,
 // Meta.XR.ImmersiveDebugger.UserInterface.Generic.Style, UnityEngine.TextAnchor, UnityEngine.Vector2
@@ -394,6 +398,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::Generic::LayoutStyle, ___flexDirection) == 0x1c, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::Generic::LayoutStyle, ___layout) == 0x20, "Offset mismatch!");
@@ -422,4 +427,5 @@ static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::Generic::La
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::UserInterface::Generic::LayoutStyle) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::UserInterface::Generic

@@ -44,10 +44,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVR::OpenVR::VRBoneTransform_t, position) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OVR::OpenVR::VRBoneTransform_t, orientation) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::OVR::OpenVR::VRBoneTransform_t) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR

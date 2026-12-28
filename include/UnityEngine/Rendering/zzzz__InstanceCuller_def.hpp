@@ -195,12 +195,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceCuller_AnimatedFadeData, cameraID) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceCuller_AnimatedFadeData, jobHandle) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceCuller_AnimatedFadeData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -292,8 +294,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::InstanceCuller_ShaderIDs) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.Rendering.IndirectBufferContextHandles, UnityEngine.Rendering.InstanceOcclusionTestSubviewSettings, UnityEngine.Rendering.OccluderHandles,
 // UnityEngine.Rendering.OcclusionCullingSettings
@@ -376,6 +380,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceCuller_InstanceOcclusionTestPassData, ___settings) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceCuller_InstanceOcclusionTestPassData, ___subviewSettings) == 0x1c, "Offset mismatch!");
@@ -386,6 +391,7 @@ static_assert(offsetof(::UnityEngine::Rendering::InstanceCuller_InstanceOcclusio
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceCuller_InstanceOcclusionTestPassData) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -442,8 +448,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::InstanceCuller___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies Unity.Collections.NativeArray`1<T>, Unity.Collections.NativeParallelHashMap`2<TKey, TValue>, Unity.Jobs.JobHandle, UnityEngine.Rendering.IndirectBufferContextStorage,
 // UnityEngine.Rendering.InstanceCuller::AnimatedFadeData, UnityEngine.Rendering.InstanceCullerSplitDebugArray, UnityEngine.Rendering.InstanceOcclusionCullerShaderVariables,
@@ -634,6 +642,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceCuller, m_LODParamsToCameraID) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceCuller, m_CompactedVisibilityMasks) == 0x10, "Offset mismatch!");
@@ -666,4 +675,5 @@ static_assert(offsetof(::UnityEngine::Rendering::InstanceCuller, m_CommandBuffer
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceCuller) == 0x1a0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

@@ -145,12 +145,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::CompilerServices::AsyncMethodBuilderCore_MoveNextRunner, ___m_context) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::CompilerServices::AsyncMethodBuilderCore_MoveNextRunner, ___m_stateMachine) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::CompilerServices::AsyncMethodBuilderCore_MoveNextRunner) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::CompilerServices
 // Dependencies System.Object
 namespace System::Runtime::CompilerServices {
@@ -224,6 +226,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::CompilerServices::AsyncMethodBuilderCore_ContinuationWrapper, ___m_continuation) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::CompilerServices::AsyncMethodBuilderCore_ContinuationWrapper, ___m_invokeAction) == 0x18, "Offset mismatch!");
@@ -232,6 +235,7 @@ static_assert(offsetof(::System::Runtime::CompilerServices::AsyncMethodBuilderCo
 
 static_assert(sizeof(::System::Runtime::CompilerServices::AsyncMethodBuilderCore_ContinuationWrapper) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::CompilerServices
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -293,12 +297,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::CompilerServices::AsyncMethodBuilderCore___c__DisplayClass5_0, ___innerTask) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::CompilerServices::AsyncMethodBuilderCore___c__DisplayClass5_0, ___continuation) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::CompilerServices::AsyncMethodBuilderCore___c__DisplayClass5_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::CompilerServices
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -360,8 +366,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Runtime::CompilerServices::AsyncMethodBuilderCore___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::CompilerServices
 // Dependencies
 namespace System::Runtime::CompilerServices {
@@ -424,10 +432,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::CompilerServices::AsyncMethodBuilderCore, m_stateMachine) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::CompilerServices::AsyncMethodBuilderCore, m_defaultContextAction) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::CompilerServices::AsyncMethodBuilderCore) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::CompilerServices

@@ -80,12 +80,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_TextUtilities_LineSegment, Point1) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_TextUtilities_LineSegment, Point2) == 0xc, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::TMP_TextUtilities_LineSegment) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies System.Object, UnityEngine.Vector3
 namespace TMPro {
@@ -205,6 +207,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::TMPro::TMP_TextUtilities) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

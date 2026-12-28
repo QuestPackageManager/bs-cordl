@@ -97,6 +97,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TubeBloomPrePassLightWithId, ____tubeBloomPrePassLight) == 0x40, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TubeBloomPrePassLightWithId, ____setOnlyOnce) == 0x48, "Offset mismatch!");
@@ -105,4 +106,5 @@ static_assert(offsetof(::GlobalNamespace::TubeBloomPrePassLightWithId, ____setCo
 
 static_assert(sizeof(::GlobalNamespace::TubeBloomPrePassLightWithId) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -175,8 +175,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ProBuilder::MeshOperations::Bevel___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::MeshOperations
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.ProBuilder.SharedVertex
@@ -266,6 +268,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::MeshOperations::Bevel___c__DisplayClass0_0, ___ignore) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::MeshOperations::Bevel___c__DisplayClass0_0, ___sharedIndexes) == 0x18, "Offset mismatch!");
@@ -276,6 +279,7 @@ static_assert(offsetof(::UnityEngine::ProBuilder::MeshOperations::Bevel___c__Dis
 
 static_assert(sizeof(::UnityEngine::ProBuilder::MeshOperations::Bevel___c__DisplayClass0_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::MeshOperations
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.ProBuilder.EdgeLookup
@@ -325,10 +329,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::MeshOperations::Bevel___c__DisplayClass0_1, ___lup) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ProBuilder::MeshOperations::Bevel___c__DisplayClass0_1) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::MeshOperations
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -390,12 +396,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::MeshOperations::Bevel___c__DisplayClass0_2, ___c) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::MeshOperations::Bevel___c__DisplayClass0_2, ___CS$__8__locals1) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ProBuilder::MeshOperations::Bevel___c__DisplayClass0_2) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::MeshOperations
 // Dependencies System.Object
 namespace UnityEngine::ProBuilder::MeshOperations {
@@ -456,6 +464,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ProBuilder::MeshOperations::Bevel) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::MeshOperations

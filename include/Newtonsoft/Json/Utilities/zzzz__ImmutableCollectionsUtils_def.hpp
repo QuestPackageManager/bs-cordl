@@ -165,6 +165,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Utilities::ImmutableCollectionsUtils_ImmutableCollectionTypeInfo, ____ContractTypeName_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Utilities::ImmutableCollectionsUtils_ImmutableCollectionTypeInfo, ____CreatedTypeName_k__BackingField) == 0x18, "Offset mismatch!");
@@ -173,6 +174,7 @@ static_assert(offsetof(::Newtonsoft::Json::Utilities::ImmutableCollectionsUtils_
 
 static_assert(sizeof(::Newtonsoft::Json::Utilities::ImmutableCollectionsUtils_ImmutableCollectionTypeInfo) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Utilities
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -236,8 +238,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Newtonsoft::Json::Utilities::ImmutableCollectionsUtils___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Utilities
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -289,10 +293,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Utilities::ImmutableCollectionsUtils___c__DisplayClass24_0, ___name) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Utilities::ImmutableCollectionsUtils___c__DisplayClass24_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Utilities
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -344,10 +350,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Utilities::ImmutableCollectionsUtils___c__DisplayClass25_0, ___name) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Utilities::ImmutableCollectionsUtils___c__DisplayClass25_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Utilities
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -479,6 +487,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Newtonsoft::Json::Utilities::ImmutableCollectionsUtils) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Utilities

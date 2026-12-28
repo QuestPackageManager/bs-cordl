@@ -161,10 +161,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OnTilePostProcessPass_UberShaderPasses, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OnTilePostProcessPass_UberShaderPasses) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OnTilePostProcessPass::UberShaderPasses, System.Object, UnityEngine.Rendering.RenderGraphModule.TextureHandle, UnityEngine.Vector4
 namespace GlobalNamespace {
@@ -318,6 +320,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OnTilePostProcessPass_PassData, ___source) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OnTilePostProcessPass_PassData, ___destination) == 0x20, "Offset mismatch!");
@@ -340,6 +343,7 @@ static_assert(offsetof(::GlobalNamespace::OnTilePostProcessPass_PassData, ___msa
 
 static_assert(sizeof(::GlobalNamespace::OnTilePostProcessPass_PassData) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -417,8 +421,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OnTilePostProcessPass_ShaderConstants) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -474,8 +480,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OnTilePostProcessPass___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.Rendering.Universal.ScriptableRenderPass
 namespace GlobalNamespace {
@@ -644,6 +652,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OnTilePostProcessPass, ___m_UseMultisampleShaderResolve) == 0x5c, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OnTilePostProcessPass, ___m_UseTextureReadFallback) == 0x5d, "Offset mismatch!");
@@ -658,4 +667,5 @@ static_assert(offsetof(::GlobalNamespace::OnTilePostProcessPass, ___m_PostProces
 
 static_assert(sizeof(::GlobalNamespace::OnTilePostProcessPass) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

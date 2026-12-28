@@ -22,7 +22,7 @@ public:
   // Declarations
   static inline ::Unity::IL2CPP::CompilerServices::Il2CppEagerStaticClassConstructionAttribute* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6ed3be8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a50480, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -40,11 +40,13 @@ public:
   Il2CppEagerStaticClassConstructionAttribute(Il2CppEagerStaticClassConstructionAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9519 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13366 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::IL2CPP::CompilerServices::Il2CppEagerStaticClassConstructionAttribute) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::IL2CPP::CompilerServices

@@ -153,6 +153,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Oculus::Platform::Models::ApplicationInvite, ___DestinationOptional) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Oculus::Platform::Models::ApplicationInvite, ___Destination) == 0x18, "Offset mismatch!");
@@ -171,4 +172,5 @@ static_assert(offsetof(::Oculus::Platform::Models::ApplicationInvite, ___Recipie
 
 static_assert(sizeof(::Oculus::Platform::Models::ApplicationInvite) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Platform::Models

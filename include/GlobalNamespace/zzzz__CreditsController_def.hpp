@@ -180,8 +180,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::CreditsController___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -343,6 +345,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CreditsController__ScrollCoroutine_d__18, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CreditsController__ScrollCoroutine_d__18, _____2__current) == 0x18, "Offset mismatch!");
@@ -359,6 +362,7 @@ static_assert(offsetof(::GlobalNamespace::CreditsController__ScrollCoroutine_d__
 
 static_assert(sizeof(::GlobalNamespace::CreditsController__ScrollCoroutine_d__18) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -413,6 +417,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CreditsController__StartAsync_d__15, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CreditsController__StartAsync_d__15, __t__builder) == 0x8, "Offset mismatch!");
@@ -423,6 +428,7 @@ static_assert(offsetof(::GlobalNamespace::CreditsController__StartAsync_d__15, _
 
 static_assert(sizeof(::GlobalNamespace::CreditsController__StartAsync_d__15) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.GameObject, UnityEngine.MonoBehaviour, UnityEngine.Vector2
 namespace GlobalNamespace {
@@ -670,6 +676,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CreditsController, ____audioPlayer) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CreditsController, ____continueButton) == 0x28, "Offset mismatch!");
@@ -698,4 +705,5 @@ static_assert(offsetof(::GlobalNamespace::CreditsController, ____isPaused) == 0x
 
 static_assert(sizeof(::GlobalNamespace::CreditsController) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

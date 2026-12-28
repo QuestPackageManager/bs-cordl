@@ -168,6 +168,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_MeshInfo, mesh) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_MeshInfo, vertexCount) == 0x8, "Offset mismatch!");
@@ -190,4 +191,5 @@ static_assert(offsetof(::TMPro::TMP_MeshInfo, material) == 0x48, "Offset mismatc
 
 static_assert(sizeof(::TMPro::TMP_MeshInfo) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

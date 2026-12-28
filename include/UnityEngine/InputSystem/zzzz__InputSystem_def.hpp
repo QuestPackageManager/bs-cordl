@@ -198,10 +198,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::StateEventBuffer_InputSystem__data_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::StateEventBuffer_InputSystem__data_e__FixedBuffer) == 0x1ff, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.InputSystem::StateEventBuffer::<data>e__FixedBuffer, UnityEngine.InputSystem.LowLevel.StateEvent
 namespace UnityEngine::InputSystem {
@@ -239,12 +241,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputSystem_StateEventBuffer, stateEvent) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputSystem_StateEventBuffer, data) == 0x19, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputSystem_StateEventBuffer) == 0x218, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // [CompilerGenerated]
 // [UnsafeValueType]
@@ -279,10 +283,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::DeltaStateEventBuffer_InputSystem__data_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::DeltaStateEventBuffer_InputSystem__data_e__FixedBuffer) == 0x1ff, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.InputSystem::DeltaStateEventBuffer::<data>e__FixedBuffer, UnityEngine.InputSystem.LowLevel.DeltaStateEvent
 namespace UnityEngine::InputSystem {
@@ -321,12 +327,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputSystem_DeltaStateEventBuffer, stateEvent) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputSystem_DeltaStateEventBuffer, data) == 0x1d, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputSystem_DeltaStateEventBuffer) == 0x21c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -389,8 +397,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::InputSystem___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies System.Object, Unity.Profiling.ProfilerMarker, UnityEngine.InputSystem.InputControl, UnityEngine.InputSystem.InputDevice, UnityEngine.InputSystem.LowLevel.IInputEventTypeInfo,
 // UnityEngine.InputSystem.LowLevel.IInputStateTypeInfo
@@ -824,6 +834,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::InputSystem) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem

@@ -514,10 +514,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Flags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_Flags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.Rendering.DebugUI::Flags
 namespace UnityEngine::Rendering {
@@ -751,6 +753,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Widget, ____order_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Widget, ___m_Panel) == 0x18, "Offset mismatch!");
@@ -769,6 +772,7 @@ static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Widget, ___isHiddenCall
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_Widget) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::Widget
 namespace UnityEngine::Rendering {
@@ -872,10 +876,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Container, ____children_k__BackingField) == 0x50, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_Container) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -907,12 +913,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Foldout_DebugUI_ContextMenuItem, displayName) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Foldout_DebugUI_ContextMenuItem, action) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Foldout_DebugUI_ContextMenuItem) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::Container
 namespace UnityEngine::Rendering {
@@ -1121,6 +1129,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Foldout, ____opened_k__BackingField) == 0x58, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Foldout, ___isHeader) == 0x59, "Offset mismatch!");
@@ -1139,6 +1148,7 @@ static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Foldout, ___m_RowConten
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_Foldout) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::Container
 namespace UnityEngine::Rendering {
@@ -1172,8 +1182,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_HBox) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::Container
 namespace UnityEngine::Rendering {
@@ -1207,8 +1219,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_VBox) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::Foldout
 namespace UnityEngine::Rendering {
@@ -1242,8 +1256,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Table_DebugUI_Row) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::Container
 namespace UnityEngine::Rendering {
@@ -1329,12 +1345,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Table, ___isReadOnly) == 0x58, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Table, ___m_Header) == 0x60, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_Table) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::Widget
 namespace UnityEngine::Rendering {
@@ -1485,8 +1503,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_BoolField) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Func`1<TResult>, UnityEngine.Rendering.DebugUI::BoolField
 namespace UnityEngine::Rendering {
@@ -1552,10 +1572,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_HistoryBoolField, ____historyGetter_k__BackingField) == 0x68, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_HistoryBoolField) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::Field`1<T>
 namespace UnityEngine::Rendering {
@@ -1640,6 +1662,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_IntField, ___min) == 0x68, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_IntField, ___max) == 0x70, "Offset mismatch!");
@@ -1650,6 +1673,7 @@ static_assert(offsetof(::UnityEngine::Rendering::DebugUI_IntField, ___intStepMul
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_IntField) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::Field`1<T>
 namespace UnityEngine::Rendering {
@@ -1734,6 +1758,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_UIntField, ___min) == 0x68, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_UIntField, ___max) == 0x70, "Offset mismatch!");
@@ -1744,6 +1769,7 @@ static_assert(offsetof(::UnityEngine::Rendering::DebugUI_UIntField, ___intStepMu
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_UIntField) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::Field`1<T>
 namespace UnityEngine::Rendering {
@@ -1840,6 +1866,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_FloatField, ___min) == 0x68, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_FloatField, ___max) == 0x70, "Offset mismatch!");
@@ -1852,6 +1879,7 @@ static_assert(offsetof(::UnityEngine::Rendering::DebugUI_FloatField, ___decimals
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_FloatField) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1916,12 +1944,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RenderingLayerField_DebugUI___c__DisplayClass5_0, ___index) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RenderingLayerField_DebugUI___c__DisplayClass5_0, _____4__this) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::RenderingLayerField_DebugUI___c__DisplayClass5_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -1953,12 +1983,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Widget_DebugUI_NameAndTooltip, name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Widget_DebugUI_NameAndTooltip, tooltip) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Widget_DebugUI_NameAndTooltip) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::Field`1<T>, UnityEngine.Rendering.DebugUI::Widget::NameAndTooltip, UnityEngine.RenderingLayerMask
 namespace UnityEngine::Rendering {
@@ -2113,6 +2145,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_RenderingLayerField, ___m_RenderingLayersNames) == 0x68, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_RenderingLayerField, ___m_DefinedRenderingLayersCount) == 0x70, "Offset mismatch!");
@@ -2125,6 +2158,7 @@ static_assert(offsetof(::UnityEngine::Rendering::DebugUI_RenderingLayerField, __
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_RenderingLayerField) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -2308,8 +2342,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::EnumField_DebugUI___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::EnumField`1<T>
 namespace UnityEngine::Rendering {
@@ -2439,6 +2475,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_EnumField, ___quickSeparators) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_EnumField, ___m_Indexes) == 0x80, "Offset mismatch!");
@@ -2449,6 +2486,7 @@ static_assert(offsetof(::UnityEngine::Rendering::DebugUI_EnumField, ____setIndex
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_EnumField) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::Field`1<T>
 namespace UnityEngine::Rendering {
@@ -2507,10 +2545,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_ObjectPopupField, ____getObjects_k__BackingField) == 0x68, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_ObjectPopupField) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Camera, UnityEngine.Rendering.DebugUI::ObjectPopupField
 namespace UnityEngine::Rendering {
@@ -2577,12 +2617,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_CameraSelector, ___m_CamerasArray) == 0x70, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_CameraSelector, ___m_Cameras) == 0x78, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_CameraSelector) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Func`1<TResult>, UnityEngine.Rendering.DebugUI::EnumField
 namespace UnityEngine::Rendering {
@@ -2648,10 +2690,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_HistoryEnumField, ____historyIndexGetter_k__BackingField) == 0x98, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_HistoryEnumField) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::EnumField`1<T>
 namespace UnityEngine::Rendering {
@@ -2705,10 +2749,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_BitField, ___m_EnumType) == 0x78, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_BitField) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Color, UnityEngine.Rendering.DebugUI::Field`1<T>
 namespace UnityEngine::Rendering {
@@ -2817,6 +2863,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_ColorField, ___hdr) == 0x68, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_ColorField, ___showAlpha) == 0x69, "Offset mismatch!");
@@ -2831,6 +2878,7 @@ static_assert(offsetof(::UnityEngine::Rendering::DebugUI_ColorField, ___decimals
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_ColorField) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::Field`1<T>, UnityEngine.Vector2
 namespace UnityEngine::Rendering {
@@ -2900,6 +2948,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Vector2Field, ___incStep) == 0x68, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Vector2Field, ___incStepMult) == 0x6c, "Offset mismatch!");
@@ -2908,6 +2957,7 @@ static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Vector2Field, ___decima
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_Vector2Field) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::Field`1<T>, UnityEngine.Vector3
 namespace UnityEngine::Rendering {
@@ -2977,6 +3027,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Vector3Field, ___incStep) == 0x68, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Vector3Field, ___incStepMult) == 0x6c, "Offset mismatch!");
@@ -2985,6 +3036,7 @@ static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Vector3Field, ___decima
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_Vector3Field) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::Field`1<T>, UnityEngine.Vector4
 namespace UnityEngine::Rendering {
@@ -3054,6 +3106,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Vector4Field, ___incStep) == 0x68, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Vector4Field, ___incStepMult) == 0x6c, "Offset mismatch!");
@@ -3062,6 +3115,7 @@ static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Vector4Field, ___decima
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_Vector4Field) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::Field`1<T>
 namespace UnityEngine::Rendering {
@@ -3107,10 +3161,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_ObjectField, ___type) == 0x68, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_ObjectField) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::Field`1<T>
 namespace UnityEngine::Rendering {
@@ -3156,10 +3212,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_ObjectListField, ___type) == 0x68, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_ObjectListField) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -3215,10 +3273,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::MessageBox_DebugUI_Style, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::MessageBox_DebugUI_Style) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::MessageBox::Style, UnityEngine.Rendering.DebugUI::Widget
 namespace UnityEngine::Rendering {
@@ -3283,12 +3343,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_MessageBox, ___style) == 0x50, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_MessageBox, ___messageCallback) == 0x58, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_MessageBox) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -3340,8 +3402,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::RuntimeDebugShadersMessageBox_DebugUI___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::MessageBox
 namespace UnityEngine::Rendering {
@@ -3377,8 +3441,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_RuntimeDebugShadersMessageBox) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -3440,8 +3506,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Panel_DebugUI___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.Rendering.DebugUI::Flags
 namespace UnityEngine::Rendering {
@@ -3645,6 +3713,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Panel, ____flags_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Panel, ____displayName_k__BackingField) == 0x18, "Offset mismatch!");
@@ -3657,6 +3726,7 @@ static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Panel, ___onSetDirty) =
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_Panel) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -3776,10 +3846,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Button, ____action_k__BackingField) == 0x50, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_Button) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::Widget
 namespace UnityEngine::Rendering {
@@ -3866,6 +3938,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Value, ____getter_k__BackingField) == 0x50, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Value, ___refreshRate) == 0x58, "Offset mismatch!");
@@ -3874,6 +3947,7 @@ static_assert(offsetof(::UnityEngine::Rendering::DebugUI_Value, ___formatString)
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_Value) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::Value
 namespace UnityEngine::Rendering {
@@ -3938,12 +4012,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_ProgressBarValue, ___min) == 0x68, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_ProgressBarValue, ___max) == 0x6c, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_ProgressBarValue) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::Value, UnityEngine.Rendering.DebugUI::Widget
 namespace UnityEngine::Rendering {
@@ -4011,12 +4087,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_ValueTuple, ___values) == 0x50, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugUI_ValueTuple, ___pinnedElementIndex) == 0x58, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_ValueTuple) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [Obsolete("Mask field is not longer supported. Please use a BitField or implement your own Widget. #from(6000.2)")]
 // Dependencies UnityEngine.Rendering.DebugUI::EnumField`1<T>
@@ -4057,8 +4135,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI_MaskField) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -4164,6 +4244,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::DebugUI) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

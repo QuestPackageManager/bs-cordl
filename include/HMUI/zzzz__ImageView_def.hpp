@@ -108,10 +108,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ImageView_GradientDirection, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::ImageView_GradientDirection) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [DisallowMultipleComponent]
 // [ExecuteAlways]
@@ -466,6 +468,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ImageView, ____useScriptableObjectColors) == 0x118, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ImageView, ____colorSo) == 0x120, "Offset mismatch!");
@@ -490,4 +493,5 @@ static_assert(offsetof(::HMUI::ImageView, ____curvedCanvasSettingsHelper) == 0x1
 
 static_assert(sizeof(::HMUI::ImageView) == 0x170, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

@@ -375,6 +375,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Parametric3SliceSpriteController, ____widthMultiplier) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::Parametric3SliceSpriteController, ___width) == 0x24, "Offset mismatch!");
@@ -409,4 +410,5 @@ static_assert(offsetof(::GlobalNamespace::Parametric3SliceSpriteController, ____
 
 static_assert(sizeof(::GlobalNamespace::Parametric3SliceSpriteController) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

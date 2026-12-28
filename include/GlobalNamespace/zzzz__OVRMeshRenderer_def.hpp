@@ -149,6 +149,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRMeshRenderer_MeshRendererData, _IsDataValid_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRMeshRenderer_MeshRendererData, _IsDataHighConfidence_k__BackingField) == 0x1, "Offset mismatch!");
@@ -157,6 +158,7 @@ static_assert(offsetof(::GlobalNamespace::OVRMeshRenderer_MeshRendererData, _Sho
 
 static_assert(sizeof(::GlobalNamespace::OVRMeshRenderer_MeshRendererData) == 0x3, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -208,10 +210,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRMeshRenderer_ConfidenceBehavior, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRMeshRenderer_ConfidenceBehavior) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -263,10 +267,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRMeshRenderer_SystemGestureBehavior, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRMeshRenderer_SystemGestureBehavior) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRMeshRenderer::ConfidenceBehavior, OVRMeshRenderer::SystemGestureBehavior, UnityEngine.Matrix4x4, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -529,6 +535,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRMeshRenderer, ____dataProvider) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRMeshRenderer, ____ovrMesh) == 0x28, "Offset mismatch!");
@@ -555,4 +562,5 @@ static_assert(offsetof(::GlobalNamespace::OVRMeshRenderer, ____ShouldUseSystemGe
 
 static_assert(sizeof(::GlobalNamespace::OVRMeshRenderer) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -97,12 +97,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::Text::TextSettings_FontReferenceMap, font) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::Text::TextSettings_FontReferenceMap, fontAsset) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::TextCore::Text::TextSettings_FontReferenceMap) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::Text
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -162,10 +164,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::Text::TextSettings___c__DisplayClass98_0, ___globalFontAssetFallbacks) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::TextCore::Text::TextSettings___c__DisplayClass98_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::Text
 // [NativeHeader("Modules/TextCoreTextEngine/Native/TextSettings.h")]
 // [ExcludeFromObjectFactory]
@@ -755,6 +759,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::Text::TextSettings, ___m_Version) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::Text::TextSettings, ___m_DefaultFontAsset) == 0x20, "Offset mismatch!");
@@ -803,4 +808,5 @@ static_assert(offsetof(::UnityEngine::TextCore::Text::TextSettings, ___m_IsNativ
 
 static_assert(sizeof(::UnityEngine::TextCore::Text::TextSettings) == 0xc0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::Text

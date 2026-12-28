@@ -105,6 +105,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Haptics::RumbleData, ___active) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Haptics::RumbleData, ___continuous) == 0x11, "Offset mismatch!");
@@ -117,4 +118,5 @@ static_assert(offsetof(::BeatSaber::Haptics::RumbleData, ___frequency) == 0x1c, 
 
 static_assert(sizeof(::BeatSaber::Haptics::RumbleData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Haptics

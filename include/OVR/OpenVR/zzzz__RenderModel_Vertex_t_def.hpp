@@ -51,6 +51,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVR::OpenVR::RenderModel_Vertex_t, vPosition) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OVR::OpenVR::RenderModel_Vertex_t, vNormal) == 0xc, "Offset mismatch!");
@@ -61,4 +62,5 @@ static_assert(offsetof(::OVR::OpenVR::RenderModel_Vertex_t, rfTextureCoord1) == 
 
 static_assert(sizeof(::OVR::OpenVR::RenderModel_Vertex_t) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR

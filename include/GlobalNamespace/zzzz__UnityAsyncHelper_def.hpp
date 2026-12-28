@@ -243,6 +243,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::__c__DisplayClass5_0_UnityAsyncHelper___WaitUntilAsync_g__WaitUntilPredicateTrue_0_d, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::__c__DisplayClass5_0_UnityAsyncHelper___WaitUntilAsync_g__WaitUntilPredicateTrue_0_d, _____2__current) == 0x18, "Offset mismatch!");
@@ -251,6 +252,7 @@ static_assert(offsetof(::GlobalNamespace::__c__DisplayClass5_0_UnityAsyncHelper_
 
 static_assert(sizeof(::GlobalNamespace::__c__DisplayClass5_0_UnityAsyncHelper___WaitUntilAsync_g__WaitUntilPredicateTrue_0_d) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -315,12 +317,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::UnityAsyncHelper___c__DisplayClass5_0, ___predicate) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::UnityAsyncHelper___c__DisplayClass5_0, ___tcs) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::UnityAsyncHelper___c__DisplayClass5_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -433,6 +437,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::__c__DisplayClass6_0_UnityAsyncHelper___WaitUntilAsync_g__WaitUntilPredicateTrue_0_d, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::__c__DisplayClass6_0_UnityAsyncHelper___WaitUntilAsync_g__WaitUntilPredicateTrue_0_d, _____2__current) == 0x18, "Offset mismatch!");
@@ -441,6 +446,7 @@ static_assert(offsetof(::GlobalNamespace::__c__DisplayClass6_0_UnityAsyncHelper_
 
 static_assert(sizeof(::GlobalNamespace::__c__DisplayClass6_0_UnityAsyncHelper___WaitUntilAsync_g__WaitUntilPredicateTrue_0_d) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -505,12 +511,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::UnityAsyncHelper___c__DisplayClass6_0, ___predicate) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::UnityAsyncHelper___c__DisplayClass6_0, ___tcs) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::UnityAsyncHelper___c__DisplayClass6_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -565,6 +573,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::UnityAsyncHelper__InvokeSafe_d__0, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::UnityAsyncHelper__InvokeSafe_d__0, __t__builder) == 0x8, "Offset mismatch!");
@@ -575,6 +584,7 @@ static_assert(offsetof(::GlobalNamespace::UnityAsyncHelper__InvokeSafe_d__0, __u
 
 static_assert(sizeof(::GlobalNamespace::UnityAsyncHelper__InvokeSafe_d__0) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -906,6 +916,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::UnityAsyncHelper) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

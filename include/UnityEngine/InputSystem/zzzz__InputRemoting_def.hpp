@@ -299,10 +299,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputRemoting_MessageType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputRemoting_MessageType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.InputRemoting::MessageType
 namespace UnityEngine::InputSystem {
@@ -338,6 +340,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputRemoting_Message, participantId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputRemoting_Message, type) == 0x4, "Offset mismatch!");
@@ -346,6 +349,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputRemoting_Message, data) 
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputRemoting_Message) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // [Flags]
 // Dependencies
@@ -398,10 +402,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputRemoting_Flags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputRemoting_Flags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.Layouts.InputDeviceDescription
 namespace UnityEngine::InputSystem {
@@ -436,6 +442,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputRemoting_RemoteInputDevice, remoteId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputRemoting_RemoteInputDevice, localId) == 0x4, "Offset mismatch!");
@@ -444,6 +451,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputRemoting_RemoteInputDevi
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputRemoting_RemoteInputDevice) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.InputRemoting::RemoteInputDevice, UnityEngine.InputSystem.Utilities.InternedString
 namespace UnityEngine::InputSystem {
@@ -480,6 +488,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputRemoting_RemoteSender, senderId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputRemoting_RemoteSender, layouts) == 0x8, "Offset mismatch!");
@@ -488,6 +497,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputRemoting_RemoteSender, d
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputRemoting_RemoteSender) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies System.Object
 namespace UnityEngine::InputSystem {
@@ -554,12 +564,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputRemoting_Subscriber, ___owner) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputRemoting_Subscriber, ___observer) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputRemoting_Subscriber) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies System.Object
 namespace UnityEngine::InputSystem {
@@ -591,8 +603,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::InputRemoting_ConnectMsg) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies System.Object
 namespace UnityEngine::InputSystem {
@@ -624,8 +638,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::InputRemoting_StartSendingMsg) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies System.Object
 namespace UnityEngine::InputSystem {
@@ -657,8 +673,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::InputRemoting_StopSendingMsg) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies System.Object
 namespace UnityEngine::InputSystem {
@@ -690,8 +708,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::InputRemoting_DisconnectMsg) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies
 namespace UnityEngine::InputSystem {
@@ -726,6 +746,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::NewLayoutMsg_InputRemoting_Data, name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::NewLayoutMsg_InputRemoting_Data, layoutJson) == 0x8, "Offset mismatch!");
@@ -734,6 +755,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::NewLayoutMsg_InputRemoting_Da
 
 static_assert(sizeof(::UnityEngine::InputSystem::NewLayoutMsg_InputRemoting_Data) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies System.Object
 namespace UnityEngine::InputSystem {
@@ -770,8 +792,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::InputRemoting_NewLayoutMsg) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.Layouts.InputDeviceDescription
 namespace UnityEngine::InputSystem {
@@ -814,6 +838,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::NewDeviceMsg_InputRemoting_Data, name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::NewDeviceMsg_InputRemoting_Data, layout) == 0x8, "Offset mismatch!");
@@ -826,6 +851,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::NewDeviceMsg_InputRemoting_Da
 
 static_assert(sizeof(::UnityEngine::InputSystem::NewDeviceMsg_InputRemoting_Data) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -877,8 +903,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::NewDeviceMsg_InputRemoting___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies System.Object
 namespace UnityEngine::InputSystem {
@@ -917,8 +945,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::InputRemoting_NewDeviceMsg) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies System.Object
 namespace UnityEngine::InputSystem {
@@ -959,8 +989,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::InputRemoting_NewEventsMsg) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies
 namespace UnityEngine::InputSystem {
@@ -992,12 +1024,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::ChangeUsageMsg_InputRemoting_Data, deviceId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::ChangeUsageMsg_InputRemoting_Data, usages) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::ChangeUsageMsg_InputRemoting_Data) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1049,8 +1083,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::ChangeUsageMsg_InputRemoting___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies System.Object
 namespace UnityEngine::InputSystem {
@@ -1089,8 +1125,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::InputRemoting_ChangeUsageMsg) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies System.Object
 namespace UnityEngine::InputSystem {
@@ -1125,8 +1163,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::InputRemoting_RemoveDeviceMsg) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies System.Object, UnityEngine.InputSystem.InputRemoting::Flags, UnityEngine.InputSystem.InputRemoting::RemoteSender, UnityEngine.InputSystem.InputRemoting::Subscriber
 namespace UnityEngine::InputSystem {
@@ -1329,6 +1369,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputRemoting, ___m_Flags) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputRemoting, ___m_LocalManager) == 0x18, "Offset mismatch!");
@@ -1339,4 +1380,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputRemoting, ___m_Senders) 
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputRemoting) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem

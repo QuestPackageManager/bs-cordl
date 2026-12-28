@@ -83,10 +83,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Utilities::FSharpFunction, ____instance) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Utilities::FSharpFunction, ____invoker) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Utilities::FSharpFunction) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Utilities

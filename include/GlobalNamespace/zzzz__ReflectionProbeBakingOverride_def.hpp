@@ -77,10 +77,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ReflectionProbeBakingOverride_ActiveStateHandling, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ReflectionProbeBakingOverride_ActiveStateHandling) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ReflectionProbeBakingOverride::ActiveStateHandling, UnityEngine.MonoBehaviour, UnityEngine.Vector3
 namespace GlobalNamespace {
@@ -213,6 +215,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ReflectionProbeBakingOverride, ____stateHandling) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ReflectionProbeBakingOverride, ____setPosition) == 0x24, "Offset mismatch!");
@@ -229,4 +232,5 @@ static_assert(offsetof(::GlobalNamespace::ReflectionProbeBakingOverride, ____loc
 
 static_assert(sizeof(::GlobalNamespace::ReflectionProbeBakingOverride) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

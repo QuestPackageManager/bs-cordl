@@ -167,6 +167,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NodePoseSyncStateDeltaNetSerializable, ____delta) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::NodePoseSyncStateDeltaNetSerializable, ____baseId_k__BackingField) == 0x58, "Offset mismatch!");
@@ -175,4 +176,5 @@ static_assert(offsetof(::GlobalNamespace::NodePoseSyncStateDeltaNetSerializable,
 
 static_assert(sizeof(::GlobalNamespace::NodePoseSyncStateDeltaNetSerializable) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

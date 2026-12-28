@@ -216,6 +216,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NoteController__DissolveCoroutine_d__69, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::NoteController__DissolveCoroutine_d__69, _____2__current) == 0x18, "Offset mismatch!");
@@ -226,6 +227,7 @@ static_assert(offsetof(::GlobalNamespace::NoteController__DissolveCoroutine_d__6
 
 static_assert(sizeof(::GlobalNamespace::NoteController__DissolveCoroutine_d__69) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies NoteControllerBase
 namespace GlobalNamespace {
@@ -620,6 +622,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NoteController, ____noteMovement) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::NoteController, ____noteTransform) == 0x28, "Offset mismatch!");
@@ -650,4 +653,5 @@ static_assert(offsetof(::GlobalNamespace::NoteController, ____uniformScale) == 0
 
 static_assert(sizeof(::GlobalNamespace::NoteController) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

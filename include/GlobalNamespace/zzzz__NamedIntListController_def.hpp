@@ -91,12 +91,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NamedIntListController_TextValuePair, ___localizationKey) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::NamedIntListController_TextValuePair, ___value) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::NamedIntListController_TextValuePair) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ListSettingsController, NamedIntListController::TextValuePair
 namespace GlobalNamespace {
@@ -200,6 +202,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NamedIntListController, ____textValuePairs) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::NamedIntListController, ____value) == 0x38, "Offset mismatch!");
@@ -208,4 +211,5 @@ static_assert(offsetof(::GlobalNamespace::NamedIntListController, ___valueChange
 
 static_assert(sizeof(::GlobalNamespace::NamedIntListController) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

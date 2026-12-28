@@ -174,6 +174,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Security::SslServerAuthenticationOptions, ____checkCertificateRevocation) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Security::SslServerAuthenticationOptions, ____enabledSslProtocols) == 0x14, "Offset mismatch!");
@@ -188,4 +189,5 @@ static_assert(offsetof(::System::Net::Security::SslServerAuthenticationOptions, 
 
 static_assert(sizeof(::System::Net::Security::SslServerAuthenticationOptions) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Security

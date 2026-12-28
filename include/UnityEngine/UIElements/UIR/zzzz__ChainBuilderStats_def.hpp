@@ -122,6 +122,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::ChainBuilderStats, elementsAdded) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::ChainBuilderStats, elementsRemoved) == 0x4, "Offset mismatch!");
@@ -170,4 +171,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::ChainBuilderStats, groupT
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::ChainBuilderStats) == 0x5c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

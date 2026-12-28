@@ -128,8 +128,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ProBuilder::WingedEdge___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -179,10 +181,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::WingedEdge___c__DisplayClass32_0, ___common) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ProBuilder::WingedEdge___c__DisplayClass32_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder
 // Dependencies System.Object, UnityEngine.ProBuilder.EdgeLookup
 namespace UnityEngine::ProBuilder {
@@ -392,6 +396,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::WingedEdge, ____edge_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::WingedEdge, ____face_k__BackingField) == 0x20, "Offset mismatch!");
@@ -404,4 +409,5 @@ static_assert(offsetof(::UnityEngine::ProBuilder::WingedEdge, ____opposite_k__Ba
 
 static_assert(sizeof(::UnityEngine::ProBuilder::WingedEdge) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder

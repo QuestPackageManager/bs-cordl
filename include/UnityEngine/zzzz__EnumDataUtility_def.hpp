@@ -122,10 +122,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::EnumDataUtility_CachedType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::EnumDataUtility_CachedType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -217,8 +219,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::EnumDataUtility___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -268,10 +272,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::EnumDataUtility___c__DisplayClass2_0, ___nicifyName) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::EnumDataUtility___c__DisplayClass2_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [CompilerGenerated]
 // Dependencies
@@ -304,12 +310,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::EnumDataUtility___c__DisplayClass8_0, nicifyName) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::EnumDataUtility___c__DisplayClass8_0, field) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::EnumDataUtility___c__DisplayClass8_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [VisibleToOtherModules(new[] { "UnityEngine.UIElementsModule", "UnityEditor.UIBuilderModule" })]
 // Dependencies System.Object
@@ -377,6 +385,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::EnumDataUtility) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

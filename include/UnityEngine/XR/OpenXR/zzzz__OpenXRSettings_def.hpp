@@ -168,10 +168,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRSettings_ColorSubmissionModeGroup, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::OpenXRSettings_ColorSubmissionModeGroup) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // Dependencies System.Object, UnityEngine.XR.OpenXR.OpenXRSettings::ColorSubmissionModeGroup
 namespace UnityEngine::XR::OpenXR {
@@ -217,10 +219,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRSettings_ColorSubmissionModeList, ___m_List) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::OpenXRSettings_ColorSubmissionModeList) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // Dependencies
 namespace UnityEngine::XR::OpenXR {
@@ -272,10 +276,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRSettings_RenderMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::OpenXRSettings_RenderMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // Dependencies
 namespace UnityEngine::XR::OpenXR {
@@ -327,10 +333,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRSettings_LatencyOptimization, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::OpenXRSettings_LatencyOptimization) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // Dependencies
 namespace UnityEngine::XR::OpenXR {
@@ -386,10 +394,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRSettings_DepthSubmissionMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::OpenXRSettings_DepthSubmissionMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // Dependencies
 namespace UnityEngine::XR::OpenXR {
@@ -445,10 +455,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRSettings_BackendFovationApi, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::OpenXRSettings_BackendFovationApi) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // Dependencies
 namespace UnityEngine::XR::OpenXR {
@@ -500,10 +512,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRSettings_SpaceWarpMotionVectorTextureFormat, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::OpenXRSettings_SpaceWarpMotionVectorTextureFormat) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // Dependencies
 namespace UnityEngine::XR::OpenXR {
@@ -559,10 +573,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRSettings_MultiviewRenderRegionsOptimizationMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::OpenXRSettings_MultiviewRenderRegionsOptimizationMode) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -634,8 +650,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::OpenXR::OpenXRSettings___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // Dependencies UnityEngine.ScriptableObject, UnityEngine.XR.OpenXR.Features.OpenXRFeature, UnityEngine.XR.OpenXR.OpenXRSettings::BackendFovationApi,
 // UnityEngine.XR.OpenXR.OpenXRSettings::ColorSubmissionModeGroup, UnityEngine.XR.OpenXR.OpenXRSettings::DepthSubmissionMode, UnityEngine.XR.OpenXR.OpenXRSettings::LatencyOptimization,
@@ -1206,6 +1224,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRSettings, ___features) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRSettings, ___customLoaderName) == 0x20, "Offset mismatch!");
@@ -1242,4 +1261,5 @@ static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRSettings, ___m_useOpenXR
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::OpenXRSettings) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR

@@ -148,6 +148,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::Function, ____name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::Function, ____id) == 0x18, "Offset mismatch!");
@@ -164,4 +165,5 @@ static_assert(offsetof(::System::Data::Function, ____parameters) == 0x30, "Offse
 
 static_assert(sizeof(::System::Data::Function) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data

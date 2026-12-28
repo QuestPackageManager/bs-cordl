@@ -310,10 +310,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Mathematics::math_RotationOrder, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Mathematics::math_RotationOrder) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Mathematics
 // Dependencies
 namespace Unity::Mathematics {
@@ -389,10 +391,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Mathematics::math_ShuffleComponent, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Mathematics::math_ShuffleComponent) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Mathematics
 // Dependencies
 namespace Unity::Mathematics {
@@ -470,8 +474,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Mathematics::math_LongDoubleUnion) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Mathematics
 // [Il2CppEagerStaticClassConstruction]
 // Dependencies System.Object
@@ -6578,6 +6584,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Mathematics::math) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Mathematics

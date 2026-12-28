@@ -100,6 +100,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::DoubleRewindableAllocators, Pointer) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::DoubleRewindableAllocators, UpdateAllocatorHelper0) == 0x8, "Offset mismatch!");
@@ -108,4 +109,5 @@ static_assert(offsetof(::Unity::Collections::DoubleRewindableAllocators, UpdateA
 
 static_assert(sizeof(::Unity::Collections::DoubleRewindableAllocators) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections

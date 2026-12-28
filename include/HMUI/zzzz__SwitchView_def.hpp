@@ -81,10 +81,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::SwitchView_AnimationType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::SwitchView_AnimationType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [DisallowMultipleComponent]
 // [RequireComponent(typeof(HMUI.ToggleWithCallbacks))]
@@ -279,6 +281,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::SwitchView, ____animationType) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::SwitchView, ____normalAnimationClip) == 0x28, "Offset mismatch!");
@@ -301,4 +304,5 @@ static_assert(offsetof(::HMUI::SwitchView, ____toggle) == 0x68, "Offset mismatch
 
 static_assert(sizeof(::HMUI::SwitchView) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

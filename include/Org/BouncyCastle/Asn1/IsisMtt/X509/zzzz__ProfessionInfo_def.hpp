@@ -296,6 +296,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Asn1::IsisMtt::X509::ProfessionInfo, ___namingAuthority) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Asn1::IsisMtt::X509::ProfessionInfo, ___professionItems) == 0x18, "Offset mismatch!");
@@ -308,4 +309,5 @@ static_assert(offsetof(::Org::BouncyCastle::Asn1::IsisMtt::X509::ProfessionInfo,
 
 static_assert(sizeof(::Org::BouncyCastle::Asn1::IsisMtt::X509::ProfessionInfo) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Asn1::IsisMtt::X509

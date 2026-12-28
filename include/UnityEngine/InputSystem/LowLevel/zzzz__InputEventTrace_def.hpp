@@ -226,6 +226,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputEventTrace_Enumerator, ___m_Trace) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputEventTrace_Enumerator, ___m_ChangeCounter) == 0x18, "Offset mismatch!");
@@ -234,6 +235,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputEventTrace_Enu
 
 static_assert(sizeof(::UnityEngine::InputSystem::LowLevel::InputEventTrace_Enumerator) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::LowLevel
 // [Flags]
 // Dependencies
@@ -282,10 +284,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputEventTrace_FileFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::LowLevel::InputEventTrace_FileFlags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::LowLevel
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -337,8 +341,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::LowLevel::ReplayController_InputEventTrace___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::LowLevel
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -388,10 +394,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::ReplayController_InputEventTrace___c__DisplayClass43_0, ___originalDeviceId) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::LowLevel::ReplayController_InputEventTrace___c__DisplayClass43_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::LowLevel
 // Dependencies System.Collections.Generic.KeyValuePair`2<TKey, TValue>, System.Object, UnityEngine.InputSystem.Utilities.InlinedArray`1<TValue>
 namespace UnityEngine::InputSystem::LowLevel {
@@ -700,6 +708,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputEventTrace_ReplayController, ____finished_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputEventTrace_ReplayController, ____paused_k__BackingField) == 0x11, "Offset mismatch!");
@@ -730,6 +739,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputEventTrace_Rep
 
 static_assert(sizeof(::UnityEngine::InputSystem::LowLevel::InputEventTrace_ReplayController) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::LowLevel
 // Dependencies UnityEngine.InputSystem.Utilities.FourCC
 namespace UnityEngine::InputSystem::LowLevel {
@@ -809,6 +819,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputEventTrace_DeviceInfo, m_DeviceId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputEventTrace_DeviceInfo, m_Layout) == 0x8, "Offset mismatch!");
@@ -821,6 +832,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputEventTrace_Dev
 
 static_assert(sizeof(::UnityEngine::InputSystem::LowLevel::InputEventTrace_DeviceInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::LowLevel
 // Dependencies System.Object, Unity.Profiling.ProfilerMarker, UnityEngine.InputSystem.LowLevel.InputEventTrace::DeviceInfo, UnityEngine.InputSystem.Utilities.CallbackArray`1<TDelegate>
 namespace UnityEngine::InputSystem::LowLevel {
@@ -1260,6 +1272,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputEventTrace, ___m_ChangeCounter) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputEventTrace, ___m_Enabled) == 0x14, "Offset mismatch!");
@@ -1294,4 +1307,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputEventTrace, __
 
 static_assert(sizeof(::UnityEngine::InputSystem::LowLevel::InputEventTrace) == 0xc8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::LowLevel

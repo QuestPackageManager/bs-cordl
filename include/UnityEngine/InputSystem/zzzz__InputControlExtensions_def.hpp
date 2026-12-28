@@ -186,10 +186,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputControlExtensions_Enumerate, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputControlExtensions_Enumerate) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.InputControlExtensions::Enumerate, UnityEngine.InputSystem.LowLevel.InputEventPtr
 namespace UnityEngine::InputSystem {
@@ -256,6 +258,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputControlExtensions_InputEventControlCollection, m_Device) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputControlExtensions_InputEventControlCollection, m_EventPtr) == 0x8, "Offset mismatch!");
@@ -266,6 +269,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputControlExtensions_InputE
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputControlExtensions_InputEventControlCollection) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.InputControl, UnityEngine.InputSystem.InputControlExtensions::Enumerate, UnityEngine.InputSystem.LowLevel.InputEventPtr
 namespace UnityEngine::InputSystem {
@@ -400,6 +404,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputControlExtensions_InputEventControlEnumerator, m_Flags) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputControlExtensions_InputEventControlEnumerator, m_Device) == 0x8, "Offset mismatch!");
@@ -434,6 +439,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputControlExtensions_InputE
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputControlExtensions_InputEventControlEnumerator) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.InputProcessor`1<TValue>
 namespace UnityEngine::InputSystem {
@@ -531,10 +537,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputControlExtensions_ControlBuilder, _control_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputControlExtensions_ControlBuilder) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies
 namespace UnityEngine::InputSystem {
@@ -611,10 +619,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputControlExtensions_DeviceBuilder, _device_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputControlExtensions_DeviceBuilder) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.InputSystem.InputControlExtensions::InputEventControlEnumerator, UnityEngine.InputSystem.LowLevel.InputEventPtr
@@ -838,6 +848,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputControlExtensions__GetAllButtonPresses_d__43, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputControlExtensions__GetAllButtonPresses_d__43, _____2__current) == 0x18, "Offset mismatch!");
@@ -860,6 +871,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputControlExtensions__GetAl
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputControlExtensions__GetAllButtonPresses_d__43) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // [Extension]
 // Dependencies System.Object, UnityEngine.InputSystem.InputControl, UnityEngine.InputSystem.LowLevel.IInputStateTypeInfo
@@ -1119,6 +1131,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::InputControlExtensions) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem

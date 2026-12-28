@@ -263,6 +263,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FirstPersonFlyingController, ____moveSensitivity) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FirstPersonFlyingController, ____transform) == 0x28, "Offset mismatch!");
@@ -293,4 +294,5 @@ static_assert(offsetof(::GlobalNamespace::FirstPersonFlyingController, ____overr
 
 static_assert(sizeof(::GlobalNamespace::FirstPersonFlyingController) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

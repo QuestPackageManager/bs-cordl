@@ -422,6 +422,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_SubMeshUI, ___m_fontAsset) == 0xd8, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_SubMeshUI, ___m_spriteAsset) == 0xe0, "Offset mismatch!");
@@ -452,4 +453,5 @@ static_assert(offsetof(::TMPro::TMP_SubMeshUI, ___m_RootCanvasTransform) == 0x12
 
 static_assert(sizeof(::TMPro::TMP_SubMeshUI) == 0x130, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

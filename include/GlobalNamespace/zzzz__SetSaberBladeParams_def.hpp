@@ -89,12 +89,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SetSaberBladeParams_PropertyTintColorPair, ___tintColor) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SetSaberBladeParams_PropertyTintColorPair, ___property) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::SetSaberBladeParams_PropertyTintColorPair) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/SetSaberBladeParams")]
 // Dependencies SetSaberBladeParams::PropertyTintColorPair, UnityEngine.MonoBehaviour
@@ -188,6 +190,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SetSaberBladeParams, ____saber) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SetSaberBladeParams, ____meshRenderer) == 0x28, "Offset mismatch!");
@@ -198,4 +201,5 @@ static_assert(offsetof(::GlobalNamespace::SetSaberBladeParams, ____colorManager)
 
 static_assert(sizeof(::GlobalNamespace::SetSaberBladeParams) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

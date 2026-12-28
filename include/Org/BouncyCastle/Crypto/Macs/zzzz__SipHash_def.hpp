@@ -231,6 +231,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Macs::SipHash, ___c) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Macs::SipHash, ___d) == 0x14, "Offset mismatch!");
@@ -255,4 +256,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Macs::SipHash, ___wordCount)
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Macs::SipHash) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Macs

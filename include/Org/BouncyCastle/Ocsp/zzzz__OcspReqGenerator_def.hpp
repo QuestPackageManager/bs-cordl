@@ -117,12 +117,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Ocsp::OcspReqGenerator_RequestObject, ___certId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Ocsp::OcspReqGenerator_RequestObject, ___extensions) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Ocsp::OcspReqGenerator_RequestObject) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Ocsp
 // Dependencies System.Object
 namespace Org::BouncyCastle::Ocsp {
@@ -229,6 +231,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Ocsp::OcspReqGenerator, ___list) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Ocsp::OcspReqGenerator, ___requestorName) == 0x18, "Offset mismatch!");
@@ -237,4 +240,5 @@ static_assert(offsetof(::Org::BouncyCastle::Ocsp::OcspReqGenerator, ___requestEx
 
 static_assert(sizeof(::Org::BouncyCastle::Ocsp::OcspReqGenerator) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Ocsp

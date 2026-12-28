@@ -99,12 +99,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DisconnectPromptView___c__DisplayClass12_0, ___finishedCallback) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DisconnectPromptView___c__DisplayClass12_0, _____4__this) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::DisconnectPromptView___c__DisplayClass12_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -259,6 +261,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DisconnectPromptView, ____presentPanelAnimation) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DisconnectPromptView, ____dismissPanelAnimation) == 0x28, "Offset mismatch!");
@@ -275,4 +278,5 @@ static_assert(offsetof(::GlobalNamespace::DisconnectPromptView, ____buttonBinder
 
 static_assert(sizeof(::GlobalNamespace::DisconnectPromptView) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

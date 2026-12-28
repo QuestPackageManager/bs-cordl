@@ -165,6 +165,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::AvatarCore::AvatarVisualController__WaitForAvatarLoadAndSetLightColor_d__2, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::AvatarCore::AvatarVisualController__WaitForAvatarLoadAndSetLightColor_d__2, _____2__current) == 0x18, "Offset mismatch!");
@@ -175,6 +176,7 @@ static_assert(offsetof(::BeatSaber::AvatarCore::AvatarVisualController__WaitForA
 
 static_assert(sizeof(::BeatSaber::AvatarCore::AvatarVisualController__WaitForAvatarLoadAndSetLightColor_d__2) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::AvatarCore
 // Dependencies UnityEngine.MonoBehaviour
 namespace BeatSaber::AvatarCore {
@@ -233,8 +235,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::AvatarCore::AvatarVisualController, ____avatarController) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::AvatarCore::AvatarVisualController) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::AvatarCore

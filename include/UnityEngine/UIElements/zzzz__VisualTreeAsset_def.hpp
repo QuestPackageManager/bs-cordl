@@ -224,6 +224,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset_UsingEntry, alias) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset_UsingEntry, path) == 0x8, "Offset mismatch!");
@@ -232,6 +233,7 @@ static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset_UsingEntry, as
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualTreeAsset_UsingEntry) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object
 namespace UnityEngine::UIElements {
@@ -275,8 +277,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::VisualTreeAsset_UsingEntryComparer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies
 namespace UnityEngine::UIElements {
@@ -310,12 +314,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset_SlotDefinition, name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset_SlotDefinition, insertionPointId) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualTreeAsset_SlotDefinition) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule" })]
 // Dependencies
@@ -350,12 +356,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset_SlotUsageEntry, slotName) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset_SlotUsageEntry, assetId) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualTreeAsset_SlotUsageEntry) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.LazyLoadReference`1<T>
 namespace UnityEngine::UIElements {
@@ -420,6 +428,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset_AssetEntry, m_Path) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset_AssetEntry, m_TypeFullName) == 0x8, "Offset mismatch!");
@@ -432,6 +441,7 @@ static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset_AssetEntry, m_
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualTreeAsset_AssetEntry) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -481,10 +491,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset___c__DisplayClass69_0, ___childVea) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualTreeAsset___c__DisplayClass69_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies
@@ -513,10 +525,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset___c__DisplayClass80_0, asset) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualTreeAsset___c__DisplayClass80_0) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -726,6 +740,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset__DepthFirstTraversal_d__88, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset__DepthFirstTraversal_d__88, _____2__current) == 0x18, "Offset mismatch!");
@@ -746,6 +761,7 @@ static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset__DepthFirstTra
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualTreeAsset__DepthFirstTraversal_d__88) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1257,6 +1273,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset__get_stylesheets_d__40, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset__get_stylesheets_d__40, _____2__current) == 0x18, "Offset mismatch!");
@@ -1291,6 +1308,7 @@ static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset__get_styleshee
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualTreeAsset__get_stylesheets_d__40) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Collections.Generic.List`1::Enumerator<T>, System.Object, UnityEngine.UIElements.VisualTreeAsset::UsingEntry
@@ -1493,6 +1511,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset__get_templateDependencies_d__30, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset__get_templateDependencies_d__30, _____2__current) == 0x18, "Offset mismatch!");
@@ -1511,6 +1530,7 @@ static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset__get_templateD
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualTreeAsset__get_templateDependencies_d__30) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [HelpURL("UIE-VisualTree-landing")]
 // Dependencies UnityEngine.Object, UnityEngine.ScriptableObject
@@ -2002,6 +2022,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset, ___m_ImportedWithErrors) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset, ___m_HasEditorElements) == 0x19, "Offset mismatch!");
@@ -2026,4 +2047,5 @@ static_assert(offsetof(::UnityEngine::UIElements::VisualTreeAsset, ___m_ContentH
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualTreeAsset) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

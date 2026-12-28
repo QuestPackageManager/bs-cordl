@@ -93,10 +93,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Security::Interface::Alert, ___level) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Security::Interface::Alert, ___description) == 0x11, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Security::Interface::Alert) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security::Interface

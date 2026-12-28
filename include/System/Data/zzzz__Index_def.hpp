@@ -146,10 +146,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::Index_IndexTree, ____index) == 0x40, "Offset mismatch!");
 
 static_assert(sizeof(::System::Data::Index_IndexTree) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -215,8 +217,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Data::Index___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data
 // [CompilerGenerated]
 // Dependencies System.ComponentModel.ListChangedType, System.Object
@@ -266,10 +270,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::Index___c__DisplayClass86_0, ___changedType) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Data::Index___c__DisplayClass86_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data
 // Dependencies System.Data.DataViewRowState, System.Data.IndexField, System.Object
 namespace System::Data {
@@ -687,6 +693,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::Index, ____table) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::Index, ____indexFields) == 0x18, "Offset mismatch!");
@@ -715,4 +722,5 @@ static_assert(offsetof(::System::Data::Index, ____objectID) == 0x54, "Offset mis
 
 static_assert(sizeof(::System::Data::Index) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data

@@ -310,6 +310,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_BaseDrawer, ___m_Disposed) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_BaseDrawer, ___m_Mesh) == 0x18, "Offset mismatch!");
@@ -336,6 +337,7 @@ static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorl
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_BaseDrawer) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D
 // Dependencies UnityEngine.LowLevelPhysics2D.PhysicsWorldRenderer::DrawerGroup::BaseDrawer
 namespace UnityEngine::LowLevelPhysics2D {
@@ -373,8 +375,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_PolygonGeometryDrawer) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D
 // Dependencies UnityEngine.LowLevelPhysics2D.PhysicsWorldRenderer::DrawerGroup::BaseDrawer
 namespace UnityEngine::LowLevelPhysics2D {
@@ -412,8 +416,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_CircleGeometryDrawer) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D
 // Dependencies UnityEngine.LowLevelPhysics2D.PhysicsWorldRenderer::DrawerGroup::BaseDrawer
 namespace UnityEngine::LowLevelPhysics2D {
@@ -451,8 +457,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_CapsuleGeometryDrawer) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D
 // Dependencies UnityEngine.LowLevelPhysics2D.PhysicsWorldRenderer::DrawerGroup::BaseDrawer
 namespace UnityEngine::LowLevelPhysics2D {
@@ -490,8 +498,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_LineDrawer) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D
 // Dependencies UnityEngine.LowLevelPhysics2D.PhysicsWorldRenderer::DrawerGroup::BaseDrawer
 namespace UnityEngine::LowLevelPhysics2D {
@@ -529,8 +539,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_PointDrawer) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D
 // Dependencies System.Object, UnityEngine.LowLevelPhysics2D.PhysicsWorldRenderer::DrawerGroup::BaseDrawer
 namespace UnityEngine::LowLevelPhysics2D {
@@ -606,10 +618,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsWorldRenderer_DrawerGroup, ___m_Drawers) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::PhysicsWorldRenderer_DrawerGroup) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D
 // [RequiredByNativeCode(GenerateProxy = true)]
 // Dependencies System.Object, UnityEngine.LowLevelPhysics2D.PhysicsWorldRenderer::DrawerGroup
@@ -694,6 +708,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::PhysicsWorldRenderer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D

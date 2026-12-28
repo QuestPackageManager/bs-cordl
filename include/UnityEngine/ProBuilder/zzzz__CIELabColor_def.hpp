@@ -97,6 +97,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::CIELabColor, ___L) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::CIELabColor, ___a) == 0x14, "Offset mismatch!");
@@ -105,4 +106,5 @@ static_assert(offsetof(::UnityEngine::ProBuilder::CIELabColor, ___b) == 0x18, "O
 
 static_assert(sizeof(::UnityEngine::ProBuilder::CIELabColor) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder

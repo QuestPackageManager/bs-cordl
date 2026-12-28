@@ -168,6 +168,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGNet::Core::GameLift::PlayerSessionInfo, ___playerSessionId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BGNet::Core::GameLift::PlayerSessionInfo, ___gameSessionId) == 0x18, "Offset mismatch!");
@@ -188,4 +189,5 @@ static_assert(offsetof(::BGNet::Core::GameLift::PlayerSessionInfo, ___privateGam
 
 static_assert(sizeof(::BGNet::Core::GameLift::PlayerSessionInfo) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGNet::Core::GameLift

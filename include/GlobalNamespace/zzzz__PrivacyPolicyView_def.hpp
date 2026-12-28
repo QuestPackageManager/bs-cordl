@@ -88,10 +88,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PrivacyPolicyView_LinkState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PrivacyPolicyView_LinkState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -238,6 +240,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PrivacyPolicyView, ____openLinkButton) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PrivacyPolicyView, ____privacyPolicyTextMesh) == 0x28, "Offset mismatch!");
@@ -254,4 +257,5 @@ static_assert(offsetof(::GlobalNamespace::PrivacyPolicyView, ____settingsManager
 
 static_assert(sizeof(::GlobalNamespace::PrivacyPolicyView) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

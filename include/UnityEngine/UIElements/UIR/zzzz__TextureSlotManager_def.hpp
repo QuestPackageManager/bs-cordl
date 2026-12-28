@@ -222,6 +222,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::TextureSlotManager, ___m_Textures) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::TextureSlotManager, ___m_LastUseTime) == 0x18, "Offset mismatch!");
@@ -240,4 +241,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::TextureSlotManager, ___te
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::TextureSlotManager) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

@@ -62,6 +62,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutState, measureFunctionCallback) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutState, baselineFunctionCallback) == 0x8, "Offset mismatch!");
@@ -76,4 +77,5 @@ static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutState, error) ==
 
 static_assert(sizeof(::UnityEngine::UIElements::Layout::LayoutState) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Layout

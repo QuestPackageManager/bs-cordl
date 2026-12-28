@@ -166,6 +166,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FileStorageExtensions___c__DisplayClass1_0, ___fileStorage) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FileStorageExtensions___c__DisplayClass1_0, ___fileName) == 0x18, "Offset mismatch!");
@@ -176,6 +177,7 @@ static_assert(offsetof(::GlobalNamespace::FileStorageExtensions___c__DisplayClas
 
 static_assert(sizeof(::GlobalNamespace::FileStorageExtensions___c__DisplayClass1_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies StoragePreference, System.Object
@@ -251,6 +253,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FileStorageExtensions___c__DisplayClass2_0, ___fileStorage) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FileStorageExtensions___c__DisplayClass2_0, ___fileName) == 0x18, "Offset mismatch!");
@@ -259,6 +262,7 @@ static_assert(offsetof(::GlobalNamespace::FileStorageExtensions___c__DisplayClas
 
 static_assert(sizeof(::GlobalNamespace::FileStorageExtensions___c__DisplayClass2_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies StoragePreference, System.Object
@@ -334,6 +338,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FileStorageExtensions___c__DisplayClass3_0, ___fileStorage) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FileStorageExtensions___c__DisplayClass3_0, ___fileName) == 0x18, "Offset mismatch!");
@@ -342,6 +347,7 @@ static_assert(offsetof(::GlobalNamespace::FileStorageExtensions___c__DisplayClas
 
 static_assert(sizeof(::GlobalNamespace::FileStorageExtensions___c__DisplayClass3_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies StoragePreference, System.Object
@@ -417,6 +423,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FileStorageExtensions___c__DisplayClass4_0, ___fileStorage) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FileStorageExtensions___c__DisplayClass4_0, ___fileName) == 0x18, "Offset mismatch!");
@@ -425,6 +432,7 @@ static_assert(offsetof(::GlobalNamespace::FileStorageExtensions___c__DisplayClas
 
 static_assert(sizeof(::GlobalNamespace::FileStorageExtensions___c__DisplayClass4_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies StoragePreference, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -577,6 +585,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::FileStorageExtensions) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

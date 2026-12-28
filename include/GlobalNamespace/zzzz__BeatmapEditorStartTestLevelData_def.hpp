@@ -80,12 +80,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapEditorStartTestLevelData_FpfcData, enabled) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapEditorStartTestLevelData_FpfcData, cameraFov) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BeatmapEditorStartTestLevelData_FpfcData) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -124,6 +126,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapEditorStartTestLevelData_OverdrawData, enabled) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapEditorStartTestLevelData_OverdrawData, computeBuffer) == 0x8, "Offset mismatch!");
@@ -134,6 +137,7 @@ static_assert(offsetof(::GlobalNamespace::BeatmapEditorStartTestLevelData_Overdr
 
 static_assert(sizeof(::GlobalNamespace::BeatmapEditorStartTestLevelData_OverdrawData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.Vector3, VRControllersRecorder::Mode
 namespace GlobalNamespace {
@@ -195,6 +199,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapEditorStartTestLevelData_RecordingData, recorderMode) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapEditorStartTestLevelData_RecordingData, positionOffset) == 0x4, "Offset mismatch!");
@@ -213,6 +218,7 @@ static_assert(offsetof(::GlobalNamespace::BeatmapEditorStartTestLevelData_Record
 
 static_assert(sizeof(::GlobalNamespace::BeatmapEditorStartTestLevelData_RecordingData) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapEditorStartTestLevelData::FpfcData, BeatmapEditorStartTestLevelData::OverdrawData, BeatmapEditorStartTestLevelData::RecordingData
 namespace GlobalNamespace {
@@ -255,6 +261,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapEditorStartTestLevelData, fpfc) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapEditorStartTestLevelData, overdrawData) == 0x8, "Offset mismatch!");
@@ -263,4 +270,5 @@ static_assert(offsetof(::GlobalNamespace::BeatmapEditorStartTestLevelData, recor
 
 static_assert(sizeof(::GlobalNamespace::BeatmapEditorStartTestLevelData) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

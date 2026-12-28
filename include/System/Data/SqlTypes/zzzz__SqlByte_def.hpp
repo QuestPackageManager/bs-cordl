@@ -216,10 +216,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::SqlTypes::SqlByte, m_fNotNull) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::SqlTypes::SqlByte, m_value) == 0x1, "Offset mismatch!");
 
 static_assert(sizeof(::System::Data::SqlTypes::SqlByte) == 0x2, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data::SqlTypes

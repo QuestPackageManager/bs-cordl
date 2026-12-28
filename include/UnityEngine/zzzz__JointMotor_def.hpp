@@ -71,6 +71,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::JointMotor, m_TargetVelocity) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::JointMotor, m_Force) == 0x4, "Offset mismatch!");
@@ -79,4 +80,5 @@ static_assert(offsetof(::UnityEngine::JointMotor, m_FreeSpin) == 0x8, "Offset mi
 
 static_assert(sizeof(::UnityEngine::JointMotor) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

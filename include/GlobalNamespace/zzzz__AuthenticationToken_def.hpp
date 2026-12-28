@@ -121,10 +121,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AuthenticationToken_PlatformType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::AuthenticationToken_PlatformType) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [IsReadOnly]
 // Dependencies AuthenticationToken::PlatformType
@@ -205,6 +207,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AuthenticationToken, platform) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AuthenticationToken, userId) == 0x8, "Offset mismatch!");
@@ -215,4 +218,5 @@ static_assert(offsetof(::GlobalNamespace::AuthenticationToken, sessionToken) == 
 
 static_assert(sizeof(::GlobalNamespace::AuthenticationToken) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

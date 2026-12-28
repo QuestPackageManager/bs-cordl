@@ -154,6 +154,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Rotate, m_Angle) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Rotate, m_Axis) == 0x8, "Offset mismatch!");
@@ -162,6 +163,7 @@ static_assert(offsetof(::UnityEngine::UIElements::Rotate, m_IsNone) == 0x14, "Of
 
 static_assert(sizeof(::UnityEngine::UIElements::Rotate) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies Unity.Properties.Property`2<TContainer, TValue>, UnityEngine.UIElements.Angle, UnityEngine.UIElements.Rotate
 namespace UnityEngine::UIElements {
@@ -241,12 +243,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_Rotate_AngleProperty, ____Name_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_Rotate_AngleProperty, ____IsReadOnly_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::PropertyBag_Rotate_AngleProperty) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies Unity.Properties.Property`2<TContainer, TValue>, UnityEngine.UIElements.Rotate, UnityEngine.Vector3
 namespace UnityEngine::UIElements {
@@ -326,12 +330,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_Rotate_AxisProperty, ____Name_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_Rotate_AxisProperty, ____IsReadOnly_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::PropertyBag_Rotate_AxisProperty) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies Unity.Properties.ContainerPropertyBag`1<TContainer>, UnityEngine.UIElements.Rotate
 namespace UnityEngine::UIElements {
@@ -369,6 +375,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::Rotate_PropertyBag) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

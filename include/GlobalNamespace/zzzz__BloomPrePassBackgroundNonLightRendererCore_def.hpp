@@ -187,6 +187,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomPrePassBackgroundNonLightRendererCore, ____timeHelper) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BloomPrePassBackgroundNonLightRendererCore, ____keepDefaultRendering) == 0x30, "Offset mismatch!");
@@ -201,4 +202,5 @@ static_assert(offsetof(::GlobalNamespace::BloomPrePassBackgroundNonLightRenderer
 
 static_assert(sizeof(::GlobalNamespace::BloomPrePassBackgroundNonLightRendererCore) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

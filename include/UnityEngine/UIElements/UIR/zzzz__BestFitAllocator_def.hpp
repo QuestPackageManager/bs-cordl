@@ -72,8 +72,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::UIR::BestFitAllocator_BlockPool) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies UnityEngine.UIElements.UIR.LinkedPoolItem`1<T>
 namespace UnityEngine::UIElements::UIR {
@@ -196,6 +198,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::BestFitAllocator_Block, ___start) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::BestFitAllocator_Block, ___end) == 0x1c, "Offset mismatch!");
@@ -212,6 +215,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::BestFitAllocator_Block, _
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::BestFitAllocator_Block) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies System.Object
 namespace UnityEngine::UIElements::UIR {
@@ -338,6 +342,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::BestFitAllocator, ____totalSize_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::BestFitAllocator, ___m_FirstBlock) == 0x18, "Offset mismatch!");
@@ -350,4 +355,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::BestFitAllocator, ___m_Hi
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::BestFitAllocator) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

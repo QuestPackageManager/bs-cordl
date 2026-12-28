@@ -156,6 +156,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DefaultEnvironmentEvents_BasicBeatmapEvent, ____eventType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DefaultEnvironmentEvents_BasicBeatmapEvent, ____value) == 0x14, "Offset mismatch!");
@@ -164,6 +165,7 @@ static_assert(offsetof(::GlobalNamespace::DefaultEnvironmentEvents_BasicBeatmapE
 
 static_assert(sizeof(::GlobalNamespace::DefaultEnvironmentEvents_BasicBeatmapEvent) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapEventDataBox::DistributionParamType, System.Object
 namespace GlobalNamespace {
@@ -252,6 +254,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DefaultEnvironmentEvents_LightGroupDistribution, ____useDistribution) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DefaultEnvironmentEvents_LightGroupDistribution, ____distributionParam) == 0x14, "Offset mismatch!");
@@ -260,6 +263,7 @@ static_assert(offsetof(::GlobalNamespace::DefaultEnvironmentEvents_LightGroupDis
 
 static_assert(sizeof(::GlobalNamespace::DefaultEnvironmentEvents_LightGroupDistribution) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies IndexFilter::IndexFilterLimitAlsoAffectType, IndexFilter::IndexFilterRandomType, System.Object
 namespace GlobalNamespace {
@@ -401,6 +405,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DefaultEnvironmentEvents_LightGroupFiltering, ____useFiltering) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DefaultEnvironmentEvents_LightGroupFiltering, ____randomType) == 0x14, "Offset mismatch!");
@@ -415,6 +420,7 @@ static_assert(offsetof(::GlobalNamespace::DefaultEnvironmentEvents_LightGroupFil
 
 static_assert(sizeof(::GlobalNamespace::DefaultEnvironmentEvents_LightGroupFiltering) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies EnvironmentColorType, System.Object
 namespace GlobalNamespace {
@@ -859,6 +865,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DefaultEnvironmentEvents_LightGroupEvent, ____lightGroup) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DefaultEnvironmentEvents_LightGroupEvent, ____environmentColorType) == 0x18, "Offset mismatch!");
@@ -905,6 +912,7 @@ static_assert(offsetof(::GlobalNamespace::DefaultEnvironmentEvents_LightGroupEve
 
 static_assert(sizeof(::GlobalNamespace::DefaultEnvironmentEvents_LightGroupEvent) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies DefaultEnvironmentEvents::BasicBeatmapEvent, DefaultEnvironmentEvents::LightGroupEvent, System.Object
 namespace GlobalNamespace {
@@ -989,10 +997,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DefaultEnvironmentEvents, ____basicBeatmapEvents) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DefaultEnvironmentEvents, ____lightGroupEvents) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::DefaultEnvironmentEvents) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -147,6 +147,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::RelatedView, ____parentKey) == 0xb8, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::RelatedView, ____childKey) == 0xc8, "Offset mismatch!");
@@ -157,4 +158,5 @@ static_assert(offsetof(::System::Data::RelatedView, ____filterValues) == 0xd8, "
 
 static_assert(sizeof(::System::Data::RelatedView) == 0xe0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data

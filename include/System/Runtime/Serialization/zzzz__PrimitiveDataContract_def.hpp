@@ -145,6 +145,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::PrimitiveDataContract_PrimitiveDataContractCriticalHelper, ___xmlFormatWriterMethod) == 0x48, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Serialization::PrimitiveDataContract_PrimitiveDataContractCriticalHelper, ___xmlFormatContentWriterMethod) == 0x50, "Offset mismatch!");
@@ -153,6 +154,7 @@ static_assert(offsetof(::System::Runtime::Serialization::PrimitiveDataContract_P
 
 static_assert(sizeof(::System::Runtime::Serialization::PrimitiveDataContract_PrimitiveDataContractCriticalHelper) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization
 // Dependencies System.Runtime.Serialization.DataContract
 namespace System::Runtime::Serialization {
@@ -263,8 +265,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::PrimitiveDataContract, ___helper) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::Serialization::PrimitiveDataContract) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization

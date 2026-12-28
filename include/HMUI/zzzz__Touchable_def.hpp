@@ -69,8 +69,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::Touchable, ____skew) == 0xa4, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::Touchable) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

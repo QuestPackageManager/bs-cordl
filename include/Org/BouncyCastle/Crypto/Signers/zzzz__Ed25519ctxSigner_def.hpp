@@ -77,8 +77,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Signers::Ed25519ctxSigner_Buffer) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Signers
 // Dependencies System.Object
 namespace Org::BouncyCastle::Crypto::Signers {
@@ -203,6 +205,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Signers::Ed25519ctxSigner, ___buffer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Signers::Ed25519ctxSigner, ___context) == 0x18, "Offset mismatch!");
@@ -215,4 +218,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Signers::Ed25519ctxSigner, _
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Signers::Ed25519ctxSigner) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Signers

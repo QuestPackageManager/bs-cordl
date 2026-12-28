@@ -501,6 +501,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::XmlReaderDelegator, ___reader) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Serialization::XmlReaderDelegator, ___dictionaryReader) == 0x18, "Offset mismatch!");
@@ -509,4 +510,5 @@ static_assert(offsetof(::System::Runtime::Serialization::XmlReaderDelegator, ___
 
 static_assert(sizeof(::System::Runtime::Serialization::XmlReaderDelegator) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization

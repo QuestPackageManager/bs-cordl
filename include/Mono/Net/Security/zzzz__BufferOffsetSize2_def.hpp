@@ -67,8 +67,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Net::Security::BufferOffsetSize2, ___InitialSize) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Net::Security::BufferOffsetSize2) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Net::Security

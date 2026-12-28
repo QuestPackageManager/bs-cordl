@@ -173,6 +173,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SinglePlayerLevelSelectionFlowCoordinator___c__DisplayClass38_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SinglePlayerLevelSelectionFlowCoordinator___c__DisplayClass38_0, ___beforeSceneSwitchCallback) == 0x18, "Offset mismatch!");
@@ -183,6 +184,7 @@ static_assert(offsetof(::GlobalNamespace::SinglePlayerLevelSelectionFlowCoordina
 
 static_assert(sizeof(::GlobalNamespace::SinglePlayerLevelSelectionFlowCoordinator___c__DisplayClass38_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies LevelSelectionFlowCoordinator
 namespace GlobalNamespace {
@@ -441,6 +443,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SinglePlayerLevelSelectionFlowCoordinator, ____practiceViewController) == 0xd0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SinglePlayerLevelSelectionFlowCoordinator, ____gameplaySetupViewController) == 0xd8, "Offset mismatch!");
@@ -459,4 +462,5 @@ static_assert(offsetof(::GlobalNamespace::SinglePlayerLevelSelectionFlowCoordina
 
 static_assert(sizeof(::GlobalNamespace::SinglePlayerLevelSelectionFlowCoordinator) == 0x110, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

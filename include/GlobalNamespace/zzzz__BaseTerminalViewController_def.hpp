@@ -168,6 +168,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BaseTerminalViewController, ____console) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BaseTerminalViewController, ____commandHistory) == 0x18, "Offset mismatch!");
@@ -180,4 +181,5 @@ static_assert(offsetof(::GlobalNamespace::BaseTerminalViewController, ____autoco
 
 static_assert(sizeof(::GlobalNamespace::BaseTerminalViewController) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

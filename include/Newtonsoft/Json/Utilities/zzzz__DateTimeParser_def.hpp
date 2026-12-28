@@ -207,6 +207,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Utilities::DateTimeParser, Year) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Utilities::DateTimeParser, Month) == 0x4, "Offset mismatch!");
@@ -233,4 +234,5 @@ static_assert(offsetof(::Newtonsoft::Json::Utilities::DateTimeParser, _end) == 0
 
 static_assert(sizeof(::Newtonsoft::Json::Utilities::DateTimeParser) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Utilities

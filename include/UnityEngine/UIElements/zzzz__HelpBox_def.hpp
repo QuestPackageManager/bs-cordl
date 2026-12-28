@@ -86,8 +86,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::HelpBox_UxmlFactory) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", false)]
 // Dependencies UnityEngine.UIElements.VisualElement::UxmlTraits
@@ -150,12 +152,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::HelpBox_UxmlTraits, ___m_Text) == 0x88, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::HelpBox_UxmlTraits, ___m_MessageType) == 0x90, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::HelpBox_UxmlTraits) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.BindingId, UnityEngine.UIElements.HelpBoxMessageType, UnityEngine.UIElements.VisualElement
 namespace UnityEngine::UIElements {
@@ -326,6 +330,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::HelpBox, ___m_HelpBoxMessageType) == 0x2c8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::HelpBox, ___m_Icon) == 0x2d0, "Offset mismatch!");
@@ -336,4 +341,5 @@ static_assert(offsetof(::UnityEngine::UIElements::HelpBox, ___m_Label) == 0x2e0,
 
 static_assert(sizeof(::UnityEngine::UIElements::HelpBox) == 0x2e8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

@@ -95,6 +95,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::BatchDrawCommandProceduralIndirect, flags) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::BatchDrawCommandProceduralIndirect, batchID) == 0x4, "Offset mismatch!");
@@ -125,4 +126,5 @@ static_assert(offsetof(::UnityEngine::Rendering::BatchDrawCommandProceduralIndir
 
 static_assert(sizeof(::UnityEngine::Rendering::BatchDrawCommandProceduralIndirect) == 0x34, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

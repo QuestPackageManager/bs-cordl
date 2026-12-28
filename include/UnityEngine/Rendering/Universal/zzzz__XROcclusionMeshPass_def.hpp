@@ -138,6 +138,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::XROcclusionMeshPass_PassData, ___xr) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::XROcclusionMeshPass_PassData, ___isActiveTargetBackBuffer) == 0x18, "Offset mismatch!");
@@ -148,6 +149,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::XROcclusionMeshPass_
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::XROcclusionMeshPass_PassData) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -197,10 +199,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::XROcclusionMeshPass___c__DisplayClass5_0, ___passData) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::XROcclusionMeshPass___c__DisplayClass5_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies UnityEngine.Rendering.Universal.ScriptableRenderPass
 namespace UnityEngine::Rendering::Universal {
@@ -263,8 +267,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::XROcclusionMeshPass, ___m_IsActiveTargetBackBuffer) == 0x5c, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::XROcclusionMeshPass) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

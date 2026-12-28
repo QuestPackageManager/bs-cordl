@@ -133,6 +133,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Net::Security::MonoTlsStream__CreateStream_d__18, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Net::Security::MonoTlsStream__CreateStream_d__18, __t__builder) == 0x8, "Offset mismatch!");
@@ -149,6 +150,7 @@ static_assert(offsetof(::Mono::Net::Security::MonoTlsStream__CreateStream_d__18,
 
 static_assert(sizeof(::Mono::Net::Security::MonoTlsStream__CreateStream_d__18) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Net::Security
 // Dependencies System.Net.WebExceptionStatus, System.Object
 namespace Mono::Net::Security {
@@ -318,6 +320,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Net::Security::MonoTlsStream, ___provider) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Net::Security::MonoTlsStream, ___networkStream) == 0x18, "Offset mismatch!");
@@ -336,4 +339,5 @@ static_assert(offsetof(::Mono::Net::Security::MonoTlsStream, ____CertificateVali
 
 static_assert(sizeof(::Mono::Net::Security::MonoTlsStream) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Net::Security

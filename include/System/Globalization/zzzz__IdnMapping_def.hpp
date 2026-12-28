@@ -127,6 +127,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::IdnMapping, ___allow_unassigned) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Globalization::IdnMapping, ___use_std3) == 0x11, "Offset mismatch!");
@@ -135,4 +136,5 @@ static_assert(offsetof(::System::Globalization::IdnMapping, ___puny) == 0x18, "O
 
 static_assert(sizeof(::System::Globalization::IdnMapping) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization

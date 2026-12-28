@@ -97,6 +97,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Utilities::EnumInfo, ___IsFlags) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Utilities::EnumInfo, ___Values) == 0x18, "Offset mismatch!");
@@ -107,4 +108,5 @@ static_assert(offsetof(::Newtonsoft::Json::Utilities::EnumInfo, ___ResolvedNames
 
 static_assert(sizeof(::Newtonsoft::Json::Utilities::EnumInfo) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Utilities

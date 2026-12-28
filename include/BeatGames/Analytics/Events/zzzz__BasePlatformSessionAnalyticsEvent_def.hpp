@@ -152,6 +152,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatGames::Analytics::Events::BasePlatformSessionAnalyticsEvent, ___event_time) == 0x44, "Offset mismatch!");
 
 static_assert(offsetof(::BeatGames::Analytics::Events::BasePlatformSessionAnalyticsEvent, ___client_version) == 0x48, "Offset mismatch!");
@@ -168,4 +169,5 @@ static_assert(offsetof(::BeatGames::Analytics::Events::BasePlatformSessionAnalyt
 
 static_assert(sizeof(::BeatGames::Analytics::Events::BasePlatformSessionAnalyticsEvent) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatGames::Analytics::Events

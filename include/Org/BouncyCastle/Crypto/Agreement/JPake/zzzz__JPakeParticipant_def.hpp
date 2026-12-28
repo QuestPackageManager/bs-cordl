@@ -356,6 +356,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Agreement::JPake::JPakeParticipant, ___participantId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Agreement::JPake::JPakeParticipant, ___password) == 0x18, "Offset mismatch!");
@@ -390,4 +391,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Agreement::JPake::JPakeParti
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Agreement::JPake::JPakeParticipant) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Agreement::JPake

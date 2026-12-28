@@ -185,6 +185,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Analytics::Settings::SettingsConfigPayload_ColorsPayload, ___overrideType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Analytics::Settings::SettingsConfigPayload_ColorsPayload, ___schemeId) == 0x18, "Offset mismatch!");
@@ -207,6 +208,7 @@ static_assert(offsetof(::BeatSaber::Analytics::Settings::SettingsConfigPayload_C
 
 static_assert(sizeof(::BeatSaber::Analytics::Settings::SettingsConfigPayload_ColorsPayload) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Analytics::Settings
 // Dependencies System.Object
 namespace BeatSaber::Analytics::Settings {
@@ -252,6 +254,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatSaber::Analytics::Settings::SettingsConfigPayload) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Analytics::Settings

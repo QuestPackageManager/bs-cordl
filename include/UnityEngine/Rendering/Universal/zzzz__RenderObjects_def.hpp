@@ -128,10 +128,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::RenderObjectsSettings_RenderObjects_OverrideMaterialMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::RenderObjectsSettings_RenderObjects_OverrideMaterialMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Rendering.CompareFunction, UnityEngine.Rendering.Universal.RenderObjects::RenderObjectsSettings::OverrideMaterialMode,
 // UnityEngine.Rendering.Universal.RenderPassEvent
@@ -325,6 +327,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::RenderObjects_RenderObjectsSettings, ___passTag) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::RenderObjects_RenderObjectsSettings, ___Event) == 0x18, "Offset mismatch!");
@@ -353,6 +356,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::RenderObjects_Render
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::RenderObjects_RenderObjectsSettings) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.LayerMask, UnityEngine.Rendering.Universal.RenderQueueType
 namespace UnityEngine::Rendering::Universal {
@@ -422,6 +426,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::RenderObjects_FilterSettings, ___RenderQueueType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::RenderObjects_FilterSettings, ___LayerMask) == 0x14, "Offset mismatch!");
@@ -430,6 +435,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::RenderObjects_Filter
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::RenderObjects_FilterSettings) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Vector4
 namespace UnityEngine::Rendering::Universal {
@@ -511,6 +517,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::RenderObjects_CustomCameraSettings, ___overrideCamera) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::RenderObjects_CustomCameraSettings, ___restoreCamera) == 0x11, "Offset mismatch!");
@@ -521,6 +528,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::RenderObjects_Custom
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::RenderObjects_CustomCameraSettings) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [ExcludeFromPreset]
 // [MovedFrom(true, "UnityEngine.Experimental.Rendering.Universal", null, null)]
@@ -593,10 +601,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::RenderObjects, ___settings) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::RenderObjects, ___renderObjectsPass) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::RenderObjects) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

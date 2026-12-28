@@ -163,6 +163,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::LiteNetLib::NetPeer_IncomingFragments, ___Fragments) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::LiteNetLib::NetPeer_IncomingFragments, ___ReceivedCount) == 0x18, "Offset mismatch!");
@@ -173,6 +174,7 @@ static_assert(offsetof(::LiteNetLib::NetPeer_IncomingFragments, ___ChannelId) ==
 
 static_assert(sizeof(::LiteNetLib::NetPeer_IncomingFragments) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib
 // Dependencies LiteNetLib.BaseChannel, LiteNetLib.ConnectionState, System.Object
 namespace LiteNetLib {
@@ -930,6 +932,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::LiteNetLib::NetPeer, ____rtt) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::LiteNetLib::NetPeer, ____avgRtt) == 0x14, "Offset mismatch!");
@@ -1024,4 +1027,5 @@ static_assert(offsetof(::LiteNetLib::NetPeer, ___Statistics) == 0x140, "Offset m
 
 static_assert(sizeof(::LiteNetLib::NetPeer) == 0x148, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib

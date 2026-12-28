@@ -96,6 +96,8 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Profiling::ProfilerCategory) == 0x2, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Profiling

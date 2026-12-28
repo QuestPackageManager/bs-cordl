@@ -161,12 +161,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RoomMeshAnchor_GetTriangleMeshCountsJob, Space) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RoomMeshAnchor_GetTriangleMeshCountsJob, Results) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::RoomMeshAnchor_GetTriangleMeshCountsJob) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRSpace, Unity.Collections.NativeArray`1<T>, UnityEngine.Vector3
 namespace GlobalNamespace {
@@ -214,6 +216,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RoomMeshAnchor_GetTriangleMeshJob, Space) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RoomMeshAnchor_GetTriangleMeshJob, Vertices) == 0x8, "Offset mismatch!");
@@ -222,6 +225,7 @@ static_assert(offsetof(::GlobalNamespace::RoomMeshAnchor_GetTriangleMeshJob, Tri
 
 static_assert(sizeof(::GlobalNamespace::RoomMeshAnchor_GetTriangleMeshJob) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies Unity.Collections.NativeArray`1<T>, UnityEngine.Mesh::MeshData, UnityEngine.Vector3
 namespace GlobalNamespace {
@@ -270,6 +274,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RoomMeshAnchor_PopulateMeshDataJob, Vertices) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RoomMeshAnchor_PopulateMeshDataJob, Triangles) == 0x10, "Offset mismatch!");
@@ -278,6 +283,7 @@ static_assert(offsetof(::GlobalNamespace::RoomMeshAnchor_PopulateMeshDataJob, Me
 
 static_assert(sizeof(::GlobalNamespace::RoomMeshAnchor_PopulateMeshDataJob) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -317,12 +323,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RoomMeshAnchor_BakeMeshJob, MeshID) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RoomMeshAnchor_BakeMeshJob, Convex) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::RoomMeshAnchor_BakeMeshJob) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRTask`1::Awaiter<TResult>, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>
@@ -558,6 +566,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RoomMeshAnchor__GenerateRoomMesh_d__15, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RoomMeshAnchor__GenerateRoomMesh_d__15, _____2__current) == 0x18, "Offset mismatch!");
@@ -576,6 +585,7 @@ static_assert(offsetof(::GlobalNamespace::RoomMeshAnchor__GenerateRoomMesh_d__15
 
 static_assert(sizeof(::GlobalNamespace::RoomMeshAnchor__GenerateRoomMesh_d__15) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRAnchor, OVRSemanticLabels, OVRTriangleMesh, System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -638,6 +648,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RoomMeshAnchor__Initialize_d__14, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RoomMeshAnchor__Initialize_d__14, __t__builder) == 0x8, "Offset mismatch!");
@@ -652,6 +663,7 @@ static_assert(offsetof(::GlobalNamespace::RoomMeshAnchor__Initialize_d__14, __u_
 
 static_assert(sizeof(::GlobalNamespace::RoomMeshAnchor__Initialize_d__14) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies IOVRAnchorComponent`1<T>, OVRAnchor, OVRSemanticLabels, OVRTriangleMesh, UnityEngine.MonoBehaviour, UnityEngine.Quaternion
 namespace GlobalNamespace {
@@ -825,6 +837,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RoomMeshAnchor, ____IsCompleted_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RoomMeshAnchor, ____anchor) == 0x28, "Offset mismatch!");
@@ -839,4 +852,5 @@ static_assert(offsetof(::GlobalNamespace::RoomMeshAnchor, ____meshFilter) == 0x5
 
 static_assert(sizeof(::GlobalNamespace::RoomMeshAnchor) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -66,6 +66,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::UnityExtension::BezierCurves::CurveData, startPoint) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::UnityExtension::BezierCurves::CurveData, endPoint) == 0xc, "Offset mismatch!");
@@ -76,4 +77,5 @@ static_assert(offsetof(::BGLib::UnityExtension::BezierCurves::CurveData, endCont
 
 static_assert(sizeof(::BGLib::UnityExtension::BezierCurves::CurveData) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::UnityExtension::BezierCurves

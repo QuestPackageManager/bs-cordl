@@ -219,6 +219,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::InterpretedFrame__GetStackTraceDebugInfo_d__29, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::InterpretedFrame__GetStackTraceDebugInfo_d__29, _____2__current) == 0x18, "Offset mismatch!");
@@ -231,6 +232,7 @@ static_assert(offsetof(::System::Linq::Expressions::Interpreter::InterpretedFram
 
 static_assert(sizeof(::System::Linq::Expressions::Interpreter::InterpretedFrame__GetStackTraceDebugInfo_d__29) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions::Interpreter
 // Dependencies System.Object, System.Runtime.CompilerServices.IStrongBox
 namespace System::Linq::Expressions::Interpreter {
@@ -477,6 +479,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::InterpretedFrame, ___Interpreter) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::InterpretedFrame, ____parent) == 0x18, "Offset mismatch!");
@@ -499,4 +502,5 @@ static_assert(offsetof(::System::Linq::Expressions::Interpreter::InterpretedFram
 
 static_assert(sizeof(::System::Linq::Expressions::Interpreter::InterpretedFrame) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions::Interpreter

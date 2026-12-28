@@ -90,12 +90,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::CPUPerCameraInstanceData_PerCameraInstanceDataArrays, meshLods) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::CPUPerCameraInstanceData_PerCameraInstanceDataArrays, crossFades) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::CPUPerCameraInstanceData_PerCameraInstanceDataArrays) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies Unity.Collections.NativeArray`1<T>, Unity.Collections.NativeParallelHashMap`2<TKey, TValue>, UnityEngine.Rendering.CPUPerCameraInstanceData::PerCameraInstanceDataArrays
 namespace UnityEngine::Rendering {
@@ -184,10 +186,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::CPUPerCameraInstanceData, perCameraData) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::CPUPerCameraInstanceData, m_StructData) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::CPUPerCameraInstanceData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

@@ -67,6 +67,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::EnvironmentDepth::DepthFrameDesc, createPoseLocation) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::EnvironmentDepth::DepthFrameDesc, createPoseRotation) == 0xc, "Offset mismatch!");
@@ -85,4 +86,5 @@ static_assert(offsetof(::Meta::XR::EnvironmentDepth::DepthFrameDesc, farZ) == 0x
 
 static_assert(sizeof(::Meta::XR::EnvironmentDepth::DepthFrameDesc) == 0x34, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::EnvironmentDepth

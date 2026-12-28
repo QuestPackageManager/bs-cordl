@@ -154,8 +154,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::LevelFilteringNavigationController___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -205,10 +207,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelFilteringNavigationController___c__DisplayClass53_0, ___levelPack) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LevelFilteringNavigationController___c__DisplayClass53_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>, System.Threading.CancellationToken
@@ -270,6 +274,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelFilteringNavigationController__UpdateCustomSongs_d__54, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelFilteringNavigationController__UpdateCustomSongs_d__54, __t__builder) == 0x8, "Offset mismatch!");
@@ -282,6 +287,7 @@ static_assert(offsetof(::GlobalNamespace::LevelFilteringNavigationController__Up
 
 static_assert(sizeof(::GlobalNamespace::LevelFilteringNavigationController__UpdateCustomSongs_d__54) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapLevelPack, HMUI.NavigationController, SelectLevelCategoryViewController::LevelCategory, SongPackMask
 namespace GlobalNamespace {
@@ -760,6 +766,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelFilteringNavigationController, ____emptyFavoritesListInfoPrefab) == 0xa0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelFilteringNavigationController, ____emptyCustomSongListInfoPrefab) == 0xa8, "Offset mismatch!");
@@ -810,4 +817,5 @@ static_assert(offsetof(::GlobalNamespace::LevelFilteringNavigationController, __
 
 static_assert(sizeof(::GlobalNamespace::LevelFilteringNavigationController) == 0x170, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

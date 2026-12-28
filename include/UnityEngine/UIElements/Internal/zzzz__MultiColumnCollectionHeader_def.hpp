@@ -179,6 +179,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Internal::ViewState_MultiColumnCollectionHeader_ColumnState, index) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Internal::ViewState_MultiColumnCollectionHeader_ColumnState, name) == 0x8, "Offset mismatch!");
@@ -191,6 +192,7 @@ static_assert(offsetof(::UnityEngine::UIElements::Internal::ViewState_MultiColum
 
 static_assert(sizeof(::UnityEngine::UIElements::Internal::ViewState_MultiColumnCollectionHeader_ColumnState) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Internal
 // Dependencies System.Object
 namespace UnityEngine::UIElements::Internal {
@@ -274,6 +276,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Internal::MultiColumnCollectionHeader_ViewState, ___m_HasPersistedData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Internal::MultiColumnCollectionHeader_ViewState, ___m_SortDescriptions) == 0x18, "Offset mismatch!");
@@ -282,6 +285,7 @@ static_assert(offsetof(::UnityEngine::UIElements::Internal::MultiColumnCollectio
 
 static_assert(sizeof(::UnityEngine::UIElements::Internal::MultiColumnCollectionHeader_ViewState) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Internal
 // Dependencies System.Object
 namespace UnityEngine::UIElements::Internal {
@@ -365,12 +369,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Internal::MultiColumnCollectionHeader_ColumnData, ____control_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Internal::MultiColumnCollectionHeader_ColumnData, ____resizeHandle_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::Internal::MultiColumnCollectionHeader_ColumnData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Internal
 // Dependencies UnityEngine.UIElements.SortDirection
 namespace UnityEngine::UIElements::Internal {
@@ -405,12 +411,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Internal::MultiColumnCollectionHeader_SortedColumnState, columnDesc) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Internal::MultiColumnCollectionHeader_SortedColumnState, direction) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::Internal::MultiColumnCollectionHeader_SortedColumnState) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Internal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -475,12 +483,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Internal::MultiColumnCollectionHeader___c__DisplayClass67_0, ___column) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Internal::MultiColumnCollectionHeader___c__DisplayClass67_0, _____4__this) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::Internal::MultiColumnCollectionHeader___c__DisplayClass67_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Internal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -530,10 +540,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Internal::MultiColumnCollectionHeader___c__DisplayClass73_0, ___column) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::Internal::MultiColumnCollectionHeader___c__DisplayClass73_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Internal
 // Dependencies UnityEngine.UIElements.VisualElement
 namespace UnityEngine::UIElements::Internal {
@@ -1024,6 +1036,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Internal::MultiColumnCollectionHeader, ___m_SortingEnabled) == 0x2c8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Internal::MultiColumnCollectionHeader, ___m_SortedColumns) == 0x2d0, "Offset mismatch!");
@@ -1060,4 +1073,5 @@ static_assert(offsetof(::UnityEngine::UIElements::Internal::MultiColumnCollectio
 
 static_assert(sizeof(::UnityEngine::UIElements::Internal::MultiColumnCollectionHeader) == 0x348, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Internal

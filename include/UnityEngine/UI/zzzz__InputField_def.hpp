@@ -304,10 +304,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::InputField_ContentType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UI::InputField_ContentType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies
 namespace UnityEngine::UI {
@@ -363,10 +365,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::InputField_InputType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UI::InputField_InputType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies
 namespace UnityEngine::UI {
@@ -434,10 +438,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::InputField_CharacterValidation, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UI::InputField_CharacterValidation) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies
 namespace UnityEngine::UI {
@@ -493,10 +499,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::InputField_LineType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UI::InputField_LineType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies System.MulticastDelegate
 namespace UnityEngine::UI {
@@ -539,8 +547,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UI::InputField_OnValidateInput) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies UnityEngine.Events.UnityEvent`1<T0>
 namespace UnityEngine::UI {
@@ -574,8 +584,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UI::InputField_SubmitEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies UnityEngine.Events.UnityEvent`1<T0>
 namespace UnityEngine::UI {
@@ -609,8 +621,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UI::InputField_EndEditEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies UnityEngine.Events.UnityEvent`1<T0>
 namespace UnityEngine::UI {
@@ -644,8 +658,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UI::InputField_OnChangeEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies
 namespace UnityEngine::UI {
@@ -697,10 +713,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::InputField_EditState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UI::InputField_EditState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -814,6 +832,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::InputField__CaretBlink_d__172, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::InputField__CaretBlink_d__172, _____2__current) == 0x18, "Offset mismatch!");
@@ -822,6 +841,7 @@ static_assert(offsetof(::UnityEngine::UI::InputField__CaretBlink_d__172, _____4_
 
 static_assert(sizeof(::UnityEngine::UI::InputField__CaretBlink_d__172) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -947,6 +967,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::InputField__MouseDragOutsideRect_d__196, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::InputField__MouseDragOutsideRect_d__196, _____2__current) == 0x18, "Offset mismatch!");
@@ -957,6 +978,7 @@ static_assert(offsetof(::UnityEngine::UI::InputField__MouseDragOutsideRect_d__19
 
 static_assert(sizeof(::UnityEngine::UI::InputField__MouseDragOutsideRect_d__196) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // [AddComponentMenu("UI (Canvas)/Legacy/Input Field", 103)]
 // Dependencies UnityEngine.Color, UnityEngine.TouchScreenKeyboardType, UnityEngine.UI.InputField::CharacterValidation, UnityEngine.UI.InputField::ContentType, UnityEngine.UI.InputField::InputType,
@@ -2305,6 +2327,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::InputField, ___m_Keyboard) == 0x100, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::InputField, ___m_TextComponent) == 0x108, "Offset mismatch!");
@@ -2403,4 +2426,5 @@ static_assert(offsetof(::UnityEngine::UI::InputField, ___m_ProcessingEvent) == 0
 
 static_assert(sizeof(::UnityEngine::UI::InputField) == 0x220, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI

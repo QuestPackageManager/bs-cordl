@@ -94,12 +94,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::UIKeyboard___c__DisplayClass21_0, ___key) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::UIKeyboard___c__DisplayClass21_0, _____4__this) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::UIKeyboard___c__DisplayClass21_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -309,6 +311,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::UIKeyboard, ____keyButtonPrefab) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::UIKeyboard, ___textKeyWasPressedEvent) == 0x28, "Offset mismatch!");
@@ -329,4 +332,5 @@ static_assert(offsetof(::GlobalNamespace::UIKeyboard, ____hideCancelButton) == 0
 
 static_assert(sizeof(::GlobalNamespace::UIKeyboard) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

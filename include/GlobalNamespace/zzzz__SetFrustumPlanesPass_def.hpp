@@ -107,12 +107,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SetFrustumPlanesPass_PassData, ___cameraData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SetFrustumPlanesPass_PassData, ___visualise) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::SetFrustumPlanesPass_PassData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -168,8 +170,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::SetFrustumPlanesPass___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.Plane, UnityEngine.Rendering.Universal.ScriptableRenderPass, UnityEngine.Vector4
 namespace GlobalNamespace {
@@ -246,8 +250,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SetFrustumPlanesPass, ____visualise) == 0x5c, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::SetFrustumPlanesPass) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

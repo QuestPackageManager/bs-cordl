@@ -101,8 +101,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::PostProcessingPass_PrepareMaterialPropertyBlockDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.MulticastDelegate
 namespace UnityEngine::UIElements {
@@ -139,8 +141,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::PostProcessingPass_ApplyFilterPassSettingsDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.MulticastDelegate
 namespace UnityEngine::UIElements {
@@ -177,8 +181,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::PostProcessingPass_ComputeRequiredMarginsDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.ParameterBinding, UnityEngine.UIElements.PostProcessingMargins
 namespace UnityEngine::UIElements {
@@ -345,6 +351,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PostProcessingPass, m_Material) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::PostProcessingPass, m_PassIndex) == 0x8, "Offset mismatch!");
@@ -365,4 +372,5 @@ static_assert(offsetof(::UnityEngine::UIElements::PostProcessingPass, _computeRe
 
 static_assert(sizeof(::UnityEngine::UIElements::PostProcessingPass) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

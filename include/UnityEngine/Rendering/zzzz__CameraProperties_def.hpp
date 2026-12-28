@@ -84,10 +84,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::CameraProperties__layerCullDistances_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::CameraProperties__layerCullDistances_e__FixedBuffer) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // [UnsafeValueType]
@@ -122,10 +124,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::CameraProperties__m_CameraCullPlanes_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::CameraProperties__m_CameraCullPlanes_e__FixedBuffer) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [UnsafeValueType]
 // [CompilerGenerated]
@@ -160,10 +164,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::CameraProperties__m_ShadowCullPlanes_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::CameraProperties__m_ShadowCullPlanes_e__FixedBuffer) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [UsedByNativeCode]
 // Dependencies UnityEngine.Matrix4x4, UnityEngine.Rect, UnityEngine.Rendering.CameraProperties::<layerCullDistances>e__FixedBuffer,
@@ -355,6 +361,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::CameraProperties, screenRect) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::CameraProperties, viewDir) == 0x10, "Offset mismatch!");
@@ -423,4 +430,5 @@ static_assert(offsetof(::UnityEngine::Rendering::CameraProperties, useInteractiv
 
 static_assert(sizeof(::UnityEngine::Rendering::CameraProperties) == 0x3e4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

@@ -93,8 +93,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Xml::Schema::DtdValidator_NamespaceManager) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.Xml.Schema.BaseValidator
 namespace System::Xml::Schema {
@@ -281,6 +283,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::DtdValidator, ___validationStack) == 0x80, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::DtdValidator, ___attPresence) == 0x88, "Offset mismatch!");
@@ -295,4 +298,5 @@ static_assert(offsetof(::System::Xml::Schema::DtdValidator, ___processIdentityCo
 
 static_assert(sizeof(::System::Xml::Schema::DtdValidator) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema

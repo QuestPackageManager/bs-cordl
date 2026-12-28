@@ -107,6 +107,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FileBrowserTableCell, ____text) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FileBrowserTableCell, ____bgImage) == 0x80, "Offset mismatch!");
@@ -115,4 +116,5 @@ static_assert(offsetof(::GlobalNamespace::FileBrowserTableCell, ____highlightIma
 
 static_assert(sizeof(::GlobalNamespace::FileBrowserTableCell) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -202,6 +202,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ResultsViewController__StartFireworksAfterDelay_d__33, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ResultsViewController__StartFireworksAfterDelay_d__33, _____2__current) == 0x18, "Offset mismatch!");
@@ -212,6 +213,7 @@ static_assert(offsetof(::GlobalNamespace::ResultsViewController__StartFireworksA
 
 static_assert(sizeof(::GlobalNamespace::ResultsViewController__StartFireworksAfterDelay_d__33) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapKey, HMUI.ViewController
 namespace GlobalNamespace {
@@ -606,6 +608,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ResultsViewController, ____restartButton) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ResultsViewController, ____continueButton) == 0x80, "Offset mismatch!");
@@ -656,4 +659,5 @@ static_assert(offsetof(::GlobalNamespace::ResultsViewController, ____practice) =
 
 static_assert(sizeof(::GlobalNamespace::ResultsViewController) == 0x140, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

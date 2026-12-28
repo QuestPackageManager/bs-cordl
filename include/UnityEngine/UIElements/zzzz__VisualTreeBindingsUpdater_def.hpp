@@ -282,6 +282,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeBindingsUpdater, ___m_ElementsWithBindings) == 0x40, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeBindingsUpdater, ___m_ElementsToAdd) == 0x48, "Offset mismatch!");
@@ -298,4 +299,5 @@ static_assert(offsetof(::UnityEngine::UIElements::VisualTreeBindingsUpdater, ___
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualTreeBindingsUpdater) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

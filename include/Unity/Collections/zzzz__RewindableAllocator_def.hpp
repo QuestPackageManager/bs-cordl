@@ -147,10 +147,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::RewindableAllocator_Union, m_long) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::RewindableAllocator_Union) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [GenerateTestsForBurstCompatibility]
 // Dependencies Unity.Collections.RewindableAllocator::Union
@@ -207,6 +209,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::RewindableAllocator_MemoryBlock, m_pointer) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::RewindableAllocator_MemoryBlock, m_bytes) == 0x8, "Offset mismatch!");
@@ -215,6 +218,7 @@ static_assert(offsetof(::Unity::Collections::RewindableAllocator_MemoryBlock, m_
 
 static_assert(sizeof(::Unity::Collections::RewindableAllocator_MemoryBlock) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -260,8 +264,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::RewindableAllocator_Try_000009F0$PostfixBurstDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // Dependencies System.IntPtr, System.Object
 namespace Unity::Collections {
@@ -307,8 +313,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::RewindableAllocator_Try_000009F0$BurstDirectCall) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [BurstCompile]
 // Dependencies Unity.Collections.AllocatorManager::AllocatorHandle, Unity.Collections.RewindableAllocator::MemoryBlock, Unity.Collections.Spinner, Unity.Collections.UnmanagedArray`1<T>
@@ -493,6 +501,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::RewindableAllocator, m_spinner) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::RewindableAllocator, m_handle) == 0x4, "Offset mismatch!");
@@ -509,4 +518,5 @@ static_assert(offsetof(::Unity::Collections::RewindableAllocator, m_reachMaxBloc
 
 static_assert(sizeof(::Unity::Collections::RewindableAllocator) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections

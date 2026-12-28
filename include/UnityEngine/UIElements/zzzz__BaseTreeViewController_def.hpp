@@ -388,6 +388,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BaseTreeViewController__GetAllItemIds_d__23, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::BaseTreeViewController__GetAllItemIds_d__23, _____2__current) == 0x14, "Offset mismatch!");
@@ -420,6 +421,7 @@ static_assert(offsetof(::UnityEngine::UIElements::BaseTreeViewController__GetAll
 
 static_assert(sizeof(::UnityEngine::UIElements::BaseTreeViewController__GetAllItemIds_d__23) == 0x138, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object, Unity.Hierarchy.HierarchyNode, Unity.Hierarchy.HierarchyNodeChildren, Unity.Hierarchy.HierarchyNodeChildren::Enumerator
@@ -637,6 +639,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BaseTreeViewController__GetChildrenIds_d__25, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::BaseTreeViewController__GetChildrenIds_d__25, _____2__current) == 0x14, "Offset mismatch!");
@@ -659,6 +662,7 @@ static_assert(offsetof(::UnityEngine::UIElements::BaseTreeViewController__GetChi
 
 static_assert(sizeof(::UnityEngine::UIElements::BaseTreeViewController__GetChildrenIds_d__25) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object, Unity.Hierarchy.HierarchyNode, Unity.Hierarchy.HierarchyNodeChildren, Unity.Hierarchy.HierarchyNodeChildren::Enumerator
@@ -864,6 +868,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BaseTreeViewController__GetChildrenIdsByIndex_d__41, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::BaseTreeViewController__GetChildrenIdsByIndex_d__41, _____2__current) == 0x14, "Offset mismatch!");
@@ -884,6 +889,7 @@ static_assert(offsetof(::UnityEngine::UIElements::BaseTreeViewController__GetChi
 
 static_assert(sizeof(::UnityEngine::UIElements::BaseTreeViewController__GetChildrenIdsByIndex_d__41) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies Unity.Profiling.ProfilerMarker, UnityEngine.UIElements.CollectionViewController
 namespace UnityEngine::UIElements {
@@ -1187,6 +1193,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BaseTreeViewController, ___m_Hierarchy) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::BaseTreeViewController, ___m_HierarchyFlattened) == 0x38, "Offset mismatch!");
@@ -1203,4 +1210,5 @@ static_assert(offsetof(::UnityEngine::UIElements::BaseTreeViewController, ___ite
 
 static_assert(sizeof(::UnityEngine::UIElements::BaseTreeViewController) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

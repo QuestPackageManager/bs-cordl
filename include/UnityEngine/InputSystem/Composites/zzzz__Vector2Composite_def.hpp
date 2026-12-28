@@ -84,10 +84,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Composites::Vector2Composite_Mode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Composites::Vector2Composite_Mode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Composites
 // [DisplayStringFormat("{up}/{left}/{down}/{right}")]
 // [DisplayName("Up/Down/Left/Right Composite")]
@@ -208,6 +210,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Composites::Vector2Composite, ___up) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Composites::Vector2Composite, ___down) == 0x14, "Offset mismatch!");
@@ -222,4 +225,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::Composites::Vector2Composite,
 
 static_assert(sizeof(::UnityEngine::InputSystem::Composites::Vector2Composite) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Composites

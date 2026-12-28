@@ -220,6 +220,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Utilities::Zlib::InfTree, ___hn) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Utilities::Zlib::InfTree, ___v) == 0x18, "Offset mismatch!");
@@ -234,4 +235,5 @@ static_assert(offsetof(::Org::BouncyCastle::Utilities::Zlib::InfTree, ___x) == 0
 
 static_assert(sizeof(::Org::BouncyCastle::Utilities::Zlib::InfTree) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Utilities::Zlib

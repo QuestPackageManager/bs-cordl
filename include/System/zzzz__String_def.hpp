@@ -162,10 +162,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::String_TrimType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::String_TrimType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies
 namespace System {
@@ -192,8 +194,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::String_ProbabilisticMap) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // [DefaultMember("Chars")]
 // Dependencies System.Object
@@ -996,10 +1000,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::String, ____stringLength) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::String, ____firstChar) == 0x14, "Offset mismatch!");
 
 static_assert(sizeof(::System::String) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

@@ -121,10 +121,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRVignette_MeshComplexityLevel, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRVignette_MeshComplexityLevel) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -176,10 +178,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRVignette_FalloffType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRVignette_FalloffType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [RequireComponent(typeof(UnityEngine.Camera))]
 // [ExecuteAlways]
@@ -662,6 +666,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRVignette, ___VignetteShader) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRVignette, ___MeshComplexity) == 0x28, "Offset mismatch!");
@@ -726,4 +731,5 @@ static_assert(offsetof(::GlobalNamespace::OVRVignette, ____TransparentVignetteVi
 
 static_assert(sizeof(::GlobalNamespace::OVRVignette) == 0xe8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

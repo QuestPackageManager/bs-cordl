@@ -86,8 +86,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Properties::Internal::BoundsPropertyBag_CenterProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Properties::Internal
 // Dependencies Unity.Properties.Property`2<TContainer, TValue>, UnityEngine.Bounds, UnityEngine.Vector3
 namespace Unity::Properties::Internal {
@@ -137,8 +139,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Properties::Internal::BoundsPropertyBag_ExtentsProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Properties::Internal
 // Dependencies Unity.Properties.ContainerPropertyBag`1<TContainer>, UnityEngine.Bounds
 namespace Unity::Properties::Internal {
@@ -176,6 +180,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Properties::Internal::BoundsPropertyBag) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Properties::Internal

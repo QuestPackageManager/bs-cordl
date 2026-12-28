@@ -475,6 +475,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl_LoadResourceLocationKeyOp, ___m_Keys) == 0x98, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl_LoadResourceLocationKeyOp, ___m_locations) == 0xa0, "Offset mismatch!");
@@ -485,6 +486,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl_LoadRe
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl_LoadResourceLocationKeyOp) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // Dependencies UnityEngine.AddressableAssets.Addressables::MergeMode, UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationBase`1<TObject>
 namespace UnityEngine::AddressableAssets {
@@ -595,6 +597,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl_LoadResourceLocationKeysOp, ___m_Key) == 0x98, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl_LoadResourceLocationKeysOp, ___m_MergeMode) == 0xa0, "Offset mismatch!");
@@ -607,6 +610,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl_LoadRe
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl_LoadResourceLocationKeysOp) == 0xc0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -690,8 +694,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -807,12 +813,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass102_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass102_0, ___keys) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass102_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -876,12 +884,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass105_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass105_0, ___key) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass105_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -946,12 +956,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass109_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass109_0, ___locations) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass109_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.AddressableAssets.Addressables::MergeMode
@@ -1027,6 +1039,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass111_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass111_0, ___keys) == 0x18, "Offset mismatch!");
@@ -1035,6 +1048,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__D
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass111_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1108,6 +1122,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass115_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass115_0, ___key) == 0x18, "Offset mismatch!");
@@ -1116,6 +1131,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__D
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass115_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1190,6 +1206,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass116_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass116_0, ___locations) == 0x18, "Offset mismatch!");
@@ -1198,6 +1215,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__D
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass116_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1271,6 +1289,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass117_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass117_0, ___keys) == 0x18, "Offset mismatch!");
@@ -1279,6 +1298,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__D
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass117_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.ResourceManagement.ResourceProviders.InstantiationParameters
@@ -1354,6 +1374,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass122_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass122_0, ___key) == 0x18, "Offset mismatch!");
@@ -1362,6 +1383,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__D
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass122_0) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.ResourceManagement.ResourceProviders.InstantiationParameters
@@ -1437,6 +1459,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass124_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass124_0, ___location) == 0x18, "Offset mismatch!");
@@ -1445,6 +1468,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__D
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass124_0) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.ResourceManagement.ResourceProviders.SceneReleaseMode, UnityEngine.SceneManagement.LoadSceneParameters
@@ -1555,6 +1579,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass127_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass127_0, ___key) == 0x18, "Offset mismatch!");
@@ -1569,6 +1594,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__D
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass127_0) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.ResourceManagement.ResourceProviders.SceneReleaseMode, UnityEngine.SceneManagement.LoadSceneParameters
@@ -1679,6 +1705,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass128_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass128_0, ___key) == 0x18, "Offset mismatch!");
@@ -1693,6 +1720,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__D
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass128_0) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.SceneManagement.UnloadSceneOptions
@@ -1767,6 +1795,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass134_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass134_0, ___unloadOptions) == 0x18, "Offset mismatch!");
@@ -1775,6 +1804,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__D
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass134_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.SceneManagement.UnloadSceneOptions
@@ -1849,6 +1879,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass135_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass135_0, ___unloadOptions) == 0x18, "Offset mismatch!");
@@ -1857,6 +1888,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__D
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass135_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1919,12 +1951,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass139_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass139_0, ___autoReleaseHandle) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass139_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1999,6 +2033,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass143_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass143_0, ___autoReleaseHandle) == 0x18, "Offset mismatch!");
@@ -2007,6 +2042,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__D
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass143_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle`1<TObject>
@@ -2089,6 +2125,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass148_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass148_0, ___depOp) == 0x18, "Offset mismatch!");
@@ -2097,6 +2134,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__D
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass148_0) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -2170,6 +2208,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass149_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass149_0, ___catalogIds) == 0x18, "Offset mismatch!");
@@ -2178,6 +2217,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__D
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass149_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -2227,10 +2267,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass61_0, ___loc) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass61_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -2317,6 +2359,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass72_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass72_0, ___catalogPath) == 0x18, "Offset mismatch!");
@@ -2327,6 +2370,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__D
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass72_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -2539,6 +2583,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass83_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass83_0, ___keys) == 0x18, "Offset mismatch!");
@@ -2549,6 +2594,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__D
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass83_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -2623,6 +2669,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass85_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass85_0, ___key) == 0x18, "Offset mismatch!");
@@ -2631,6 +2678,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__D
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass85_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -2970,12 +3018,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass99_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass99_0, ___catalogLoc) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl___c__DisplayClass99_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // Dependencies System.Object, UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle`1<TObject>, UnityEngine.ResourceManagement.ResourceProviders.IResourceProvider
 namespace UnityEngine::AddressableAssets {
@@ -3772,6 +3822,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl, ___m_ResourceManager) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl, ___m_InstanceProvider) == 0x18, "Offset mismatch!");
@@ -3804,4 +3855,5 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::AddressablesImpl, ___ha
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::AddressablesImpl) == 0xc8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets

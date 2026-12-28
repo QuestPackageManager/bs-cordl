@@ -86,6 +86,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::RestructureBvh_ScratchBufferLayout, LeafParents) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::RestructureBvh_ScratchBufferLayout, TreeletCount) == 0x4, "Offset mismatch!");
@@ -98,6 +99,7 @@ static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::RestructureBvh_Scra
 
 static_assert(sizeof(::UnityEngine::Rendering::RadeonRays::RestructureBvh_ScratchBufferLayout) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::RadeonRays
 // Dependencies System.Object
 namespace UnityEngine::Rendering::RadeonRays {
@@ -246,6 +248,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::RestructureBvh, ___shader) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::RestructureBvh, ___kernelInitPrimitiveCounts) == 0x18, "Offset mismatch!");
@@ -260,4 +263,5 @@ static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::RestructureBvh, ___
 
 static_assert(sizeof(::UnityEngine::Rendering::RadeonRays::RestructureBvh) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::RadeonRays

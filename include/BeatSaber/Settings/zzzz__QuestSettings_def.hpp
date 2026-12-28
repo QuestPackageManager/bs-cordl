@@ -83,10 +83,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::QuestSettings_FoveatedRenderingLevel, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Settings::QuestSettings_FoveatedRenderingLevel) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings
 // Dependencies BeatSaber.Settings.QuestSettings::FoveatedRenderingLevel
 namespace BeatSaber::Settings {
@@ -128,6 +130,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::QuestSettings, foveatedRenderingMenu) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Settings::QuestSettings, foveatedRenderingGameplay) == 0x4, "Offset mismatch!");
@@ -138,4 +141,5 @@ static_assert(offsetof(::BeatSaber::Settings::QuestSettings, dynamicFoveatedRend
 
 static_assert(sizeof(::BeatSaber::Settings::QuestSettings) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings

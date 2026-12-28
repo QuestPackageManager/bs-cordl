@@ -115,10 +115,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Profiling::ProfilerRecorder_ControlOptions, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Profiling::ProfilerRecorder_ControlOptions) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Profiling
 // Dependencies
 namespace Unity::Profiling {
@@ -170,10 +172,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Profiling::ProfilerRecorder_CountOptions, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Profiling::ProfilerRecorder_CountOptions) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Profiling
 // [NativeHeader("Runtime/Profiler/ScriptBindings/ProfilerRecorder.bindings.h")]
 // [DebuggerTypeProxy(typeof(Unity.Profiling.ProfilerRecorderDebugView))]
@@ -343,8 +347,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Profiling::ProfilerRecorder, handle) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Profiling::ProfilerRecorder) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Profiling

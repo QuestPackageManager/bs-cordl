@@ -79,12 +79,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ReceiverSphereCuller_SplitInfo, receiverSphereLightSpace) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ReceiverSphereCuller_SplitInfo, cascadeBlendCullingFactor) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::ReceiverSphereCuller_SplitInfo) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies Unity.Collections.NativeList`1<T>, Unity.Mathematics.float3x3, UnityEngine.Rendering.ReceiverSphereCuller::SplitInfo
 namespace UnityEngine::Rendering {
@@ -140,10 +142,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ReceiverSphereCuller, splitInfos) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ReceiverSphereCuller, worldToLightSpaceRotation) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::ReceiverSphereCuller) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

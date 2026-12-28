@@ -76,10 +76,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::SignerInputBuffer_SigStream, ___s) == 0x30, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Tls::SignerInputBuffer_SigStream) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Tls
 // Dependencies System.IO.MemoryStream
 namespace Org::BouncyCastle::Crypto::Tls {
@@ -118,6 +120,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Tls::SignerInputBuffer) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Tls

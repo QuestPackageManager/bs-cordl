@@ -226,6 +226,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ScreenSystem, ____mainScreen) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ScreenSystem, ____leftScreen) == 0x28, "Offset mismatch!");
@@ -246,4 +247,5 @@ static_assert(offsetof(::HMUI::ScreenSystem, ____buttonBinder) == 0x60, "Offset 
 
 static_assert(sizeof(::HMUI::ScreenSystem) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

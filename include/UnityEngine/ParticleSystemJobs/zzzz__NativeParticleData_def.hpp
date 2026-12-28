@@ -63,6 +63,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystemJobs::NativeParticleData_Array3, x) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ParticleSystemJobs::NativeParticleData_Array3, y) == 0x8, "Offset mismatch!");
@@ -71,6 +72,7 @@ static_assert(offsetof(::UnityEngine::ParticleSystemJobs::NativeParticleData_Arr
 
 static_assert(sizeof(::UnityEngine::ParticleSystemJobs::NativeParticleData_Array3) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ParticleSystemJobs
 // Dependencies
 namespace UnityEngine::ParticleSystemJobs {
@@ -108,6 +110,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystemJobs::NativeParticleData_Array4, x) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ParticleSystemJobs::NativeParticleData_Array4, y) == 0x8, "Offset mismatch!");
@@ -118,6 +121,7 @@ static_assert(offsetof(::UnityEngine::ParticleSystemJobs::NativeParticleData_Arr
 
 static_assert(sizeof(::UnityEngine::ParticleSystemJobs::NativeParticleData_Array4) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ParticleSystemJobs
 // Dependencies UnityEngine.ParticleSystemJobs.NativeParticleData::Array3, UnityEngine.ParticleSystemJobs.NativeParticleData::Array4
 namespace UnityEngine::ParticleSystemJobs {
@@ -203,6 +207,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystemJobs::NativeParticleData, count) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ParticleSystemJobs::NativeParticleData, positions) == 0x8, "Offset mismatch!");
@@ -233,4 +238,5 @@ static_assert(offsetof(::UnityEngine::ParticleSystemJobs::NativeParticleData, me
 
 static_assert(sizeof(::UnityEngine::ParticleSystemJobs::NativeParticleData) == 0x100, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ParticleSystemJobs

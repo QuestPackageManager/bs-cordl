@@ -138,8 +138,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PanelRaycaster, ___m_Panel) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::PanelRaycaster) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

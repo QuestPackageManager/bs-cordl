@@ -103,6 +103,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::Platform::Core::RichPresenceRuntimeInstance, _definition_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::Platform::Core::RichPresenceRuntimeInstance, _state_k__BackingField) == 0x8, "Offset mismatch!");
@@ -113,4 +114,5 @@ static_assert(offsetof(::OculusStudios::Platform::Core::RichPresenceRuntimeInsta
 
 static_assert(sizeof(::OculusStudios::Platform::Core::RichPresenceRuntimeInstance) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::Platform::Core

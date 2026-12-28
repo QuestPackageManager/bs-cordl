@@ -141,6 +141,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::XR::BoneControl, ____parentBoneIndex_k__BackingField) == 0x140, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::XR::BoneControl, ____position_k__BackingField) == 0x148, "Offset mismatch!");
@@ -149,4 +150,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::XR::BoneControl, ____rotation
 
 static_assert(sizeof(::UnityEngine::InputSystem::XR::BoneControl) == 0x158, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::XR

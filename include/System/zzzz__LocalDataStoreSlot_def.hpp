@@ -103,6 +103,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::LocalDataStoreSlot, ___m_mgr) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::LocalDataStoreSlot, ___m_slot) == 0x18, "Offset mismatch!");
@@ -111,4 +112,5 @@ static_assert(offsetof(::System::LocalDataStoreSlot, ___m_cookie) == 0x20, "Offs
 
 static_assert(sizeof(::System::LocalDataStoreSlot) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

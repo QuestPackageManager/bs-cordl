@@ -283,6 +283,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::CircleSlider, ____handleRect) == 0x100, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::CircleSlider, ____cursorRadius) == 0x108, "Offset mismatch!");
@@ -299,4 +300,5 @@ static_assert(offsetof(::HMUI::CircleSlider, ____tracker) == 0x128, "Offset mism
 
 static_assert(sizeof(::HMUI::CircleSlider) == 0x130, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

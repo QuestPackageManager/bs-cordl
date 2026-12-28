@@ -64,6 +64,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsChainDefinition, m_SurfaceMaterial) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsChainDefinition, m_ContactFilter) == 0x20, "Offset mismatch!");
@@ -74,4 +75,5 @@ static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsChainDefinition,
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::PhysicsChainDefinition) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D

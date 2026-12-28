@@ -181,6 +181,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Serialization::JsonDynamicContract, ____Properties_k__BackingField) == 0xc0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Serialization::JsonDynamicContract, ____PropertyNameResolver_k__BackingField) == 0xc8, "Offset mismatch!");
@@ -191,4 +192,5 @@ static_assert(offsetof(::Newtonsoft::Json::Serialization::JsonDynamicContract, _
 
 static_assert(sizeof(::Newtonsoft::Json::Serialization::JsonDynamicContract) == 0xe0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Serialization

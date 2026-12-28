@@ -123,10 +123,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::TimelineClip_Versions, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Timeline::TimelineClip_Versions) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // Dependencies System.Object
 namespace UnityEngine::Timeline {
@@ -158,8 +160,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Timeline::TimelineClip_TimelineClipUpgrade) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // Dependencies
 namespace UnityEngine::Timeline {
@@ -223,10 +227,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::TimelineClip_ClipExtrapolation, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Timeline::TimelineClip_ClipExtrapolation) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // Dependencies
 namespace UnityEngine::Timeline {
@@ -278,10 +284,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::TimelineClip_BlendCurveMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Timeline::TimelineClip_BlendCurveMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // Dependencies System.Object, UnityEngine.Timeline.ClipCaps, UnityEngine.Timeline.TimelineClip::BlendCurveMode, UnityEngine.Timeline.TimelineClip::ClipExtrapolation
 namespace UnityEngine::Timeline {
@@ -1041,6 +1049,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::TimelineClip, ___m_Version) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Timeline::TimelineClip, ___m_Start) == 0x18, "Offset mismatch!");
@@ -1089,4 +1098,5 @@ static_assert(offsetof(::UnityEngine::Timeline::TimelineClip, ___m_DisplayName) 
 
 static_assert(sizeof(::UnityEngine::Timeline::TimelineClip) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline

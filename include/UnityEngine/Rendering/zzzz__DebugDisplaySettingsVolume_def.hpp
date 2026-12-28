@@ -229,8 +229,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::DebugDisplaySettingsVolume_Styles) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -385,8 +387,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::DebugDisplaySettingsVolume_Strings) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DebugUI::Widget::NameAndTooltip
 namespace UnityEngine::Rendering {
@@ -429,6 +433,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume_VolumeParameterChain, nameAndTooltip) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume_VolumeParameterChain, volumeProfile) == 0x10, "Offset mismatch!");
@@ -439,6 +444,7 @@ static_assert(offsetof(::UnityEngine::Rendering::WidgetFactory_DebugDisplaySetti
 
 static_assert(sizeof(::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume_VolumeParameterChain) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -513,8 +519,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -573,10 +581,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume___c__DisplayClass0_0, ___panel) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume___c__DisplayClass0_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -629,10 +639,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume___c__DisplayClass1_0, ___panel) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume___c__DisplayClass1_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -679,10 +691,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume___c__DisplayClass8_0, ___data) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume___c__DisplayClass8_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.Rendering.DebugDisplaySettingsVolume::WidgetFactory::VolumeParameterChain
@@ -754,12 +768,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume___c__DisplayClass8_1, ___chain) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume___c__DisplayClass8_1, ___CS$__8__locals1) == 0x38, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume___c__DisplayClass8_1) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -837,8 +853,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::DebugDisplaySettingsVolume_WidgetFactory) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -906,12 +924,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::SettingsPanel_DebugDisplaySettingsVolume___c__DisplayClass3_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::SettingsPanel_DebugDisplaySettingsVolume___c__DisplayClass3_0, ___data) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::SettingsPanel_DebugDisplaySettingsVolume___c__DisplayClass3_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [DisplayInfo(name = "Volume", order = 2147483647)]
 // Dependencies UnityEngine.Rendering.DebugDisplaySettingsPanel`1<T>
@@ -975,10 +995,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugDisplaySettingsVolume_SettingsPanel, ___m_VolumeTable) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugDisplaySettingsVolume_SettingsPanel) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1028,10 +1050,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugDisplaySettingsVolume___c__DisplayClass10_0, ___value) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugDisplaySettingsVolume___c__DisplayClass10_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -1284,6 +1308,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugDisplaySettingsVolume, ____volumeDebugSettings_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugDisplaySettingsVolume, ___m_SelectedComponentIndex) == 0x18, "Offset mismatch!");
@@ -1302,4 +1327,5 @@ static_assert(offsetof(::UnityEngine::Rendering::DebugDisplaySettingsVolume, ___
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugDisplaySettingsVolume) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

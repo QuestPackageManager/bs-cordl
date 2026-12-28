@@ -82,8 +82,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::RepeatButton_UxmlFactory) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", false)]
 // Dependencies UnityEngine.UIElements.TextElement::UxmlTraits
@@ -145,12 +147,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::RepeatButton_UxmlTraits, ___m_Delay) == 0xd0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::RepeatButton_UxmlTraits, ___m_Interval) == 0xd8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::RepeatButton_UxmlTraits) == 0xe0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.TextElement
 namespace UnityEngine::UIElements {
@@ -235,10 +239,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::RepeatButton, ___m_Clickable) == 0x3d0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::RepeatButton, ___m_AcceptClicksIfDisabled) == 0x3d8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::RepeatButton) == 0x3e0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

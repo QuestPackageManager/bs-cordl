@@ -129,8 +129,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UI::ReflectionMethodsCache_Raycast3DCallback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies System.MulticastDelegate
 namespace UnityEngine::UI {
@@ -173,8 +175,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UI::ReflectionMethodsCache_RaycastAllCallback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies System.MulticastDelegate
 namespace UnityEngine::UI {
@@ -217,8 +221,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UI::ReflectionMethodsCache_GetRaycastNonAllocCallback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies System.MulticastDelegate
 namespace UnityEngine::UI {
@@ -261,8 +267,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UI::ReflectionMethodsCache_Raycast2DCallback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies System.MulticastDelegate
 namespace UnityEngine::UI {
@@ -305,8 +313,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UI::ReflectionMethodsCache_GetRayIntersectionAllCallback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies System.MulticastDelegate
 namespace UnityEngine::UI {
@@ -349,8 +359,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UI::ReflectionMethodsCache_GetRayIntersectionAllNonAllocCallback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies System.Object
 namespace UnityEngine::UI {
@@ -481,6 +493,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::ReflectionMethodsCache, ___raycast3D) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::ReflectionMethodsCache, ___raycast3DAll) == 0x18, "Offset mismatch!");
@@ -495,4 +508,5 @@ static_assert(offsetof(::UnityEngine::UI::ReflectionMethodsCache, ___getRayInter
 
 static_assert(sizeof(::UnityEngine::UI::ReflectionMethodsCache) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI

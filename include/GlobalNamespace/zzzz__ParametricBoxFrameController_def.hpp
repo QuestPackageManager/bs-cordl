@@ -181,6 +181,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ParametricBoxFrameController, ___width) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ParametricBoxFrameController, ___height) == 0x24, "Offset mismatch!");
@@ -197,4 +198,5 @@ static_assert(offsetof(::GlobalNamespace::ParametricBoxFrameController, ____mate
 
 static_assert(sizeof(::GlobalNamespace::ParametricBoxFrameController) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

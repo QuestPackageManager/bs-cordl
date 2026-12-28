@@ -93,6 +93,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Experimental::Rendering::XRView, projMatrix) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Experimental::Rendering::XRView, viewMatrix) == 0x40, "Offset mismatch!");
@@ -113,4 +114,5 @@ static_assert(offsetof(::UnityEngine::Experimental::Rendering::XRView, isPrevVie
 
 static_assert(sizeof(::UnityEngine::Experimental::Rendering::XRView) == 0xf0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Experimental::Rendering

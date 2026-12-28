@@ -153,6 +153,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DataRelationCollection_DataTableRelationCollection, ____table) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DataRelationCollection_DataTableRelationCollection, ____relations) == 0x40, "Offset mismatch!");
@@ -163,4 +164,5 @@ static_assert(offsetof(::GlobalNamespace::DataRelationCollection_DataTableRelati
 
 static_assert(sizeof(::GlobalNamespace::DataRelationCollection_DataTableRelationCollection) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

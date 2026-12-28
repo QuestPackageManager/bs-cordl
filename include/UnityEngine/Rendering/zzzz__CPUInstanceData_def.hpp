@@ -143,6 +143,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::CPUInstanceData_ReadOnly, instanceIndices) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::CPUInstanceData_ReadOnly, instances) == 0x10, "Offset mismatch!");
@@ -167,6 +168,7 @@ static_assert(offsetof(::UnityEngine::Rendering::CPUInstanceData_ReadOnly, meshL
 
 static_assert(sizeof(::UnityEngine::Rendering::CPUInstanceData_ReadOnly) == 0xe8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies Unity.Collections.NativeArray`1<T>, Unity.Collections.NativeList`1<T>, UnityEngine.Rendering.AABB, UnityEngine.Rendering.EditorInstanceDataArrays,
 // UnityEngine.Rendering.GPUDrivenRendererMeshLodData, UnityEngine.Rendering.InstanceHandle, UnityEngine.Rendering.ParallelBitArray, UnityEngine.Rendering.SharedInstanceHandle
@@ -380,6 +382,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::CPUInstanceData, m_StructData) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::CPUInstanceData, m_InstanceIndices) == 0x10, "Offset mismatch!");
@@ -406,4 +409,5 @@ static_assert(offsetof(::UnityEngine::Rendering::CPUInstanceData, meshLodData) =
 
 static_assert(sizeof(::UnityEngine::Rendering::CPUInstanceData) == 0xf0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

@@ -203,8 +203,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::SongRunningHelper_MessageStrings) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [IsReadOnly]
 // Dependencies BeatmapCharacteristic, BeatmapDifficulty, GameplayModifiers::SongSpeed, PlaymodeOptions
@@ -300,6 +302,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SongRunningHelper_QueuedSongParams, beatmapLevel) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SongRunningHelper_QueuedSongParams, overrideEnvironmentSettings) == 0x8, "Offset mismatch!");
@@ -334,6 +337,7 @@ static_assert(offsetof(::GlobalNamespace::SongRunningHelper_QueuedSongParams, pl
 
 static_assert(sizeof(::GlobalNamespace::SongRunningHelper_QueuedSongParams) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -461,6 +465,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::__c__DisplayClass14_0_SongRunningHelper___StartLevel_g__WatchPlayDuration_3_d, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::__c__DisplayClass14_0_SongRunningHelper___StartLevel_g__WatchPlayDuration_3_d, _____2__current) == 0x18, "Offset mismatch!");
@@ -471,6 +476,7 @@ static_assert(offsetof(::GlobalNamespace::__c__DisplayClass14_0_SongRunningHelpe
 
 static_assert(sizeof(::GlobalNamespace::__c__DisplayClass14_0_SongRunningHelper___StartLevel_g__WatchPlayDuration_3_d) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies SongRunningHelper::QueuedSongParams, System.Object
@@ -618,6 +624,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SongRunningHelper___c__DisplayClass14_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SongRunningHelper___c__DisplayClass14_0, ___audioPlayingLogged) == 0x18, "Offset mismatch!");
@@ -636,6 +643,7 @@ static_assert(offsetof(::GlobalNamespace::SongRunningHelper___c__DisplayClass14_
 
 static_assert(sizeof(::GlobalNamespace::SongRunningHelper___c__DisplayClass14_0) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies SongRunningHelper::QueuedSongParams, System.Object
@@ -798,6 +806,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SongRunningHelper__StartLevel_d__14, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SongRunningHelper__StartLevel_d__14, _____2__current) == 0x18, "Offset mismatch!");
@@ -814,6 +823,7 @@ static_assert(offsetof(::GlobalNamespace::SongRunningHelper__StartLevel_d__14, _
 
 static_assert(sizeof(::GlobalNamespace::SongRunningHelper__StartLevel_d__14) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -930,6 +940,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SongRunningHelper__StopWhenTransitionSettles_d__18, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SongRunningHelper__StopWhenTransitionSettles_d__18, _____2__current) == 0x18, "Offset mismatch!");
@@ -938,6 +949,7 @@ static_assert(offsetof(::GlobalNamespace::SongRunningHelper__StopWhenTransitionS
 
 static_assert(sizeof(::GlobalNamespace::SongRunningHelper__StopWhenTransitionSettles_d__18) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [UsedImplicitly]
 // Dependencies SongRunningHelper::QueuedSongParams, System.Nullable`1<T>, System.Object
@@ -1112,6 +1124,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SongRunningHelper, ____menuTransitionsHelper) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SongRunningHelper, ____beatmapLevels) == 0x18, "Offset mismatch!");
@@ -1130,4 +1143,5 @@ static_assert(offsetof(::GlobalNamespace::SongRunningHelper, ____isStopPending) 
 
 static_assert(sizeof(::GlobalNamespace::SongRunningHelper) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

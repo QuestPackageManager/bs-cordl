@@ -176,6 +176,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ViewControllerTransitionHelpers___c__DisplayClass5_0, ___toPresentViewController) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ViewControllerTransitionHelpers___c__DisplayClass5_0, ___moveOffset) == 0x18, "Offset mismatch!");
@@ -186,6 +187,7 @@ static_assert(offsetof(::HMUI::ViewControllerTransitionHelpers___c__DisplayClass
 
 static_assert(sizeof(::HMUI::ViewControllerTransitionHelpers___c__DisplayClass5_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -271,6 +273,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ViewControllerTransitionHelpers___c__DisplayClass6_0, ___toPresentViewController) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ViewControllerTransitionHelpers___c__DisplayClass6_0, ___moveOffset) == 0x18, "Offset mismatch!");
@@ -281,6 +284,7 @@ static_assert(offsetof(::HMUI::ViewControllerTransitionHelpers___c__DisplayClass
 
 static_assert(sizeof(::HMUI::ViewControllerTransitionHelpers___c__DisplayClass6_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -406,6 +410,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ViewControllerTransitionHelpers__AnimationCoroutine_d__8, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ViewControllerTransitionHelpers__AnimationCoroutine_d__8, _____2__current) == 0x18, "Offset mismatch!");
@@ -416,6 +421,7 @@ static_assert(offsetof(::HMUI::ViewControllerTransitionHelpers__AnimationCorouti
 
 static_assert(sizeof(::HMUI::ViewControllerTransitionHelpers__AnimationCoroutine_d__8) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies HMUI.ViewController::AnimationDirection, System.Object
@@ -565,6 +571,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ViewControllerTransitionHelpers__DoDismissTransition_d__4, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ViewControllerTransitionHelpers__DoDismissTransition_d__4, _____2__current) == 0x18, "Offset mismatch!");
@@ -579,6 +586,7 @@ static_assert(offsetof(::HMUI::ViewControllerTransitionHelpers__DoDismissTransit
 
 static_assert(sizeof(::HMUI::ViewControllerTransitionHelpers__DoDismissTransition_d__4) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -728,6 +736,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ViewControllerTransitionHelpers__DoHorizontalTransition_d__5, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ViewControllerTransitionHelpers__DoHorizontalTransition_d__5, _____2__current) == 0x18, "Offset mismatch!");
@@ -742,6 +751,7 @@ static_assert(offsetof(::HMUI::ViewControllerTransitionHelpers__DoHorizontalTran
 
 static_assert(sizeof(::HMUI::ViewControllerTransitionHelpers__DoHorizontalTransition_d__5) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies HMUI.ViewController::AnimationDirection, System.Object
@@ -891,6 +901,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ViewControllerTransitionHelpers__DoPresentTransition_d__3, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ViewControllerTransitionHelpers__DoPresentTransition_d__3, _____2__current) == 0x18, "Offset mismatch!");
@@ -905,6 +916,7 @@ static_assert(offsetof(::HMUI::ViewControllerTransitionHelpers__DoPresentTransit
 
 static_assert(sizeof(::HMUI::ViewControllerTransitionHelpers__DoPresentTransition_d__3) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1054,6 +1066,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ViewControllerTransitionHelpers__DoVerticalTransition_d__6, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ViewControllerTransitionHelpers__DoVerticalTransition_d__6, _____2__current) == 0x18, "Offset mismatch!");
@@ -1068,6 +1081,7 @@ static_assert(offsetof(::HMUI::ViewControllerTransitionHelpers__DoVerticalTransi
 
 static_assert(sizeof(::HMUI::ViewControllerTransitionHelpers__DoVerticalTransition_d__6) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies System.Object
 namespace HMUI {
@@ -1151,6 +1165,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::HMUI::ViewControllerTransitionHelpers) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

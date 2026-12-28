@@ -367,6 +367,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Internal::MultiColumnHeaderColumn, ___m_ContentContainer) == 0x2c8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Internal::MultiColumnHeaderColumn, ___m_Content) == 0x2d0, "Offset mismatch!");
@@ -383,4 +384,5 @@ static_assert(offsetof(::UnityEngine::UIElements::Internal::MultiColumnHeaderCol
 
 static_assert(sizeof(::UnityEngine::UIElements::Internal::MultiColumnHeaderColumn) == 0x300, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Internal

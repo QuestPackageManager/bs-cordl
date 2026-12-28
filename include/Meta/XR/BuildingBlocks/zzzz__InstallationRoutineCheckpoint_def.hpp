@@ -91,10 +91,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::BuildingBlocks::InstallationRoutineCheckpoint, ____installationRoutineId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::BuildingBlocks::InstallationRoutineCheckpoint, ____installationVariants) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::BuildingBlocks::InstallationRoutineCheckpoint) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::BuildingBlocks

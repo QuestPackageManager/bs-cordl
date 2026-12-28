@@ -126,6 +126,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RollingAverage, ____currentTotal) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RollingAverage, ____currentAverage) == 0x18, "Offset mismatch!");
@@ -138,4 +139,5 @@ static_assert(offsetof(::GlobalNamespace::RollingAverage, ____length) == 0x2c, "
 
 static_assert(sizeof(::GlobalNamespace::RollingAverage) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

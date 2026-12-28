@@ -735,6 +735,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Panel, ___m_RootContainer) == 0x110, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Panel, ___m_VisualTreeUpdater) == 0x118, "Offset mismatch!");
@@ -793,4 +794,5 @@ static_assert(offsetof(::UnityEngine::UIElements::Panel, ___m_ValidatingLayout) 
 
 static_assert(sizeof(::UnityEngine::UIElements::Panel) == 0x1d8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

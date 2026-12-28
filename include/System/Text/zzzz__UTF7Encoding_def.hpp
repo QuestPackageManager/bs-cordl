@@ -145,6 +145,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::UTF7Encoding_Decoder, ___bits) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::UTF7Encoding_Decoder, ___bitCount) == 0x34, "Offset mismatch!");
@@ -153,6 +154,7 @@ static_assert(offsetof(::System::Text::UTF7Encoding_Decoder, ___firstByte) == 0x
 
 static_assert(sizeof(::System::Text::UTF7Encoding_Decoder) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text
 // Dependencies System.Text.EncoderNLS
 namespace System::Text {
@@ -218,12 +220,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::UTF7Encoding_Encoder, ___bits) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::UTF7Encoding_Encoder, ___bitCount) == 0x3c, "Offset mismatch!");
 
 static_assert(sizeof(::System::Text::UTF7Encoding_Encoder) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text
 // Dependencies System.Text.DecoderFallback
 namespace System::Text {
@@ -271,8 +275,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Text::UTF7Encoding_DecoderUTF7Fallback) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text
 // Dependencies System.Text.DecoderFallbackBuffer
 namespace System::Text {
@@ -359,6 +365,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::UTF7Encoding_DecoderUTF7FallbackBuffer, ___cFallback) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::UTF7Encoding_DecoderUTF7FallbackBuffer, ___iCount) == 0x24, "Offset mismatch!");
@@ -367,6 +374,7 @@ static_assert(offsetof(::System::Text::UTF7Encoding_DecoderUTF7FallbackBuffer, _
 
 static_assert(sizeof(::System::Text::UTF7Encoding_DecoderUTF7FallbackBuffer) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text
 // Dependencies System.Text.Encoding
 namespace System::Text {
@@ -541,6 +549,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::UTF7Encoding, ____base64Bytes) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::UTF7Encoding, ____base64Values) == 0x40, "Offset mismatch!");
@@ -551,4 +560,5 @@ static_assert(offsetof(::System::Text::UTF7Encoding, ____allowOptionals) == 0x50
 
 static_assert(sizeof(::System::Text::UTF7Encoding) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text

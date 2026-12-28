@@ -154,12 +154,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::TypeConverter_SimplePropertyDescriptor, ___componentType) == 0x88, "Offset mismatch!");
 
 static_assert(offsetof(::System::ComponentModel::TypeConverter_SimplePropertyDescriptor, ___propertyType) == 0x90, "Offset mismatch!");
 
 static_assert(sizeof(::System::ComponentModel::TypeConverter_SimplePropertyDescriptor) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel
 // [DefaultMember("Item")]
 // Dependencies System.Object
@@ -267,12 +269,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::TypeConverter_StandardValuesCollection, ___values) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::ComponentModel::TypeConverter_StandardValuesCollection, ___valueArray) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::ComponentModel::TypeConverter_StandardValuesCollection) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel
 // [ComVisible(true)]
 // Dependencies System.Object
@@ -440,6 +444,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::ComponentModel::TypeConverter) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel

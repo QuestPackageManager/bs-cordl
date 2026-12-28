@@ -142,8 +142,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::ObstacleController_Layers) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies Zenject.MonoMemoryPool`1<TValue>
 namespace GlobalNamespace {
@@ -193,10 +195,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ObstacleController_Pool, ____settingsManager) == 0x40, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ObstacleController_Pool) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -322,6 +326,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ObstacleController__DissolveCoroutine_d__66, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ObstacleController__DissolveCoroutine_d__66, _____2__current) == 0x18, "Offset mismatch!");
@@ -332,6 +337,7 @@ static_assert(offsetof(::GlobalNamespace::ObstacleController__DissolveCoroutine_
 
 static_assert(sizeof(::GlobalNamespace::ObstacleController__DissolveCoroutine_d__66) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ObstacleControllerBase, ObstacleSpawnData, UnityEngine.Bounds, UnityEngine.Color, UnityEngine.GameObject, UnityEngine.Quaternion, UnityEngine.Vector3
 namespace GlobalNamespace {
@@ -883,6 +889,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ObstacleController, ____layerSwitch) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ObstacleController, ____stretchableObstacle) == 0x40, "Offset mismatch!");
@@ -947,4 +954,5 @@ static_assert(offsetof(::GlobalNamespace::ObstacleController, ____worldRotation)
 
 static_assert(sizeof(::GlobalNamespace::ObstacleController) == 0x138, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

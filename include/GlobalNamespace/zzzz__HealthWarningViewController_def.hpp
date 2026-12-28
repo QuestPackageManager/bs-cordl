@@ -163,6 +163,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::HealthWarningViewController__DismissHealthAndSafety_d__11, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::HealthWarningViewController__DismissHealthAndSafety_d__11, _____2__current) == 0x18, "Offset mismatch!");
@@ -171,6 +172,7 @@ static_assert(offsetof(::GlobalNamespace::HealthWarningViewController__DismissHe
 
 static_assert(sizeof(::GlobalNamespace::HealthWarningViewController__DismissHealthAndSafety_d__11) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies CompletableViewController
 namespace GlobalNamespace {
@@ -326,6 +328,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::HealthWarningViewController, ____continueButton) == 0x80, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::HealthWarningViewController, ____safeAreaRectChecker) == 0x88, "Offset mismatch!");
@@ -344,4 +347,5 @@ static_assert(offsetof(::GlobalNamespace::HealthWarningViewController, ____dismi
 
 static_assert(sizeof(::GlobalNamespace::HealthWarningViewController) == 0xc0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

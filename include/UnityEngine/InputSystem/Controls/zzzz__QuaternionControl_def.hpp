@@ -162,6 +162,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Controls::QuaternionControl, ____x_k__BackingField) == 0x120, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Controls::QuaternionControl, ____y_k__BackingField) == 0x128, "Offset mismatch!");
@@ -172,4 +173,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::Controls::QuaternionControl, 
 
 static_assert(sizeof(::UnityEngine::InputSystem::Controls::QuaternionControl) == 0x140, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Controls

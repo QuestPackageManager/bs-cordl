@@ -466,6 +466,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::FileWebRequest, ___m_connectionGroupName) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::FileWebRequest, ___m_contentLength) == 0x40, "Offset mismatch!");
@@ -508,4 +509,5 @@ static_assert(offsetof(::System::Net::FileWebRequest, ___m_Aborted) == 0xc0, "Of
 
 static_assert(sizeof(::System::Net::FileWebRequest) == 0xc8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

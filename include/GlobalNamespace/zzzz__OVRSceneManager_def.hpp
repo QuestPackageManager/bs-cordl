@@ -341,8 +341,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRSceneManager_Classification) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Obsolete("RoomLayoutInformation is obsoleted. For each room\'s layout information (floor, ceiling, walls) see OVRSceneRoom.", false)]
 // Dependencies System.Object
@@ -413,6 +415,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager_RoomLayoutInformation, ___Floor) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager_RoomLayoutInformation, ___Ceiling) == 0x18, "Offset mismatch!");
@@ -421,6 +424,7 @@ static_assert(offsetof(::GlobalNamespace::OVRSceneManager_RoomLayoutInformation,
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneManager_RoomLayoutInformation) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -456,8 +460,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRSceneManager_LogForwarder) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -501,8 +507,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRSceneManager_Development) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -562,10 +570,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager_LoadSceneModelResult, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneManager_LoadSceneModelResult) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -614,6 +624,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager_Metrics, TotalRoomCount) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager_Metrics, CandidateRoomCount) == 0x4, "Offset mismatch!");
@@ -628,6 +639,7 @@ static_assert(offsetof(::GlobalNamespace::OVRSceneManager_Metrics, SkippedAlread
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneManager_Metrics) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Guid
 namespace GlobalNamespace {
@@ -662,6 +674,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager_RoomLayoutUuids, Floor) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager_RoomLayoutUuids, Ceiling) == 0x10, "Offset mismatch!");
@@ -670,6 +683,7 @@ static_assert(offsetof(::GlobalNamespace::OVRSceneManager_RoomLayoutUuids, Walls
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneManager_RoomLayoutUuids) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRSceneManager::LoadSceneModelResult, OVRTask`1::Awaiter<TResult>, OVRTask`1<TResult>, System.Runtime.CompilerServices.AsyncVoidMethodBuilder
@@ -730,6 +744,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager___LoadSceneModel_g__AwaitTask_40_0_d, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager___LoadSceneModel_g__AwaitTask_40_0_d, __t__builder) == 0x8, "Offset mismatch!");
@@ -742,6 +757,7 @@ static_assert(offsetof(::GlobalNamespace::OVRSceneManager___LoadSceneModel_g__Aw
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneManager___LoadSceneModel_g__AwaitTask_40_0_d) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -804,12 +820,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager___c__DisplayClass45_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager___c__DisplayClass45_0, ___tasks) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneManager___c__DisplayClass45_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRTask`1<TResult>, System.Object
@@ -872,12 +890,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager___c__DisplayClass51_0, ___requestedAnchorClassifications) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager___c__DisplayClass51_0, ___task) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneManager___c__DisplayClass51_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRTask`1<TResult>, System.Object
@@ -952,6 +972,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager___c__DisplayClass54_0, ___requestedAnchorClassifications) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager___c__DisplayClass54_0, ___task) == 0x18, "Offset mismatch!");
@@ -960,6 +981,7 @@ static_assert(offsetof(::GlobalNamespace::OVRSceneManager___c__DisplayClass54_0,
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneManager___c__DisplayClass54_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRAnchor::FetchResult, OVRResult`2<TValue, TStatus>, OVRTaskBuilder`1<T>, OVRTask`1::Awaiter<TResult>
@@ -1085,6 +1107,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager__FetchAnchorsAsync_d__37, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager__FetchAnchorsAsync_d__37, __t__builder) == 0x8, "Offset mismatch!");
@@ -1097,6 +1120,7 @@ static_assert(offsetof(::GlobalNamespace::OVRSceneManager__FetchAnchorsAsync_d__
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneManager__FetchAnchorsAsync_d__37) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRAnchor, OVRObjectPool::ListScope`1<T>, OVRSceneManager::LoadSceneModelResult, OVRTaskBuilder`1<T>, OVRTask`1::Awaiter<TResult>, OVRTask`1<TResult>, System.Guid,
@@ -1192,6 +1216,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager__FilterByActiveRoom_d__46, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager__FilterByActiveRoom_d__46, __t__builder) == 0x8, "Offset mismatch!");
@@ -1220,6 +1245,7 @@ static_assert(offsetof(::GlobalNamespace::OVRSceneManager__FilterByActiveRoom_d_
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneManager__FilterByActiveRoom_d__46) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRAnchor, OVRObjectPool::ListScope`1<T>, OVRSceneManager::LoadSceneModelResult, OVRSceneManager::Metrics, OVRTaskBuilder`1<T>, OVRTask`1::Awaiter<TResult>, OVRTask`1<TResult>
@@ -1307,6 +1333,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager__LoadSceneModelAsync_d__45, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager__LoadSceneModelAsync_d__45, __t__builder) == 0x8, "Offset mismatch!");
@@ -1331,6 +1358,7 @@ static_assert(offsetof(::GlobalNamespace::OVRSceneManager__LoadSceneModelAsync_d
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneManager__LoadSceneModelAsync_d__45) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRAnchor, OVRObjectPool::ListScope`1<T>, OVRTask`1::Awaiter<TResult>, System.Runtime.CompilerServices.AsyncVoidMethodBuilder
@@ -1398,6 +1426,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager__OnApplicationPause_d__38, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager__OnApplicationPause_d__38, __t__builder) == 0x8, "Offset mismatch!");
@@ -1414,6 +1443,7 @@ static_assert(offsetof(::GlobalNamespace::OVRSceneManager__OnApplicationPause_d_
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneManager__OnApplicationPause_d__38) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRAnchor, OVRObjectPool::DictionaryScope`2<TKey, TValue>, OVRObjectPool::ListScope`1<T>, OVRSceneManager::LoadSceneModelResult, OVRSceneManager::Metrics,
@@ -1521,6 +1551,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager__ProcessBatch_d__44, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager__ProcessBatch_d__44, __t__builder) == 0x8, "Offset mismatch!");
@@ -1553,6 +1584,7 @@ static_assert(offsetof(::GlobalNamespace::OVRSceneManager__ProcessBatch_d__44, _
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneManager__ProcessBatch_d__44) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRAnchor, OVRObjectPool::ListScope`1<T>, OVRTask`1::Awaiter<TResult>, System.Guid, System.Runtime.CompilerServices.AsyncVoidMethodBuilder
@@ -1613,6 +1645,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager__QueryForExistingAnchorsTransform_d__39, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager__QueryForExistingAnchorsTransform_d__39, __t__builder) == 0x8, "Offset mismatch!");
@@ -1625,6 +1658,7 @@ static_assert(offsetof(::GlobalNamespace::OVRSceneManager__QueryForExistingAncho
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneManager__QueryForExistingAnchorsTransform_d__39) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [HelpURL("https://developer.oculus.com/documentation/unity/unity-scene-use-scene-anchors/")]
 // [Obsolete("OVRSceneManager and associated classes are deprecated (v65), please use MR Utility Kit instead (https://developer.oculus.com/documentation/unity/unity-mr-utility-kit-overview)")]
@@ -2091,6 +2125,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager, ___PlanePrefab) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneManager, ___VolumePrefab) == 0x28, "Offset mismatch!");
@@ -2129,4 +2164,5 @@ static_assert(offsetof(::GlobalNamespace::OVRSceneManager, ____hasLoadBeenReques
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneManager) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

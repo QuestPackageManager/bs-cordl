@@ -133,8 +133,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::CopyDepthPass_ShaderConstants) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.TextureHandle
 namespace UnityEngine::Rendering::Universal::Internal {
@@ -264,6 +266,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::CopyDepthPass_PassData, ___source) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::CopyDepthPass_PassData, ___destination) == 0x20, "Offset mismatch!");
@@ -282,6 +285,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::CopyDepthP
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::CopyDepthPass_PassData) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -338,8 +342,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::CopyDepthPass___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // Dependencies UnityEngine.Rendering.Universal.ScriptableRenderPass
 namespace UnityEngine::Rendering::Universal::Internal {
@@ -528,6 +534,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::CopyDepthPass, ____MsaaSamples_k__BackingField) == 0x5c, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::CopyDepthPass, ____CopyToDepth_k__BackingField) == 0x60, "Offset mismatch!");
@@ -542,4 +549,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::CopyDepthP
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::CopyDepthPass) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal

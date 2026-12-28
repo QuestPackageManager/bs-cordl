@@ -47,10 +47,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::HebrewNumberParsingContext, state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Globalization::HebrewNumberParsingContext, result) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::System::Globalization::HebrewNumberParsingContext) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization

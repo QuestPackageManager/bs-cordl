@@ -84,10 +84,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::LensFlareComponentSRP_Version, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::LensFlareComponentSRP_Version) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [ExecuteAlways]
 // [AddComponentMenu("Rendering/Lens Flare (SRP)")]
@@ -423,6 +425,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::LensFlareComponentSRP, ___m_LensFlareData) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::LensFlareComponentSRP, ___version) == 0x28, "Offset mismatch!");
@@ -467,4 +470,5 @@ static_assert(offsetof(::UnityEngine::Rendering::LensFlareComponentSRP, ___light
 
 static_assert(sizeof(::UnityEngine::Rendering::LensFlareComponentSRP) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

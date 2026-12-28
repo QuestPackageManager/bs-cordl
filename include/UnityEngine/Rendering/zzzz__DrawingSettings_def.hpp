@@ -78,10 +78,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DrawingSettings__shaderPassNames_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DrawingSettings__shaderPassNames_e__FixedBuffer) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.DrawRendererFlags, UnityEngine.Rendering.DrawingSettings::<shaderPassNames>e__FixedBuffer, UnityEngine.Rendering.PerObjectData,
 // UnityEngine.Rendering.SortingSettings
@@ -235,6 +237,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DrawingSettings, m_SortingSettings) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DrawingSettings, shaderPassNames) == 0x60, "Offset mismatch!");
@@ -261,4 +264,5 @@ static_assert(offsetof(::UnityEngine::Rendering::DrawingSettings, m_LodCrossFade
 
 static_assert(sizeof(::UnityEngine::Rendering::DrawingSettings) == 0xc8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

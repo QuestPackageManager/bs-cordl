@@ -64,6 +64,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::Security::LocalCertificateSelectionCallback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Security

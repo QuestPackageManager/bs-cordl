@@ -108,10 +108,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::TypeSpec_DisplayNameFormat, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::TypeSpec_DisplayNameFormat) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies System.Object
 namespace System {
@@ -276,6 +278,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::TypeSpec, ___name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::TypeSpec, ___assembly_name) == 0x18, "Offset mismatch!");
@@ -292,4 +295,5 @@ static_assert(offsetof(::System::TypeSpec, ___display_fullname) == 0x40, "Offset
 
 static_assert(sizeof(::System::TypeSpec) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

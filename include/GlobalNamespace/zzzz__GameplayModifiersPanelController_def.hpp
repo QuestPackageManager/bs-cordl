@@ -114,12 +114,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameplayModifiersPanelController___c__DisplayClass16_0, ___gameplayModifierToggle) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameplayModifiersPanelController___c__DisplayClass16_0, _____4__this) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::GameplayModifiersPanelController___c__DisplayClass16_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies GameplayModifierToggle, UnityEngine.Color, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -341,6 +343,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameplayModifiersPanelController, ____gameplayModifiersModel) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameplayModifiersPanelController, ____totalMultiplierValueText) == 0x28, "Offset mismatch!");
@@ -365,4 +368,5 @@ static_assert(offsetof(::GlobalNamespace::GameplayModifiersPanelController, ____
 
 static_assert(sizeof(::GlobalNamespace::GameplayModifiersPanelController) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

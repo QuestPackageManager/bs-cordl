@@ -307,6 +307,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::BindInfo, ___MarkAsCreationBinding) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::BindInfo, ___MarkAsUniqueSingleton) == 0x11, "Offset mismatch!");
@@ -345,4 +346,5 @@ static_assert(offsetof(::Zenject::BindInfo, ___InstantiatedCallback) == 0x78, "O
 
 static_assert(sizeof(::Zenject::BindInfo) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

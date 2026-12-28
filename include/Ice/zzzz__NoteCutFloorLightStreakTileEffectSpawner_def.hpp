@@ -132,6 +132,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Ice::NoteCutFloorLightStreakTileEffectSpawner, ____floorLightStreakTileEffect) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Ice::NoteCutFloorLightStreakTileEffectSpawner, ____beatmapObjectManager) == 0x28, "Offset mismatch!");
@@ -142,4 +143,5 @@ static_assert(offsetof(::Ice::NoteCutFloorLightStreakTileEffectSpawner, ____spaw
 
 static_assert(sizeof(::Ice::NoteCutFloorLightStreakTileEffectSpawner) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Ice

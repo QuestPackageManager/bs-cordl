@@ -98,10 +98,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PanelInputConfiguration_PanelInputRedirection, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::PanelInputConfiguration_PanelInputRedirection) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.Camera, UnityEngine.LayerMask, UnityEngine.UIElements.PanelInputConfiguration::PanelInputRedirection
 namespace UnityEngine::UIElements {
@@ -213,6 +215,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PanelInputConfiguration_Settings, m_ProcessWorldSpaceInput) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::PanelInputConfiguration_Settings, m_InteractionLayers) == 0x4, "Offset mismatch!");
@@ -229,6 +232,7 @@ static_assert(offsetof(::UnityEngine::UIElements::PanelInputConfiguration_Settin
 
 static_assert(sizeof(::UnityEngine::UIElements::PanelInputConfiguration_Settings) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [AddComponentMenu("UI Toolkit/Panel Input Configuration", 1)]
 // [HelpURL("UIE-get-started-with-runtime-ui")]
@@ -385,8 +389,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PanelInputConfiguration, ___m_Settings) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::PanelInputConfiguration) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

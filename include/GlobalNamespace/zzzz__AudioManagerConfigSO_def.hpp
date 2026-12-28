@@ -102,6 +102,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AudioManagerConfigSO, ____audioMixer) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AudioManagerConfigSO, ____spatializerPluginLatency) == 0x20, "Offset mismatch!");
@@ -110,4 +111,5 @@ static_assert(offsetof(::GlobalNamespace::AudioManagerConfigSO, ____spatializerS
 
 static_assert(sizeof(::GlobalNamespace::AudioManagerConfigSO) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -458,6 +458,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::BeatAvatarSDK::AvatarData, ____headTopId_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::BeatAvatarSDK::AvatarData, ____glassesId_k__BackingField) == 0x18, "Offset mismatch!");
@@ -492,4 +493,5 @@ static_assert(offsetof(::BeatSaber::BeatAvatarSDK::AvatarData, ____skinColorId_k
 
 static_assert(sizeof(::BeatSaber::BeatAvatarSDK::AvatarData) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::BeatAvatarSDK

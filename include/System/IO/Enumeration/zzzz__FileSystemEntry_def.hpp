@@ -71,10 +71,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::Enumeration::FileSystemEntry___fileNameBuffer_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::IO::Enumeration::FileSystemEntry___fileNameBuffer_e__FixedBuffer) == 0x200, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO::Enumeration
 // [IsByRefLike]
 // [Obsolete("Types with embedded references are not supported in this version of your compiler.", true)]
@@ -209,6 +211,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::Enumeration::FileSystemEntry, _directoryEntry) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::Enumeration::FileSystemEntry, _status) == 0x10, "Offset mismatch!");
@@ -231,4 +234,5 @@ static_assert(offsetof(::System::IO::Enumeration::FileSystemEntry, _OriginalRoot
 
 static_assert(sizeof(::System::IO::Enumeration::FileSystemEntry) == 0x2f0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO::Enumeration

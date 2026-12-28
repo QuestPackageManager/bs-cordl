@@ -163,6 +163,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LeaderboardTableView_ScoreData, ____score_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LeaderboardTableView_ScoreData, ____playerName_k__BackingField) == 0x18, "Offset mismatch!");
@@ -173,6 +174,7 @@ static_assert(offsetof(::GlobalNamespace::LeaderboardTableView_ScoreData, ____fu
 
 static_assert(sizeof(::GlobalNamespace::LeaderboardTableView_ScoreData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -292,6 +294,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LeaderboardTableView, ____cellPrefab) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LeaderboardTableView, ____tableView) == 0x28, "Offset mismatch!");
@@ -304,4 +307,5 @@ static_assert(offsetof(::GlobalNamespace::LeaderboardTableView, ____specialScore
 
 static_assert(sizeof(::GlobalNamespace::LeaderboardTableView) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

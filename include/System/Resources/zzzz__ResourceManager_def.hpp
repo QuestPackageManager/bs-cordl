@@ -126,12 +126,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Resources::ResourceManager_CultureNameResourceSetPair, ___lastCultureName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Resources::ResourceManager_CultureNameResourceSetPair, ___lastResourceSet) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Resources::ResourceManager_CultureNameResourceSetPair) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Resources
 // Dependencies System.Object
 namespace System::Resources {
@@ -244,10 +246,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Resources::ResourceManager_ResourceManagerMediator, ____rm) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Resources::ResourceManager_ResourceManagerMediator) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Resources
 // [ComVisible(true)]
 // Dependencies System.Object, System.Resources.UltimateResourceFallbackLocation
@@ -622,6 +626,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Resources::ResourceManager, ___BaseNameField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Resources::ResourceManager, ___ResourceSets) == 0x18, "Offset mismatch!");
@@ -660,4 +665,5 @@ static_assert(offsetof(::System::Resources::ResourceManager, ___resourceGroveler
 
 static_assert(sizeof(::System::Resources::ResourceManager) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Resources

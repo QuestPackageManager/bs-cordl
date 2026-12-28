@@ -116,6 +116,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::GizmoManagerForAddon___c__DisplayClass1_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::GizmoManagerForAddon___c__DisplayClass1_0, ___memberInfo) == 0x18, "Offset mismatch!");
@@ -124,6 +125,7 @@ static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::GizmoManagerForAd
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Manager::GizmoManagerForAddon___c__DisplayClass1_0) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::Manager
 // Dependencies Meta.XR.ImmersiveDebugger.Manager.SubManagerForAddon
 namespace Meta::XR::ImmersiveDebugger::Manager {
@@ -184,8 +186,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::GizmoManagerForAddon, ____memberToGizmoRendererManagerDict) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Manager::GizmoManagerForAddon) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::Manager

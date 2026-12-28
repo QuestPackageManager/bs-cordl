@@ -145,10 +145,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_ActionType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_ActionType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features
 // Dependencies System.Object
 namespace UnityEngine::XR::OpenXR::Features {
@@ -218,6 +220,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_ActionBinding, ___interactionProfileName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_ActionBinding, ___interactionPath) == 0x18, "Offset mismatch!");
@@ -226,6 +229,7 @@ static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFea
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_ActionBinding) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features
 // Dependencies System.Object, UnityEngine.XR.OpenXR.Features.OpenXRInteractionFeature::ActionType
 namespace UnityEngine::XR::OpenXR::Features {
@@ -332,6 +336,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_ActionConfig, ___name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_ActionConfig, ___type) == 0x18, "Offset mismatch!");
@@ -346,6 +351,7 @@ static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFea
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_ActionConfig) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features
 // Dependencies System.Object, UnityEngine.XR.InputDeviceCharacteristics
 namespace UnityEngine::XR::OpenXR::Features {
@@ -403,12 +409,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_DeviceConfig, ___characteristics) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_DeviceConfig, ___userPath) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_DeviceConfig) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features
 // Dependencies System.Object
 namespace UnityEngine::XR::OpenXR::Features {
@@ -528,6 +536,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_ActionMapConfig, ___name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_ActionMapConfig, ___localizedName) == 0x18, "Offset mismatch!");
@@ -544,6 +553,7 @@ static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFea
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_ActionMapConfig) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features
 // Dependencies System.Object
 namespace UnityEngine::XR::OpenXR::Features {
@@ -587,8 +597,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_UserPaths) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features
 // Dependencies
 namespace UnityEngine::XR::OpenXR::Features {
@@ -640,10 +652,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_InteractionProfileType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_InteractionProfileType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features
 // Dependencies UnityEngine.XR.OpenXR.Features.OpenXRFeature
 namespace UnityEngine::XR::OpenXR::Features {
@@ -753,6 +767,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features

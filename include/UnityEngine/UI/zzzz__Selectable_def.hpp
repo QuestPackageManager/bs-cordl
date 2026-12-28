@@ -168,10 +168,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::Selectable_Transition, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UI::Selectable_Transition) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies
 namespace UnityEngine::UI {
@@ -235,10 +237,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::Selectable_SelectionState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UI::Selectable_SelectionState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // [AddComponentMenu("UI (Canvas)/Selectable", 35)]
 // [ExecuteAlways]
@@ -744,6 +748,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::Selectable, ___m_EnableCalled) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::Selectable, ___m_Navigation) == 0x28, "Offset mismatch!");
@@ -774,4 +779,5 @@ static_assert(offsetof(::UnityEngine::UI::Selectable, ___m_CanvasGroupCache) == 
 
 static_assert(sizeof(::UnityEngine::UI::Selectable) == 0x100, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI

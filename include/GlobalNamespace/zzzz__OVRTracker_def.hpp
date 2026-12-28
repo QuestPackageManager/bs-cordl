@@ -60,6 +60,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRTracker_Frustum, nearZ) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRTracker_Frustum, farZ) == 0x4, "Offset mismatch!");
@@ -68,6 +69,7 @@ static_assert(offsetof(::GlobalNamespace::OVRTracker_Frustum, fov) == 0x8, "Offs
 
 static_assert(sizeof(::GlobalNamespace::OVRTracker_Frustum) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [HelpURL("https://developer.oculus.com/reference/unity/latest/class_o_v_r_tracker")]
 // Dependencies System.Object
@@ -139,6 +141,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRTracker) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

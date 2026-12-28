@@ -129,10 +129,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputForUI::EventModifiers_Modifiers, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputForUI::EventModifiers_Modifiers) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputForUI
 // [VisibleToOtherModules(new[] { "UnityEngine.UIElementsModule" })]
 // Dependencies
@@ -213,8 +215,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputForUI::EventModifiers, _state) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputForUI::EventModifiers) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputForUI

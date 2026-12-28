@@ -178,6 +178,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlTextEncoder, ___textWriter) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlTextEncoder, ___inAttribute) == 0x18, "Offset mismatch!");
@@ -192,4 +193,5 @@ static_assert(offsetof(::System::Xml::XmlTextEncoder, ___xmlCharType) == 0x30, "
 
 static_assert(sizeof(::System::Xml::XmlTextEncoder) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

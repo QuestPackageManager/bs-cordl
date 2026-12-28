@@ -107,8 +107,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Runtime::CompilerServices::YieldAwaitable_YieldAwaiter) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::CompilerServices
 // [IsReadOnly]
 // Dependencies
@@ -141,6 +143,8 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Runtime::CompilerServices::YieldAwaitable) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::CompilerServices

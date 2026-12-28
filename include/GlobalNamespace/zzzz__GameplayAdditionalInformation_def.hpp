@@ -183,6 +183,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameplayAdditionalInformation, ___backButtonText) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameplayAdditionalInformation, ___useTestNoteCutSoundEffects) == 0x18, "Offset mismatch!");
@@ -205,4 +206,5 @@ static_assert(offsetof(::GlobalNamespace::GameplayAdditionalInformation, ___shou
 
 static_assert(sizeof(::GlobalNamespace::GameplayAdditionalInformation) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

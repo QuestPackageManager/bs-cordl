@@ -84,10 +84,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TextFadeTransitions_State, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::TextFadeTransitions_State) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/TextFadeTransitions")]
 // Dependencies TextFadeTransitions::State, UnityEngine.MonoBehaviour
@@ -227,6 +229,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TextFadeTransitions, ____textLabel) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TextFadeTransitions, ____canvasGroup) == 0x28, "Offset mismatch!");
@@ -243,4 +246,5 @@ static_assert(offsetof(::GlobalNamespace::TextFadeTransitions, ____delay) == 0x4
 
 static_assert(sizeof(::GlobalNamespace::TextFadeTransitions) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

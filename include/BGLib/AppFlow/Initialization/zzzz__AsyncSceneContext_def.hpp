@@ -158,10 +158,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::AppFlow::Initialization::AsyncSceneContext_State, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BGLib::AppFlow::Initialization::AsyncSceneContext_State) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::AppFlow::Initialization
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -219,8 +221,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BGLib::AppFlow::Initialization::AsyncSceneContext___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::AppFlow::Initialization
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -304,6 +308,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::AppFlow::Initialization::AsyncSceneContext___c__DisplayClass15_0, ___registry) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::AppFlow::Initialization::AsyncSceneContext___c__DisplayClass15_0, ___container) == 0x18, "Offset mismatch!");
@@ -312,6 +317,7 @@ static_assert(offsetof(::BGLib::AppFlow::Initialization::AsyncSceneContext___c__
 
 static_assert(sizeof(::BGLib::AppFlow::Initialization::AsyncSceneContext___c__DisplayClass15_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::AppFlow::Initialization
 // [CompilerGenerated]
 // Dependencies BGLib.AppFlow.Initialization.AsyncLoader::SynchronizationStep, System.Object
@@ -363,10 +369,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::AppFlow::Initialization::AsyncSceneContext___c__DisplayClass15_1, ___syncStep) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::BGLib::AppFlow::Initialization::AsyncSceneContext___c__DisplayClass15_1) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::AppFlow::Initialization
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter
@@ -453,6 +461,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::AppFlow::Initialization::AsyncSceneContext__LoadInstallersAsync_d__15, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::AppFlow::Initialization::AsyncSceneContext__LoadInstallersAsync_d__15, __t__builder) == 0x8, "Offset mismatch!");
@@ -477,6 +486,7 @@ static_assert(offsetof(::BGLib::AppFlow::Initialization::AsyncSceneContext__Load
 
 static_assert(sizeof(::BGLib::AppFlow::Initialization::AsyncSceneContext__LoadInstallersAsync_d__15) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::AppFlow::Initialization
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -532,6 +542,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::AppFlow::Initialization::AsyncSceneContext__RunAsync_d__14, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::AppFlow::Initialization::AsyncSceneContext__RunAsync_d__14, __t__builder) == 0x8, "Offset mismatch!");
@@ -542,6 +553,7 @@ static_assert(offsetof(::BGLib::AppFlow::Initialization::AsyncSceneContext__RunA
 
 static_assert(sizeof(::BGLib::AppFlow::Initialization::AsyncSceneContext__RunAsync_d__14) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::AppFlow::Initialization
 // [RequireComponent(typeof(BGLib.AppFlow.Initialization.AsyncSceneContextLoadersQueue))]
 // Dependencies BGLib.AppFlow.Initialization.AsyncSceneContext::State, Zenject.SceneContext
@@ -694,6 +706,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::AppFlow::Initialization::AsyncSceneContext, ____state) == 0xbc, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::AppFlow::Initialization::AsyncSceneContext, ____registry) == 0xc0, "Offset mismatch!");
@@ -706,4 +719,5 @@ static_assert(offsetof(::BGLib::AppFlow::Initialization::AsyncSceneContext, ____
 
 static_assert(sizeof(::BGLib::AppFlow::Initialization::AsyncSceneContext) == 0xd8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::AppFlow::Initialization

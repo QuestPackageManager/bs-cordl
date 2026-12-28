@@ -184,10 +184,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LocalServerConnectionManager_ConnectionState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LocalServerConnectionManager_ConnectionState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapLevelSelectionMask, GameplayServerConfiguration, System.Object
 namespace GlobalNamespace {
@@ -266,6 +268,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LocalServerConnectionManager_LocalServerConnectionManagerParamsBase, ___selectionMask) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LocalServerConnectionManager_LocalServerConnectionManagerParamsBase, ___configuration) == 0x38, "Offset mismatch!");
@@ -274,6 +277,7 @@ static_assert(offsetof(::GlobalNamespace::LocalServerConnectionManager_LocalServ
 
 static_assert(sizeof(::GlobalNamespace::LocalServerConnectionManager_LocalServerConnectionManagerParamsBase) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies LocalServerConnectionManager::LocalServerConnectionManagerParamsBase
 namespace GlobalNamespace {
@@ -343,6 +347,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LocalServerConnectionManager_LocalServerConnectionManagerConnectToServerParams, ___port) == 0x58, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LocalServerConnectionManager_LocalServerConnectionManagerConnectToServerParams, ___secret) == 0x60, "Offset mismatch!");
@@ -351,6 +356,7 @@ static_assert(offsetof(::GlobalNamespace::LocalServerConnectionManager_LocalServ
 
 static_assert(sizeof(::GlobalNamespace::LocalServerConnectionManager_LocalServerConnectionManagerConnectToServerParams) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies LocalServerConnectionManager::LocalServerConnectionManagerParamsBase
 namespace GlobalNamespace {
@@ -384,8 +390,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::LocalServerConnectionManager_LocalServerConnectionManagerStartClientParams) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapLevelSelectionMask, GameplayServerConfiguration, IConnectionManager, LocalServerConnectionManager::ConnectionState, System.Object
 namespace GlobalNamespace {
@@ -845,6 +853,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LocalServerConnectionManager, ___onInitializedEvent) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LocalServerConnectionManager, ___onConnectedEvent) == 0x18, "Offset mismatch!");
@@ -879,4 +888,5 @@ static_assert(offsetof(::GlobalNamespace::LocalServerConnectionManager, ____auth
 
 static_assert(sizeof(::GlobalNamespace::LocalServerConnectionManager) == 0xc0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

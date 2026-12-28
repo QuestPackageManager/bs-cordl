@@ -62,12 +62,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MainEffectContainerSO_HardwareOverride, hardwareCategory) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MainEffectContainerSO_HardwareOverride, mainEffect) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MainEffectContainerSO_HardwareOverride) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies MainEffectContainerSO::HardwareOverride, PersistentScriptableObject
 namespace GlobalNamespace {
@@ -207,6 +209,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MainEffectContainerSO, ____mainEffect) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MainEffectContainerSO, ____mainEffectDisabled) == 0x20, "Offset mismatch!");
@@ -219,4 +222,5 @@ static_assert(offsetof(::GlobalNamespace::MainEffectContainerSO, ____mainEffect_
 
 static_assert(sizeof(::GlobalNamespace::MainEffectContainerSO) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

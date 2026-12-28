@@ -218,6 +218,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::Stream_ReadWriteParameters, Buffer) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::Stream_ReadWriteParameters, Offset) == 0x8, "Offset mismatch!");
@@ -226,6 +227,7 @@ static_assert(offsetof(::System::IO::Stream_ReadWriteParameters, Count) == 0xc, 
 
 static_assert(sizeof(::System::IO::Stream_ReadWriteParameters) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO
 // Dependencies System.Threading.Tasks.Task`1<TResult>
 namespace System::IO {
@@ -384,6 +386,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::Stream_ReadWriteTask, ____isRead) == 0x54, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::Stream_ReadWriteTask, ____apm) == 0x55, "Offset mismatch!");
@@ -402,6 +405,7 @@ static_assert(offsetof(::System::IO::Stream_ReadWriteTask, ____context) == 0x78,
 
 static_assert(sizeof(::System::IO::Stream_ReadWriteTask) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -453,8 +457,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::IO::SynchronousAsyncResult_Stream___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO
 // Dependencies System.Object
 namespace System::IO {
@@ -607,6 +613,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::Stream_SynchronousAsyncResult, ____stateObject) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::Stream_SynchronousAsyncResult, ____isWrite) == 0x18, "Offset mismatch!");
@@ -621,6 +628,7 @@ static_assert(offsetof(::System::IO::Stream_SynchronousAsyncResult, ____bytesRea
 
 static_assert(sizeof(::System::IO::Stream_SynchronousAsyncResult) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -758,8 +766,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::IO::Stream___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredValueTaskAwaitable::ConfiguredValueTaskAwaiter,
@@ -835,6 +845,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::Stream__CopyToAsyncInternal_d__28, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::Stream__CopyToAsyncInternal_d__28, __t__builder) == 0x8, "Offset mismatch!");
@@ -855,6 +866,7 @@ static_assert(offsetof(::System::IO::Stream__CopyToAsyncInternal_d__28, __u__2) 
 
 static_assert(sizeof(::System::IO::Stream__CopyToAsyncInternal_d__28) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter
@@ -912,6 +924,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::Stream__FinishWriteAsync_d__57, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::Stream__FinishWriteAsync_d__57, __t__builder) == 0x8, "Offset mismatch!");
@@ -924,6 +937,7 @@ static_assert(offsetof(::System::IO::Stream__FinishWriteAsync_d__57, __u__1) == 
 
 static_assert(sizeof(::System::IO::Stream__FinishWriteAsync_d__57) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO
 // [CompilerGenerated]
 // Dependencies System.Memory`1<T>, System.Runtime.CompilerServices.AsyncValueTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>
@@ -986,6 +1000,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::Stream___ReadAsync_g__FinishReadAsync_44_0_d, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::Stream___ReadAsync_g__FinishReadAsync_44_0_d, __t__builder) == 0x8, "Offset mismatch!");
@@ -1000,6 +1015,7 @@ static_assert(offsetof(::System::IO::Stream___ReadAsync_g__FinishReadAsync_44_0_
 
 static_assert(sizeof(::System::IO::Stream___ReadAsync_g__FinishReadAsync_44_0_d) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO
 // Dependencies System.MarshalByRefObject
 namespace System::IO {
@@ -1292,10 +1308,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::Stream, ____activeReadWriteTask) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::Stream, ____asyncActiveSemaphore) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::System::IO::Stream) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO

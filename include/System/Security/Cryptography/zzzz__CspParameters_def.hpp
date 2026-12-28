@@ -134,6 +134,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Cryptography::CspParameters, ___ProviderType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Cryptography::CspParameters, ___ProviderName) == 0x18, "Offset mismatch!");
@@ -146,4 +147,5 @@ static_assert(offsetof(::System::Security::Cryptography::CspParameters, ___m_fla
 
 static_assert(sizeof(::System::Security::Cryptography::CspParameters) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Cryptography

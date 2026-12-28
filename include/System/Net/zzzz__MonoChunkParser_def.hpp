@@ -103,10 +103,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::MonoChunkParser_State, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::MonoChunkParser_State) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Object
 namespace System::Net {
@@ -167,12 +169,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::MonoChunkParser_Chunk, ___Bytes) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::MonoChunkParser_Chunk, ___Offset) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::MonoChunkParser_Chunk) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Net.MonoChunkParser::State, System.Object
 namespace System::Net {
@@ -375,6 +379,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::MonoChunkParser, ___headers) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::MonoChunkParser, ___chunkSize) == 0x18, "Offset mismatch!");
@@ -397,4 +402,5 @@ static_assert(offsetof(::System::Net::MonoChunkParser, ___chunks) == 0x38, "Offs
 
 static_assert(sizeof(::System::Net::MonoChunkParser) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

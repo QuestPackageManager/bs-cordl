@@ -331,6 +331,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameplayCoreInstaller, ____beatLineManagerPrefab) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameplayCoreInstaller, ____songTimeTweeningManager) == 0x30, "Offset mismatch!");
@@ -367,4 +368,5 @@ static_assert(offsetof(::GlobalNamespace::GameplayCoreInstaller, ____featureFlag
 
 static_assert(sizeof(::GlobalNamespace::GameplayCoreInstaller) == 0xc0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

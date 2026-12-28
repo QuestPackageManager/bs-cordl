@@ -120,10 +120,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TutorialBeatmapObjectManager_InitData, ___cutAngleTolerance) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::TutorialBeatmapObjectManager_InitData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapObjectManager
 namespace GlobalNamespace {
@@ -264,6 +266,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TutorialBeatmapObjectManager, ____tutorialNotePoolContainer) == 0xa0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TutorialBeatmapObjectManager, ____bombNotePoolContainer) == 0xa8, "Offset mismatch!");
@@ -278,4 +281,5 @@ static_assert(offsetof(::GlobalNamespace::TutorialBeatmapObjectManager, ____rand
 
 static_assert(sizeof(::GlobalNamespace::TutorialBeatmapObjectManager) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

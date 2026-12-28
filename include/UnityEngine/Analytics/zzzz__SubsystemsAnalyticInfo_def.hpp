@@ -99,6 +99,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Analytics::SubsystemsAnalyticInfo, ___id) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Analytics::SubsystemsAnalyticInfo, ___plugin_name) == 0x40, "Offset mismatch!");
@@ -109,4 +110,5 @@ static_assert(offsetof(::UnityEngine::Analytics::SubsystemsAnalyticInfo, ___libr
 
 static_assert(sizeof(::UnityEngine::Analytics::SubsystemsAnalyticInfo) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Analytics

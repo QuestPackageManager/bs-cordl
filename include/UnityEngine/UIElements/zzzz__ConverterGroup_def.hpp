@@ -127,6 +127,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::ConverterGroup, ____id_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::ConverterGroup, ____displayName_k__BackingField) == 0x18, "Offset mismatch!");
@@ -137,4 +138,5 @@ static_assert(offsetof(::UnityEngine::UIElements::ConverterGroup, ___m_Registry)
 
 static_assert(sizeof(::UnityEngine::UIElements::ConverterGroup) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

@@ -188,6 +188,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SpectrogramRowPropertyAnimator, ____materialPropertyBlockController) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SpectrogramRowPropertyAnimator, ____dataIndex) == 0x28, "Offset mismatch!");
@@ -208,4 +209,5 @@ static_assert(offsetof(::GlobalNamespace::SpectrogramRowPropertyAnimator, ____sp
 
 static_assert(sizeof(::GlobalNamespace::SpectrogramRowPropertyAnimator) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -125,10 +125,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::DragEventsProcessor_DragState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::DragEventsProcessor_DragState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object, UnityEngine.UIElements.DragEventsProcessor::DragState, UnityEngine.Vector3
 namespace UnityEngine::UIElements {
@@ -301,6 +303,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::DragEventsProcessor, ___m_IsRegistered) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::DragEventsProcessor, ___m_DragState) == 0x14, "Offset mismatch!");
@@ -313,4 +316,5 @@ static_assert(offsetof(::UnityEngine::UIElements::DragEventsProcessor, ___m_Targ
 
 static_assert(sizeof(::UnityEngine::UIElements::DragEventsProcessor) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

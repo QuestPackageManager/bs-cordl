@@ -76,10 +76,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Buffers::ArrayPoolEventSource_BufferAllocatedReason, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Buffers::ArrayPoolEventSource_BufferAllocatedReason) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Buffers
 // [EventSource(Guid = "0866B2B8-5CEF-5DB9-2612-0C0FFD814A44", Name = "System.Buffers.ArrayPoolEventSource")]
 // Dependencies System.Diagnostics.Tracing.EventSource
@@ -143,6 +145,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Buffers::ArrayPoolEventSource) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Buffers

@@ -125,12 +125,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshGenerator_RepeatRectUV, rect) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshGenerator_RepeatRectUV, uv) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::MeshGenerator_RepeatRectUV) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies UnityEngine.Rect
 namespace UnityEngine::UIElements::UIR {
@@ -165,6 +167,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshGenerator_BackgroundRepeatInstance, rect) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshGenerator_BackgroundRepeatInstance, backgroundRepeatRect) == 0x10, "Offset mismatch!");
@@ -173,6 +176,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshGenerator_BackgroundR
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::MeshGenerator_BackgroundRepeatInstance) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies UnityEngine.Color, UnityEngine.Rect, UnityEngine.UIElements.ColorPage, UnityEngine.Vector2
 namespace UnityEngine::UIElements::UIR {
@@ -268,6 +272,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshGenerator_BorderParams, rect) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshGenerator_BorderParams, playmodeTintColor) == 0x10, "Offset mismatch!");
@@ -306,6 +311,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshGenerator_BorderParam
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::MeshGenerator_BorderParams) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies UnityEngine.Color, UnityEngine.Rect, UnityEngine.ScaleMode, UnityEngine.UIElements.BackgroundPosition, UnityEngine.UIElements.BackgroundRepeat, UnityEngine.UIElements.BackgroundSize,
 // UnityEngine.UIElements.ColorPage, UnityEngine.UIElements.MeshGenerationContext::MeshFlags, UnityEngine.Vector2, UnityEngine.Vector4
@@ -499,6 +505,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshGenerator_RectangleParams, rect) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshGenerator_RectangleParams, uv) == 0x10, "Offset mismatch!");
@@ -565,6 +572,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshGenerator_RectanglePa
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::MeshGenerator_RectangleParams) == 0x138, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies UnityEngine.UIElements.MeshBuilderNative::NativeRectParams, UnityEngine.UIElements.UIR.MeshGenerator::BorderParams, UnityEngine.UIElements.UnsafeMeshGenerationNode
 namespace UnityEngine::UIElements::UIR {
@@ -605,6 +613,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshGenerator_TessellationJobParameters, isBorderJob) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshGenerator_TessellationJobParameters, rectParams) == 0x8, "Offset mismatch!");
@@ -615,6 +624,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshGenerator_Tessellatio
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::MeshGenerator_TessellationJobParameters) == 0x1d8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies Unity.Collections.NativeSlice`1<T>, UnityEngine.UIElements.TempMeshAllocator, UnityEngine.UIElements.UIR.MeshGenerator::TessellationJobParameters
 namespace UnityEngine::UIElements::UIR {
@@ -676,10 +686,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshGenerator_TessellationJob, allocator) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshGenerator_TessellationJob, jobParameters) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::MeshGenerator_TessellationJob) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

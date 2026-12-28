@@ -144,6 +144,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Converters::IsoDateTimeConverter, ____dateTimeStyles) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Converters::IsoDateTimeConverter, ____dateTimeFormat) == 0x18, "Offset mismatch!");
@@ -152,4 +153,5 @@ static_assert(offsetof(::Newtonsoft::Json::Converters::IsoDateTimeConverter, ___
 
 static_assert(sizeof(::Newtonsoft::Json::Converters::IsoDateTimeConverter) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Converters

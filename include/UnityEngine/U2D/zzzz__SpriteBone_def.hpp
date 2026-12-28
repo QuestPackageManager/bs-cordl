@@ -85,6 +85,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::U2D::SpriteBone, m_Name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::U2D::SpriteBone, m_Guid) == 0x8, "Offset mismatch!");
@@ -101,4 +102,5 @@ static_assert(offsetof(::UnityEngine::U2D::SpriteBone, m_Color) == 0x34, "Offset
 
 static_assert(sizeof(::UnityEngine::U2D::SpriteBone) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::U2D

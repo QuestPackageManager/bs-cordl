@@ -148,6 +148,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CampaignProgressModel, ____playerDataModel) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CampaignProgressModel, ____missionIds) == 0x28, "Offset mismatch!");
@@ -160,4 +161,5 @@ static_assert(offsetof(::GlobalNamespace::CampaignProgressModel, ____numberOfCle
 
 static_assert(sizeof(::GlobalNamespace::CampaignProgressModel) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

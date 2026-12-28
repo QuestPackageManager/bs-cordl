@@ -97,8 +97,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BGLib::Polyglot::LocalizationAsyncInstaller___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::Polyglot
 // [NullableContext(1)]
 // [Nullable(new[] { 0, 1 })]
@@ -183,10 +185,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::Polyglot::LocalizationAsyncInstaller, ____mainPolyglotAsset) == 0x50, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::Polyglot::LocalizationAsyncInstaller, ____inputFiles) == 0x58, "Offset mismatch!");
 
 static_assert(sizeof(::BGLib::Polyglot::LocalizationAsyncInstaller) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::Polyglot

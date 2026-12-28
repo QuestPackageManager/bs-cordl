@@ -102,8 +102,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::LowLevel::Unsafe::BurstLike_SharedStatic) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections::LowLevel::Unsafe
 // [NativeHeader("Runtime/Export/BurstLike/BurstLike.bindings.h")]
 // [VisibleToOtherModules(new[] { "UnityEngine.ParticleSystemModule", "UnityEngine.AudioModule" })]
@@ -139,6 +141,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::LowLevel::Unsafe::BurstLike) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections::LowLevel::Unsafe

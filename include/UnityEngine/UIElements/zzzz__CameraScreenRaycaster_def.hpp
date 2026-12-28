@@ -262,6 +262,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::CameraScreenRaycaster_CameraRayEnumerator, ___m_Cameras) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::CameraScreenRaycaster_CameraRayEnumerator, ___m_LayerMask) == 0x18, "Offset mismatch!");
@@ -280,6 +281,7 @@ static_assert(offsetof(::UnityEngine::UIElements::CameraScreenRaycaster_CameraRa
 
 static_assert(sizeof(::UnityEngine::UIElements::CameraScreenRaycaster_CameraRayEnumerator) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -331,8 +333,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::CameraScreenRaycaster___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object, UnityEngine.Camera
 namespace UnityEngine::UIElements {
@@ -425,6 +429,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::CameraScreenRaycaster, ___cameras) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::CameraScreenRaycaster, ___singleCamera) == 0x18, "Offset mismatch!");
@@ -433,4 +438,5 @@ static_assert(offsetof(::UnityEngine::UIElements::CameraScreenRaycaster, ___laye
 
 static_assert(sizeof(::UnityEngine::UIElements::CameraScreenRaycaster) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

@@ -107,12 +107,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::TypedObject_DecimalStruct, ___isDecimal) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::TypedObject_DecimalStruct, ___dvalue) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::Schema::TypedObject_DecimalStruct) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.Object
 namespace System::Xml::Schema {
@@ -262,6 +264,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::TypedObject, ___dstruct) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::TypedObject, ___ovalue) == 0x18, "Offset mismatch!");
@@ -276,4 +279,5 @@ static_assert(offsetof(::System::Xml::Schema::TypedObject, ___isList) == 0x34, "
 
 static_assert(sizeof(::System::Xml::Schema::TypedObject) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema

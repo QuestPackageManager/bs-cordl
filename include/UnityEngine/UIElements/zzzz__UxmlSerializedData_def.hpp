@@ -81,10 +81,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UxmlSerializedData_UxmlAttributeFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::UxmlSerializedData_UxmlAttributeFlags) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object, UnityEngine.UIElements.UxmlSerializedData::UxmlAttributeFlags
 namespace UnityEngine::UIElements {
@@ -156,8 +158,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UxmlSerializedData, ___uxmlAssetId) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::UxmlSerializedData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

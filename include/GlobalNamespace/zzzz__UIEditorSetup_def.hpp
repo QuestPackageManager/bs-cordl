@@ -102,6 +102,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::UIEditorSetup, ___Float) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::UIEditorSetup, ___Bool) == 0x24, "Offset mismatch!");
@@ -112,4 +113,5 @@ static_assert(offsetof(::GlobalNamespace::UIEditorSetup, ___Position) == 0x2c, "
 
 static_assert(sizeof(::GlobalNamespace::UIEditorSetup) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

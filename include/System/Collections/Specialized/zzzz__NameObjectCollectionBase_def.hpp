@@ -128,12 +128,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Collections::Specialized::NameObjectCollectionBase_NameObjectEntry, ___Key) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Collections::Specialized::NameObjectCollectionBase_NameObjectEntry, ___Value) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Collections::Specialized::NameObjectCollectionBase_NameObjectEntry) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections::Specialized
 // Dependencies System.Object
 namespace System::Collections::Specialized {
@@ -220,6 +222,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Collections::Specialized::NameObjectCollectionBase_NameObjectKeysEnumerator, ____pos) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Collections::Specialized::NameObjectCollectionBase_NameObjectKeysEnumerator, ____coll) == 0x18, "Offset mismatch!");
@@ -228,6 +231,7 @@ static_assert(offsetof(::System::Collections::Specialized::NameObjectCollectionB
 
 static_assert(sizeof(::System::Collections::Specialized::NameObjectCollectionBase_NameObjectKeysEnumerator) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections::Specialized
 // Dependencies System.Object
 namespace System::Collections::Specialized {
@@ -477,6 +481,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Collections::Specialized::NameObjectCollectionBase, ____readOnly) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Collections::Specialized::NameObjectCollectionBase, ____entriesArray) == 0x18, "Offset mismatch!");
@@ -495,4 +500,5 @@ static_assert(offsetof(::System::Collections::Specialized::NameObjectCollectionB
 
 static_assert(sizeof(::System::Collections::Specialized::NameObjectCollectionBase) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections::Specialized

@@ -140,6 +140,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::LRUCacheAllocationStrategy, ___m_poolMaxSize) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::LRUCacheAllocationStrategy, ___m_poolInitialCapacity) == 0x14, "Offset mismatch!");
@@ -152,4 +153,5 @@ static_assert(offsetof(::UnityEngine::ResourceManagement::Util::LRUCacheAllocati
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::Util::LRUCacheAllocationStrategy) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::Util

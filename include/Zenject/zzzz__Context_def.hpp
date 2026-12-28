@@ -118,8 +118,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Zenject::Context___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // Dependencies UnityEngine.MonoBehaviour
 namespace Zenject {
@@ -305,6 +307,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::Context, ____scriptableObjectInstallers) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::Context, ____monoInstallers) == 0x28, "Offset mismatch!");
@@ -317,4 +320,5 @@ static_assert(offsetof(::Zenject::Context, ____normalInstallerTypes) == 0x40, "O
 
 static_assert(sizeof(::Zenject::Context) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

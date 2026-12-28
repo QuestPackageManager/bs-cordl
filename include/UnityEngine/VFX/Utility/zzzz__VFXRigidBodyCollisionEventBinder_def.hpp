@@ -86,10 +86,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::Utility::VFXRigidBodyCollisionEventBinder, ___positionParameter) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::VFX::Utility::VFXRigidBodyCollisionEventBinder, ___directionParameter) == 0x40, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::VFX::Utility::VFXRigidBodyCollisionEventBinder) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX::Utility

@@ -154,8 +154,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Data::DataView_DataRowReferenceComparer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data
 // [DefaultMember("Item")]
 // [DefaultEvent("PositionChanged")]
@@ -865,6 +867,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::DataView, ____dataViewManager) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::DataView, ____table) == 0x28, "Offset mismatch!");
@@ -919,4 +922,5 @@ static_assert(offsetof(::System::Data::DataView, ____objectID) == 0xb0, "Offset 
 
 static_assert(sizeof(::System::Data::DataView) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data

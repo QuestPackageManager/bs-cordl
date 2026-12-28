@@ -83,10 +83,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::LazyAsyncResult_ThreadContext, ___m_NestedIOCount) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::LazyAsyncResult_ThreadContext) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Object
 namespace System::Net {
@@ -304,6 +306,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::LazyAsyncResult, ___m_AsyncObject) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::LazyAsyncResult, ___m_AsyncState) == 0x18, "Offset mismatch!");
@@ -322,4 +325,5 @@ static_assert(offsetof(::System::Net::LazyAsyncResult, ___m_Event) == 0x38, "Off
 
 static_assert(sizeof(::System::Net::LazyAsyncResult) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

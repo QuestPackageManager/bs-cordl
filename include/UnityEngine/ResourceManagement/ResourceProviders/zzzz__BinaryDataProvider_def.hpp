@@ -189,6 +189,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::BinaryDataProvider_InternalOp, ___m_Provider) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::BinaryDataProvider_InternalOp, ___m_RequestOperation) == 0x18, "Offset mismatch!");
@@ -205,6 +206,7 @@ static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::Bin
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::ResourceProviders::BinaryDataProvider_InternalOp) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::ResourceProviders
 // [DisplayName("Binary Data Provider")]
 // Dependencies UnityEngine.ResourceManagement.ResourceProviders.ResourceProviderBase
@@ -270,8 +272,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::BinaryDataProvider, ____IgnoreFailures_k__BackingField) == 0x1c, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::ResourceProviders::BinaryDataProvider) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::ResourceProviders

@@ -146,6 +146,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DeactivateAfterFirstFrame__Start_d__0, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DeactivateAfterFirstFrame__Start_d__0, _____2__current) == 0x18, "Offset mismatch!");
@@ -154,6 +155,7 @@ static_assert(offsetof(::GlobalNamespace::DeactivateAfterFirstFrame__Start_d__0,
 
 static_assert(sizeof(::GlobalNamespace::DeactivateAfterFirstFrame__Start_d__0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -193,6 +195,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::DeactivateAfterFirstFrame) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -432,6 +432,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::ReflectPropertyDescriptor, ___state) == 0x84, "Offset mismatch!");
 
 static_assert(offsetof(::System::ComponentModel::ReflectPropertyDescriptor, ___componentClass) == 0x88, "Offset mismatch!");
@@ -458,4 +459,5 @@ static_assert(offsetof(::System::ComponentModel::ReflectPropertyDescriptor, ___r
 
 static_assert(sizeof(::System::ComponentModel::ReflectPropertyDescriptor) == 0xe0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel

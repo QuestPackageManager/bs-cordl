@@ -116,12 +116,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUSort_SupportResources, sortBufferKeys) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GPUSort_SupportResources, sortBufferValues) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUSort_SupportResources) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.GPUSort::SupportResources
 namespace UnityEngine::Rendering {
@@ -168,6 +170,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUSort_Args, count) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GPUSort_Args, maxDepth) == 0x4, "Offset mismatch!");
@@ -182,6 +185,7 @@ static_assert(offsetof(::UnityEngine::Rendering::GPUSort_Args, workGroupCount) =
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUSort_Args) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.RenderGraphModule.BufferHandle
 namespace UnityEngine::Rendering {
@@ -222,12 +226,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUSort_RenderGraphResources, sortBufferKeys) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GPUSort_RenderGraphResources, sortBufferValues) == 0xc, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUSort_RenderGraphResources) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -255,10 +261,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUSort_SystemResources, computeAsset) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUSort_SystemResources) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -318,10 +326,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUSort_Stage, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUSort_Stage) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.GPUSort::SystemResources, UnityEngine.Rendering.LocalKeyword
 namespace UnityEngine::Rendering {
@@ -384,10 +394,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUSort, m_Keywords) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GPUSort, resources) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUSort) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

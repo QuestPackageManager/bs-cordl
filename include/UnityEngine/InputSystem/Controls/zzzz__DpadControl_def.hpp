@@ -100,10 +100,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Controls::DpadControl_DpadAxisControl, ____component_k__BackingField) == 0x12c, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Controls::DpadControl_DpadAxisControl) == 0x130, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Controls
 // Dependencies
 namespace UnityEngine::InputSystem::Controls {
@@ -163,10 +165,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Controls::DpadControl_ButtonBits, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Controls::DpadControl_ButtonBits) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Controls
 // Dependencies UnityEngine.InputSystem.Controls.Vector2Control
 namespace UnityEngine::InputSystem::Controls {
@@ -318,6 +322,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Controls::DpadControl, ____up_k__BackingField) == 0x120, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Controls::DpadControl, ____down_k__BackingField) == 0x128, "Offset mismatch!");
@@ -328,4 +333,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::Controls::DpadControl, ____ri
 
 static_assert(sizeof(::UnityEngine::InputSystem::Controls::DpadControl) == 0x140, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Controls

@@ -123,10 +123,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ShadowResolutionRequest_AdditionalLightsShadowAtlasLayout_SettingsOptions, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::ShadowResolutionRequest_AdditionalLightsShadowAtlasLayout_SettingsOptions) == 0x2, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies UnityEngine.Rendering.Universal.AdditionalLightsShadowAtlasLayout::ShadowResolutionRequest::SettingsOptions
 namespace UnityEngine::Rendering::Universal {
@@ -196,6 +198,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::AdditionalLightsShadowAtlasLayout_ShadowResolutionRequest, visibleLightIndex) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::AdditionalLightsShadowAtlasLayout_ShadowResolutionRequest, perLightShadowSliceIndex) == 0x2, "Offset mismatch!");
@@ -212,6 +215,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::AdditionalLightsShad
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::AdditionalLightsShadowAtlasLayout_ShadowResolutionRequest) == 0xe, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -269,8 +273,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::AdditionalLightsShadowAtlasLayout___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies Unity.Collections.NativeArray`1<T>, UnityEngine.Rendering.Universal.AdditionalLightsShadowAtlasLayout::ShadowResolutionRequest
 namespace UnityEngine::Rendering::Universal {
@@ -415,6 +421,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::AdditionalLightsShadowAtlasLayout, m_SortedShadowResolutionRequests) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::AdditionalLightsShadowAtlasLayout, m_VisibleLightIndexToSortedShadowResolutionRequestsFirstSliceIndex) == 0x10, "Offset mismatch!");
@@ -431,4 +438,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::AdditionalLightsShad
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::AdditionalLightsShadowAtlasLayout) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

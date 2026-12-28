@@ -136,10 +136,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::Slider_Direction, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UI::Slider_Direction) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies UnityEngine.Events.UnityEvent`1<T0>
 namespace UnityEngine::UI {
@@ -173,8 +175,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UI::Slider_SliderEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies
 namespace UnityEngine::UI {
@@ -226,10 +230,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::Slider_Axis, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UI::Slider_Axis) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // [AddComponentMenu("UI (Canvas)/Slider", 34)]
 // [ExecuteAlways]
@@ -660,6 +666,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::Slider, ___m_FillRect) == 0x100, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::Slider, ___m_HandleRect) == 0x108, "Offset mismatch!");
@@ -694,4 +701,5 @@ static_assert(offsetof(::UnityEngine::UI::Slider, ___m_DelayedUpdateVisuals) == 
 
 static_assert(sizeof(::UnityEngine::UI::Slider) == 0x168, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI

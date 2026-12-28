@@ -96,10 +96,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextEditor_DblClickSnapping, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::TextEditor_DblClickSnapping) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies System.Object, UnityEngine.Rect, UnityEngine.Vector2
 namespace UnityEngine {
@@ -366,6 +368,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextEditor, ___m_Content) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextEditor, ___m_TextSelecting) == 0x18, "Offset mismatch!");
@@ -398,4 +401,5 @@ static_assert(offsetof(::UnityEngine::TextEditor, ___previousContentSize) == 0x8
 
 static_assert(sizeof(::UnityEngine::TextEditor) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

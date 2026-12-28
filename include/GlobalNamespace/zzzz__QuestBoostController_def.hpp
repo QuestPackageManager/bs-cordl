@@ -103,10 +103,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::QuestBoostController_BoostModeReason, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::QuestBoostController_BoostModeReason) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::ProcessorPerformanceLevel, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -335,6 +337,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::QuestBoostController, ____gameScenesManager) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::QuestBoostController, ____boostEnabled) == 0x28, "Offset mismatch!");
@@ -353,4 +356,5 @@ static_assert(offsetof(::GlobalNamespace::QuestBoostController, ___currentGPUPer
 
 static_assert(sizeof(::GlobalNamespace::QuestBoostController) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

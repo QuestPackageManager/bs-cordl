@@ -103,10 +103,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::Utility::SerializationUtilities_ObjectType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::Utility::SerializationUtilities_ObjectType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets::Utility
 // Dependencies System.Object
 namespace UnityEngine::AddressableAssets::Utility {
@@ -149,6 +151,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::AddressableAssets::Utility::SerializationUtilities) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets::Utility

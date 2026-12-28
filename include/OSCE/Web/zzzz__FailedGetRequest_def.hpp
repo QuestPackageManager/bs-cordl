@@ -51,6 +51,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OSCE::Web::FailedGetRequest, Path) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OSCE::Web::FailedGetRequest, Query) == 0x8, "Offset mismatch!");
@@ -59,4 +60,5 @@ static_assert(offsetof(::OSCE::Web::FailedGetRequest, AttemptsMade) == 0x10, "Of
 
 static_assert(sizeof(::OSCE::Web::FailedGetRequest) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OSCE::Web

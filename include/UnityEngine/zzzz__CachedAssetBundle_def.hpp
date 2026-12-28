@@ -61,10 +61,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::CachedAssetBundle, m_Name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::CachedAssetBundle, m_Hash) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::CachedAssetBundle) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

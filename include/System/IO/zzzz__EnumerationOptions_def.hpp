@@ -229,6 +229,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::EnumerationOptions, ____RecurseSubdirectories_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::EnumerationOptions, ____IgnoreInaccessible_k__BackingField) == 0x11, "Offset mismatch!");
@@ -243,4 +244,5 @@ static_assert(offsetof(::System::IO::EnumerationOptions, ____ReturnSpecialDirect
 
 static_assert(sizeof(::System::IO::EnumerationOptions) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO

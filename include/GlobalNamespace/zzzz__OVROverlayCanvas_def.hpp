@@ -130,10 +130,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVROverlayCanvas_DrawMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVROverlayCanvas_DrawMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -185,10 +187,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVROverlayCanvas_CanvasShape, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVROverlayCanvas_CanvasShape) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [RequireComponent(typeof(UnityEngine.Canvas))]
 // [ExecuteAlways]
@@ -638,6 +642,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVROverlayCanvas, ____rectTransform) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVROverlayCanvas, ____canvas) == 0x28, "Offset mismatch!");
@@ -696,4 +701,5 @@ static_assert(offsetof(::GlobalNamespace::OVROverlayCanvas, ____overlayEnabled) 
 
 static_assert(sizeof(::GlobalNamespace::OVROverlayCanvas) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

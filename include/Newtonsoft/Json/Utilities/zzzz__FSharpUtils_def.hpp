@@ -185,12 +185,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Utilities::FSharpUtils___c__DisplayClass52_0, ___call) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Utilities::FSharpUtils___c__DisplayClass52_0, ___invoke) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Utilities::FSharpUtils___c__DisplayClass52_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Utilities
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -613,6 +615,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Utilities::FSharpUtils, ____ofSeq) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Utilities::FSharpUtils, ____mapType) == 0x18, "Offset mismatch!");
@@ -639,4 +642,5 @@ static_assert(offsetof(::Newtonsoft::Json::Utilities::FSharpUtils, ____GetUnionC
 
 static_assert(sizeof(::Newtonsoft::Json::Utilities::FSharpUtils) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Utilities

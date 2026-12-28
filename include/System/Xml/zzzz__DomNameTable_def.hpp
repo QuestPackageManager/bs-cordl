@@ -129,6 +129,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::DomNameTable, ___entries) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::DomNameTable, ___count) == 0x18, "Offset mismatch!");
@@ -141,4 +142,5 @@ static_assert(offsetof(::System::Xml::DomNameTable, ___nameTable) == 0x28, "Offs
 
 static_assert(sizeof(::System::Xml::DomNameTable) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

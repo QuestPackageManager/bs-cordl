@@ -68,6 +68,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::InputRecord, EventType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::InputRecord, KeyDown) == 0x2, "Offset mismatch!");
@@ -88,4 +89,5 @@ static_assert(offsetof(::System::InputRecord, pad2) == 0x14, "Offset mismatch!")
 
 static_assert(sizeof(::System::InputRecord) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

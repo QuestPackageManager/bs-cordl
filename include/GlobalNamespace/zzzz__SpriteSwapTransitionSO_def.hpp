@@ -156,6 +156,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SpriteSwapTransitionSO, ____normalSprite) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SpriteSwapTransitionSO, ____highlightedSprite) == 0x28, "Offset mismatch!");
@@ -170,4 +171,5 @@ static_assert(offsetof(::GlobalNamespace::SpriteSwapTransitionSO, ____selectedAn
 
 static_assert(sizeof(::GlobalNamespace::SpriteSwapTransitionSO) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

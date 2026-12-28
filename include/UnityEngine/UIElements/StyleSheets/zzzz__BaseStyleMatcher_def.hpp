@@ -62,12 +62,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StyleSheets::BaseStyleMatcher_MatchContext, valueIndex) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::StyleSheets::BaseStyleMatcher_MatchContext, matchedVariableCount) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::StyleSheets::BaseStyleMatcher_MatchContext) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::StyleSheets
 // Dependencies System.Object, UnityEngine.UIElements.StyleSheets.BaseStyleMatcher::MatchContext
 namespace UnityEngine::UIElements::StyleSheets {
@@ -261,10 +263,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StyleSheets::BaseStyleMatcher, ___m_ContextStack) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::StyleSheets::BaseStyleMatcher, ___m_CurrentContext) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::StyleSheets::BaseStyleMatcher) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::StyleSheets

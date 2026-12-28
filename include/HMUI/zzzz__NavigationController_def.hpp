@@ -114,10 +114,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::NavigationController_Orientation, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::NavigationController_Orientation) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies
 namespace HMUI {
@@ -173,10 +175,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::NavigationController_Alignment, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::NavigationController_Alignment) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -263,6 +267,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::NavigationController___c__DisplayClass10_0, ___startPositions) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::NavigationController___c__DisplayClass10_0, _____4__this) == 0x18, "Offset mismatch!");
@@ -273,6 +278,7 @@ static_assert(offsetof(::HMUI::NavigationController___c__DisplayClass10_0, ___mo
 
 static_assert(sizeof(::HMUI::NavigationController___c__DisplayClass10_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -358,6 +364,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::NavigationController___c__DisplayClass8_0, ___startPositions) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::NavigationController___c__DisplayClass8_0, _____4__this) == 0x18, "Offset mismatch!");
@@ -368,6 +375,7 @@ static_assert(offsetof(::HMUI::NavigationController___c__DisplayClass8_0, ___end
 
 static_assert(sizeof(::HMUI::NavigationController___c__DisplayClass8_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies HMUI.ContainerViewController, HMUI.NavigationController::Alignment, HMUI.NavigationController::Orientation
 namespace HMUI {
@@ -496,6 +504,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::NavigationController, ____orientation) == 0x88, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::NavigationController, ____reversedStacking) == 0x8c, "Offset mismatch!");
@@ -508,4 +517,5 @@ static_assert(offsetof(::HMUI::NavigationController, ____viewControllersSeparato
 
 static_assert(sizeof(::HMUI::NavigationController) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

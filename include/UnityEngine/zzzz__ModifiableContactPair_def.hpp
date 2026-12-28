@@ -233,6 +233,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ModifiableContactPair, actor) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ModifiableContactPair, otherActor) == 0x8, "Offset mismatch!");
@@ -255,4 +256,5 @@ static_assert(offsetof(::UnityEngine::ModifiableContactPair, contacts) == 0x60, 
 
 static_assert(sizeof(::UnityEngine::ModifiableContactPair) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

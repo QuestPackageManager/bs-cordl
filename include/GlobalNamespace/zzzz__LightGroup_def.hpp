@@ -170,6 +170,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightGroup, ____lightGroupSO) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightGroup, ____lightWithIdManager) == 0x28, "Offset mismatch!");
@@ -180,4 +181,5 @@ static_assert(offsetof(::GlobalNamespace::LightGroup, ___didRefreshContentEvent)
 
 static_assert(sizeof(::GlobalNamespace::LightGroup) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

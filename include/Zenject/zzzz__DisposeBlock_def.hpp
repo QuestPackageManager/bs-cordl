@@ -100,12 +100,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::DisposeBlock_SpawnedObjectPoolPair, Pool) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::DisposeBlock_SpawnedObjectPoolPair, Object) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::DisposeBlock_SpawnedObjectPoolPair) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [NoReflectionBaking]
 // Dependencies System.IDisposable, System.Object
@@ -249,10 +251,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::DisposeBlock, ____disposables) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::DisposeBlock, ____objectPoolPairs) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::DisposeBlock) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

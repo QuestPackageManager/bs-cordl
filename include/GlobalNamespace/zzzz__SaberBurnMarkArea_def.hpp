@@ -343,6 +343,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SaberBurnMarkArea, ____textureWidth) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SaberBurnMarkArea, ____textureHeight) == 0x24, "Offset mismatch!");
@@ -377,4 +378,5 @@ static_assert(offsetof(::GlobalNamespace::SaberBurnMarkArea, ____anyActive) == 0
 
 static_assert(sizeof(::GlobalNamespace::SaberBurnMarkArea) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

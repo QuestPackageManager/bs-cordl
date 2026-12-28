@@ -197,6 +197,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::FileStreamAsyncResult, ___state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::FileStreamAsyncResult, ___completed) == 0x18, "Offset mismatch!");
@@ -217,4 +218,5 @@ static_assert(offsetof(::System::IO::FileStreamAsyncResult, ___realcb) == 0x40, 
 
 static_assert(sizeof(::System::IO::FileStreamAsyncResult) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO

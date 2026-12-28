@@ -204,8 +204,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::BaseVisualElementPanel___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule", "UnityEditor.VectorGraphicsModule" })]
 // Dependencies System.Object, UnityEngine.UIElements.Layout.LayoutConfig, UnityEngine.UIElements.PanelClearSettings, UnityEngine.Vector2
@@ -949,6 +951,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BaseVisualElementPanel, ___panelDisposed) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::BaseVisualElementPanel, ___m_UIElementsBridge) == 0x18, "Offset mismatch!");
@@ -999,4 +1002,5 @@ static_assert(offsetof(::UnityEngine::UIElements::BaseVisualElementPanel, ___Cre
 
 static_assert(sizeof(::UnityEngine::UIElements::BaseVisualElementPanel) == 0x110, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

@@ -84,12 +84,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BezierSpline_ComputeControlPointsResults, p1) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BezierSpline_ComputeControlPointsResults, p2) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BezierSpline_ComputeControlPointsResults) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -171,8 +173,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::BezierSpline___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -257,10 +261,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BezierSpline, ____segments) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BezierSpline, ____sourceDataPoints) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BezierSpline) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

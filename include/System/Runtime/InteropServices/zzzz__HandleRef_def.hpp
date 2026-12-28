@@ -58,10 +58,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::InteropServices::HandleRef, _wrapper) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::InteropServices::HandleRef, _handle) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::InteropServices::HandleRef) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::InteropServices

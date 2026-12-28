@@ -80,8 +80,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::NetworkInformation::AixIPInterfaceProperties, ____mtu) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::NetworkInformation::AixIPInterfaceProperties) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::NetworkInformation

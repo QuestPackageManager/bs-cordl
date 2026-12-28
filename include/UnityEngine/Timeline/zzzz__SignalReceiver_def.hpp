@@ -127,12 +127,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::SignalReceiver_EventKeyValue, ___m_Signals) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Timeline::SignalReceiver_EventKeyValue, ___m_Events) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Timeline::SignalReceiver_EventKeyValue) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // Dependencies UnityEngine.MonoBehaviour
 namespace UnityEngine::Timeline {
@@ -226,8 +228,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::SignalReceiver, ___m_Events) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Timeline::SignalReceiver) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline

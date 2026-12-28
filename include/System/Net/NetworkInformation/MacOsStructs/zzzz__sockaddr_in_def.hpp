@@ -49,6 +49,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::NetworkInformation::MacOsStructs::sockaddr_in, sin_len) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::NetworkInformation::MacOsStructs::sockaddr_in, sin_family) == 0x1, "Offset mismatch!");
@@ -59,4 +60,5 @@ static_assert(offsetof(::System::Net::NetworkInformation::MacOsStructs::sockaddr
 
 static_assert(sizeof(::System::Net::NetworkInformation::MacOsStructs::sockaddr_in) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::NetworkInformation::MacOsStructs

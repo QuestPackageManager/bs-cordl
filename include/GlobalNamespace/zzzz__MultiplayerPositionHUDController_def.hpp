@@ -179,6 +179,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerPositionHUDController, ____playerCountText) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerPositionHUDController, ____positionText) == 0x28, "Offset mismatch!");
@@ -197,4 +198,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerPositionHUDController, ____
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerPositionHUDController) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -93,8 +93,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::Unmanaged_Memory_Array) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [GenerateTestsForBurstCompatibility]
 // Dependencies
@@ -142,8 +144,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::Memory_Unmanaged) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [GenerateTestsForBurstCompatibility]
 // Dependencies
@@ -189,8 +193,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::Memory_Array) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [GenerateTestsForBurstCompatibility]
 // Dependencies
@@ -227,6 +233,8 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::Memory) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections

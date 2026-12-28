@@ -212,8 +212,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::BeatmapLevelsModel___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies PlayerSensitivityFlag, System.Object
@@ -305,6 +307,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelsModel___c__DisplayClass34_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelsModel___c__DisplayClass34_0, ___desiredSensitivityFlag) == 0x18, "Offset mismatch!");
@@ -315,6 +318,7 @@ static_assert(offsetof(::GlobalNamespace::BeatmapLevelsModel___c__DisplayClass34
 
 static_assert(sizeof(::GlobalNamespace::BeatmapLevelsModel___c__DisplayClass34_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies BeatmapLevelDataVersion, EntitlementStatus, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>,
@@ -397,6 +401,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelsModel__CheckBeatmapLevelDataExistsAsync_d__28, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelsModel__CheckBeatmapLevelDataExistsAsync_d__28, __t__builder) == 0x8, "Offset mismatch!");
@@ -417,6 +422,7 @@ static_assert(offsetof(::GlobalNamespace::BeatmapLevelsModel__CheckBeatmapLevelD
 
 static_assert(sizeof(::GlobalNamespace::BeatmapLevelsModel__CheckBeatmapLevelDataExistsAsync_d__28) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -478,6 +484,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelsModel__FetchAndReloadDiscontinuedLevelsAsync_d__31, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelsModel__FetchAndReloadDiscontinuedLevelsAsync_d__31, __t__builder) == 0x8, "Offset mismatch!");
@@ -490,6 +497,7 @@ static_assert(offsetof(::GlobalNamespace::BeatmapLevelsModel__FetchAndReloadDisc
 
 static_assert(sizeof(::GlobalNamespace::BeatmapLevelsModel__FetchAndReloadDiscontinuedLevelsAsync_d__31) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies BeatmapLevelDataVersion, EntitlementStatus, LoadBeatmapLevelDataResult, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>,
@@ -574,6 +582,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelsModel__LoadBeatmapLevelDataAsync_d__27, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelsModel__LoadBeatmapLevelDataAsync_d__27, __t__builder) == 0x8, "Offset mismatch!");
@@ -594,6 +603,7 @@ static_assert(offsetof(::GlobalNamespace::BeatmapLevelsModel__LoadBeatmapLevelDa
 
 static_assert(sizeof(::GlobalNamespace::BeatmapLevelsModel__LoadBeatmapLevelDataAsync_d__27) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies PackDefinitionSO, PackDefinitionSO::Tags, System.Object
@@ -816,6 +826,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelsModel__SelectPacks_d__29, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelsModel__SelectPacks_d__29, _____2__current) == 0x18, "Offset mismatch!");
@@ -838,6 +849,7 @@ static_assert(offsetof(::GlobalNamespace::BeatmapLevelsModel__SelectPacks_d__29,
 
 static_assert(sizeof(::GlobalNamespace::BeatmapLevelsModel__SelectPacks_d__29) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -1123,6 +1135,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelsModel, ___ostAndExtrasBeatmapLevelsRepository) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelsModel, ___dlcBeatmapLevelsRepository) == 0x18, "Offset mismatch!");
@@ -1149,4 +1162,5 @@ static_assert(offsetof(::GlobalNamespace::BeatmapLevelsModel, ___newPackWasCreat
 
 static_assert(sizeof(::GlobalNamespace::BeatmapLevelsModel) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

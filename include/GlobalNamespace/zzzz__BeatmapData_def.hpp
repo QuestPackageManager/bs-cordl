@@ -134,10 +134,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapData_BeatmapDataBinaryHeapItem, ___node) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BeatmapData_BeatmapDataBinaryHeapItem) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -610,6 +612,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapData, ____updateAllBeatmapDataOnInsert_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapData, ____cuttableNotesCount_k__BackingField) == 0x14, "Offset mismatch!");
@@ -644,4 +647,5 @@ static_assert(offsetof(::GlobalNamespace::BeatmapData, ____isCreatingFilteredCop
 
 static_assert(sizeof(::GlobalNamespace::BeatmapData) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

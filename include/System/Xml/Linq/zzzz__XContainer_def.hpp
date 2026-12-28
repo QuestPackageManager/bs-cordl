@@ -174,6 +174,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Linq::XContainer_ContentReader, ____eCache) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Linq::XContainer_ContentReader, ____aCache) == 0x20, "Offset mismatch!");
@@ -186,6 +187,7 @@ static_assert(offsetof(::System::Xml::Linq::XContainer_ContentReader, ____baseUr
 
 static_assert(sizeof(::System::Xml::Linq::XContainer_ContentReader) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Linq
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -344,6 +346,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Linq::XContainer__Nodes_d__18, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Linq::XContainer__Nodes_d__18, _____2__current) == 0x18, "Offset mismatch!");
@@ -356,6 +359,7 @@ static_assert(offsetof(::System::Xml::Linq::XContainer__Nodes_d__18, ____n_5__2)
 
 static_assert(sizeof(::System::Xml::Linq::XContainer__Nodes_d__18) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Linq
 // Dependencies System.Xml.Linq.XNode
 namespace System::Xml::Linq {
@@ -482,8 +486,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Linq::XContainer, ___content) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::Linq::XContainer) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Linq

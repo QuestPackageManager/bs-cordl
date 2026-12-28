@@ -138,6 +138,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Enum_EnumResult, parsedEnum) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Enum_EnumResult, canThrow) == 0x8, "Offset mismatch!");
@@ -154,6 +155,7 @@ static_assert(offsetof(::System::Enum_EnumResult, m_innerException) == 0x28, "Of
 
 static_assert(sizeof(::System::Enum_EnumResult) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies System.Object
 namespace System {
@@ -211,12 +213,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Enum_ValuesAndNames, ___Values) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Enum_ValuesAndNames, ___Names) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Enum_ValuesAndNames) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // [ComVisible(true)]
 // Dependencies System.ValueType
@@ -258,6 +262,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Enum) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

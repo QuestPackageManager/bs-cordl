@@ -90,6 +90,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Analytics::Gameplay::Events::SpaceshipCustomEvent, ___build_version) == 0x68, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Analytics::Gameplay::Events::SpaceshipCustomEvent, ___payload) == 0x70, "Offset mismatch!");
@@ -98,4 +99,5 @@ static_assert(offsetof(::BeatSaber::Analytics::Gameplay::Events::SpaceshipCustom
 
 static_assert(sizeof(::BeatSaber::Analytics::Gameplay::Events::SpaceshipCustomEvent) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Analytics::Gameplay::Events

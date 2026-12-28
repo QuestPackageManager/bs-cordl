@@ -88,12 +88,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DroneHover_SineLayer, ___multiplier) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DroneHover_SineLayer, ___offset) == 0x14, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::DroneHover_SineLayer) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour, UnityEngine.Vector3
 namespace GlobalNamespace {
@@ -262,6 +264,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DroneHover, ____hoverAreaPerAxis) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DroneHover, ____speed) == 0x2c, "Offset mismatch!");
@@ -282,4 +285,5 @@ static_assert(offsetof(::GlobalNamespace::DroneHover, ____startPos) == 0x50, "Of
 
 static_assert(sizeof(::GlobalNamespace::DroneHover) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

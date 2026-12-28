@@ -442,10 +442,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StylePropertyAnimationSystem_TransitionState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::StylePropertyAnimationSystem_TransitionState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.StyleSheets.StylePropertyId, UnityEngine.UIElements.VisualElement
 namespace UnityEngine::UIElements {
@@ -578,8 +580,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::ElementPropertyPair_StylePropertyAnimationSystem_EqualityComparer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.StyleSheets.StylePropertyId
 namespace UnityEngine::UIElements {
@@ -624,12 +628,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ElementPropertyPair, element) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ElementPropertyPair, property) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ElementPropertyPair) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object
 namespace UnityEngine::UIElements {
@@ -690,8 +696,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::StylePropertyAnimationSystem_Values) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1255,10 +1263,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesFloat, ____SameFunc_k__BackingField) == 0x88, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesFloat) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.StylePropertyAnimationSystem::Values`1<T>
 namespace UnityEngine::UIElements {
@@ -1327,10 +1337,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesInt, ____SameFunc_k__BackingField) == 0x88, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesInt) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.Length, UnityEngine.UIElements.StylePropertyAnimationSystem::Values`1<T>
 namespace UnityEngine::UIElements {
@@ -1404,10 +1416,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesLength, ____SameFunc_k__BackingField) == 0x88, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesLength) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.Color, UnityEngine.UIElements.StylePropertyAnimationSystem::Values`1<T>
 namespace UnityEngine::UIElements {
@@ -1477,10 +1491,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesColor, ____SameFunc_k__BackingField) == 0x88, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesColor) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.StylePropertyAnimationSystem::Values`1<T>
 namespace UnityEngine::UIElements {
@@ -1584,8 +1600,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesEnum) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.Background, UnityEngine.UIElements.StylePropertyAnimationSystem::ValuesDiscrete`1<T>
 namespace UnityEngine::UIElements {
@@ -1625,8 +1643,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesBackground) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.FontDefinition, UnityEngine.UIElements.StylePropertyAnimationSystem::ValuesDiscrete`1<T>
 namespace UnityEngine::UIElements {
@@ -1666,8 +1686,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesFontDefinition) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.StylePropertyAnimationSystem::ValuesDiscrete`1<T>
 namespace UnityEngine::UIElements {
@@ -1707,8 +1729,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesFont) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.StylePropertyAnimationSystem::Values`1<T>, UnityEngine.UIElements.TextShadow
 namespace UnityEngine::UIElements {
@@ -1779,10 +1803,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesTextShadow, ____SameFunc_k__BackingField) == 0x88, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesTextShadow) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.Scale, UnityEngine.UIElements.StylePropertyAnimationSystem::Values`1<T>
 namespace UnityEngine::UIElements {
@@ -1852,10 +1878,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesScale, ____SameFunc_k__BackingField) == 0x88, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesScale) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.Rotate, UnityEngine.UIElements.StylePropertyAnimationSystem::Values`1<T>
 namespace UnityEngine::UIElements {
@@ -1925,10 +1953,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesRotate, ____SameFunc_k__BackingField) == 0x88, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesRotate) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.Ratio, UnityEngine.UIElements.StylePropertyAnimationSystem::Values`1<T>
 namespace UnityEngine::UIElements {
@@ -2002,10 +2032,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesRatio, ____SameFunc_k__BackingField) == 0x88, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesRatio) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.StylePropertyAnimationSystem::Values`1<T>, UnityEngine.UIElements.Translate
 namespace UnityEngine::UIElements {
@@ -2080,10 +2112,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesTranslate, ____SameFunc_k__BackingField) == 0x88, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesTranslate) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.StylePropertyAnimationSystem::Values`1<T>, UnityEngine.UIElements.TransformOrigin
 namespace UnityEngine::UIElements {
@@ -2158,10 +2192,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesTransformOrigin, ____SameFunc_k__BackingField) == 0x88, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesTransformOrigin) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.BackgroundPosition, UnityEngine.UIElements.StylePropertyAnimationSystem::ValuesDiscrete`1<T>
 namespace UnityEngine::UIElements {
@@ -2202,8 +2238,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesBackgroundPosition) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.BackgroundRepeat, UnityEngine.UIElements.StylePropertyAnimationSystem::ValuesDiscrete`1<T>
 namespace UnityEngine::UIElements {
@@ -2243,8 +2281,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesBackgroundRepeat) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.BackgroundSize, UnityEngine.UIElements.StylePropertyAnimationSystem::Values`1<T>
 namespace UnityEngine::UIElements {
@@ -2319,10 +2359,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesBackgroundSize, ____SameFunc_k__BackingField) == 0x88, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesBackgroundSize) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.StylePropertyAnimationSystem::Values`1<T>
 namespace UnityEngine::UIElements {
@@ -2422,10 +2464,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesListFilterFunction, ____SameFunc_k__BackingField) == 0x88, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesListFilterFunction) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.MaterialDefinition, UnityEngine.UIElements.StylePropertyAnimationSystem::Values`1<T>
 namespace UnityEngine::UIElements {
@@ -2510,10 +2554,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesMaterialDefinition, ____SameFunc_k__BackingField) == 0x88, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesMaterialDefinition) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule" })]
 // Dependencies System.Object
@@ -2993,6 +3039,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StylePropertyAnimationSystem, ___m_CurrentTime) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::StylePropertyAnimationSystem, ___m_Floats) == 0x18, "Offset mismatch!");
@@ -3039,4 +3086,5 @@ static_assert(offsetof(::UnityEngine::UIElements::StylePropertyAnimationSystem, 
 
 static_assert(sizeof(::UnityEngine::UIElements::StylePropertyAnimationSystem) == 0xc0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

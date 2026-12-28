@@ -92,12 +92,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TabBarViewController_TabBarItem, ___title) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TabBarViewController_TabBarItem, ___action) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::TabBarViewController_TabBarItem) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies HMUI.ViewController, TabBarViewController::TabBarItem
 namespace GlobalNamespace {
@@ -226,6 +228,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TabBarViewController, ____segmentedControll) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TabBarViewController, ____contentSizeFilter) == 0x80, "Offset mismatch!");
@@ -238,4 +241,5 @@ static_assert(offsetof(::GlobalNamespace::TabBarViewController, ____shouldReload
 
 static_assert(sizeof(::GlobalNamespace::TabBarViewController) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

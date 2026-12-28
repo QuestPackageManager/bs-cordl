@@ -158,6 +158,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUpdater__DoAfterInputModuleUpdated_d__9, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugUpdater__DoAfterInputModuleUpdated_d__9, _____2__current) == 0x18, "Offset mismatch!");
@@ -166,6 +167,7 @@ static_assert(offsetof(::UnityEngine::Rendering::DebugUpdater__DoAfterInputModul
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUpdater__DoAfterInputModuleUpdated_d__9) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -267,12 +269,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUpdater__RefreshRuntimeUINextFrame_d__15, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugUpdater__RefreshRuntimeUINextFrame_d__15, _____2__current) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUpdater__RefreshRuntimeUINextFrame_d__15) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.MonoBehaviour, UnityEngine.ScreenOrientation
 namespace UnityEngine::Rendering {
@@ -383,10 +387,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugUpdater, ___m_Orientation) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugUpdater, ___m_RuntimeUiWasVisibleLastFrame) == 0x24, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugUpdater) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

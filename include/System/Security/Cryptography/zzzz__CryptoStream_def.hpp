@@ -184,6 +184,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Cryptography::CryptoStream__ReadAsyncInternal_d__37, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Cryptography::CryptoStream__ReadAsyncInternal_d__37, __t__builder) == 0x8, "Offset mismatch!");
@@ -206,6 +207,7 @@ static_assert(offsetof(::System::Security::Cryptography::CryptoStream__ReadAsync
 
 static_assert(sizeof(::System::Security::Cryptography::CryptoStream__ReadAsyncInternal_d__37) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Cryptography
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ValueTaskAwaiter`1<TResult>, System.Threading.CancellationToken
@@ -298,6 +300,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Cryptography::CryptoStream__ReadAsyncCore_d__42, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Cryptography::CryptoStream__ReadAsyncCore_d__42, __t__builder) == 0x8, "Offset mismatch!");
@@ -328,6 +331,7 @@ static_assert(offsetof(::System::Security::Cryptography::CryptoStream__ReadAsync
 
 static_assert(sizeof(::System::Security::Cryptography::CryptoStream__ReadAsyncCore_d__42) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Cryptography
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter, System.Threading.CancellationToken, System.Threading.Tasks.ForceAsyncAwaiter
@@ -405,6 +409,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Cryptography::CryptoStream__WriteAsyncInternal_d__46, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Cryptography::CryptoStream__WriteAsyncInternal_d__46, __t__builder) == 0x8, "Offset mismatch!");
@@ -427,6 +432,7 @@ static_assert(offsetof(::System::Security::Cryptography::CryptoStream__WriteAsyn
 
 static_assert(sizeof(::System::Security::Cryptography::CryptoStream__WriteAsyncInternal_d__46) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Cryptography
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ValueTaskAwaiter, System.Threading.CancellationToken
@@ -518,6 +524,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Cryptography::CryptoStream__WriteAsyncCore_d__49, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Cryptography::CryptoStream__WriteAsyncCore_d__49, __t__builder) == 0x8, "Offset mismatch!");
@@ -548,6 +555,7 @@ static_assert(offsetof(::System::Security::Cryptography::CryptoStream__WriteAsyn
 
 static_assert(sizeof(::System::Security::Cryptography::CryptoStream__WriteAsyncCore_d__49) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Cryptography
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -599,8 +607,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Security::Cryptography::CryptoStream___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Cryptography
 // Dependencies System.IO.Stream, System.Security.Cryptography.CryptoStreamMode
 namespace System::Security::Cryptography {
@@ -939,6 +949,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Cryptography::CryptoStream, ____stream) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Cryptography::CryptoStream, ____transform) == 0x30, "Offset mismatch!");
@@ -969,4 +980,5 @@ static_assert(offsetof(::System::Security::Cryptography::CryptoStream, ____leave
 
 static_assert(sizeof(::System::Security::Cryptography::CryptoStream) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Cryptography

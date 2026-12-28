@@ -98,10 +98,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::SchemaAttDef_Reserve, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::Schema::SchemaAttDef_Reserve) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.Xml.Schema.SchemaAttDef::Reserve, System.Xml.Schema.SchemaDeclBase
 namespace System::Xml::Schema {
@@ -392,6 +394,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::SchemaAttDef, ___defExpanded) == 0x60, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::SchemaAttDef, ___lineNum) == 0x68, "Offset mismatch!");
@@ -410,4 +413,5 @@ static_assert(offsetof(::System::Xml::Schema::SchemaAttDef, ___schemaAttribute) 
 
 static_assert(sizeof(::System::Xml::Schema::SchemaAttDef) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema

@@ -47,6 +47,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVR::OpenVR::VROverlayIntersectionParams_t, vSource) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OVR::OpenVR::VROverlayIntersectionParams_t, vDirection) == 0xc, "Offset mismatch!");
@@ -55,4 +56,5 @@ static_assert(offsetof(::OVR::OpenVR::VROverlayIntersectionParams_t, eOrigin) ==
 
 static_assert(sizeof(::OVR::OpenVR::VROverlayIntersectionParams_t) == 0x1c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR

@@ -120,6 +120,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::Ram::G_RamMonitor, ____AllocatedRam_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Tayx::Graphy::Ram::G_RamMonitor, ____ReservedRam_k__BackingField) == 0x24, "Offset mismatch!");
@@ -128,4 +129,5 @@ static_assert(offsetof(::Tayx::Graphy::Ram::G_RamMonitor, ____MonoRam_k__Backing
 
 static_assert(sizeof(::Tayx::Graphy::Ram::G_RamMonitor) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy::Ram

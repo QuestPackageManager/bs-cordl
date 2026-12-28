@@ -218,6 +218,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BaseBoolField, ___m_Label) == 0x358, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::BaseBoolField, ___m_CheckMark) == 0x360, "Offset mismatch!");
@@ -232,4 +233,5 @@ static_assert(offsetof(::UnityEngine::UIElements::BaseBoolField, ___m_OriginalTe
 
 static_assert(sizeof(::UnityEngine::UIElements::BaseBoolField) == 0x380, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

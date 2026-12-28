@@ -121,6 +121,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Cryptography::Oid, ____value) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Cryptography::Oid, ____friendlyName) == 0x18, "Offset mismatch!");
@@ -129,4 +130,5 @@ static_assert(offsetof(::System::Security::Cryptography::Oid, ____group) == 0x20
 
 static_assert(sizeof(::System::Security::Cryptography::Oid) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Cryptography

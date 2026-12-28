@@ -76,8 +76,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Security::AccessControl::NativeObjectSecurity_ExceptionFromErrorCode) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::AccessControl
 // Dependencies System.Security.AccessControl.CommonObjectSecurity
 namespace System::Security::AccessControl {
@@ -156,8 +158,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::AccessControl::NativeObjectSecurity, ___exception_from_error_code) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::System::Security::AccessControl::NativeObjectSecurity) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::AccessControl

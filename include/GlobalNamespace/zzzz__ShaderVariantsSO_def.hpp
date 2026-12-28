@@ -106,12 +106,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ShaderVariant_ShaderVariantsSO_Variant, ____passType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ShaderVariant_ShaderVariantsSO_Variant, ____keywords) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ShaderVariant_ShaderVariantsSO_Variant) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ShaderVariantsSO::ShaderVariant::Variant, System.Object
 namespace GlobalNamespace {
@@ -183,12 +185,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ShaderVariantsSO_ShaderVariant, ____variants) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ShaderVariantsSO_ShaderVariant, ____shader) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ShaderVariantsSO_ShaderVariant) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies PersistentScriptableObject, ShaderVariantsSO::ShaderVariant
 namespace GlobalNamespace {
@@ -245,8 +249,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ShaderVariantsSO, ____shaderVariants) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ShaderVariantsSO) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

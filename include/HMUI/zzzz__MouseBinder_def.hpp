@@ -100,10 +100,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::MouseBinder_MouseEventType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::MouseBinder_MouseEventType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies
 namespace HMUI {
@@ -159,10 +161,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::MouseBinder_ButtonType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::MouseBinder_ButtonType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies System.Object
 namespace HMUI {
@@ -281,6 +285,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::MouseBinder, ____enabled_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::MouseBinder, ____scrollBindings) == 0x18, "Offset mismatch!");
@@ -289,4 +294,5 @@ static_assert(offsetof(::HMUI::MouseBinder, ____buttonBindings) == 0x20, "Offset
 
 static_assert(sizeof(::HMUI::MouseBinder) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

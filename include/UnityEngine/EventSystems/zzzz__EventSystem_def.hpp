@@ -81,6 +81,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::EventSystems::EventSystem_UIToolkitOverrideConfigOld, activeEventSystem) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::EventSystems::EventSystem_UIToolkitOverrideConfigOld, sendEvents) == 0x8, "Offset mismatch!");
@@ -89,6 +90,7 @@ static_assert(offsetof(::UnityEngine::EventSystems::EventSystem_UIToolkitOverrid
 
 static_assert(sizeof(::UnityEngine::EventSystems::EventSystem_UIToolkitOverrideConfigOld) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::EventSystems
 // [AddComponentMenu("Event/Event System")]
 // [DisallowMultipleComponent]
@@ -396,6 +398,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::EventSystems::EventSystem, ___m_SystemInputModules) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::EventSystems::EventSystem, ___m_CurrentInputModule) == 0x28, "Offset mismatch!");
@@ -418,4 +421,5 @@ static_assert(offsetof(::UnityEngine::EventSystems::EventSystem, ___m_UIToolkitI
 
 static_assert(sizeof(::UnityEngine::EventSystems::EventSystem) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::EventSystems

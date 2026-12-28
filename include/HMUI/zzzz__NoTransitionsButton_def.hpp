@@ -89,10 +89,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::NoTransitionsButton_SelectionState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::NoTransitionsButton_SelectionState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies HMUI.NoTransitionsButton::SelectionState, UnityEngine.UI.Button
 namespace HMUI {
@@ -191,6 +193,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::NoTransitionsButton, ___selectionStateDidChangeEvent) == 0x108, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::NoTransitionsButton, ____selectionState) == 0x110, "Offset mismatch!");
@@ -199,4 +202,5 @@ static_assert(offsetof(::HMUI::NoTransitionsButton, ____forceHighlighted) == 0x1
 
 static_assert(sizeof(::HMUI::NoTransitionsButton) == 0x118, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

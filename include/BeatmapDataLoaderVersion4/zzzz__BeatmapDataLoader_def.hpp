@@ -278,6 +278,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapDataLoaderVersion4::BeatmapDataLoader___c__DisplayClass0_0, ___audioDataJson) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatmapDataLoaderVersion4::BeatmapDataLoader___c__DisplayClass0_0, ___beatmapJson) == 0x18, "Offset mismatch!");
@@ -304,6 +305,7 @@ static_assert(offsetof(::BeatmapDataLoaderVersion4::BeatmapDataLoader___c__Displ
 
 static_assert(sizeof(::BeatmapDataLoaderVersion4::BeatmapDataLoader___c__DisplayClass0_0) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion4
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -355,10 +357,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapDataLoaderVersion4::BeatmapDataLoader___c__DisplayClass1_0, ___beatmapJson) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::BeatmapDataLoaderVersion4::BeatmapDataLoader___c__DisplayClass1_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion4
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -410,10 +414,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapDataLoaderVersion4::BeatmapDataLoader___c__DisplayClass5_0, ___beatmapSaveData) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::BeatmapDataLoaderVersion4::BeatmapDataLoader___c__DisplayClass5_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion4
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -506,6 +512,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatmapDataLoaderVersion4::BeatmapDataLoader) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion4

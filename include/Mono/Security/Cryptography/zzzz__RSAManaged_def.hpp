@@ -74,8 +74,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Security::Cryptography::RSAManaged_KeyGeneratedEventHandler) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security::Cryptography
 // Dependencies System.Security.Cryptography.RSA
 namespace Mono::Security::Cryptography {
@@ -310,6 +312,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Security::Cryptography::RSAManaged, ___isCRTpossible) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Security::Cryptography::RSAManaged, ___keyBlinding) == 0x21, "Offset mismatch!");
@@ -338,4 +341,5 @@ static_assert(offsetof(::Mono::Security::Cryptography::RSAManaged, ___KeyGenerat
 
 static_assert(sizeof(::Mono::Security::Cryptography::RSAManaged) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security::Cryptography

@@ -310,10 +310,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::CameraMetadataCache_UniversalRenderPipeline_CameraMetadataCacheEntry, ___sampler) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::CameraMetadataCache_UniversalRenderPipeline_CameraMetadataCacheEntry) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object
 namespace UnityEngine::Rendering::Universal {
@@ -365,8 +367,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalRenderPipeline_CameraMetadataCache) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object
 namespace UnityEngine::Rendering::Universal {
@@ -405,8 +409,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Pipeline_Profiling_UniversalRenderPipeline_Renderer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object
 namespace UnityEngine::Rendering::Universal {
@@ -445,8 +451,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Pipeline_Profiling_UniversalRenderPipeline_Context) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object
 namespace UnityEngine::Rendering::Universal {
@@ -560,8 +568,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Profiling_UniversalRenderPipeline_Pipeline) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object
 namespace UnityEngine::Rendering::Universal {
@@ -592,8 +602,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalRenderPipeline_Profiling) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [IsReadOnly]
 // Dependencies UnityEngine.Rendering.ScriptableRenderContext
@@ -652,12 +664,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderPipeline_CameraRenderingScope, m_Context) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderPipeline_CameraRenderingScope, m_Camera) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalRenderPipeline_CameraRenderingScope) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [IsReadOnly]
 // Dependencies UnityEngine.Rendering.ScriptableRenderContext
@@ -717,12 +731,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderPipeline_ContextRenderingScope, m_Context) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderPipeline_ContextRenderingScope, m_Cameras) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalRenderPipeline_ContextRenderingScope) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.CubemapFace
 namespace UnityEngine::Rendering::Universal {
@@ -804,6 +820,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderPipeline_SingleCameraRequest, ___destination) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderPipeline_SingleCameraRequest, ___mipLevel) == 0x18, "Offset mismatch!");
@@ -814,6 +831,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderPipel
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalRenderPipeline_SingleCameraRequest) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -868,8 +886,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalRenderPipeline___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies UnityEngine.Rendering.RenderGraphModule.RenderTextureUVOriginStrategy, UnityEngine.Rendering.RenderPipeline, UnityEngine.Vector4
 namespace UnityEngine::Rendering::Universal {
@@ -1438,6 +1458,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderPipeline, ___m_DebugDisplaySettingsUI) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderPipeline, ___m_GlobalSettings) == 0x20, "Offset mismatch!");
@@ -1456,4 +1477,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderPipel
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalRenderPipeline) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

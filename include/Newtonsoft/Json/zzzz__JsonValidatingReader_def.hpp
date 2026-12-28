@@ -203,8 +203,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Newtonsoft::Json::SchemaScope_JsonValidatingReader___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // Dependencies Newtonsoft.Json.Linq.JTokenType, System.Object
 namespace Newtonsoft::Json {
@@ -405,6 +407,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonValidatingReader_SchemaScope, ____tokenType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonValidatingReader_SchemaScope, ____schemas) == 0x18, "Offset mismatch!");
@@ -423,6 +426,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonValidatingReader_SchemaScope, ___
 
 static_assert(sizeof(::Newtonsoft::Json::JsonValidatingReader_SchemaScope) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -524,8 +528,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Newtonsoft::Json::JsonValidatingReader___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [Obsolete("JSON Schema validation has been moved to its own package. See https://www.newtonsoft.com/jsonschema for more details.")]
 // Dependencies Newtonsoft.Json.JsonReader
@@ -826,6 +832,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonValidatingReader, ____reader) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonValidatingReader, ____stack) == 0x80, "Offset mismatch!");
@@ -840,4 +847,5 @@ static_assert(offsetof(::Newtonsoft::Json::JsonValidatingReader, ___ValidationEv
 
 static_assert(sizeof(::Newtonsoft::Json::JsonValidatingReader) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json

@@ -98,6 +98,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::UnityLightWithId, ____light) == 0x40, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::UnityLightWithId, ____intensity) == 0x48, "Offset mismatch!");
@@ -106,4 +107,5 @@ static_assert(offsetof(::GlobalNamespace::UnityLightWithId, ____minAlpha) == 0x4
 
 static_assert(sizeof(::GlobalNamespace::UnityLightWithId) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -179,6 +179,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TimerEventScheduler, ___m_ScheduledItems) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TimerEventScheduler, ___m_TransactionMode) == 0x18, "Offset mismatch!");
@@ -197,4 +198,5 @@ static_assert(offsetof(::UnityEngine::UIElements::TimerEventScheduler, ___frameC
 
 static_assert(sizeof(::UnityEngine::UIElements::TimerEventScheduler) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

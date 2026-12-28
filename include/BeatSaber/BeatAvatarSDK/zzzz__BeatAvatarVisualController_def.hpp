@@ -103,8 +103,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatSaber::BeatAvatarSDK::BeatAvatarVisualController_HighlighterDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::BeatAvatarSDK
 // Dependencies UnityEngine.Color, UnityEngine.MonoBehaviour
 namespace BeatSaber::BeatAvatarSDK {
@@ -437,6 +439,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::BeatAvatarSDK::BeatAvatarVisualController, ____headTopMeshFilter) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::BeatAvatarSDK::BeatAvatarVisualController, ____glassesMeshFilter) == 0x28, "Offset mismatch!");
@@ -479,4 +482,5 @@ static_assert(offsetof(::BeatSaber::BeatAvatarSDK::BeatAvatarVisualController, _
 
 static_assert(sizeof(::BeatSaber::BeatAvatarSDK::BeatAvatarVisualController) == 0xc8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::BeatAvatarSDK

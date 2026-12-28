@@ -160,6 +160,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::EndOfLifeNoticeViewController__EnableOkButton_d__7, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::EndOfLifeNoticeViewController__EnableOkButton_d__7, _____2__current) == 0x18, "Offset mismatch!");
@@ -168,6 +169,7 @@ static_assert(offsetof(::GlobalNamespace::EndOfLifeNoticeViewController__EnableO
 
 static_assert(sizeof(::GlobalNamespace::EndOfLifeNoticeViewController__EnableOkButton_d__7) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies CompletableViewController
 namespace GlobalNamespace {
@@ -290,6 +292,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::EndOfLifeNoticeViewController, ____okButton) == 0x80, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::EndOfLifeNoticeViewController, ____duration) == 0x88, "Offset mismatch!");
@@ -304,4 +307,5 @@ static_assert(offsetof(::GlobalNamespace::EndOfLifeNoticeViewController, ____ena
 
 static_assert(sizeof(::GlobalNamespace::EndOfLifeNoticeViewController) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

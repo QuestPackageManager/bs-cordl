@@ -89,6 +89,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Reflection::LocalVariableInfo, ___type) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Reflection::LocalVariableInfo, ___is_pinned) == 0x18, "Offset mismatch!");
@@ -97,4 +98,5 @@ static_assert(offsetof(::System::Reflection::LocalVariableInfo, ___position) == 
 
 static_assert(sizeof(::System::Reflection::LocalVariableInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Reflection

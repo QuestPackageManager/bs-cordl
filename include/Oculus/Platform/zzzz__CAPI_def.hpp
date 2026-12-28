@@ -253,6 +253,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Oculus::Platform::CAPI_ovrKeyValuePair, key_) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Oculus::Platform::CAPI_ovrKeyValuePair, valueType_) == 0x8, "Offset mismatch!");
@@ -265,6 +266,7 @@ static_assert(offsetof(::Oculus::Platform::CAPI_ovrKeyValuePair, doubleValue_) =
 
 static_assert(sizeof(::Oculus::Platform::CAPI_ovrKeyValuePair) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Platform
 // Dependencies
 namespace Oculus::Platform {
@@ -299,6 +301,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Oculus::Platform::CAPI_ovrNetSyncVec3, x) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Oculus::Platform::CAPI_ovrNetSyncVec3, y) == 0x4, "Offset mismatch!");
@@ -307,6 +310,7 @@ static_assert(offsetof(::Oculus::Platform::CAPI_ovrNetSyncVec3, z) == 0x8, "Offs
 
 static_assert(sizeof(::Oculus::Platform::CAPI_ovrNetSyncVec3) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Platform
 // Dependencies
 namespace Oculus::Platform {
@@ -348,6 +352,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Oculus::Platform::CAPI_OculusInitParams, sType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Oculus::Platform::CAPI_OculusInitParams, email) == 0x8, "Offset mismatch!");
@@ -360,6 +365,7 @@ static_assert(offsetof(::Oculus::Platform::CAPI_OculusInitParams, uriPrefixOverr
 
 static_assert(sizeof(::Oculus::Platform::CAPI_OculusInitParams) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Platform
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -404,8 +410,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Oculus::Platform::CAPI_FilterCallback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Platform
 // Dependencies System.Object
 namespace Oculus::Platform {
@@ -3413,6 +3421,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Oculus::Platform::CAPI) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Platform

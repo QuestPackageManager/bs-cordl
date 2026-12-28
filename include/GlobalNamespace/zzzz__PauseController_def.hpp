@@ -128,10 +128,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PauseController_PauseState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PauseController_PauseState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -201,6 +203,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PauseController_InitData, ___startPaused) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PauseController_InitData, ___fpfcEnabled) == 0x11, "Offset mismatch!");
@@ -209,6 +212,7 @@ static_assert(offsetof(::GlobalNamespace::PauseController_InitData, ___shouldPau
 
 static_assert(sizeof(::GlobalNamespace::PauseController_InitData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -258,10 +262,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PauseController___c__DisplayClass31_0, ___value) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PauseController___c__DisplayClass31_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/PauseController")]
 // Dependencies BGLib.DotnetExtension.CommandLine.CommandLineParserResult, PauseController::PauseState, UnityEngine.MonoBehaviour
@@ -646,6 +652,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PauseController, ____pauseMenuManager) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PauseController, ____gamePause) == 0x28, "Offset mismatch!");
@@ -684,4 +691,5 @@ static_assert(offsetof(::GlobalNamespace::PauseController, ____paused) == 0xb0, 
 
 static_assert(sizeof(::GlobalNamespace::PauseController) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

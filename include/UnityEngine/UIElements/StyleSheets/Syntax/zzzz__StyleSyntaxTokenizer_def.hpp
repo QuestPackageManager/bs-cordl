@@ -103,10 +103,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StyleSheets::Syntax::StyleSyntaxTokenizer, ___m_Tokens) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::StyleSheets::Syntax::StyleSyntaxTokenizer, ___m_CurrentTokenIndex) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::StyleSheets::Syntax::StyleSyntaxTokenizer) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::StyleSheets::Syntax

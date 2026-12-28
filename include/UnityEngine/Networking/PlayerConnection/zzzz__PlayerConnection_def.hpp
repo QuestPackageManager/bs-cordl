@@ -116,10 +116,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Networking::PlayerConnection::PlayerConnection___c__DisplayClass12_0, ___messageId) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Networking::PlayerConnection::PlayerConnection___c__DisplayClass12_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Networking::PlayerConnection
 // [CompilerGenerated]
 // Dependencies System.Guid, System.Object
@@ -169,10 +171,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Networking::PlayerConnection::PlayerConnection___c__DisplayClass13_0, ___messageId) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Networking::PlayerConnection::PlayerConnection___c__DisplayClass13_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Networking::PlayerConnection
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -222,10 +226,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Networking::PlayerConnection::PlayerConnection___c__DisplayClass20_0, ___msgReceived) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Networking::PlayerConnection::PlayerConnection___c__DisplayClass20_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Networking::PlayerConnection
 // Dependencies UnityEngine.ScriptableObject
 namespace UnityEngine::Networking::PlayerConnection {
@@ -383,6 +389,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Networking::PlayerConnection::PlayerConnection, ___m_PlayerEditorConnectionEvents) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Networking::PlayerConnection::PlayerConnection, ___m_connectedPlayers) == 0x20, "Offset mismatch!");
@@ -391,4 +398,5 @@ static_assert(offsetof(::UnityEngine::Networking::PlayerConnection::PlayerConnec
 
 static_assert(sizeof(::UnityEngine::Networking::PlayerConnection::PlayerConnection) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Networking::PlayerConnection

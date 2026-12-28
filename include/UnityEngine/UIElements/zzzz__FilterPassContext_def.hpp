@@ -115,6 +115,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::FilterPassContext, _filterFunction_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::FilterPassContext, _filterPassIndex_k__BackingField) == 0x70, "Offset mismatch!");
@@ -127,4 +128,5 @@ static_assert(offsetof(::UnityEngine::UIElements::FilterPassContext, _scaledPixe
 
 static_assert(sizeof(::UnityEngine::UIElements::FilterPassContext) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

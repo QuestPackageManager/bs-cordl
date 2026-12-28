@@ -111,12 +111,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Mathematics::half2_DebuggerProxy, ___x) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Mathematics::half2_DebuggerProxy, ___y) == 0x12, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Mathematics::half2_DebuggerProxy) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Mathematics
 // [DefaultMember("Item")]
 // [DebuggerTypeProxy(typeof(Unity.Mathematics.half2::DebuggerProxy))]
@@ -423,10 +425,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Mathematics::half2, x) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Mathematics::half2, y) == 0x2, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Mathematics::half2) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Mathematics

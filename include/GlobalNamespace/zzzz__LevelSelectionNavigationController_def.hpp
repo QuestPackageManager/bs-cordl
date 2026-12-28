@@ -390,6 +390,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelSelectionNavigationController, ____levelFilteringNavigationController) == 0xa0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelSelectionNavigationController, ____levelCollectionNavigationController) == 0xa8, "Offset mismatch!");
@@ -418,4 +419,5 @@ static_assert(offsetof(::GlobalNamespace::LevelSelectionNavigationController, __
 
 static_assert(sizeof(::GlobalNamespace::LevelSelectionNavigationController) == 0x100, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

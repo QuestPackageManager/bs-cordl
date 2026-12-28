@@ -120,10 +120,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputControl_ControlFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputControl_ControlFlags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // [DefaultMember("Item")]
 // [DebuggerDisplay("{DebuggerDisplay(),nq}")]
@@ -719,6 +721,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputControl, ___m_StateBlock) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputControl, ___m_Name) == 0x20, "Offset mismatch!");
@@ -769,4 +772,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputControl, ___m_OptimizedC
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputControl) == 0xe0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem

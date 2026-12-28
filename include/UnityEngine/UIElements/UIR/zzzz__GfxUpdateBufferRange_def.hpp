@@ -47,6 +47,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::GfxUpdateBufferRange, offsetFromWriteStart) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::GfxUpdateBufferRange, size) == 0x4, "Offset mismatch!");
@@ -55,4 +56,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::GfxUpdateBufferRange, sou
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::GfxUpdateBufferRange) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

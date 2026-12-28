@@ -208,6 +208,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UITKTextJobSystem_ManagedJobData, ___visualElement) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UITKTextJobSystem_ManagedJobData, ___node) == 0x18, "Offset mismatch!");
@@ -224,6 +225,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UITKTextJobSystem_ManagedJobDa
 
 static_assert(sizeof(::UnityEngine::UIElements::UITKTextJobSystem_ManagedJobData) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Runtime.InteropServices.GCHandle
 namespace UnityEngine::UIElements {
@@ -260,10 +262,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UITKTextJobSystem_PrepareTextJobData, managedJobDataHandle) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::UITKTextJobSystem_PrepareTextJobData) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Runtime.InteropServices.GCHandle, UnityEngine.UIElements.TempMeshAllocator
 namespace UnityEngine::UIElements {
@@ -305,12 +309,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UITKTextJobSystem_GenerateTextJobData, managedJobDataHandle) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UITKTextJobSystem_GenerateTextJobData, alloc) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::UITKTextJobSystem_GenerateTextJobData) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -382,8 +388,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::UITKTextJobSystem___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object, System.Runtime.InteropServices.GCHandle, Unity.Profiling.ProfilerMarker
 namespace UnityEngine::UIElements {
@@ -592,6 +600,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UITKTextJobSystem, ___textJobDatasHandle) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UITKTextJobSystem, ___textJobDatas) == 0x18, "Offset mismatch!");
@@ -606,4 +615,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UITKTextJobSystem, ___m_AddDra
 
 static_assert(sizeof(::UnityEngine::UIElements::UITKTextJobSystem) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

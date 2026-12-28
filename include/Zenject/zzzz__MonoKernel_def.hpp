@@ -158,6 +158,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::MonoKernel, ____tickableManager) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::MonoKernel, ____initializableManager) == 0x28, "Offset mismatch!");
@@ -170,4 +171,5 @@ static_assert(offsetof(::Zenject::MonoKernel, ____isDestroyed) == 0x39, "Offset 
 
 static_assert(sizeof(::Zenject::MonoKernel) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

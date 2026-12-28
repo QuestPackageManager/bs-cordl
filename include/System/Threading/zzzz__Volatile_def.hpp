@@ -67,10 +67,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::Volatile_VolatileBoolean, Value) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Threading::Volatile_VolatileBoolean) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading
 // Dependencies
 namespace System::Threading {
@@ -98,10 +100,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::Volatile_VolatileInt32, Value) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Threading::Volatile_VolatileInt32) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading
 // Dependencies
 namespace System::Threading {
@@ -129,10 +133,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::Volatile_VolatileObject, Value) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Threading::Volatile_VolatileObject) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading
 // Dependencies System.Object
 namespace System::Threading {
@@ -203,6 +209,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Threading::Volatile) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading

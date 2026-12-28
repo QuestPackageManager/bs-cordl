@@ -247,6 +247,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Saber, ____timeHelper) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::Saber, ____saberBladeTopTransform) == 0x28, "Offset mismatch!");
@@ -267,4 +268,5 @@ static_assert(offsetof(::GlobalNamespace::Saber, ____handlePos) == 0x68, "Offset
 
 static_assert(sizeof(::GlobalNamespace::Saber) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

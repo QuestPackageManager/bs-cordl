@@ -100,10 +100,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::VolumeComponent_Indent, ___relativeAmount) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::VolumeComponent_Indent) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -155,8 +157,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::VolumeComponent___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.VolumeParameter, UnityEngine.ScriptableObject
 namespace UnityEngine::Rendering {
@@ -292,6 +296,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::VolumeComponent, ___active) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::VolumeComponent, ____displayName_k__BackingField) == 0x20, "Offset mismatch!");
@@ -302,4 +307,5 @@ static_assert(offsetof(::UnityEngine::Rendering::VolumeComponent, ___m_Parameter
 
 static_assert(sizeof(::UnityEngine::Rendering::VolumeComponent) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

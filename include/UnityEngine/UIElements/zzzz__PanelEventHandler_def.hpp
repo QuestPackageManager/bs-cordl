@@ -204,10 +204,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PanelEventHandler_PointerEventType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::PanelEventHandler_PointerEventType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object, UnityEngine.EventModifiers, UnityEngine.PenStatus, UnityEngine.Ray, UnityEngine.Vector2, UnityEngine.Vector3
 namespace UnityEngine::UIElements {
@@ -887,6 +889,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PanelEventHandler_PointerEvent, ____pointerId_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::PanelEventHandler_PointerEvent, ____pointerType_k__BackingField) == 0x18, "Offset mismatch!");
@@ -941,6 +944,7 @@ static_assert(offsetof(::UnityEngine::UIElements::PanelEventHandler_PointerEvent
 
 static_assert(sizeof(::UnityEngine::UIElements::PanelEventHandler_PointerEvent) == 0xd8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [AddComponentMenu("UI Toolkit/Panel Event Handler (UI Toolkit)")]
 // Dependencies UnityEngine.EventModifiers, UnityEngine.EventSystems.UIBehaviour, UnityEngine.UIElements.PointerEventBase`1<T>
@@ -1273,6 +1277,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PanelEventHandler, ___m_Panel) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::PanelEventHandler, ___m_PointerEvent) == 0x28, "Offset mismatch!");
@@ -1287,4 +1292,5 @@ static_assert(offsetof(::UnityEngine::UIElements::PanelEventHandler, ___m_Event)
 
 static_assert(sizeof(::UnityEngine::UIElements::PanelEventHandler) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

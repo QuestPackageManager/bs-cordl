@@ -271,12 +271,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRTask_Builder, _synchronousResult) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRTask_Builder, _taskId) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRTask_Builder) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRTask`1<TResult>, System.Object
 namespace GlobalNamespace {
@@ -1517,6 +1519,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRTask) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

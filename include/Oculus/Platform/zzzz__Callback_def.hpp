@@ -99,10 +99,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Oculus::Platform::Callback_RequestCallback, ___messageCallback) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Oculus::Platform::Callback_RequestCallback) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Platform
 // Dependencies Oculus.Platform.Callback::RequestCallback
 namespace Oculus::Platform {
@@ -240,6 +242,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Oculus::Platform::Callback) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Platform

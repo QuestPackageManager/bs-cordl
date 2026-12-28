@@ -550,6 +550,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::Interactions::HPReverbG2ControllerProfile_ReverbG2Controller, ____primaryButton_k__BackingField) == 0x1a8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::Interactions::HPReverbG2ControllerProfile_ReverbG2Controller, ____secondaryButton_k__BackingField) == 0x1b0, "Offset mismatch!");
@@ -588,6 +589,7 @@ static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::Interactions::HPReve
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::Interactions::HPReverbG2ControllerProfile_ReverbG2Controller) == 0x238, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features::Interactions
 // Dependencies UnityEngine.XR.OpenXR.Features.OpenXRInteractionFeature
 namespace UnityEngine::XR::OpenXR::Features::Interactions {
@@ -683,6 +685,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::Interactions::HPReverbG2ControllerProfile) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features::Interactions

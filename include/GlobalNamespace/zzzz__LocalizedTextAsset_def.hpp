@@ -102,12 +102,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LocalizedTextAsset_TextInfo, ___language) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LocalizedTextAsset_TextInfo, ___localizedText) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LocalizedTextAsset_TextInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -159,8 +161,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::LocalizedTextAsset___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies BGLib.Polyglot.LocalizationLanguage, System.Object
@@ -210,10 +214,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LocalizedTextAsset___c__DisplayClass6_0, ___language) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LocalizedTextAsset___c__DisplayClass6_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies LocalizedTextAsset::TextInfo, UnityEngine.ScriptableObject
 namespace GlobalNamespace {
@@ -289,10 +295,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LocalizedTextAsset, ____textInfos) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LocalizedTextAsset, ____substituteLocalizationKey) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LocalizedTextAsset) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

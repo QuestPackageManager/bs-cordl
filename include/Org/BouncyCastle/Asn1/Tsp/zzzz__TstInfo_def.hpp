@@ -264,6 +264,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Asn1::Tsp::TstInfo, ___version) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Asn1::Tsp::TstInfo, ___tsaPolicyId) == 0x18, "Offset mismatch!");
@@ -286,4 +287,5 @@ static_assert(offsetof(::Org::BouncyCastle::Asn1::Tsp::TstInfo, ___extensions) =
 
 static_assert(sizeof(::Org::BouncyCastle::Asn1::Tsp::TstInfo) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Asn1::Tsp

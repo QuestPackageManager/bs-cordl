@@ -218,8 +218,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::GPUResidentDrawer_Strings) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [BurstCompile(DisableSafetyChecks = true, OptimizeFor = (Unity.Burst.OptimizeFor)1)]
 // Dependencies Unity.Collections.NativeArray`1::ReadOnly<T>, Unity.Collections.NativeHashSet`1::ReadOnly<T>, Unity.Collections.NativeList`1::ParallelWriter<T>, UnityEngine.EntityId,
@@ -304,6 +306,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUResidentDrawer_FindRenderersFromMaterialOrMeshJob, materialIDs) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GPUResidentDrawer_FindRenderersFromMaterialOrMeshJob, materialIDArrays) == 0x8, "Offset mismatch!");
@@ -322,6 +325,7 @@ static_assert(offsetof(::UnityEngine::Rendering::GPUResidentDrawer_FindRenderers
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUResidentDrawer_FindRenderersFromMaterialOrMeshJob) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.IntPtr, System.Object, UnityEngine.Rendering.GPUResidentDrawerSettings
 namespace UnityEngine::Rendering {
@@ -649,6 +653,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUResidentDrawer, ___m_ContextIntPtr) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GPUResidentDrawer, ___m_Settings) == 0x18, "Offset mismatch!");
@@ -663,4 +668,5 @@ static_assert(offsetof(::UnityEngine::Rendering::GPUResidentDrawer, ___m_Dispatc
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUResidentDrawer) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

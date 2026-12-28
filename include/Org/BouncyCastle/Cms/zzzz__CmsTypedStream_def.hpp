@@ -62,8 +62,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Org::BouncyCastle::Cms::CmsTypedStream_FullReaderStream) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Cms
 // Dependencies System.Object
 namespace Org::BouncyCastle::Cms {
@@ -149,10 +151,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Cms::CmsTypedStream, ____oid) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Cms::CmsTypedStream, ____in) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Cms::CmsTypedStream) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Cms

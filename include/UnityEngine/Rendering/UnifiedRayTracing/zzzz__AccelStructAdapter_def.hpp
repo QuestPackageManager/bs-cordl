@@ -113,12 +113,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter_InstanceIDs, InstanceID) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter_InstanceIDs, AccelStructID) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter_InstanceIDs) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UnifiedRayTracing
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -170,8 +172,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UnifiedRayTracing
 // Dependencies System.Object
 namespace UnityEngine::Rendering::UnifiedRayTracing {
@@ -328,6 +332,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter, ____accelStruct) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter, ____instances) == 0x18, "Offset mismatch!");
@@ -336,4 +341,5 @@ static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::AccelStructA
 
 static_assert(sizeof(::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UnifiedRayTracing

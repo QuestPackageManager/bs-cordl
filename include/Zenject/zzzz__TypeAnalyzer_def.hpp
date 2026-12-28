@@ -105,10 +105,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::TypeAnalyzer___c__DisplayClass24_0, ___type) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::TypeAnalyzer___c__DisplayClass24_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // Dependencies System.Object, Zenject.ReflectionBakingCoverageModes
 namespace Zenject {
@@ -227,6 +229,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Zenject::TypeAnalyzer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

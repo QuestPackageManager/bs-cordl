@@ -91,10 +91,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::ArrayConverter_ArrayPropertyDescriptor, ____index) == 0x98, "Offset mismatch!");
 
 static_assert(sizeof(::System::ComponentModel::ArrayConverter_ArrayPropertyDescriptor) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel
 // Dependencies System.ComponentModel.CollectionConverter
 namespace System::ComponentModel {
@@ -141,6 +143,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::ComponentModel::ArrayConverter) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel

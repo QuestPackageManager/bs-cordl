@@ -135,6 +135,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::MemoryPoolSettings, ___InitialSize) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::MemoryPoolSettings, ___MaxSize) == 0x14, "Offset mismatch!");
@@ -145,4 +146,5 @@ static_assert(offsetof(::Zenject::MemoryPoolSettings, ___ShowExpandWarning) == 0
 
 static_assert(sizeof(::Zenject::MemoryPoolSettings) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

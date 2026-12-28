@@ -229,6 +229,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::Ram::G_RamManager, ___m_ramGraphGameObject) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Tayx::Graphy::Ram::G_RamManager, ___m_backgroundImages) == 0x28, "Offset mismatch!");
@@ -249,4 +250,5 @@ static_assert(offsetof(::Tayx::Graphy::Ram::G_RamManager, ___m_currentModuleStat
 
 static_assert(sizeof(::Tayx::Graphy::Ram::G_RamManager) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy::Ram

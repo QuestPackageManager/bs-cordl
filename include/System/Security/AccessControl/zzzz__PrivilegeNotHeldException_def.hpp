@@ -81,8 +81,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::AccessControl::PrivilegeNotHeldException, ____privilegeName) == 0x90, "Offset mismatch!");
 
 static_assert(sizeof(::System::Security::AccessControl::PrivilegeNotHeldException) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::AccessControl

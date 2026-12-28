@@ -297,6 +297,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Quaternion, x) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Quaternion, y) == 0x4, "Offset mismatch!");
@@ -307,4 +308,5 @@ static_assert(offsetof(::UnityEngine::Quaternion, w) == 0xc, "Offset mismatch!")
 
 static_assert(sizeof(::UnityEngine::Quaternion) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

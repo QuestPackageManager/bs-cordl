@@ -206,6 +206,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Internal::AutoCompletePathVisitor_VisitContext, ____propertyPathInfos_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Internal::AutoCompletePathVisitor_VisitContext, ____types_k__BackingField) == 0x18, "Offset mismatch!");
@@ -216,6 +217,7 @@ static_assert(offsetof(::UnityEngine::UIElements::Internal::AutoCompletePathVisi
 
 static_assert(sizeof(::UnityEngine::UIElements::Internal::AutoCompletePathVisitor_VisitContext) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Internal
 // Dependencies
 namespace UnityEngine::UIElements::Internal {
@@ -299,10 +301,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Internal::AutoCompletePathVisitor_VisitedPropertyScope, m_VisitContext) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::Internal::AutoCompletePathVisitor_VisitedPropertyScope) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Internal
 // Dependencies System.Collections.Generic.IList`1<T>, System.Object
 namespace UnityEngine::UIElements::Internal {
@@ -421,10 +425,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Internal::AutoCompletePathVisitor, ___m_VisitContext) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Internal::AutoCompletePathVisitor, ____maxDepth_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::Internal::AutoCompletePathVisitor) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Internal

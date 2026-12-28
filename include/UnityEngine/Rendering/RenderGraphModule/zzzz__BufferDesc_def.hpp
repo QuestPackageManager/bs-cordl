@@ -67,6 +67,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RenderGraphModule::BufferDesc, count) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RenderGraphModule::BufferDesc, stride) == 0x4, "Offset mismatch!");
@@ -79,4 +80,5 @@ static_assert(offsetof(::UnityEngine::Rendering::RenderGraphModule::BufferDesc, 
 
 static_assert(sizeof(::UnityEngine::Rendering::RenderGraphModule::BufferDesc) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::RenderGraphModule

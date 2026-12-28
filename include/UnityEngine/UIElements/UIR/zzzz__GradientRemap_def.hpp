@@ -110,6 +110,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::GradientRemap, ___origIndex) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::GradientRemap, ___destIndex) == 0x1c, "Offset mismatch!");
@@ -122,4 +123,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::GradientRemap, ___atlas) 
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::GradientRemap) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

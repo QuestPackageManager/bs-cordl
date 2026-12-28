@@ -113,10 +113,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::EulaViewController_ButtonType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::EulaViewController_ButtonType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -266,6 +268,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::EulaViewController__EnableButtonsCoroutine_d__17, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::EulaViewController__EnableButtonsCoroutine_d__17, _____2__current) == 0x18, "Offset mismatch!");
@@ -280,6 +283,7 @@ static_assert(offsetof(::GlobalNamespace::EulaViewController__EnableButtonsCorou
 
 static_assert(sizeof(::GlobalNamespace::EulaViewController__EnableButtonsCoroutine_d__17) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies CompletableViewController`1<T>, EulaViewController::ButtonType
 namespace GlobalNamespace {
@@ -503,6 +507,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::EulaViewController, ____agreeButton) == 0x80, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::EulaViewController, ____doNotAgreeButton) == 0x88, "Offset mismatch!");
@@ -529,4 +534,5 @@ static_assert(offsetof(::GlobalNamespace::EulaViewController, ____buttonsCorouti
 
 static_assert(sizeof(::GlobalNamespace::EulaViewController) == 0xd8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

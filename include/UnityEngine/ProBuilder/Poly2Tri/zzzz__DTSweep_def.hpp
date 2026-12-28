@@ -87,10 +87,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::Poly2Tri::DTSweep___c__DisplayClass21_0, ___ep) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ProBuilder::Poly2Tri::DTSweep___c__DisplayClass21_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::Poly2Tri
 // Dependencies System.Object
 namespace UnityEngine::ProBuilder::Poly2Tri {
@@ -254,6 +256,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ProBuilder::Poly2Tri::DTSweep) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::Poly2Tri

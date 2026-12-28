@@ -90,12 +90,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LocalizedAudioClipSO_LocalizedAudioClipInfo, ___language) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LocalizedAudioClipSO_LocalizedAudioClipInfo, ___localizedAudioClip) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LocalizedAudioClipSO_LocalizedAudioClipInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies BGLib.Polyglot.LocalizationLanguage, System.Object
@@ -145,10 +147,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LocalizedAudioClipSO___c__DisplayClass4_0, ___language) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LocalizedAudioClipSO___c__DisplayClass4_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies LocalizedAudioClipSO::LocalizedAudioClipInfo, UnityEngine.ScriptableObject
 namespace GlobalNamespace {
@@ -218,10 +222,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LocalizedAudioClipSO, ____localizedAudioClipInfo) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LocalizedAudioClipSO, ____lastLocalizedAudioClipInfo) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LocalizedAudioClipSO) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

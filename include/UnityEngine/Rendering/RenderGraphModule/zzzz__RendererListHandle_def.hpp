@@ -79,6 +79,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RenderGraphModule::RendererListHandle, type) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RenderGraphModule::RendererListHandle, m_IsValid) == 0x4, "Offset mismatch!");
@@ -87,4 +88,5 @@ static_assert(offsetof(::UnityEngine::Rendering::RenderGraphModule::RendererList
 
 static_assert(sizeof(::UnityEngine::Rendering::RenderGraphModule::RendererListHandle) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::RenderGraphModule

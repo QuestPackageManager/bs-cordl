@@ -92,10 +92,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::ZenjectBinding_BindTypes, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::ZenjectBinding_BindTypes) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // Dependencies UnityEngine.Component, UnityEngine.MonoBehaviour, Zenject.ZenjectBinding::BindTypes
 namespace Zenject {
@@ -260,6 +262,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::ZenjectBinding, ____components) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::ZenjectBinding, ____identifier) == 0x28, "Offset mismatch!");
@@ -274,4 +277,5 @@ static_assert(offsetof(::Zenject::ZenjectBinding, ____bindType) == 0x40, "Offset
 
 static_assert(sizeof(::Zenject::ZenjectBinding) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

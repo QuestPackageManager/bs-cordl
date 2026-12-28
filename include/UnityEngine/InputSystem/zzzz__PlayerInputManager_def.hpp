@@ -105,8 +105,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::PlayerInputManager_PlayerJoinedEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.Events.UnityEvent`1<T0>
 namespace UnityEngine::InputSystem {
@@ -140,8 +142,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::PlayerInputManager_PlayerLeftEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // [AddComponentMenu("Input/Player Input Manager")]
 // [HelpURL("https://docs.unity3d.com/Packages/com.unity.inputsystem@1.19/manual/PlayerInputManager.html")]
@@ -586,6 +590,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::PlayerInputManager, ___m_NotificationBehavior) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::PlayerInputManager, ___m_MaxPlayerCount) == 0x24, "Offset mismatch!");
@@ -624,4 +629,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::PlayerInputManager, ___m_Play
 
 static_assert(sizeof(::UnityEngine::InputSystem::PlayerInputManager) == 0x130, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem

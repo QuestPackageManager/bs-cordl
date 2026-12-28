@@ -183,6 +183,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputForUI::PointerState, _LastPressedButton_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputForUI::PointerState, _buttonsState) == 0x4, "Offset mismatch!");
@@ -199,4 +200,5 @@ static_assert(offsetof(::UnityEngine::InputForUI::PointerState, _LastPositionVal
 
 static_assert(sizeof(::UnityEngine::InputForUI::PointerState) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputForUI

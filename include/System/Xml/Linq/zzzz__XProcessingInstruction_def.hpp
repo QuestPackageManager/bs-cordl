@@ -110,10 +110,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Linq::XProcessingInstruction, ___target) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Linq::XProcessingInstruction, ___data) == 0x30, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::Linq::XProcessingInstruction) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Linq

@@ -202,6 +202,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CompositeLightController_AxisTargetRegistration, ___xTransform) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CompositeLightController_AxisTargetRegistration, ___yTransform) == 0x18, "Offset mismatch!");
@@ -212,6 +213,7 @@ static_assert(offsetof(::GlobalNamespace::CompositeLightController_AxisTargetReg
 
 static_assert(sizeof(::GlobalNamespace::CompositeLightController_AxisTargetRegistration) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -258,10 +260,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CompositeLightController___c__DisplayClass21_0, ___groupId) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::CompositeLightController___c__DisplayClass21_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies FloatFxGroupEffectTarget, System.Object
@@ -335,6 +339,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CompositeLightController___c__DisplayClass21_1, ___bucketTargets) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CompositeLightController___c__DisplayClass21_1, ___elementId) == 0x18, "Offset mismatch!");
@@ -343,6 +348,7 @@ static_assert(offsetof(::GlobalNamespace::CompositeLightController___c__DisplayC
 
 static_assert(sizeof(::GlobalNamespace::CompositeLightController___c__DisplayClass21_1) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [RequireComponent(typeof(CompositeColorGroup))]
 // Dependencies UnityEngine.MonoBehaviour
@@ -596,6 +602,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CompositeLightController, ____sets) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CompositeLightController, ____layout) == 0x28, "Offset mismatch!");
@@ -618,4 +625,5 @@ static_assert(offsetof(::GlobalNamespace::CompositeLightController, ____colorMan
 
 static_assert(sizeof(::GlobalNamespace::CompositeLightController) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

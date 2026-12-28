@@ -67,6 +67,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::LightMinMaxZJob, worldToViews) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::LightMinMaxZJob, lights) == 0x80, "Offset mismatch!");
@@ -75,4 +76,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::LightMinMaxZJob, min
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::LightMinMaxZJob) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

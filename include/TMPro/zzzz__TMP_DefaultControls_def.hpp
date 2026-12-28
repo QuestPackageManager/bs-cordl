@@ -92,6 +92,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_DefaultControls_Resources, standard) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_DefaultControls_Resources, background) == 0x8, "Offset mismatch!");
@@ -108,6 +109,7 @@ static_assert(offsetof(::TMPro::TMP_DefaultControls_Resources, mask) == 0x30, "O
 
 static_assert(sizeof(::TMPro::TMP_DefaultControls_Resources) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies System.Object, UnityEngine.Color, UnityEngine.Component, UnityEngine.Vector2
 namespace TMPro {
@@ -220,6 +222,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::TMPro::TMP_DefaultControls) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

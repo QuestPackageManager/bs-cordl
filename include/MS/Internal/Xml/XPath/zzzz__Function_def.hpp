@@ -191,10 +191,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::MS::Internal::Xml::XPath::Function_FunctionType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::MS::Internal::Xml::XPath::Function_FunctionType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace MS::Internal::Xml::XPath
 // Dependencies MS.Internal.Xml.XPath.AstNode, MS.Internal.Xml.XPath.Function::FunctionType, System.Xml.XPath.XPathResultType
 namespace MS::Internal::Xml::XPath {
@@ -306,6 +308,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::MS::Internal::Xml::XPath::Function, ____functionType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::MS::Internal::Xml::XPath::Function, ____argumentList) == 0x18, "Offset mismatch!");
@@ -316,4 +319,5 @@ static_assert(offsetof(::MS::Internal::Xml::XPath::Function, ____prefix) == 0x28
 
 static_assert(sizeof(::MS::Internal::Xml::XPath::Function) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace MS::Internal::Xml::XPath

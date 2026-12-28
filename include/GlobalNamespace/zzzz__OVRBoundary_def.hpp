@@ -104,10 +104,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRBoundary_Node, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRBoundary_Node) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -159,10 +161,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRBoundary_BoundaryType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRBoundary_BoundaryType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Obsolete("Deprecated. This struct will not be supported in OpenXR", false)]
 // Dependencies UnityEngine.Vector3
@@ -202,6 +206,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRBoundary_BoundaryTestResult, IsTriggering) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRBoundary_BoundaryTestResult, ClosestDistance) == 0x4, "Offset mismatch!");
@@ -212,6 +217,7 @@ static_assert(offsetof(::GlobalNamespace::OVRBoundary_BoundaryTestResult, Closes
 
 static_assert(sizeof(::GlobalNamespace::OVRBoundary_BoundaryTestResult) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [HelpURL("https://developer.oculus.com/documentation/unity/unity-ovrboundary/")]
 // Dependencies System.Object
@@ -310,8 +316,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRBoundary, ___cachedGeometryList) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRBoundary) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

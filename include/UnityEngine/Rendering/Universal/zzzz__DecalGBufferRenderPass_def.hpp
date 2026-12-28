@@ -162,6 +162,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DecalGBufferRenderPass_PassData, ___drawSystem) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DecalGBufferRenderPass_PassData, ___settings) == 0x18, "Offset mismatch!");
@@ -174,6 +175,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::DecalGBufferRenderPa
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::DecalGBufferRenderPass_PassData) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -230,8 +232,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::DecalGBufferRenderPass___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies UnityEngine.Rendering.FilteringSettings, UnityEngine.Rendering.Universal.ScriptableRenderPass
 namespace UnityEngine::Rendering::Universal {
@@ -359,6 +363,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DecalGBufferRenderPass, ___m_FilteringSettings) == 0x5c, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DecalGBufferRenderPass, ___m_ShaderTagIdList) == 0x80, "Offset mismatch!");
@@ -373,4 +378,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::DecalGBufferRenderPa
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::DecalGBufferRenderPass) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

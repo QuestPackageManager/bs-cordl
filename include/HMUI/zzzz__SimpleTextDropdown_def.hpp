@@ -164,6 +164,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::SimpleTextDropdown, ____text) == 0x58, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::SimpleTextDropdown, ____cellPrefab) == 0x60, "Offset mismatch!");
@@ -176,4 +177,5 @@ static_assert(offsetof(::HMUI::SimpleTextDropdown, ____initialized) == 0x78, "Of
 
 static_assert(sizeof(::HMUI::SimpleTextDropdown) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

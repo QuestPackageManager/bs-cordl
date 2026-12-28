@@ -92,10 +92,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ModifiersSelectionView___c__DisplayClass3_0, ___modifierParams) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ModifiersSelectionView___c__DisplayClass3_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -175,6 +177,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ModifiersSelectionView, ____modifierInfoList) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ModifiersSelectionView, ____noModifiersText) == 0x28, "Offset mismatch!");
@@ -183,4 +186,5 @@ static_assert(offsetof(::GlobalNamespace::ModifiersSelectionView, ____gameplayMo
 
 static_assert(sizeof(::GlobalNamespace::ModifiersSelectionView) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

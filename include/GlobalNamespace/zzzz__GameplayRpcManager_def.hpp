@@ -304,10 +304,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameplayRpcManager_RpcType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::GameplayRpcManager_RpcType) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies RemoteProcedureCall`2<T0, T1>
 namespace GlobalNamespace {
@@ -341,8 +343,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::GameplayRpcManager_SetGameplaySceneSyncFinishedRpc) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies RemoteProcedureCall`1<T0>
 namespace GlobalNamespace {
@@ -376,8 +380,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::GameplayRpcManager_SetGameplaySceneReadyRpc) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies RemoteProcedureCall
 namespace GlobalNamespace {
@@ -411,8 +417,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::GameplayRpcManager_GetGameplaySceneReadyRpc) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies RemoteProcedureCall`3<T0, T1, T2>
 namespace GlobalNamespace {
@@ -447,8 +455,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::GameplayRpcManager_SetPlayerDidConnectLateRpc) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies RemoteProcedureCall
 namespace GlobalNamespace {
@@ -482,8 +492,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::GameplayRpcManager_SetGameplaySongReadyRpc) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies RemoteProcedureCall
 namespace GlobalNamespace {
@@ -517,8 +529,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::GameplayRpcManager_GetGameplaySongReadyRpc) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies RemoteProcedureCall`1<T0>
 namespace GlobalNamespace {
@@ -552,8 +566,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::GameplayRpcManager_SetSongStartTimeRpc) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies RemoteProcedureCall`2<T0, T1>
 namespace GlobalNamespace {
@@ -587,8 +603,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::GameplayRpcManager_NoteSpawnedRpc) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies RemoteProcedureCall`2<T0, T1>
 namespace GlobalNamespace {
@@ -622,8 +640,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::GameplayRpcManager_ObstacleSpawnedRpc) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies RemoteProcedureCall`2<T0, T1>
 namespace GlobalNamespace {
@@ -657,8 +677,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::GameplayRpcManager_SliderSpawnedRpc) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies RemoteProcedureCall`2<T0, T1>
 namespace GlobalNamespace {
@@ -692,8 +714,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::GameplayRpcManager_NoteCutRpc) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies RemoteProcedureCall`2<T0, T1>
 namespace GlobalNamespace {
@@ -727,8 +751,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::GameplayRpcManager_NoteMissedRpc) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies RemoteProcedureCall`1<T0>
 namespace GlobalNamespace {
@@ -762,8 +788,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::GameplayRpcManager_LevelFinishedRpc) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies RemoteProcedureCall
 namespace GlobalNamespace {
@@ -797,8 +825,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::GameplayRpcManager_ReturnToMenuRpc) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies RemoteProcedureCall
 namespace GlobalNamespace {
@@ -832,8 +862,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::GameplayRpcManager_RequestReturnToMenuRpc) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -1373,6 +1405,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameplayRpcManager, ____multiplayerSessionManager) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameplayRpcManager, ____rpcHandler) == 0x18, "Offset mismatch!");
@@ -1409,4 +1442,5 @@ static_assert(offsetof(::GlobalNamespace::GameplayRpcManager, ___requestReturnTo
 
 static_assert(sizeof(::GlobalNamespace::GameplayRpcManager) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

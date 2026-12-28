@@ -79,10 +79,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::ColocationController, ___ColocationReadyCallbacks) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::ColocationController, ___DebuggingOptions) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::ColocationController) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared

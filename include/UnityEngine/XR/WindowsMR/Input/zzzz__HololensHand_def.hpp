@@ -157,6 +157,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::WindowsMR::Input::HololensHand, ____deviceVelocity_k__BackingField) == 0x1a8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::WindowsMR::Input::HololensHand, ____airTap_k__BackingField) == 0x1b0, "Offset mismatch!");
@@ -167,4 +168,5 @@ static_assert(offsetof(::UnityEngine::XR::WindowsMR::Input::HololensHand, ____so
 
 static_assert(sizeof(::UnityEngine::XR::WindowsMR::Input::HololensHand) == 0x1c8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::WindowsMR::Input

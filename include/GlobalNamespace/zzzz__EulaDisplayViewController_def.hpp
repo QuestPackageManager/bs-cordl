@@ -80,10 +80,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::EulaDisplayViewController, ____textPageScrollView) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::EulaDisplayViewController, ____localizedTextAsset) == 0x80, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::EulaDisplayViewController) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

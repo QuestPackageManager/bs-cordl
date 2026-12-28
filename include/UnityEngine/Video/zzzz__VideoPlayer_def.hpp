@@ -134,8 +134,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Video::VideoPlayer_EventHandler) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Video
 // Dependencies System.MulticastDelegate
 namespace UnityEngine::Video {
@@ -172,8 +174,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Video::VideoPlayer_ErrorEventHandler) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Video
 // Dependencies System.MulticastDelegate
 namespace UnityEngine::Video {
@@ -210,8 +214,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Video::VideoPlayer_FrameReadyEventHandler) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Video
 // Dependencies System.MulticastDelegate
 namespace UnityEngine::Video {
@@ -248,8 +254,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Video::VideoPlayer_TimeEventHandler) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Video
 // [NativeHeader("Modules/Video/Public/VideoPlayer.h")]
 // [RequireComponent(typeof(UnityEngine.Transform))]
@@ -1142,6 +1150,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Video::VideoPlayer, ___prepareCompleted) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Video::VideoPlayer, ___loopPointReached) == 0x20, "Offset mismatch!");
@@ -1160,4 +1169,5 @@ static_assert(offsetof(::UnityEngine::Video::VideoPlayer, ___frameReady) == 0x50
 
 static_assert(sizeof(::UnityEngine::Video::VideoPlayer) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Video

@@ -250,6 +250,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightGroupCountProviderComposite_SetCounts, ____colorCount) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightGroupCountProviderComposite_SetCounts, ____floatFxCount) == 0x14, "Offset mismatch!");
@@ -268,6 +269,7 @@ static_assert(offsetof(::GlobalNamespace::LightGroupCountProviderComposite_SetCo
 
 static_assert(sizeof(::GlobalNamespace::LightGroupCountProviderComposite_SetCounts) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -339,8 +341,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::LightGroupCountProviderComposite___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies LightGroupAxis, System.Object
@@ -390,10 +394,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightGroupCountProviderComposite___c__DisplayClass8_0, ___axis) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LightGroupCountProviderComposite___c__DisplayClass8_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies LightGroupAxis, System.Object
@@ -443,10 +449,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightGroupCountProviderComposite___c__DisplayClass9_0, ___axis) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LightGroupCountProviderComposite___c__DisplayClass9_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies LightGroupCountProvider, LightGroupCountProviderComposite::SetCounts
 namespace GlobalNamespace {
@@ -526,8 +534,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightGroupCountProviderComposite, ____sets) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LightGroupCountProviderComposite) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

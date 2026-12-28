@@ -286,6 +286,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SmoothStepPositionGroupEventEffect, ____event) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SmoothStepPositionGroupEventEffect, ____elements) == 0x28, "Offset mismatch!");
@@ -318,4 +319,5 @@ static_assert(offsetof(::GlobalNamespace::SmoothStepPositionGroupEventEffect, __
 
 static_assert(sizeof(::GlobalNamespace::SmoothStepPositionGroupEventEffect) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

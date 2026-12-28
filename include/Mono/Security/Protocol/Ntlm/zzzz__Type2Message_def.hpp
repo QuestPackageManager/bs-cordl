@@ -107,6 +107,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Security::Protocol::Ntlm::Type2Message, ____nonce) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Security::Protocol::Ntlm::Type2Message, ____targetName) == 0x20, "Offset mismatch!");
@@ -115,4 +116,5 @@ static_assert(offsetof(::Mono::Security::Protocol::Ntlm::Type2Message, ____targe
 
 static_assert(sizeof(::Mono::Security::Protocol::Ntlm::Type2Message) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security::Protocol::Ntlm

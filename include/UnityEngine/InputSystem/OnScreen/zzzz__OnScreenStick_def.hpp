@@ -116,10 +116,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::OnScreen::OnScreenStick_Behaviour, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::OnScreen::OnScreenStick_Behaviour) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::OnScreen
 // [AddComponentMenu("Input/On-Screen Stick")]
 // [HelpURL("https://docs.unity3d.com/Packages/com.unity.inputsystem@1.19/manual/OnScreen.html#on-screen-sticks")]
@@ -449,6 +451,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::OnScreen::OnScreenStick, ___m_MovementRange) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::OnScreen::OnScreenStick, ___m_DynamicOriginRange) == 0x3c, "Offset mismatch!");
@@ -477,4 +480,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::OnScreen::OnScreenStick, ___m
 
 static_assert(sizeof(::UnityEngine::InputSystem::OnScreen::OnScreenStick) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::OnScreen

@@ -54,6 +54,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::LowLevel::FontReference, familyName) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::LowLevel::FontReference, styleName) == 0x8, "Offset mismatch!");
@@ -64,4 +65,5 @@ static_assert(offsetof(::UnityEngine::TextCore::LowLevel::FontReference, filePat
 
 static_assert(sizeof(::UnityEngine::TextCore::LowLevel::FontReference) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::LowLevel

@@ -131,6 +131,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XPath::XPathException, ___res) == 0x90, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XPath::XPathException, ___args) == 0x98, "Offset mismatch!");
@@ -139,4 +140,5 @@ static_assert(offsetof(::System::Xml::XPath::XPathException, ___message) == 0xa0
 
 static_assert(sizeof(::System::Xml::XPath::XPathException) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::XPath

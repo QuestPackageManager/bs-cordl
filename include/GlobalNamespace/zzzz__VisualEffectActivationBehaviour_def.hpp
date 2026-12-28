@@ -105,10 +105,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::VisualEffectActivationBehaviour_AttributeType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::VisualEffectActivationBehaviour_AttributeType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies VisualEffectActivationBehaviour::AttributeType
 namespace GlobalNamespace {
@@ -145,6 +147,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::VisualEffectActivationBehaviour_EventState, attribute) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::VisualEffectActivationBehaviour_EventState, type) == 0x8, "Offset mismatch!");
@@ -153,6 +156,7 @@ static_assert(offsetof(::GlobalNamespace::VisualEffectActivationBehaviour_EventS
 
 static_assert(sizeof(::GlobalNamespace::VisualEffectActivationBehaviour_EventState) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.Playables.PlayableBehaviour, VisualEffectActivationBehaviour::EventState
 namespace GlobalNamespace {
@@ -244,6 +248,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::VisualEffectActivationBehaviour, ___onClipEnter) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::VisualEffectActivationBehaviour, ___onClipExit) == 0x18, "Offset mismatch!");
@@ -254,4 +259,5 @@ static_assert(offsetof(::GlobalNamespace::VisualEffectActivationBehaviour, ___cl
 
 static_assert(sizeof(::GlobalNamespace::VisualEffectActivationBehaviour) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

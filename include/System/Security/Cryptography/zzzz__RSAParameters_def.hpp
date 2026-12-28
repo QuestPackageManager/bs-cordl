@@ -67,6 +67,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Cryptography::RSAParameters, Exponent) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Cryptography::RSAParameters, Modulus) == 0x8, "Offset mismatch!");
@@ -85,4 +86,5 @@ static_assert(offsetof(::System::Security::Cryptography::RSAParameters, D) == 0x
 
 static_assert(sizeof(::System::Security::Cryptography::RSAParameters) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Cryptography

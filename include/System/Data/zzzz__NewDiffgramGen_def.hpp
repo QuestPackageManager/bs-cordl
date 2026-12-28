@@ -215,6 +215,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::NewDiffgramGen, ____doc) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::NewDiffgramGen, ____ds) == 0x18, "Offset mismatch!");
@@ -235,4 +236,5 @@ static_assert(offsetof(::System::Data::NewDiffgramGen, ____writeHierarchy) == 0x
 
 static_assert(sizeof(::System::Data::NewDiffgramGen) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data

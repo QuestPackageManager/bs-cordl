@@ -105,10 +105,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualElementFocusRing_DefaultFocusOrder, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualElementFocusRing_DefaultFocusOrder) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object
 namespace UnityEngine::UIElements {
@@ -192,6 +194,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualElementFocusRing_FocusRingRecord, ___m_AutoIndex) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::VisualElementFocusRing_FocusRingRecord, ___m_Focusable) == 0x18, "Offset mismatch!");
@@ -202,6 +205,7 @@ static_assert(offsetof(::UnityEngine::UIElements::VisualElementFocusRing_FocusRi
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualElementFocusRing_FocusRingRecord) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object, UnityEngine.UIElements.VisualElementFocusRing::DefaultFocusOrder
 namespace UnityEngine::UIElements {
@@ -340,6 +344,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualElementFocusRing, ___root) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::VisualElementFocusRing, ____defaultFocusOrder_k__BackingField) == 0x18, "Offset mismatch!");
@@ -348,4 +353,5 @@ static_assert(offsetof(::UnityEngine::UIElements::VisualElementFocusRing, ___m_F
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualElementFocusRing) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

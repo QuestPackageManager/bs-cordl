@@ -79,10 +79,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RenderGraphGlobalSettings_Version, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::RenderGraphGlobalSettings_Version) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [SupportedOnRenderPipeline(new[] {  })]
 // [CategoryInfo(Name = "Render Graph", Order = 50)]
@@ -197,6 +199,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RenderGraphGlobalSettings, ___m_version) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RenderGraphGlobalSettings, ___m_EnableCompilationCaching) == 0x14, "Offset mismatch!");
@@ -205,4 +208,5 @@ static_assert(offsetof(::UnityEngine::Rendering::RenderGraphGlobalSettings, ___m
 
 static_assert(sizeof(::UnityEngine::Rendering::RenderGraphGlobalSettings) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

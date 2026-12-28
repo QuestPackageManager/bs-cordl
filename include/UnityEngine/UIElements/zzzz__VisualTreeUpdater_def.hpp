@@ -99,10 +99,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeUpdater_UpdaterArray, ___m_VisualTreeUpdaters) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualTreeUpdater_UpdaterArray) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object, UnityEngine.UIElements.IVisualTreeUpdater
 namespace UnityEngine::UIElements {
@@ -191,10 +193,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeUpdater, ___m_Panel) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeUpdater, ___m_UpdaterArray) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualTreeUpdater) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

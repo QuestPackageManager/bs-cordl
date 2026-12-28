@@ -260,10 +260,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer_ProjectionSurfaceType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPassthroughLayer_ProjectionSurfaceType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -339,10 +341,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer_ColorMapEditorType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPassthroughLayer_ColorMapEditorType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -403,6 +407,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer_Settings, colorLutTargetTexture) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer_Settings, colorLutSourceTexture) == 0x8, "Offset mismatch!");
@@ -423,6 +428,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer_Settings, flipLutY
 
 static_assert(sizeof(::GlobalNamespace::OVRPassthroughLayer_Settings) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.Matrix4x4
 namespace GlobalNamespace {
@@ -461,6 +467,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer_PassthroughMeshInstance, meshHandle) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer_PassthroughMeshInstance, instanceHandle) == 0x8, "Offset mismatch!");
@@ -471,6 +478,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer_PassthroughMeshIns
 
 static_assert(sizeof(::GlobalNamespace::OVRPassthroughLayer_PassthroughMeshInstance) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -502,12 +510,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer_SerializedSurfaceGeometry, meshFilter) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer_SerializedSurfaceGeometry, updateTransform) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPassthroughLayer_SerializedSurfaceGeometry) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -539,12 +549,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer_DeferredPassthroughMeshAddition, gameObject) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer_DeferredPassthroughMeshAddition, updateTransform) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPassthroughLayer_DeferredPassthroughMeshAddition) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -737,6 +749,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer_StylesHandler, ____noneHandler) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer_StylesHandler, ____lutHandler) == 0x18, "Offset mismatch!");
@@ -757,6 +770,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer_StylesHandler, ___
 
 static_assert(sizeof(::GlobalNamespace::OVRPassthroughLayer_StylesHandler) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -810,8 +824,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPassthroughLayer_NoneStyleHandler) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object, System.Runtime.InteropServices.GCHandle
 namespace GlobalNamespace {
@@ -909,12 +925,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer_BaseGeneratedStyleHandler, ____colorMapDataHandle) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer_BaseGeneratedStyleHandler, ____colorMapData) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPassthroughLayer_BaseGeneratedStyleHandler) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPassthroughLayer::BaseGeneratedStyleHandler
 namespace GlobalNamespace {
@@ -977,10 +995,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer_MonoToRgbaStyleHandler, ____tmpColorMapData) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPassthroughLayer_MonoToRgbaStyleHandler) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPassthroughLayer::BaseGeneratedStyleHandler
 namespace GlobalNamespace {
@@ -1025,8 +1045,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPassthroughLayer_MonoToMonoStyleHandler) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPassthroughLayer::BaseGeneratedStyleHandler
 namespace GlobalNamespace {
@@ -1068,8 +1090,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPassthroughLayer_BCSStyleHandler) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -1219,6 +1243,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer_ColorLutHandler, ____currentFlipLutY) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer_ColorLutHandler, ____currentColorLutSourceTexture) == 0x18, "Offset mismatch!");
@@ -1231,6 +1256,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer_ColorLutHandler, _
 
 static_assert(sizeof(::GlobalNamespace::OVRPassthroughLayer_ColorLutHandler) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPassthroughLayer::ColorLutHandler
 namespace GlobalNamespace {
@@ -1313,12 +1339,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer_InterpolatedColorLutHandler, ____currentColorLutTargetTexture) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer_InterpolatedColorLutHandler, ____LutTarget_k__BackingField) == 0x38, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPassthroughLayer_InterpolatedColorLutHandler) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1368,10 +1396,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer___c__DisplayClass10_0, ___obj) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPassthroughLayer___c__DisplayClass10_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1421,10 +1451,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer___c__DisplayClass9_0, ___obj) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPassthroughLayer___c__DisplayClass9_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [HelpURL("https://developer.oculus.com/documentation/unity/unity-passthrough-gs/")]
 // [Feature((Meta.XR.Util.Feature)6)]
@@ -2077,6 +2109,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer, ___projectionSurfaceType) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer, ___overlayType) == 0x24, "Offset mismatch!");
@@ -2145,4 +2178,5 @@ static_assert(offsetof(::GlobalNamespace::OVRPassthroughLayer, ____stylesHandler
 
 static_assert(sizeof(::GlobalNamespace::OVRPassthroughLayer) == 0x128, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

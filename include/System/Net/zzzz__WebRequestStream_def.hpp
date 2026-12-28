@@ -177,6 +177,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebRequestStream__FinishWriting_d__31, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::WebRequestStream__FinishWriting_d__31, __t__builder) == 0x8, "Offset mismatch!");
@@ -189,6 +190,7 @@ static_assert(offsetof(::System::Net::WebRequestStream__FinishWriting_d__31, __u
 
 static_assert(sizeof(::System::Net::WebRequestStream__FinishWriting_d__31) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter, System.Runtime.CompilerServices.TaskAwaiter,
@@ -267,6 +269,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebRequestStream__WriteAsyncInner_d__33, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::WebRequestStream__WriteAsyncInner_d__33, __t__builder) == 0x8, "Offset mismatch!");
@@ -289,6 +292,7 @@ static_assert(offsetof(::System::Net::WebRequestStream__WriteAsyncInner_d__33, _
 
 static_assert(sizeof(::System::Net::WebRequestStream__WriteAsyncInner_d__33) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter, System.Threading.CancellationToken
@@ -358,6 +362,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebRequestStream__ProcessWrite_d__34, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::WebRequestStream__ProcessWrite_d__34, __t__builder) == 0x8, "Offset mismatch!");
@@ -376,6 +381,7 @@ static_assert(offsetof(::System::Net::WebRequestStream__ProcessWrite_d__34, __u_
 
 static_assert(sizeof(::System::Net::WebRequestStream__ProcessWrite_d__34) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter, System.Runtime.CompilerServices.TaskAwaiter,
@@ -439,6 +445,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebRequestStream__Initialize_d__36, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::WebRequestStream__Initialize_d__36, __t__builder) == 0x8, "Offset mismatch!");
@@ -453,6 +460,7 @@ static_assert(offsetof(::System::Net::WebRequestStream__Initialize_d__36, __u__2
 
 static_assert(sizeof(::System::Net::WebRequestStream__Initialize_d__36) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter, System.Threading.CancellationToken
@@ -515,6 +523,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebRequestStream__SetHeadersAsync_d__37, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::WebRequestStream__SetHeadersAsync_d__37, __t__builder) == 0x8, "Offset mismatch!");
@@ -529,6 +538,7 @@ static_assert(offsetof(::System::Net::WebRequestStream__SetHeadersAsync_d__37, _
 
 static_assert(sizeof(::System::Net::WebRequestStream__SetHeadersAsync_d__37) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter, System.Runtime.CompilerServices.TaskAwaiter,
@@ -597,6 +607,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebRequestStream__WriteRequestAsync_d__38, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::WebRequestStream__WriteRequestAsync_d__38, __t__builder) == 0x8, "Offset mismatch!");
@@ -613,6 +624,7 @@ static_assert(offsetof(::System::Net::WebRequestStream__WriteRequestAsync_d__38,
 
 static_assert(sizeof(::System::Net::WebRequestStream__WriteRequestAsync_d__38) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter, System.Threading.CancellationToken
@@ -671,6 +683,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebRequestStream__WriteChunkTrailer_inner_d__39, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::WebRequestStream__WriteChunkTrailer_inner_d__39, __t__builder) == 0x8, "Offset mismatch!");
@@ -683,6 +696,7 @@ static_assert(offsetof(::System::Net::WebRequestStream__WriteChunkTrailer_inner_
 
 static_assert(sizeof(::System::Net::WebRequestStream__WriteChunkTrailer_inner_d__39) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -751,6 +765,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebRequestStream__WriteChunkTrailer_d__40, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::WebRequestStream__WriteChunkTrailer_d__40, __t__builder) == 0x8, "Offset mismatch!");
@@ -767,6 +782,7 @@ static_assert(offsetof(::System::Net::WebRequestStream__WriteChunkTrailer_d__40,
 
 static_assert(sizeof(::System::Net::WebRequestStream__WriteChunkTrailer_d__40) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Net.WebConnectionStream
 namespace System::Net {
@@ -1056,6 +1072,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebRequestStream, ___writeBuffer) == 0x58, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::WebRequestStream, ___requestWritten) == 0x60, "Offset mismatch!");
@@ -1082,4 +1099,5 @@ static_assert(offsetof(::System::Net::WebRequestStream, ____KeepAlive_k__Backing
 
 static_assert(sizeof(::System::Net::WebRequestStream) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

@@ -96,8 +96,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Threading::Tasks::ValueTaskSourceAsTask_ValueTask___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading::Tasks
 // Dependencies System.Threading.Tasks.Task`1<TResult>, System.Threading.Tasks.VoidTaskResult
 namespace System::Threading::Tasks {
@@ -164,12 +166,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::Tasks::ValueTask_ValueTaskSourceAsTask, ____source) == 0x58, "Offset mismatch!");
 
 static_assert(offsetof(::System::Threading::Tasks::ValueTask_ValueTaskSourceAsTask, ____token) == 0x60, "Offset mismatch!");
 
 static_assert(sizeof(::System::Threading::Tasks::ValueTask_ValueTaskSourceAsTask) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading::Tasks
 // [IsReadOnly]
 // [AsyncMethodBuilder(typeof(System.Runtime.CompilerServices.AsyncValueTaskMethodBuilder))]
@@ -263,6 +267,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::Tasks::ValueTask, _obj) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Threading::Tasks::ValueTask, _token) == 0x8, "Offset mismatch!");
@@ -271,4 +276,5 @@ static_assert(offsetof(::System::Threading::Tasks::ValueTask, _continueOnCapture
 
 static_assert(sizeof(::System::Threading::Tasks::ValueTask) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading::Tasks

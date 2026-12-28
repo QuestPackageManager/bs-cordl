@@ -121,6 +121,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::WindowsConsoleDriver, ___inputHandle) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::WindowsConsoleDriver, ___outputHandle) == 0x18, "Offset mismatch!");
@@ -129,4 +130,5 @@ static_assert(offsetof(::System::WindowsConsoleDriver, ___defaultAttribute) == 0
 
 static_assert(sizeof(::System::WindowsConsoleDriver) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

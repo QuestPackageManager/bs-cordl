@@ -177,6 +177,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerHeightSettingsController, ____text) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerHeightSettingsController, ____setButton) == 0x28, "Offset mismatch!");
@@ -193,4 +194,5 @@ static_assert(offsetof(::GlobalNamespace::PlayerHeightSettingsController, ____va
 
 static_assert(sizeof(::GlobalNamespace::PlayerHeightSettingsController) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

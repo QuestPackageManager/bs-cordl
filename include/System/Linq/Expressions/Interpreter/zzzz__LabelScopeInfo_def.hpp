@@ -113,6 +113,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::LabelScopeInfo, ____labels) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::LabelScopeInfo, ___Kind) == 0x18, "Offset mismatch!");
@@ -121,4 +122,5 @@ static_assert(offsetof(::System::Linq::Expressions::Interpreter::LabelScopeInfo,
 
 static_assert(sizeof(::System::Linq::Expressions::Interpreter::LabelScopeInfo) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions::Interpreter

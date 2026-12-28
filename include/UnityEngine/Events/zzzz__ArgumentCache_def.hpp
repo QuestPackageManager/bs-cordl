@@ -178,6 +178,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Events::ArgumentCache, ___m_ObjectArgument) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Events::ArgumentCache, ___m_ObjectArgumentAssemblyTypeName) == 0x18, "Offset mismatch!");
@@ -192,4 +193,5 @@ static_assert(offsetof(::UnityEngine::Events::ArgumentCache, ___m_BoolArgument) 
 
 static_assert(sizeof(::UnityEngine::Events::ArgumentCache) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Events

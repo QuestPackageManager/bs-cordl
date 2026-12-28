@@ -118,6 +118,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Pkix::PkixCertPathValidatorException, ___cause) == 0x90, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Pkix::PkixCertPathValidatorException, ___certPath) == 0x98, "Offset mismatch!");
@@ -126,4 +127,5 @@ static_assert(offsetof(::Org::BouncyCastle::Pkix::PkixCertPathValidatorException
 
 static_assert(sizeof(::Org::BouncyCastle::Pkix::PkixCertPathValidatorException) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Pkix

@@ -114,6 +114,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeAppendBuffer_Reader, Ptr) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeAppendBuffer_Reader, Size) == 0x8, "Offset mismatch!");
@@ -122,6 +123,7 @@ static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeAppendBuffe
 
 static_assert(sizeof(::Unity::Collections::LowLevel::Unsafe::UnsafeAppendBuffer_Reader) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections::LowLevel::Unsafe
 // [GenerateTestsForBurstCompatibility]
 // Dependencies Unity.Collections.AllocatorManager::AllocatorHandle
@@ -250,6 +252,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeAppendBuffer, Ptr) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeAppendBuffer, Length) == 0x8, "Offset mismatch!");
@@ -262,4 +265,5 @@ static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeAppendBuffe
 
 static_assert(sizeof(::Unity::Collections::LowLevel::Unsafe::UnsafeAppendBuffer) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections::LowLevel::Unsafe

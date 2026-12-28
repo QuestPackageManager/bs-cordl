@@ -89,8 +89,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::TypeNames_ATypeName) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies System.Object
 namespace System {
@@ -121,6 +123,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::TypeNames) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

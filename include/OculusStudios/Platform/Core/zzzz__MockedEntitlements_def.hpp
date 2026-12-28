@@ -110,10 +110,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::Platform::Core::MockedEntitlements___c__DisplayClass5_0, ___child) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::OculusStudios::Platform::Core::MockedEntitlements___c__DisplayClass5_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::Platform::Core
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>
@@ -165,6 +167,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::Platform::Core::MockedEntitlements__GetAllProductsAsync_d__5, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::Platform::Core::MockedEntitlements__GetAllProductsAsync_d__5, __t__builder) == 0x8, "Offset mismatch!");
@@ -173,6 +176,7 @@ static_assert(offsetof(::OculusStudios::Platform::Core::MockedEntitlements__GetA
 
 static_assert(sizeof(::OculusStudios::Platform::Core::MockedEntitlements__GetAllProductsAsync_d__5) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::Platform::Core
 // Dependencies OculusStudios.Platform.Core.Vendor, System.Object
 namespace OculusStudios::Platform::Core {
@@ -264,6 +268,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::Platform::Core::MockedEntitlements, ___logger) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::Platform::Core::MockedEntitlements, ___productDefinitions) == 0x18, "Offset mismatch!");
@@ -272,4 +277,5 @@ static_assert(offsetof(::OculusStudios::Platform::Core::MockedEntitlements, ___p
 
 static_assert(sizeof(::OculusStudios::Platform::Core::MockedEntitlements) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::Platform::Core

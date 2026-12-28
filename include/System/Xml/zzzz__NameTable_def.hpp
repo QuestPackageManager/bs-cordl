@@ -92,6 +92,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::NameTable_Entry, ___str) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::NameTable_Entry, ___hashCode) == 0x18, "Offset mismatch!");
@@ -100,6 +101,7 @@ static_assert(offsetof(::System::Xml::NameTable_Entry, ___next) == 0x20, "Offset
 
 static_assert(sizeof(::System::Xml::NameTable_Entry) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Xml.NameTable::Entry, System.Xml.XmlNameTable
 namespace System::Xml {
@@ -204,6 +206,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::NameTable, ___entries) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::NameTable, ___count) == 0x18, "Offset mismatch!");
@@ -214,4 +217,5 @@ static_assert(offsetof(::System::Xml::NameTable, ___hashCodeRandomizer) == 0x20,
 
 static_assert(sizeof(::System::Xml::NameTable) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

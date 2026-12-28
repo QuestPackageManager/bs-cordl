@@ -146,6 +146,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ButtonStaticAnimations, ____button) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ButtonStaticAnimations, ____normalClip) == 0x28, "Offset mismatch!");
@@ -160,4 +161,5 @@ static_assert(offsetof(::HMUI::ButtonStaticAnimations, ____didStart) == 0x48, "O
 
 static_assert(sizeof(::HMUI::ButtonStaticAnimations) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

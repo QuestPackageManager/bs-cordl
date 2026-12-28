@@ -58,6 +58,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::LiteNetLib::InvalidPacketException) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib

@@ -187,6 +187,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FakeMirrorSettings, ____fakeMirrorTransparency) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FakeMirrorSettings, ____useVertexDistortion) == 0x24, "Offset mismatch!");
@@ -201,4 +202,5 @@ static_assert(offsetof(::GlobalNamespace::FakeMirrorSettings, ____vertexDistorti
 
 static_assert(sizeof(::GlobalNamespace::FakeMirrorSettings) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

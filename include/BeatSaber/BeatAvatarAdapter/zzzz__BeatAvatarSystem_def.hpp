@@ -118,6 +118,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::BeatAvatarSystem__CreateDefaultAvatarIfUserCreatedAvatarDoesNotExist_d__12, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::BeatAvatarSystem__CreateDefaultAvatarIfUserCreatedAvatarDoesNotExist_d__12, __t__builder) == 0x8, "Offset mismatch!");
@@ -130,6 +131,7 @@ static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::BeatAvatarSystem__CreateD
 
 static_assert(sizeof(::BeatSaber::BeatAvatarAdapter::BeatAvatarSystem__CreateDefaultAvatarIfUserCreatedAvatarDoesNotExist_d__12) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::BeatAvatarAdapter
 // Dependencies BeatSaber.AvatarCore.AvatarSystem, BeatSaber.AvatarCore.AvatarSystemIdentifier
 namespace BeatSaber::BeatAvatarAdapter {
@@ -240,6 +242,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::BeatAvatarSystem, ____avatarDataModel) == 0x40, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::BeatAvatarSystem, ____container) == 0x48, "Offset mismatch!");
@@ -248,4 +251,5 @@ static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::BeatAvatarSystem, ____set
 
 static_assert(sizeof(::BeatSaber::BeatAvatarAdapter::BeatAvatarSystem) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::BeatAvatarAdapter

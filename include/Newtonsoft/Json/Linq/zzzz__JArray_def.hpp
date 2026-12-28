@@ -174,6 +174,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JArray__LoadAsync_d__2, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JArray__LoadAsync_d__2, __t__builder) == 0x8, "Offset mismatch!");
@@ -192,6 +193,7 @@ static_assert(offsetof(::Newtonsoft::Json::Linq::JArray__LoadAsync_d__2, __u__2)
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JArray__LoadAsync_d__2) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq
 // [CompilerGenerated]
 // Dependencies Newtonsoft.Json.JsonConverter, System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -265,6 +267,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JArray__WriteToAsync_d__0, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JArray__WriteToAsync_d__0, __t__builder) == 0x8, "Offset mismatch!");
@@ -283,6 +286,7 @@ static_assert(offsetof(::Newtonsoft::Json::Linq::JArray__WriteToAsync_d__0, _i_5
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JArray__WriteToAsync_d__0) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -488,8 +492,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JArray, ____values) == 0x58, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JArray) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq

@@ -262,6 +262,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::TextSegmentedControl, ____fontSize) == 0x80, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::TextSegmentedControl, ____overrideCellSize) == 0x84, "Offset mismatch!");
@@ -292,4 +293,5 @@ static_assert(offsetof(::HMUI::TextSegmentedControl, ____disabledIndexes) == 0xc
 
 static_assert(sizeof(::HMUI::TextSegmentedControl) == 0xc8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

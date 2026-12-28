@@ -128,6 +128,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AudioTimeSyncController_InitData, ___audioClip) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AudioTimeSyncController_InitData, ___startSongTime) == 0x18, "Offset mismatch!");
@@ -138,6 +139,7 @@ static_assert(offsetof(::GlobalNamespace::AudioTimeSyncController_InitData, ___t
 
 static_assert(sizeof(::GlobalNamespace::AudioTimeSyncController_InitData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies IAudioTimeSource::State, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -678,6 +680,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AudioTimeSyncController, ____audioSyncLerpSpeed) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AudioTimeSyncController, ____forcedSyncDeltaTime) == 0x24, "Offset mismatch!");
@@ -740,4 +743,5 @@ static_assert(offsetof(::GlobalNamespace::AudioTimeSyncController, ____lastState
 
 static_assert(sizeof(::GlobalNamespace::AudioTimeSyncController) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -156,6 +156,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::SqlTypes::SqlXmlStreamWrapper, ____stream) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::SqlTypes::SqlXmlStreamWrapper, ____lPosition) == 0x30, "Offset mismatch!");
@@ -164,4 +165,5 @@ static_assert(offsetof(::System::Data::SqlTypes::SqlXmlStreamWrapper, ____isClos
 
 static_assert(sizeof(::System::Data::SqlTypes::SqlXmlStreamWrapper) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data::SqlTypes

@@ -150,10 +150,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StyleSheet_RebuildOptions, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::StyleSheet_RebuildOptions) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule" })]
 // Dependencies
@@ -186,12 +188,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StyleSheet_ImportStruct, styleSheet) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::StyleSheet_ImportStruct, mediaQueries) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::StyleSheet_ImportStruct) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies
 namespace UnityEngine::UIElements {
@@ -255,10 +259,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StyleSheet_OrderedSelectorType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::StyleSheet_OrderedSelectorType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [HelpURL("UIE-USS")]
 // Dependencies System.Collections.Generic.Dictionary`2<TKey, TValue>, UnityEngine.Color, UnityEngine.Object, UnityEngine.ScriptableObject, UnityEngine.UIElements.StyleRule,
@@ -870,6 +876,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StyleSheet, ___m_RequiresRebuild) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::StyleSheet, ___m_ImportedWithErrors) == 0x19, "Offset mismatch!");
@@ -908,4 +915,5 @@ static_assert(offsetof(::UnityEngine::UIElements::StyleSheet, ___m_IsDefaultStyl
 
 static_assert(sizeof(::UnityEngine::UIElements::StyleSheet) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

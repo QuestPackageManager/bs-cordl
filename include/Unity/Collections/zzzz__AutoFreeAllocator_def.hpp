@@ -108,8 +108,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::AutoFreeAllocator_Try_000000E3$PostfixBurstDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // Dependencies System.IntPtr, System.Object
 namespace Unity::Collections {
@@ -155,8 +157,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::AutoFreeAllocator_Try_000000E3$BurstDirectCall) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [BurstCompile]
 // Dependencies System.IntPtr, Unity.Collections.AllocatorManager::AllocatorHandle, Unity.Collections.ArrayOfArrays`1<T>
@@ -267,6 +271,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::AutoFreeAllocator, m_allocated) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::AutoFreeAllocator, m_tofree) == 0x20, "Offset mismatch!");
@@ -277,4 +282,5 @@ static_assert(offsetof(::Unity::Collections::AutoFreeAllocator, m_backingAllocat
 
 static_assert(sizeof(::Unity::Collections::AutoFreeAllocator) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections

@@ -851,6 +851,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ShuffleExtensions__ZipSkipTombstone_d__3, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ShuffleExtensions__ZipSkipTombstone_d__3, _____2__current) == 0x14, "Offset mismatch!");
@@ -875,6 +876,7 @@ static_assert(offsetof(::GlobalNamespace::ShuffleExtensions__ZipSkipTombstone_d_
 
 static_assert(sizeof(::GlobalNamespace::ShuffleExtensions__ZipSkipTombstone_d__3) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -938,6 +940,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::ShuffleExtensions) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

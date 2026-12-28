@@ -198,6 +198,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TableViewWithDetailCell, ___didSelectContentCellEvent) == 0xc8, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TableViewWithDetailCell, ___didDeselectContentCellEvent) == 0xd0, "Offset mismatch!");
@@ -208,4 +209,5 @@ static_assert(offsetof(::GlobalNamespace::TableViewWithDetailCell, ____selectedI
 
 static_assert(sizeof(::GlobalNamespace::TableViewWithDetailCell) == 0xe8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

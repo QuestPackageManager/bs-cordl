@@ -286,6 +286,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Mouse, ____scroll_k__BackingField) == 0x1b8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Mouse, ____leftButton_k__BackingField) == 0x1c0, "Offset mismatch!");
@@ -302,4 +303,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::Mouse, ____clickCount_k__Back
 
 static_assert(sizeof(::UnityEngine::InputSystem::Mouse) == 0x1f0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem

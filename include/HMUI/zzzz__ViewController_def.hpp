@@ -144,10 +144,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ViewController_AnimationType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::ViewController_AnimationType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies
 namespace HMUI {
@@ -199,10 +201,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ViewController_AnimationDirection, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::ViewController_AnimationDirection) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies HMUI.ViewController::AnimationDirection, System.Object
@@ -364,6 +368,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ViewController__DismissViewControllerCoroutine_d__54, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ViewController__DismissViewControllerCoroutine_d__54, _____2__current) == 0x18, "Offset mismatch!");
@@ -380,6 +385,7 @@ static_assert(offsetof(::HMUI::ViewController__DismissViewControllerCoroutine_d_
 
 static_assert(sizeof(::HMUI::ViewController__DismissViewControllerCoroutine_d__54) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies HMUI.ViewController::AnimationDirection, System.Object
@@ -541,6 +547,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ViewController__PresentViewControllerCoroutine_d__50, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ViewController__PresentViewControllerCoroutine_d__50, _____2__current) == 0x18, "Offset mismatch!");
@@ -557,6 +564,7 @@ static_assert(offsetof(::HMUI::ViewController__PresentViewControllerCoroutine_d_
 
 static_assert(sizeof(::HMUI::ViewController__PresentViewControllerCoroutine_d__50) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies HMUI.ViewController::AnimationDirection, HMUI.ViewController::AnimationType, System.Object
@@ -718,6 +726,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ViewController__ReplaceViewControllerCoroutine_d__52, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ViewController__ReplaceViewControllerCoroutine_d__52, _____2__current) == 0x18, "Offset mismatch!");
@@ -734,6 +743,7 @@ static_assert(offsetof(::HMUI::ViewController__ReplaceViewControllerCoroutine_d_
 
 static_assert(sizeof(::HMUI::ViewController__ReplaceViewControllerCoroutine_d__52) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [RequireComponent(typeof(UnityEngine.RectTransform))]
 // [RequireComponent(typeof(UnityEngine.EventSystems.BaseRaycaster))]
@@ -1050,6 +1060,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ViewController, ____buttonBinder_k__BackingField) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ViewController, ____containerViewController) == 0x38, "Offset mismatch!");
@@ -1074,4 +1085,5 @@ static_assert(offsetof(::HMUI::ViewController, ____graphicRaycaster) == 0x70, "O
 
 static_assert(sizeof(::HMUI::ViewController) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

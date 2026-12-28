@@ -320,6 +320,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::DynamicAtlasPage, ____textureId_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::DynamicAtlasPage, ____atlas_k__BackingField) == 0x18, "Offset mismatch!");
@@ -346,4 +347,5 @@ static_assert(offsetof(::UnityEngine::UIElements::DynamicAtlasPage, ____disposed
 
 static_assert(sizeof(::UnityEngine::UIElements::DynamicAtlasPage) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

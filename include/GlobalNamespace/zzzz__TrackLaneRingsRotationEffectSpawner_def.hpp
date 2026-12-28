@@ -93,10 +93,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TrackLaneRingsRotationEffectSpawner_RotationStepType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::TrackLaneRingsRotationEffectSpawner_RotationStepType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/TrackLaneRingsRotationEffectSpawner")]
 // Dependencies BasicBeatmapEventType, TrackLaneRingsRotationEffectSpawner::RotationStepType, UnityEngine.MonoBehaviour
@@ -277,6 +279,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TrackLaneRingsRotationEffectSpawner, ____trackLaneRingsRotationEffect) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TrackLaneRingsRotationEffectSpawner, ____beatmapEventType) == 0x28, "Offset mismatch!");
@@ -299,4 +302,5 @@ static_assert(offsetof(::GlobalNamespace::TrackLaneRingsRotationEffectSpawner, _
 
 static_assert(sizeof(::GlobalNamespace::TrackLaneRingsRotationEffectSpawner) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

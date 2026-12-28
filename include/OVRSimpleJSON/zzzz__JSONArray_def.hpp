@@ -220,6 +220,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVRSimpleJSON::JSONArray__get_Children_d__24, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::OVRSimpleJSON::JSONArray__get_Children_d__24, _____2__current) == 0x18, "Offset mismatch!");
@@ -232,6 +233,7 @@ static_assert(offsetof(::OVRSimpleJSON::JSONArray__get_Children_d__24, _____7__w
 
 static_assert(sizeof(::OVRSimpleJSON::JSONArray__get_Children_d__24) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVRSimpleJSON
 // [DefaultMember("Item")]
 // Dependencies OVRSimpleJSON.JSONNode
@@ -358,10 +360,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVRSimpleJSON::JSONArray, ___m_List) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::OVRSimpleJSON::JSONArray, ____cordl_inline) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::OVRSimpleJSON::JSONArray) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVRSimpleJSON

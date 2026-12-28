@@ -171,6 +171,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::MeshGenerationNodeImpl, ___m_SelfHandle) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::MeshGenerationNodeImpl, ___m_ParentEntry) == 0x18, "Offset mismatch!");
@@ -181,4 +182,5 @@ static_assert(offsetof(::UnityEngine::UIElements::MeshGenerationNodeImpl, ____di
 
 static_assert(sizeof(::UnityEngine::UIElements::MeshGenerationNodeImpl) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

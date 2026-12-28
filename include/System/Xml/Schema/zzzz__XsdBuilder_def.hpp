@@ -467,10 +467,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XsdBuilder_State, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::Schema::XsdBuilder_State) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.MulticastDelegate
 namespace System::Xml::Schema {
@@ -507,8 +509,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Xml::Schema::XsdBuilder_XsdBuildFunction) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.MulticastDelegate
 namespace System::Xml::Schema {
@@ -545,8 +549,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Xml::Schema::XsdBuilder_XsdInitFunction) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.MulticastDelegate
 namespace System::Xml::Schema {
@@ -583,8 +589,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Xml::Schema::XsdBuilder_XsdEndChildFunction) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.Object, System.Xml.Schema.SchemaNames::Token
 namespace System::Xml::Schema {
@@ -642,12 +650,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XsdBuilder_XsdAttributeEntry, ___Attribute) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XsdBuilder_XsdAttributeEntry, ___BuildFunc) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::Schema::XsdBuilder_XsdAttributeEntry) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.Object, System.Xml.Schema.SchemaNames::Token, System.Xml.Schema.XsdBuilder::State, System.Xml.Schema.XsdBuilder::XsdAttributeEntry
 namespace System::Xml::Schema {
@@ -770,6 +780,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XsdBuilder_XsdEntry, ___Name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XsdBuilder_XsdEntry, ___CurrentState) == 0x14, "Offset mismatch!");
@@ -786,6 +797,7 @@ static_assert(offsetof(::System::Xml::Schema::XsdBuilder_XsdEntry, ___ParseConte
 
 static_assert(sizeof(::System::Xml::Schema::XsdBuilder_XsdEntry) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.Xml.XmlNamespaceManager
 namespace System::Xml::Schema {
@@ -846,12 +858,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XsdBuilder_BuilderNamespaceManager, ___nsMgr) == 0x50, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XsdBuilder_BuilderNamespaceManager, ___reader) == 0x58, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::Schema::XsdBuilder_BuilderNamespaceManager) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.Xml.Schema.SchemaBuilder, System.Xml.Schema.XsdBuilder::State, System.Xml.Schema.XsdBuilder::XsdAttributeEntry, System.Xml.Schema.XsdBuilder::XsdEntry, System.Xml.XmlNode
 namespace System::Xml::Schema {
@@ -2359,6 +2373,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XsdBuilder, ___reader) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XsdBuilder, ___positionInfo) == 0x18, "Offset mismatch!");
@@ -2461,4 +2476,5 @@ static_assert(offsetof(::System::Xml::Schema::XsdBuilder, ___namespaces) == 0x19
 
 static_assert(sizeof(::System::Xml::Schema::XsdBuilder) == 0x1a0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema

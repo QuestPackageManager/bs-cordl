@@ -57,6 +57,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::Text::MeshInfoBindings, vertexData) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::Text::MeshInfoBindings, material) == 0x8, "Offset mismatch!");
@@ -65,4 +66,5 @@ static_assert(offsetof(::UnityEngine::TextCore::Text::MeshInfoBindings, vertexCo
 
 static_assert(sizeof(::UnityEngine::TextCore::Text::MeshInfoBindings) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::Text

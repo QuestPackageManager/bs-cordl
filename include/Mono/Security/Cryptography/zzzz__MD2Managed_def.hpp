@@ -39,21 +39,21 @@ public:
   /// @brief Field x, offset 0x48, size 0x8
   __declspec(property(get = __cordl_internal_get_x, put = __cordl_internal_set_x)) ::ArrayW<uint8_t> x;
 
-  /// @brief Method HashCore, addr 0x5ef7b54, size 0xdc, virtual true, abstract: false, final false
+  /// @brief Method HashCore, addr 0x5edbc80, size 0xdc, virtual true, abstract: false, final false
   inline void HashCore(::ArrayW<uint8_t> array, int32_t ibStart, int32_t cbSize);
 
-  /// @brief Method HashFinal, addr 0x5ef7e98, size 0xf0, virtual true, abstract: false, final false
+  /// @brief Method HashFinal, addr 0x5edbfc4, size 0xf0, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> HashFinal();
 
-  /// @brief Method Initialize, addr 0x5ef7af4, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method Initialize, addr 0x5edbc20, size 0x60, virtual true, abstract: false, final false
   inline void Initialize();
 
-  /// @brief Method MD2Transform, addr 0x5ef7c30, size 0x268, virtual false, abstract: false, final false
+  /// @brief Method MD2Transform, addr 0x5edbd5c, size 0x268, virtual false, abstract: false, final false
   inline void MD2Transform(::ArrayW<uint8_t> state, ::ArrayW<uint8_t> checksum, ::ArrayW<uint8_t> block, int32_t index);
 
   static inline ::Mono::Security::Cryptography::MD2Managed* New_ctor();
 
-  /// @brief Method Padding, addr 0x5ef782c, size 0x2c8, virtual false, abstract: false, final false
+  /// @brief Method Padding, addr 0x5edb958, size 0x2c8, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> Padding(int32_t nLength);
 
   constexpr ::ArrayW<uint8_t> const& __cordl_internal_get_buffer() const;
@@ -86,7 +86,7 @@ public:
 
   constexpr void __cordl_internal_set_x(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x5ef7780, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5edb8ac, size 0xac, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<uint8_t> getStaticF_PI_SUBST();
@@ -108,7 +108,7 @@ public:
   MD2Managed(MD2Managed const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 2278 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20056 };
 
   /// @brief Field state, offset: 0x28, size: 0x8, def value: None
   ::ArrayW<uint8_t> ___state;
@@ -128,6 +128,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Security::Cryptography::MD2Managed, ___state) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Security::Cryptography::MD2Managed, ___checksum) == 0x30, "Offset mismatch!");
@@ -140,4 +141,5 @@ static_assert(offsetof(::Mono::Security::Cryptography::MD2Managed, ___x) == 0x48
 
 static_assert(sizeof(::Mono::Security::Cryptography::MD2Managed) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security::Cryptography

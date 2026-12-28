@@ -126,12 +126,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NoteCutSoundEffectManager_InitData, ___useTestAudioClips) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::NoteCutSoundEffectManager_InitData, ___ignoreBadCuts) == 0x11, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::NoteCutSoundEffectManager_InitData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.AudioClip, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -526,6 +528,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NoteCutSoundEffectManager, ____audioSamplesBeatAlignOffset) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::NoteCutSoundEffectManager, ____longCutEffectsAudioClips) == 0x28, "Offset mismatch!");
@@ -572,4 +575,5 @@ static_assert(offsetof(::GlobalNamespace::NoteCutSoundEffectManager, ____noteCon
 
 static_assert(sizeof(::GlobalNamespace::NoteCutSoundEffectManager) == 0xc0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

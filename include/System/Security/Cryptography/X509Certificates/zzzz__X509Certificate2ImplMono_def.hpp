@@ -179,10 +179,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Cryptography::X509Certificates::X509Certificate2ImplMono, ___intermediateCerts) == 0xb0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Cryptography::X509Certificates::X509Certificate2ImplMono, ____cert) == 0xb8, "Offset mismatch!");
 
 static_assert(sizeof(::System::Security::Cryptography::X509Certificates::X509Certificate2ImplMono) == 0xc0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Cryptography::X509Certificates

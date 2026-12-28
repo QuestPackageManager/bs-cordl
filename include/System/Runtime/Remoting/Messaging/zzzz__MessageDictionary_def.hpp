@@ -156,6 +156,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Remoting::Messaging::MessageDictionary_DictionaryEnumerator, ____methodDictionary) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Remoting::Messaging::MessageDictionary_DictionaryEnumerator, ____hashtableEnum) == 0x18, "Offset mismatch!");
@@ -164,6 +165,7 @@ static_assert(offsetof(::System::Runtime::Remoting::Messaging::MessageDictionary
 
 static_assert(sizeof(::System::Runtime::Remoting::Messaging::MessageDictionary_DictionaryEnumerator) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Remoting::Messaging
 // [DefaultMember("Item")]
 // Dependencies System.Object
@@ -358,6 +360,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Remoting::Messaging::MessageDictionary, ____internalProperties) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Remoting::Messaging::MessageDictionary, ____message) == 0x18, "Offset mismatch!");
@@ -368,4 +371,5 @@ static_assert(offsetof(::System::Runtime::Remoting::Messaging::MessageDictionary
 
 static_assert(sizeof(::System::Runtime::Remoting::Messaging::MessageDictionary) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Remoting::Messaging

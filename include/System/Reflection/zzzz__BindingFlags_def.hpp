@@ -140,8 +140,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Reflection::BindingFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Reflection::BindingFlags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Reflection

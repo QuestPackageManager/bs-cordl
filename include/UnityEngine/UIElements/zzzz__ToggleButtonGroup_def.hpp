@@ -99,8 +99,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::ToggleButtonGroup_UxmlFactory) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", false)]
 // Dependencies UnityEngine.UIElements.BaseField`1::UxmlTraits<TValueType>, UnityEngine.UIElements.ToggleButtonGroupState
@@ -164,12 +166,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::ToggleButtonGroup_UxmlTraits, ___m_IsMultipleSelection) == 0x98, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::ToggleButtonGroup_UxmlTraits, ___m_AllowEmptySelection) == 0xa0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::ToggleButtonGroup_UxmlTraits) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.VisualElement
 namespace UnityEngine::UIElements {
@@ -221,10 +225,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::ToggleButtonGroup_ButtonGroupContainer, ___m_Group) == 0x2c8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::ToggleButtonGroup_ButtonGroupContainer) == 0x2d0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [UxmlElement(null, new[] { typeof(UnityEngine.UIElements.Button) })]
 // Dependencies UnityEngine.UIElements.BaseField`1<TValueType>, UnityEngine.UIElements.BindingId, UnityEngine.UIElements.ToggleButtonGroupState
@@ -466,6 +472,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::ToggleButtonGroup, ___m_ButtonGroupContainer) == 0x360, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::ToggleButtonGroup, ___m_Buttons) == 0x368, "Offset mismatch!");
@@ -478,4 +485,5 @@ static_assert(offsetof(::UnityEngine::UIElements::ToggleButtonGroup, ___m_AllowE
 
 static_assert(sizeof(::UnityEngine::UIElements::ToggleButtonGroup) == 0x380, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

@@ -113,8 +113,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::IO::Path___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO
 // [ComVisible(true)]
 // Dependencies System.Object
@@ -306,6 +308,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::IO::Path) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO

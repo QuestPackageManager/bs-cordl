@@ -94,12 +94,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::VideoProjectionDataModelSO_VideoClipWithId, ____id) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::VideoProjectionDataModelSO_VideoClipWithId, ____videoAssetReference) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::VideoProjectionDataModelSO_VideoClipWithId) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies PersistentScriptableObject, VideoProjectionDataModelSO::VideoClipWithId
 namespace GlobalNamespace {
@@ -154,8 +156,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::VideoProjectionDataModelSO, ____videoClipsWithId) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::VideoProjectionDataModelSO) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -164,6 +164,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::Shapes::Torus, ___m_Rows) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::Shapes::Torus, ___m_Columns) == 0x14, "Offset mismatch!");
@@ -178,4 +179,5 @@ static_assert(offsetof(::UnityEngine::ProBuilder::Shapes::Torus, ___m_Smooth) ==
 
 static_assert(sizeof(::UnityEngine::ProBuilder::Shapes::Torus) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::Shapes

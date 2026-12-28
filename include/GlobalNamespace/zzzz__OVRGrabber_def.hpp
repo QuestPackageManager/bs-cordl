@@ -382,6 +382,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRGrabber, ___grabBegin) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRGrabber, ___grabEnd) == 0x24, "Offset mismatch!");
@@ -424,4 +425,5 @@ static_assert(offsetof(::GlobalNamespace::OVRGrabber, ___m_operatingWithoutOVRCa
 
 static_assert(sizeof(::GlobalNamespace::OVRGrabber) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

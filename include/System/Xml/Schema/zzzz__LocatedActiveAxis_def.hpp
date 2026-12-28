@@ -95,6 +95,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::LocatedActiveAxis, ___column) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::LocatedActiveAxis, ___isMatched) == 0x2c, "Offset mismatch!");
@@ -103,4 +104,5 @@ static_assert(offsetof(::System::Xml::Schema::LocatedActiveAxis, ___Ks) == 0x30,
 
 static_assert(sizeof(::System::Xml::Schema::LocatedActiveAxis) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema

@@ -347,6 +347,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Engines::RijndaelEngine, ___BC) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Engines::RijndaelEngine, ___BC_MASK) == 0x18, "Offset mismatch!");
@@ -373,4 +374,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Engines::RijndaelEngine, ___
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Engines::RijndaelEngine) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Engines

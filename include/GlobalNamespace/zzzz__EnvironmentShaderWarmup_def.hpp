@@ -160,6 +160,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::EnvironmentShaderWarmup__Start_d__7, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::EnvironmentShaderWarmup__Start_d__7, _____2__current) == 0x18, "Offset mismatch!");
@@ -168,6 +169,7 @@ static_assert(offsetof(::GlobalNamespace::EnvironmentShaderWarmup__Start_d__7, _
 
 static_assert(sizeof(::GlobalNamespace::EnvironmentShaderWarmup__Start_d__7) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.Material, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -277,6 +279,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::EnvironmentShaderWarmup, ____materials) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::EnvironmentShaderWarmup, ____mainCamera) == 0x28, "Offset mismatch!");
@@ -289,4 +292,5 @@ static_assert(offsetof(::GlobalNamespace::EnvironmentShaderWarmup, ____parenting
 
 static_assert(sizeof(::GlobalNamespace::EnvironmentShaderWarmup) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

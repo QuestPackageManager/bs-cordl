@@ -90,6 +90,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightGroupElementsSpawner, ____lightPrefab) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightGroupElementsSpawner, ____useAlternatePrefab) == 0x28, "Offset mismatch!");
@@ -98,4 +99,5 @@ static_assert(offsetof(::GlobalNamespace::LightGroupElementsSpawner, ____alterna
 
 static_assert(sizeof(::GlobalNamespace::LightGroupElementsSpawner) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

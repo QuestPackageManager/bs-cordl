@@ -157,6 +157,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualData, backgroundColor) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::VisualData, backgroundImage) == 0x10, "Offset mismatch!");
@@ -193,4 +194,5 @@ static_assert(offsetof(::UnityEngine::UIElements::VisualData, overflow) == 0xd4,
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualData) == 0xd8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

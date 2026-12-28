@@ -102,6 +102,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::FileStatus, _fileStatus) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::FileStatus, _fileStatusInitialized) == 0x70, "Offset mismatch!");
@@ -114,4 +115,5 @@ static_assert(offsetof(::System::IO::FileStatus, _exists) == 0x76, "Offset misma
 
 static_assert(sizeof(::System::IO::FileStatus) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO

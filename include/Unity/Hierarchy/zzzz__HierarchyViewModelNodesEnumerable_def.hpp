@@ -83,8 +83,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Hierarchy::HierarchyViewModelNodesEnumerable_Predicate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Hierarchy
 // Dependencies Unity.Hierarchy.HierarchyFlattenedNode, Unity.Hierarchy.HierarchyNodeFlags, Unity.Hierarchy.ReadOnlyNativeVector`1<T>
 namespace Unity::Hierarchy {
@@ -149,6 +151,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Hierarchy::HierarchyViewModelNodesEnumerable_Enumerator, m_HierarchyViewModel) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Hierarchy::HierarchyViewModelNodesEnumerable_Enumerator, m_Predicate) == 0x8, "Offset mismatch!");
@@ -163,6 +166,7 @@ static_assert(offsetof(::Unity::Hierarchy::HierarchyViewModelNodesEnumerable_Enu
 
 static_assert(sizeof(::Unity::Hierarchy::HierarchyViewModelNodesEnumerable_Enumerator) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Hierarchy
 // [IsReadOnly]
 // Dependencies Unity.Hierarchy.HierarchyNodeFlags
@@ -210,6 +214,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Hierarchy::HierarchyViewModelNodesEnumerable, m_HierarchyViewModel) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Hierarchy::HierarchyViewModelNodesEnumerable, m_Predicate) == 0x8, "Offset mismatch!");
@@ -218,4 +223,5 @@ static_assert(offsetof(::Unity::Hierarchy::HierarchyViewModelNodesEnumerable, m_
 
 static_assert(sizeof(::Unity::Hierarchy::HierarchyViewModelNodesEnumerable) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Hierarchy

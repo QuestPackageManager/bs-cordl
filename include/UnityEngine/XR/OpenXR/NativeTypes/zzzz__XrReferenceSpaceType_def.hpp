@@ -76,8 +76,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::NativeTypes::XrReferenceSpaceType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::NativeTypes::XrReferenceSpaceType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::NativeTypes

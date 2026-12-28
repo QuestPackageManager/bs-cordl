@@ -139,8 +139,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::PreviewDifficultyBeatmapSet_BeatmapLevelSO___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -226,12 +228,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelSO_PreviewDifficultyBeatmapSet, ____beatmapCharacteristic) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelSO_PreviewDifficultyBeatmapSet, ____previewDifficultyBeatmaps) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BeatmapLevelSO_PreviewDifficultyBeatmapSet) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapDifficulty, System.Object
 namespace GlobalNamespace {
@@ -431,6 +435,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelSO_PreviewDifficultyBeatmap, ____difficulty) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelSO_PreviewDifficultyBeatmap, ____environmentNameIdx) == 0x14, "Offset mismatch!");
@@ -451,6 +456,7 @@ static_assert(offsetof(::GlobalNamespace::BeatmapLevelSO_PreviewDifficultyBeatma
 
 static_assert(sizeof(::GlobalNamespace::BeatmapLevelSO_PreviewDifficultyBeatmap) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object, UnityEngine.Color
 namespace GlobalNamespace {
@@ -668,6 +674,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelSO_ColorScheme, ____colorSchemeId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelSO_ColorScheme, ____overrideNotes) == 0x18, "Offset mismatch!");
@@ -690,6 +697,7 @@ static_assert(offsetof(::GlobalNamespace::BeatmapLevelSO_ColorScheme, ____enviro
 
 static_assert(sizeof(::GlobalNamespace::BeatmapLevelSO_ColorScheme) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapLevelSO::ColorScheme, BeatmapLevelSO::PreviewDifficultyBeatmapSet, EnvironmentName, PersistentScriptableObject, PlayerSensitivityFlag
 namespace GlobalNamespace {
@@ -1168,6 +1176,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelSO, ____version) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelSO, ____levelID) == 0x20, "Offset mismatch!");
@@ -1214,4 +1223,5 @@ static_assert(offsetof(::GlobalNamespace::BeatmapLevelSO, ____contentRating) == 
 
 static_assert(sizeof(::GlobalNamespace::BeatmapLevelSO) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

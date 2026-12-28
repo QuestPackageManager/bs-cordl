@@ -123,10 +123,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsBody_BodyType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::PhysicsBody_BodyType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D
 // [Flags]
 // Dependencies
@@ -195,10 +197,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsBody_BodyConstraints, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::PhysicsBody_BodyConstraints) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D
 // Dependencies
 namespace UnityEngine::LowLevelPhysics2D {
@@ -258,10 +262,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D
 // [IsReadOnly]
 // Dependencies
@@ -338,6 +344,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsBody, m_Index1) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsBody, m_World0) == 0x4, "Offset mismatch!");
@@ -346,6 +353,7 @@ static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsBody, m_Generati
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::PhysicsBody) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D
 // Dependencies UnityEngine.LowLevelPhysics2D.PhysicsBody, UnityEngine.LowLevelPhysics2D.PhysicsBody::TransformWriteMode, UnityEngine.LowLevelPhysics2D.PhysicsTransform, UnityEngine.Quaternion,
 // UnityEngine.Vector2, UnityEngine.Vector3
@@ -446,6 +454,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteTween, m_Body) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteTween, m_TransformWriteMode) == 0x8, "Offset mismatch!");
@@ -462,4 +471,5 @@ static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWr
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteTween) == 0x44, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D

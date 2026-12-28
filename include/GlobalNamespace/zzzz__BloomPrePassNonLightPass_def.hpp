@@ -88,10 +88,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomPrePassNonLightPass_ExecutionTimeType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BloomPrePassNonLightPass_ExecutionTimeType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [ExecuteAlways]
 // Dependencies BloomPrePassNonLightPass::ExecutionTimeType, UnityEngine.MonoBehaviour
@@ -199,10 +201,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomPrePassNonLightPass, ____executionTimeType) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BloomPrePassNonLightPass, ____registeredExecutionTimeType) == 0x24, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BloomPrePassNonLightPass) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

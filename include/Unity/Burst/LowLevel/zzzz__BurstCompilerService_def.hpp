@@ -89,10 +89,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Burst::LowLevel::BurstCompilerService_BurstLogType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Burst::LowLevel::BurstCompilerService_BurstLogType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::LowLevel
 // [NativeHeader("Runtime/Burst/BurstDelegateCache.h")]
 // [StaticAccessor("BurstCompilerService::Get()", (UnityEngine.Bindings.StaticAccessorType)1)]
@@ -171,6 +173,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::LowLevel::BurstCompilerService) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::LowLevel

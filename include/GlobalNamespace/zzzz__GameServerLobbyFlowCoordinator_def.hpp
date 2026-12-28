@@ -232,6 +232,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameServerLobbyFlowCoordinator___c__DisplayClass75_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameServerLobbyFlowCoordinator___c__DisplayClass75_0, ___finishedCallback) == 0x18, "Offset mismatch!");
@@ -240,6 +241,7 @@ static_assert(offsetof(::GlobalNamespace::GameServerLobbyFlowCoordinator___c__Di
 
 static_assert(sizeof(::GlobalNamespace::GameServerLobbyFlowCoordinator___c__DisplayClass75_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -301,12 +303,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameServerLobbyFlowCoordinator___c__DisplayClass91_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameServerLobbyFlowCoordinator___c__DisplayClass91_0, ___userId) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::GameServerLobbyFlowCoordinator___c__DisplayClass91_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies GameServerLobbyFlowCoordinatorBase
 namespace GlobalNamespace {
@@ -1096,6 +1100,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameServerLobbyFlowCoordinator, ____screenMode) == 0xa8, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameServerLobbyFlowCoordinator, ____ambienceAudioClip) == 0xb0, "Offset mismatch!");
@@ -1170,4 +1175,5 @@ static_assert(offsetof(::GlobalNamespace::GameServerLobbyFlowCoordinator, ____re
 
 static_assert(sizeof(::GlobalNamespace::GameServerLobbyFlowCoordinator) == 0x1c8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

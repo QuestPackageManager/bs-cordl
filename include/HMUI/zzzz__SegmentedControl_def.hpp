@@ -336,6 +336,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::SegmentedControl, ____separatorPrefab) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::SegmentedControl, ____container) == 0x28, "Offset mismatch!");
@@ -362,4 +363,5 @@ static_assert(offsetof(::HMUI::SegmentedControl, ____cellToPrefabMap) == 0x78, "
 
 static_assert(sizeof(::HMUI::SegmentedControl) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

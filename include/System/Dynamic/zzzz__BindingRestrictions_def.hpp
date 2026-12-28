@@ -98,12 +98,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Dynamic::TestBuilder_BindingRestrictions_AndNode, Depth) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Dynamic::TestBuilder_BindingRestrictions_AndNode, Node) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::System::Dynamic::TestBuilder_BindingRestrictions_AndNode) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Dynamic
 // Dependencies System.Object
 namespace System::Dynamic {
@@ -173,12 +175,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Dynamic::BindingRestrictions_TestBuilder, ____unique) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Dynamic::BindingRestrictions_TestBuilder, ____tests) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Dynamic::BindingRestrictions_TestBuilder) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Dynamic
 // Dependencies System.Object
 namespace System::Dynamic {
@@ -207,8 +211,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Dynamic::BindingRestrictions_BindingRestrictionsProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Dynamic
 // [DebuggerTypeProxy(typeof(System.Dynamic.BindingRestrictions::BindingRestrictionsProxy))]
 // [DebuggerDisplay("{DebugView}")]
@@ -281,6 +287,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Dynamic::BindingRestrictions) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Dynamic

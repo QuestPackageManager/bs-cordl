@@ -112,12 +112,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_Settings_LineBreakingTable, ___leadingCharacters) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_Settings_LineBreakingTable, ___followingCharacters) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::TMP_Settings_LineBreakingTable) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // [ExcludeFromPreset]
 // [HelpURL("https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/TextMeshPro/Settings.html")]
@@ -811,6 +813,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_Settings, ___assetVersion) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_Settings, ___m_TextWrappingMode) == 0x20, "Offset mismatch!");
@@ -885,4 +888,5 @@ static_assert(offsetof(::TMPro::TMP_Settings, ___m_UseModernHangulLineBreakingRu
 
 static_assert(sizeof(::TMPro::TMP_Settings) == 0xd8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

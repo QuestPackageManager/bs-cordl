@@ -129,10 +129,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::IntegrationInfo_SupportedUnityFeatures, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::IntegrationInfo_SupportedUnityFeatures) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [UnsafeValueType]
 // [CompilerGenerated]
@@ -167,10 +169,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::IntegrationInfo__m_Desc_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::IntegrationInfo__m_Desc_e__FixedBuffer) == 0xdc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [CompilerGenerated]
 // [UnsafeValueType]
@@ -205,10 +209,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::IntegrationInfo__m_IntegrationVersion_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::IntegrationInfo__m_IntegrationVersion_e__FixedBuffer) == 0x6, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [UnsafeValueType]
 // [CompilerGenerated]
@@ -243,10 +249,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::IntegrationInfo__m_Name_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::IntegrationInfo__m_Name_e__FixedBuffer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [CompilerGenerated]
 // [UnsafeValueType]
@@ -281,10 +289,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::IntegrationInfo__m_SdkVersion_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::IntegrationInfo__m_SdkVersion_e__FixedBuffer) == 0x6, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies UnityEngine.IntegrationInfo::<m_Desc>e__FixedBuffer, UnityEngine.IntegrationInfo::<m_IntegrationVersion>e__FixedBuffer, UnityEngine.IntegrationInfo::<m_Name>e__FixedBuffer,
 // UnityEngine.IntegrationInfo::<m_SdkVersion>e__FixedBuffer, UnityEngine.IntegrationInfo::SupportedUnityFeatures, UnityEngine.IntegrationLimits
@@ -571,6 +581,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::IntegrationInfo) == 0x138, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

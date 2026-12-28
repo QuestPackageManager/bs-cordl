@@ -77,6 +77,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Experimental::GlobalIllumination::DirectionalLight, entityId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Experimental::GlobalIllumination::DirectionalLight, shadow) == 0x4, "Offset mismatch!");
@@ -97,4 +98,5 @@ static_assert(offsetof(::UnityEngine::Experimental::GlobalIllumination::Directio
 
 static_assert(sizeof(::UnityEngine::Experimental::GlobalIllumination::DirectionalLight) == 0x54, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Experimental::GlobalIllumination

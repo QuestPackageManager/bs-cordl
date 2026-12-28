@@ -294,6 +294,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUResidentBatcher, ___m_ProcessedThisFrameTreeBits) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GPUResidentBatcher, ___m_BatchersContext) == 0x30, "Offset mismatch!");
@@ -308,4 +309,5 @@ static_assert(offsetof(::UnityEngine::Rendering::GPUResidentBatcher, ___m_Instan
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUResidentBatcher) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

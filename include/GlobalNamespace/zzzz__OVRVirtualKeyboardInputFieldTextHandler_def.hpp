@@ -142,6 +142,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboardInputFieldTextHandler, ___inputField) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboardInputFieldTextHandler, ____isSelected) == 0x28, "Offset mismatch!");
@@ -150,4 +151,5 @@ static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboardInputFieldTextHandle
 
 static_assert(sizeof(::GlobalNamespace::OVRVirtualKeyboardInputFieldTextHandler) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

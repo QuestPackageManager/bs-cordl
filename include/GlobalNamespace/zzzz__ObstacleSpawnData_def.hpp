@@ -54,6 +54,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ObstacleSpawnData, moveOffset) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ObstacleSpawnData, obstacleWidth) == 0xc, "Offset mismatch!");
@@ -62,4 +63,5 @@ static_assert(offsetof(::GlobalNamespace::ObstacleSpawnData, obstacleHeight) == 
 
 static_assert(sizeof(::GlobalNamespace::ObstacleSpawnData) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

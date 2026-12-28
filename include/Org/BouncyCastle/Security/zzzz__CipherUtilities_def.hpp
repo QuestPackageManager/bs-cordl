@@ -252,10 +252,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Security::CipherUtilities_CipherAlgorithm, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Security::CipherUtilities_CipherAlgorithm) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Security
 // Dependencies
 namespace Org::BouncyCastle::Security {
@@ -355,10 +357,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Security::CipherUtilities_CipherMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Security::CipherUtilities_CipherMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Security
 // Dependencies
 namespace Org::BouncyCastle::Security {
@@ -530,10 +534,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Security::CipherUtilities_CipherPadding, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Security::CipherUtilities_CipherPadding) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Security
 // Dependencies System.Object
 namespace Org::BouncyCastle::Security {
@@ -608,6 +614,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Org::BouncyCastle::Security::CipherUtilities) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Security

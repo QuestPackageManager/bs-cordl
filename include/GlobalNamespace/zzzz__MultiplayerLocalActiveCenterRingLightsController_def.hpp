@@ -165,6 +165,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerLocalActiveCenterRingLightsController, ____verticalLinePositions) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerLocalActiveCenterRingLightsController, ____horizontalLines) == 0x28, "Offset mismatch!");
@@ -181,4 +182,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerLocalActiveCenterRingLights
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerLocalActiveCenterRingLightsController) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

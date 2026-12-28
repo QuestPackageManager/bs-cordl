@@ -177,6 +177,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::GenericDropdownMenu_MenuItem, ___name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::GenericDropdownMenu_MenuItem, ___element) == 0x18, "Offset mismatch!");
@@ -187,6 +188,7 @@ static_assert(offsetof(::UnityEngine::UIElements::GenericDropdownMenu_MenuItem, 
 
 static_assert(sizeof(::UnityEngine::UIElements::GenericDropdownMenu_MenuItem) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies
@@ -219,12 +221,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::GenericDropdownMenu___c__DisplayClass56_0, __4__this) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::GenericDropdownMenu___c__DisplayClass56_0, selectedIndex) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::GenericDropdownMenu___c__DisplayClass56_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -274,10 +278,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::GenericDropdownMenu___c__DisplayClass71_0, ___itemName) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::GenericDropdownMenu___c__DisplayClass71_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.Rect, UnityEngine.UIElements.AbstractGenericMenu, UnityEngine.Vector2
 namespace UnityEngine::UIElements {
@@ -726,6 +732,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::GenericDropdownMenu, ___m_Items) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::GenericDropdownMenu, ___m_MenuContainer) == 0x18, "Offset mismatch!");
@@ -764,4 +771,5 @@ static_assert(offsetof(::UnityEngine::UIElements::GenericDropdownMenu, ___m_Mous
 
 static_assert(sizeof(::UnityEngine::UIElements::GenericDropdownMenu) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

@@ -116,10 +116,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Net::Security::ChainValidationHelper___c__DisplayClass11_0, ___settings) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Net::Security::ChainValidationHelper___c__DisplayClass11_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Net::Security
 // Dependencies System.Object
 namespace Mono::Net::Security {
@@ -293,6 +295,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Net::Security::ChainValidationHelper, ___owner) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Net::Security::ChainValidationHelper, ___settings) == 0x18, "Offset mismatch!");
@@ -309,4 +312,5 @@ static_assert(offsetof(::Mono::Net::Security::ChainValidationHelper, ___request)
 
 static_assert(sizeof(::Mono::Net::Security::ChainValidationHelper) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Net::Security

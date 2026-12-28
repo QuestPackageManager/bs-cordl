@@ -93,12 +93,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::ActionHook___c__DisplayClass4_0, ___memberInfo) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::ActionHook___c__DisplayClass4_0, _____4__this) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Manager::ActionHook___c__DisplayClass4_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::Manager
 // Dependencies Meta.XR.ImmersiveDebugger.Manager.Hook
 namespace Meta::XR::ImmersiveDebugger::Manager {
@@ -158,8 +160,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::ActionHook, ____Delegate_k__BackingField) == 0x40, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Manager::ActionHook) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::Manager

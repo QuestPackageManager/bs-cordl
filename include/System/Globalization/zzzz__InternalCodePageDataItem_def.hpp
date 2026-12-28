@@ -51,6 +51,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::InternalCodePageDataItem, codePage) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Globalization::InternalCodePageDataItem, uiFamilyCodePage) == 0x2, "Offset mismatch!");
@@ -61,4 +62,5 @@ static_assert(offsetof(::System::Globalization::InternalCodePageDataItem, Names)
 
 static_assert(sizeof(::System::Globalization::InternalCodePageDataItem) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization

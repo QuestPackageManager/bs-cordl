@@ -92,6 +92,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AutoSetupData, ___selectBasedOnSuggestions) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AutoSetupData, ___autoStartWhenAllReady) == 0x11, "Offset mismatch!");
@@ -102,4 +103,5 @@ static_assert(offsetof(::GlobalNamespace::AutoSetupData, ___randomSongIfNoneSugg
 
 static_assert(sizeof(::GlobalNamespace::AutoSetupData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

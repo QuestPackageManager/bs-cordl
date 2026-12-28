@@ -192,10 +192,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::GraphyDebugger_DebugVariable, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Tayx::Graphy::GraphyDebugger_DebugVariable) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy
 // Dependencies
 namespace Tayx::Graphy {
@@ -259,10 +261,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::GraphyDebugger_DebugComparer, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Tayx::Graphy::GraphyDebugger_DebugComparer) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy
 // Dependencies
 namespace Tayx::Graphy {
@@ -314,10 +318,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::GraphyDebugger_ConditionEvaluation, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Tayx::Graphy::GraphyDebugger_ConditionEvaluation) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy
 // Dependencies
 namespace Tayx::Graphy {
@@ -373,10 +379,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::GraphyDebugger_MessageType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Tayx::Graphy::GraphyDebugger_MessageType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy
 // Dependencies Tayx.Graphy.GraphyDebugger::DebugComparer, Tayx.Graphy.GraphyDebugger::DebugVariable
 namespace Tayx::Graphy {
@@ -414,6 +422,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::GraphyDebugger_DebugCondition, Variable) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Tayx::Graphy::GraphyDebugger_DebugCondition, Comparer) == 0x4, "Offset mismatch!");
@@ -422,6 +431,7 @@ static_assert(offsetof(::Tayx::Graphy::GraphyDebugger_DebugCondition, Value) == 
 
 static_assert(sizeof(::Tayx::Graphy::GraphyDebugger_DebugCondition) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy
 // Dependencies System.Object, Tayx.Graphy.GraphyDebugger::ConditionEvaluation, Tayx.Graphy.GraphyDebugger::MessageType
 namespace Tayx::Graphy {
@@ -679,6 +689,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::GraphyDebugger_DebugPacket, ___Active) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Tayx::Graphy::GraphyDebugger_DebugPacket, ___Id) == 0x14, "Offset mismatch!");
@@ -715,6 +726,7 @@ static_assert(offsetof(::Tayx::Graphy::GraphyDebugger_DebugPacket, ___timePassed
 
 static_assert(sizeof(::Tayx::Graphy::GraphyDebugger_DebugPacket) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -766,8 +778,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Tayx::Graphy::GraphyDebugger___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -817,10 +831,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::GraphyDebugger___c__DisplayClass18_0, ___packetId) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Tayx::Graphy::GraphyDebugger___c__DisplayClass18_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -870,10 +886,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::GraphyDebugger___c__DisplayClass19_0, ___packetId) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Tayx::Graphy::GraphyDebugger___c__DisplayClass19_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -923,10 +941,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::GraphyDebugger___c__DisplayClass21_0, ___packetId) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Tayx::Graphy::GraphyDebugger___c__DisplayClass21_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy
 // Dependencies Tayx.Graphy.Utils.G_Singleton`1<T>
 namespace Tayx::Graphy {
@@ -1086,6 +1106,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::GraphyDebugger, ___m_debugPackets) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Tayx::Graphy::GraphyDebugger, ___m_fpsMonitor) == 0x28, "Offset mismatch!");
@@ -1096,4 +1117,5 @@ static_assert(offsetof(::Tayx::Graphy::GraphyDebugger, ___m_audioMonitor) == 0x3
 
 static_assert(sizeof(::Tayx::Graphy::GraphyDebugger) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy

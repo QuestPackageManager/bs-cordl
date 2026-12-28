@@ -70,6 +70,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GraphicsFence, m_Ptr) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GraphicsFence, m_Version) == 0x8, "Offset mismatch!");
@@ -78,4 +79,5 @@ static_assert(offsetof(::UnityEngine::Rendering::GraphicsFence, m_FenceType) == 
 
 static_assert(sizeof(::UnityEngine::Rendering::GraphicsFence) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

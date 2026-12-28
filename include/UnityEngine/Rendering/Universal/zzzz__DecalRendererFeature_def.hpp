@@ -513,6 +513,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DecalRendererFeature, ___m_Settings) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DecalRendererFeature, ___m_Technique) == 0x28, "Offset mismatch!");
@@ -563,4 +564,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::DecalRendererFeature
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::DecalRendererFeature) == 0xe0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

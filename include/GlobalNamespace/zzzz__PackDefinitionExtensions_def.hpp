@@ -271,6 +271,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PackDefinitionExtensions__GetOculusLevelProductPacks_d__3, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PackDefinitionExtensions__GetOculusLevelProductPacks_d__3, _____2__current) == 0x18, "Offset mismatch!");
@@ -285,6 +286,7 @@ static_assert(offsetof(::GlobalNamespace::PackDefinitionExtensions__GetOculusLev
 
 static_assert(sizeof(::GlobalNamespace::PackDefinitionExtensions__GetOculusLevelProductPacks_d__3) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -463,6 +465,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PackDefinitionExtensions__GetPerceivedLoudnessSOs_d__5, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PackDefinitionExtensions__GetPerceivedLoudnessSOs_d__5, _____2__current) == 0x18, "Offset mismatch!");
@@ -477,6 +480,7 @@ static_assert(offsetof(::GlobalNamespace::PackDefinitionExtensions__GetPerceived
 
 static_assert(sizeof(::GlobalNamespace::PackDefinitionExtensions__GetPerceivedLoudnessSOs_d__5) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -655,6 +659,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PackDefinitionExtensions__GetQuestLeaderboardIds_d__0, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PackDefinitionExtensions__GetQuestLeaderboardIds_d__0, _____2__current) == 0x18, "Offset mismatch!");
@@ -669,6 +674,7 @@ static_assert(offsetof(::GlobalNamespace::PackDefinitionExtensions__GetQuestLead
 
 static_assert(sizeof(::GlobalNamespace::PackDefinitionExtensions__GetQuestLeaderboardIds_d__0) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -847,6 +853,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PackDefinitionExtensions__GetRiftLeaderboardIds_d__1, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PackDefinitionExtensions__GetRiftLeaderboardIds_d__1, _____2__current) == 0x18, "Offset mismatch!");
@@ -861,6 +868,7 @@ static_assert(offsetof(::GlobalNamespace::PackDefinitionExtensions__GetRiftLeade
 
 static_assert(sizeof(::GlobalNamespace::PackDefinitionExtensions__GetRiftLeaderboardIds_d__1) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1039,6 +1047,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PackDefinitionExtensions__GetSteamLeaderboardIds_d__2, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PackDefinitionExtensions__GetSteamLeaderboardIds_d__2, _____2__current) == 0x18, "Offset mismatch!");
@@ -1053,6 +1062,7 @@ static_assert(offsetof(::GlobalNamespace::PackDefinitionExtensions__GetSteamLead
 
 static_assert(sizeof(::GlobalNamespace::PackDefinitionExtensions__GetSteamLeaderboardIds_d__2) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1231,6 +1241,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PackDefinitionExtensions__GetSteamLevelProductPacks_d__4, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PackDefinitionExtensions__GetSteamLevelProductPacks_d__4, _____2__current) == 0x18, "Offset mismatch!");
@@ -1245,6 +1256,7 @@ static_assert(offsetof(::GlobalNamespace::PackDefinitionExtensions__GetSteamLeve
 
 static_assert(sizeof(::GlobalNamespace::PackDefinitionExtensions__GetSteamLevelProductPacks_d__4) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Extension]
 // Dependencies System.Object
@@ -1322,6 +1334,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::PackDefinitionExtensions) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

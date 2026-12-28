@@ -153,6 +153,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Http::HttpClient__SendAsyncWorker_d__47, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Http::HttpClient__SendAsyncWorker_d__47, __t__builder) == 0x8, "Offset mismatch!");
@@ -175,6 +176,7 @@ static_assert(offsetof(::System::Net::Http::HttpClient__SendAsyncWorker_d__47, _
 
 static_assert(sizeof(::System::Net::Http::HttpClient__SendAsyncWorker_d__47) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>
@@ -242,6 +244,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Http::HttpClient__GetStringAsync_d__53, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Http::HttpClient__GetStringAsync_d__53, __t__builder) == 0x8, "Offset mismatch!");
@@ -258,6 +261,7 @@ static_assert(offsetof(::System::Net::Http::HttpClient__GetStringAsync_d__53, __
 
 static_assert(sizeof(::System::Net::Http::HttpClient__GetStringAsync_d__53) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http
 // Dependencies System.Net.Http.HttpMessageInvoker, System.TimeSpan
 namespace System::Net::Http {
@@ -436,6 +440,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Http::HttpClient, ___base_address) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Http::HttpClient, ___cts) == 0x28, "Offset mismatch!");
@@ -450,4 +455,5 @@ static_assert(offsetof(::System::Net::Http::HttpClient, ___timeout) == 0x48, "Of
 
 static_assert(sizeof(::System::Net::Http::HttpClient) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http

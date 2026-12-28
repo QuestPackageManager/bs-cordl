@@ -70,6 +70,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TextureRegistry_TextureInfo, texture) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TextureRegistry_TextureInfo, dynamic) == 0x8, "Offset mismatch!");
@@ -78,6 +79,7 @@ static_assert(offsetof(::UnityEngine::UIElements::TextureRegistry_TextureInfo, r
 
 static_assert(sizeof(::UnityEngine::UIElements::TextureRegistry_TextureInfo) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object
 namespace UnityEngine::UIElements {
@@ -183,6 +185,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TextureRegistry, ___m_Textures) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TextureRegistry, ___m_TextureToId) == 0x18, "Offset mismatch!");
@@ -191,4 +194,5 @@ static_assert(offsetof(::UnityEngine::UIElements::TextureRegistry, ___m_FreeIds)
 
 static_assert(sizeof(::UnityEngine::UIElements::TextureRegistry) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

@@ -124,10 +124,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlCanonicalWriter_AttributeSorter, ___writer) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlCanonicalWriter_AttributeSorter) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies
 namespace System::Xml {
@@ -159,12 +161,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlCanonicalWriter_Scope, xmlnsAttributeCount) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlCanonicalWriter_Scope, xmlnsOffset) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlCanonicalWriter_Scope) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies
 namespace System::Xml {
@@ -203,6 +207,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlCanonicalWriter_Element, prefixOffset) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlCanonicalWriter_Element, prefixLength) == 0x4, "Offset mismatch!");
@@ -213,6 +218,7 @@ static_assert(offsetof(::System::Xml::XmlCanonicalWriter_Element, localNameLengt
 
 static_assert(sizeof(::System::Xml::XmlCanonicalWriter_Element) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies
 namespace System::Xml {
@@ -266,6 +272,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlCanonicalWriter_Attribute, prefixOffset) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlCanonicalWriter_Attribute, prefixLength) == 0x4, "Offset mismatch!");
@@ -284,6 +291,7 @@ static_assert(offsetof(::System::Xml::XmlCanonicalWriter_Attribute, length) == 0
 
 static_assert(sizeof(::System::Xml::XmlCanonicalWriter_Attribute) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies
 namespace System::Xml {
@@ -325,6 +333,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlCanonicalWriter_XmlnsAttribute, prefixOffset) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlCanonicalWriter_XmlnsAttribute, prefixLength) == 0x4, "Offset mismatch!");
@@ -337,6 +346,7 @@ static_assert(offsetof(::System::Xml::XmlCanonicalWriter_XmlnsAttribute, referre
 
 static_assert(sizeof(::System::Xml::XmlCanonicalWriter_XmlnsAttribute) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Object, System.Xml.XmlCanonicalWriter::Attribute, System.Xml.XmlCanonicalWriter::Element, System.Xml.XmlCanonicalWriter::Scope, System.Xml.XmlCanonicalWriter::XmlnsAttribute
 namespace System::Xml {
@@ -701,6 +711,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlCanonicalWriter, ___writer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlCanonicalWriter, ___elementStream) == 0x18, "Offset mismatch!");
@@ -737,4 +748,5 @@ static_assert(offsetof(::System::Xml::XmlCanonicalWriter, ___inclusivePrefixes) 
 
 static_assert(sizeof(::System::Xml::XmlCanonicalWriter) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

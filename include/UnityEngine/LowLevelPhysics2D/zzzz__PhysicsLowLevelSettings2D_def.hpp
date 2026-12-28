@@ -464,6 +464,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsLowLevelSettings2D, ___m_PhysicsLayerNames) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsLowLevelSettings2D, ___m_UseFullLayers) == 0x20, "Offset mismatch!");
@@ -498,4 +499,5 @@ static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsLowLevelSettings
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::PhysicsLowLevelSettings2D) == 0x6d0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D

@@ -167,6 +167,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::EnvironmentDepth::EnvironmentDepthManager_Mask, ____maskMaterial) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::EnvironmentDepth::EnvironmentDepthManager_Mask, ____maskDepthRt) == 0x18, "Offset mismatch!");
@@ -179,6 +180,7 @@ static_assert(offsetof(::Meta::XR::EnvironmentDepth::EnvironmentDepthManager_Mas
 
 static_assert(sizeof(::Meta::XR::EnvironmentDepth::EnvironmentDepthManager_Mask) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::EnvironmentDepth
 // Dependencies Meta.XR.EnvironmentDepth.DepthFrameDesc, Meta.XR.EnvironmentDepth.OcclusionShadersMode, UnityEngine.Matrix4x4, UnityEngine.MonoBehaviour, UnityEngine.RenderTargetSetup
 namespace Meta::XR::EnvironmentDepth {
@@ -583,6 +585,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::EnvironmentDepth::EnvironmentDepthManager, ____occlusionShadersMode) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::EnvironmentDepth::EnvironmentDepthManager, ____removeHands) == 0x24, "Offset mismatch!");
@@ -617,4 +620,5 @@ static_assert(offsetof(::Meta::XR::EnvironmentDepth::EnvironmentDepthManager, __
 
 static_assert(sizeof(::Meta::XR::EnvironmentDepth::EnvironmentDepthManager) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::EnvironmentDepth

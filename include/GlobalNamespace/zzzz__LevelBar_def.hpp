@@ -141,6 +141,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelBar__Setup_d__20, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelBar__Setup_d__20, __t__builder) == 0x8, "Offset mismatch!");
@@ -153,6 +154,7 @@ static_assert(offsetof(::GlobalNamespace::LevelBar__Setup_d__20, __u__1) == 0x48
 
 static_assert(sizeof(::GlobalNamespace::LevelBar__Setup_d__20) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies BeatmapCharacteristic, BeatmapDifficulty, System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -219,6 +221,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelBar__Setup_d__21, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelBar__Setup_d__21, __t__builder) == 0x8, "Offset mismatch!");
@@ -235,6 +238,7 @@ static_assert(offsetof(::GlobalNamespace::LevelBar__Setup_d__21, __u__1) == 0x40
 
 static_assert(sizeof(::GlobalNamespace::LevelBar__Setup_d__21) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies BeatmapCharacteristic, BeatmapDifficulty, System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>,
@@ -307,6 +311,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelBar__SetupData_d__22, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelBar__SetupData_d__22, __t__builder) == 0x8, "Offset mismatch!");
@@ -325,6 +330,7 @@ static_assert(offsetof(::GlobalNamespace::LevelBar__SetupData_d__22, __u__1) == 
 
 static_assert(sizeof(::GlobalNamespace::LevelBar__SetupData_d__22) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -636,6 +642,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelBar, ____songArtworkImageView) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelBar, ____songNameText) == 0x28, "Offset mismatch!");
@@ -674,4 +681,5 @@ static_assert(offsetof(::GlobalNamespace::LevelBar, ____beatmapLevel) == 0xa8, "
 
 static_assert(sizeof(::GlobalNamespace::LevelBar) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

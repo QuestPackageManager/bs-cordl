@@ -83,8 +83,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Zenject::SignalSubscription_Pool) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // Dependencies System.Object, Zenject.BindingId
 namespace Zenject {
@@ -211,6 +213,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::SignalSubscription, ____pool) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::SignalSubscription, ____callback) == 0x18, "Offset mismatch!");
@@ -221,4 +224,5 @@ static_assert(offsetof(::Zenject::SignalSubscription, ____signalId) == 0x28, "Of
 
 static_assert(sizeof(::Zenject::SignalSubscription) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

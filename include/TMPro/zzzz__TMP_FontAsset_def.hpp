@@ -166,8 +166,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::TMPro::TMP_FontAsset___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // [ExcludeFromPreset]
 // Dependencies TMPro.AtlasPopulationMode, TMPro.FontAssetCreationSettings, TMPro.TMP_Asset, TMPro.TMP_FontWeightPair, Unity.Profiling.ProfilerMarker, UnityEngine.TextCore.LowLevel.GlyphRenderMode,
@@ -1411,6 +1413,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_FontAsset, ___m_SourceFontFileGUID) == 0x98, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_FontAsset, ___m_CreationSettings) == 0xa0, "Offset mismatch!");
@@ -1515,4 +1518,5 @@ static_assert(offsetof(::TMPro::TMP_FontAsset, ___m_MissingUnicodesFromFontFile)
 
 static_assert(sizeof(::TMPro::TMP_FontAsset) == 0x230, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

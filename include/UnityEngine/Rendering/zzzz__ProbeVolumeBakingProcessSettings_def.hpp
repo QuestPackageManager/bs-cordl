@@ -87,10 +87,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeBakingProcessSettings_SettingsVersion, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeVolumeBakingProcessSettings_SettingsVersion) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.ProbeDilationSettings, UnityEngine.Rendering.ProbeVolumeBakingProcessSettings::SettingsVersion, UnityEngine.Rendering.VirtualOffsetSettings
 namespace UnityEngine::Rendering {
@@ -142,6 +144,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeBakingProcessSettings, m_Version) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeBakingProcessSettings, dilationSettings) == 0x4, "Offset mismatch!");
@@ -150,4 +153,5 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeBakingProcessSetting
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeVolumeBakingProcessSettings) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

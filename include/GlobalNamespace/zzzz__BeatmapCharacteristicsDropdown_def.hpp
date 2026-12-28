@@ -96,8 +96,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::BeatmapCharacteristicsDropdown___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapCharacteristic, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -229,6 +231,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapCharacteristicsDropdown, ____simpleTextDropdown) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapCharacteristicsDropdown, ____beatmapCharacteristicCollection) == 0x28, "Offset mismatch!");
@@ -241,4 +244,5 @@ static_assert(offsetof(::GlobalNamespace::BeatmapCharacteristicsDropdown, ____no
 
 static_assert(sizeof(::GlobalNamespace::BeatmapCharacteristicsDropdown) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

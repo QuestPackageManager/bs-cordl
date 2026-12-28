@@ -70,8 +70,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PathRef, ___m_Path) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::PathRef) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

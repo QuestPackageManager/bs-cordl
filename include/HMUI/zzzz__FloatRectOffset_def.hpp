@@ -93,6 +93,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::FloatRectOffset, ___left) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::FloatRectOffset, ___right) == 0x14, "Offset mismatch!");
@@ -103,4 +104,5 @@ static_assert(offsetof(::HMUI::FloatRectOffset, ___bottom) == 0x1c, "Offset mism
 
 static_assert(sizeof(::HMUI::FloatRectOffset) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

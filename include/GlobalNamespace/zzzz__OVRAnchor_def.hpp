@@ -423,6 +423,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRAnchor_DeferredValue, Task) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRAnchor_DeferredValue, EnabledDesired) == 0x10, "Offset mismatch!");
@@ -435,6 +436,7 @@ static_assert(offsetof(::GlobalNamespace::OVRAnchor_DeferredValue, StartTime) ==
 
 static_assert(sizeof(::GlobalNamespace::OVRAnchor_DeferredValue) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::SpaceComponentType
 namespace GlobalNamespace {
@@ -484,12 +486,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRAnchor_DeferredKey, Space) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRAnchor_DeferredKey, ComponentType) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRAnchor_DeferredKey) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Guid, System.Nullable`1<T>
 namespace GlobalNamespace {
@@ -535,6 +539,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRAnchor_FetchOptions, SingleUuid) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRAnchor_FetchOptions, Uuids) == 0x18, "Offset mismatch!");
@@ -545,6 +550,7 @@ static_assert(offsetof(::GlobalNamespace::OVRAnchor_FetchOptions, ComponentTypes
 
 static_assert(sizeof(::GlobalNamespace::OVRAnchor_FetchOptions) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::SpaceDiscoveryFilterInfoComponents, OVRPlugin::SpaceDiscoveryFilterInfoIds, OVRPlugin::SpaceDiscoveryFilterType
 namespace GlobalNamespace {
@@ -647,8 +653,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRAnchor_FilterUnion) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -700,10 +708,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRAnchor_TrackableType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRAnchor_TrackableType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [IsReadOnly]
 // Dependencies
@@ -757,12 +767,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Telemetry_OVRAnchor_Key, _markerId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::Telemetry_OVRAnchor_Key, _requestId) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::Telemetry_OVRAnchor_Key) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -834,10 +846,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Telemetry_OVRAnchor_MarkerId, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::Telemetry_OVRAnchor_MarkerId) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -902,8 +916,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::Telemetry_OVRAnchor_Annotation) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -976,8 +992,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRAnchor_Telemetry) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -1063,10 +1081,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRAnchor_TrackerConfiguration, _KeyboardTrackingEnabled_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRAnchor_TrackerConfiguration) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [OVRResultStatus]
 // Dependencies
@@ -1127,10 +1147,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRAnchor_ConfigureTrackerResult, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRAnchor_ConfigureTrackerResult) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -1176,10 +1198,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Tracker_OVRAnchor_AsyncLock, _tracker) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::Tracker_OVRAnchor_AsyncLock) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRAnchor::Tracker::AsyncLock, OVRTaskBuilder`1<T>, System.Runtime.CompilerServices.YieldAwaitable::YieldAwaiter
@@ -1234,6 +1258,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AsyncLock_Tracker_OVRAnchor__AcquireAsync_d__3, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AsyncLock_Tracker_OVRAnchor__AcquireAsync_d__3, __t__builder) == 0x8, "Offset mismatch!");
@@ -1244,6 +1269,7 @@ static_assert(offsetof(::GlobalNamespace::AsyncLock_Tracker_OVRAnchor__AcquireAs
 
 static_assert(sizeof(::GlobalNamespace::AsyncLock_Tracker_OVRAnchor__AcquireAsync_d__3) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRAnchor::TrackerConfiguration, OVRPlugin::Result, OVRResult`1<TStatus>, OVRResult`2<TValue, TStatus>, OVRTaskBuilder`1<T>, OVRTask`1::Awaiter<TResult>
@@ -1311,6 +1337,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Tracker_OVRAnchor___SetupDynamicObjectTracker_g__CreateAndConfigureTrackerAsync_5_1_d, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::Tracker_OVRAnchor___SetupDynamicObjectTracker_g__CreateAndConfigureTrackerAsync_5_1_d, __t__builder) == 0x8, "Offset mismatch!");
@@ -1327,6 +1354,7 @@ static_assert(offsetof(::GlobalNamespace::Tracker_OVRAnchor___SetupDynamicObject
 
 static_assert(sizeof(::GlobalNamespace::Tracker_OVRAnchor___SetupDynamicObjectTracker_g__CreateAndConfigureTrackerAsync_5_1_d) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRAnchor::ConfigureTrackerResult, OVRAnchor::Tracker::AsyncLock, OVRAnchor::TrackerConfiguration, OVRObjectPool::TaskScope`1<T>, OVRPlugin::Result, OVRResult`1<TStatus>,
@@ -1407,6 +1435,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Tracker_OVRAnchor__ConfigureAsync_d__7, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::Tracker_OVRAnchor__ConfigureAsync_d__7, __t__builder) == 0x8, "Offset mismatch!");
@@ -1427,6 +1456,7 @@ static_assert(offsetof(::GlobalNamespace::Tracker_OVRAnchor__ConfigureAsync_d__7
 
 static_assert(sizeof(::GlobalNamespace::Tracker_OVRAnchor__ConfigureAsync_d__7) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRAnchor::Tracker::AsyncLock, OVRTask`1::Awaiter<TResult>, System.Runtime.CompilerServices.AsyncVoidMethodBuilder
@@ -1481,6 +1511,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Tracker_OVRAnchor__Dispose_d__10, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::Tracker_OVRAnchor__Dispose_d__10, __t__builder) == 0x8, "Offset mismatch!");
@@ -1491,6 +1522,7 @@ static_assert(offsetof(::GlobalNamespace::Tracker_OVRAnchor__Dispose_d__10, __u_
 
 static_assert(sizeof(::GlobalNamespace::Tracker_OVRAnchor__Dispose_d__10) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRAnchor::TrackerConfiguration, OVRPlugin::Result, OVRResult`2<TValue, TStatus>, OVRTaskBuilder`1<T>, OVRTask`1::Awaiter<TResult>
@@ -1550,6 +1582,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Tracker_OVRAnchor__SetupDynamicObjectTracker_d__5, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::Tracker_OVRAnchor__SetupDynamicObjectTracker_d__5, __t__builder) == 0x8, "Offset mismatch!");
@@ -1562,6 +1595,7 @@ static_assert(offsetof(::GlobalNamespace::Tracker_OVRAnchor__SetupDynamicObjectT
 
 static_assert(sizeof(::GlobalNamespace::Tracker_OVRAnchor__SetupDynamicObjectTracker_d__5) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRAnchor::TrackerConfiguration, System.Object
 namespace GlobalNamespace {
@@ -1684,6 +1718,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRAnchor_Tracker, ____configuration) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRAnchor_Tracker, ____asyncOperationCount) == 0x14, "Offset mismatch!");
@@ -1692,6 +1727,7 @@ static_assert(offsetof(::GlobalNamespace::OVRAnchor_Tracker, ____dynamicObjectTr
 
 static_assert(sizeof(::GlobalNamespace::OVRAnchor_Tracker) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [OVRResultStatus]
 // Dependencies
@@ -1788,10 +1824,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRAnchor_SaveResult, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRAnchor_SaveResult) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [OVRResultStatus]
 // Dependencies
@@ -1872,10 +1910,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRAnchor_EraseResult, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRAnchor_EraseResult) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [OVRResultStatus]
 // Dependencies
@@ -1964,10 +2004,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRAnchor_FetchResult, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRAnchor_FetchResult) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [OVRResultStatus]
 // Dependencies
@@ -2068,10 +2110,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRAnchor_ShareResult, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRAnchor_ShareResult) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -2104,12 +2148,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRAnchor_FetchTaskData, Anchors) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRAnchor_FetchTaskData, IncrementalResultsCallback) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRAnchor_FetchTaskData) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [IsReadOnly]
 // Dependencies IOVRAnchorComponent`1<T>, System.Guid
@@ -2434,12 +2480,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRAnchor, _Handle_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRAnchor, _Uuid_k__BackingField) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRAnchor) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRAnchor, OVRObjectPool::ListScope`1<T>, OVRPlugin::Result, OVRPlugin::SpaceComponentType, OVRTaskBuilder`1<T>, OVRTask`1::Awaiter<TResult>
@@ -2518,6 +2566,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRAnchor___FetchTrackablesAsync_g__QuerySingleComponentAsync_18_0_d, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRAnchor___FetchTrackablesAsync_g__QuerySingleComponentAsync_18_0_d, __t__builder) == 0x8, "Offset mismatch!");
@@ -2538,6 +2587,7 @@ static_assert(offsetof(::GlobalNamespace::OVRAnchor___FetchTrackablesAsync_g__Qu
 
 static_assert(sizeof(::GlobalNamespace::OVRAnchor___FetchTrackablesAsync_g__QuerySingleComponentAsync_18_0_d) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Result, OVRTaskBuilder`1<T>, OVRTask`1::Awaiter<TResult>
 namespace GlobalNamespace {
@@ -2591,6 +2641,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::__c__DisplayClass6_0_OVRAnchor___FetchAnchorsAsync_g__execute_0_d, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::__c__DisplayClass6_0_OVRAnchor___FetchAnchorsAsync_g__execute_0_d, __t__builder) == 0x8, "Offset mismatch!");
@@ -2601,6 +2652,7 @@ static_assert(offsetof(::GlobalNamespace::__c__DisplayClass6_0_OVRAnchor___Fetch
 
 static_assert(sizeof(::GlobalNamespace::__c__DisplayClass6_0_OVRAnchor___FetchAnchorsAsync_g__execute_0_d) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRSpace::StorageLocation, System.Object
@@ -2689,6 +2741,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRAnchor___c__DisplayClass6_0, ___uuids) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRAnchor___c__DisplayClass6_0, ___location) == 0x18, "Offset mismatch!");
@@ -2699,6 +2752,7 @@ static_assert(offsetof(::GlobalNamespace::OVRAnchor___c__DisplayClass6_0, ___anc
 
 static_assert(sizeof(::GlobalNamespace::OVRAnchor___c__DisplayClass6_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRPlugin::Result, OVRPlugin::SpaceComponentType, OVRSpace::StorageLocation, OVRTaskBuilder`1<T>, OVRTask`1::Awaiter<TResult>
@@ -2769,6 +2823,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRAnchor__FetchAnchorsAsync_d__8, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRAnchor__FetchAnchorsAsync_d__8, __t__builder) == 0x8, "Offset mismatch!");
@@ -2787,6 +2842,7 @@ static_assert(offsetof(::GlobalNamespace::OVRAnchor__FetchAnchorsAsync_d__8, __u
 
 static_assert(sizeof(::GlobalNamespace::OVRAnchor__FetchAnchorsAsync_d__8) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRAnchor::FetchResult, OVRPlugin::Result, OVRResult`2<TValue, TStatus>, OVRTaskBuilder`1<T>, OVRTask`1::Awaiter<TResult>, System.Guid
@@ -2852,6 +2908,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRAnchor__FetchSharedAnchorsAsync_d__32, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRAnchor__FetchSharedAnchorsAsync_d__32, __t__builder) == 0x8, "Offset mismatch!");
@@ -2866,6 +2923,7 @@ static_assert(offsetof(::GlobalNamespace::OVRAnchor__FetchSharedAnchorsAsync_d__
 
 static_assert(sizeof(::GlobalNamespace::OVRAnchor__FetchSharedAnchorsAsync_d__32) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRAnchor::FetchResult, OVRPlugin::Result, OVRResult`2<TValue, TStatus>, OVRTaskBuilder`1<T>, OVRTask`1::Awaiter<TResult>, System.Guid
@@ -2934,6 +2992,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRAnchor__FetchSharedAnchorsAsync_d__33, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRAnchor__FetchSharedAnchorsAsync_d__33, __t__builder) == 0x8, "Offset mismatch!");
@@ -2950,6 +3009,7 @@ static_assert(offsetof(::GlobalNamespace::OVRAnchor__FetchSharedAnchorsAsync_d__
 
 static_assert(sizeof(::GlobalNamespace::OVRAnchor__FetchSharedAnchorsAsync_d__33) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRAnchor::FetchResult, OVRAnchor::TrackableType, OVRObjectPool::HashSetScope`1<T>, OVRObjectPool::TaskScope`1<T>, OVRPlugin::Result, OVRPlugin::SpaceComponentType, OVRResult`2<TValue,
@@ -3032,6 +3092,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRAnchor__FetchTrackablesAsync_d__18, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRAnchor__FetchTrackablesAsync_d__18, __t__builder) == 0x8, "Offset mismatch!");
@@ -3052,4 +3113,5 @@ static_assert(offsetof(::GlobalNamespace::OVRAnchor__FetchTrackablesAsync_d__18,
 
 static_assert(sizeof(::GlobalNamespace::OVRAnchor__FetchTrackablesAsync_d__18) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -72,8 +72,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::ComponentModel::WeakHashtable_WeakKeyComparer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel
 // Dependencies System.Collections.Hashtable
 namespace System::ComponentModel {
@@ -122,6 +124,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::ComponentModel::WeakHashtable) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel

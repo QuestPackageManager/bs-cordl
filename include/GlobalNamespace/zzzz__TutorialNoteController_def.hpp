@@ -90,8 +90,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::TutorialNoteController_Pool) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies NoteController
 namespace GlobalNamespace {
@@ -242,6 +244,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TutorialNoteController, ____cuttableBySaberCore) == 0x88, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TutorialNoteController, ____cuttableBySaberBeforeNote) == 0x90, "Offset mismatch!");
@@ -254,4 +257,5 @@ static_assert(offsetof(::GlobalNamespace::TutorialNoteController, ____cutAngleTo
 
 static_assert(sizeof(::GlobalNamespace::TutorialNoteController) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

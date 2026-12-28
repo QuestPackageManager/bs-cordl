@@ -63,6 +63,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::BitmapAllocator32_Page, x) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::BitmapAllocator32_Page, y) == 0x2, "Offset mismatch!");
@@ -71,6 +72,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::BitmapAllocator32_Page, f
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::BitmapAllocator32_Page) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies
 namespace UnityEngine::UIElements::UIR {
@@ -147,6 +149,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::BitmapAllocator32, m_PageHeight) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::BitmapAllocator32, m_Pages) == 0x8, "Offset mismatch!");
@@ -159,4 +162,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::BitmapAllocator32, m_Entr
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::BitmapAllocator32) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

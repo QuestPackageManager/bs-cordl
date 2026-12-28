@@ -79,6 +79,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::OnScreen::OnScreenControl_OnScreenDeviceInfo, eventPtr) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::OnScreen::OnScreenControl_OnScreenDeviceInfo, buffer) == 0x8, "Offset mismatch!");
@@ -89,6 +90,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::OnScreen::OnScreenControl_OnS
 
 static_assert(sizeof(::UnityEngine::InputSystem::OnScreen::OnScreenControl_OnScreenDeviceInfo) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::OnScreen
 // Dependencies UnityEngine.InputSystem.LowLevel.InputEventPtr, UnityEngine.InputSystem.OnScreen.OnScreenControl::OnScreenDeviceInfo, UnityEngine.InputSystem.Utilities.InlinedArray`1<TValue>,
 // UnityEngine.MonoBehaviour
@@ -222,6 +224,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::OnScreen::OnScreenControl, ___m_Control) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::OnScreen::OnScreenControl, ___m_NextControlOnDevice) == 0x28, "Offset mismatch!");
@@ -230,4 +233,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::OnScreen::OnScreenControl, __
 
 static_assert(sizeof(::UnityEngine::InputSystem::OnScreen::OnScreenControl) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::OnScreen

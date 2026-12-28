@@ -174,6 +174,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDebugHeadController, ___AllowPitchLook) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDebugHeadController, ___AllowYawLook) == 0x21, "Offset mismatch!");
@@ -194,4 +195,5 @@ static_assert(offsetof(::GlobalNamespace::OVRDebugHeadController, ___CameraRig) 
 
 static_assert(sizeof(::GlobalNamespace::OVRDebugHeadController) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

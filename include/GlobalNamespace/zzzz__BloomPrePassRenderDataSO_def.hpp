@@ -147,6 +147,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomPrePassRenderDataSO_Data, ___bloomPrePassRenderTexture) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BloomPrePassRenderDataSO_Data, ___textureToScreenRatio) == 0x18, "Offset mismatch!");
@@ -163,6 +164,7 @@ static_assert(offsetof(::GlobalNamespace::BloomPrePassRenderDataSO_Data, ___temp
 
 static_assert(sizeof(::GlobalNamespace::BloomPrePassRenderDataSO_Data) == 0xc0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies PersistentScriptableObject
 namespace GlobalNamespace {
@@ -210,8 +212,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomPrePassRenderDataSO, ___data) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BloomPrePassRenderDataSO) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

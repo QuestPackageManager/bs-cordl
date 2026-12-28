@@ -107,8 +107,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::AsyncOperations
 // Dependencies
 namespace UnityEngine::ResourceManagement::AsyncOperations {
@@ -277,6 +279,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle, m_InternalOp) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle, m_Version) == 0x8, "Offset mismatch!");
@@ -285,4 +288,5 @@ static_assert(offsetof(::UnityEngine::ResourceManagement::AsyncOperations::Async
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::AsyncOperations

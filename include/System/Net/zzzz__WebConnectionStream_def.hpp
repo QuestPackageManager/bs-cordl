@@ -285,6 +285,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebConnectionStream, ___closed) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::WebConnectionStream, ___disposed) == 0x29, "Offset mismatch!");
@@ -303,4 +304,5 @@ static_assert(offsetof(::System::Net::WebConnectionStream, ____Operation_k__Back
 
 static_assert(sizeof(::System::Net::WebConnectionStream) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

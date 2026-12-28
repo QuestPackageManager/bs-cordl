@@ -111,10 +111,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Reflection::RuntimeAssembly_UnmanagedMemoryStreamForModule, ____cordl_module) == 0x68, "Offset mismatch!");
 
 static_assert(sizeof(::System::Reflection::RuntimeAssembly_UnmanagedMemoryStreamForModule) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Reflection
 // [ComDefaultInterface(typeof(System.Runtime.InteropServices._Assembly))]
 // [ClassInterface((System.Runtime.InteropServices.ClassInterfaceType)0)]
@@ -379,6 +381,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Reflection::RuntimeAssembly, ____mono_assembly) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Reflection::RuntimeAssembly, ____evidence) == 0x18, "Offset mismatch!");
@@ -401,4 +404,5 @@ static_assert(offsetof(::System::Reflection::RuntimeAssembly, ___assemblyName) =
 
 static_assert(sizeof(::System::Reflection::RuntimeAssembly) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Reflection

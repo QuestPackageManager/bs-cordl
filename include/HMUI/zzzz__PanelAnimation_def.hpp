@@ -279,6 +279,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::PanelAnimation__AnimationCoroutine_d__1, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::PanelAnimation__AnimationCoroutine_d__1, _____2__current) == 0x18, "Offset mismatch!");
@@ -307,6 +308,7 @@ static_assert(offsetof(::HMUI::PanelAnimation__AnimationCoroutine_d__1, ____elap
 
 static_assert(sizeof(::HMUI::PanelAnimation__AnimationCoroutine_d__1) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies UnityEngine.MonoBehaviour
 namespace HMUI {
@@ -354,6 +356,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::HMUI::PanelAnimation) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

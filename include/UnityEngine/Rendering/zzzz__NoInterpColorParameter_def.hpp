@@ -90,6 +90,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::NoInterpColorParameter, ___hdr) == 0x24, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::NoInterpColorParameter, ___showAlpha) == 0x25, "Offset mismatch!");
@@ -98,4 +99,5 @@ static_assert(offsetof(::UnityEngine::Rendering::NoInterpColorParameter, ___show
 
 static_assert(sizeof(::UnityEngine::Rendering::NoInterpColorParameter) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

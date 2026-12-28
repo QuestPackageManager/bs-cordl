@@ -90,6 +90,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Analytics::Gameplay::SegmentState, ___Type) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Analytics::Gameplay::SegmentState, ___Settings) == 0x18, "Offset mismatch!");
@@ -98,4 +99,5 @@ static_assert(offsetof(::BeatSaber::Analytics::Gameplay::SegmentState, ___SeqNum
 
 static_assert(sizeof(::BeatSaber::Analytics::Gameplay::SegmentState) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Analytics::Gameplay

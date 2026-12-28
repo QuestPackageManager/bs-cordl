@@ -72,12 +72,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshGenerationDeferrer_CallbackInfo, callback) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshGenerationDeferrer_CallbackInfo, userData) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::MeshGenerationDeferrer_CallbackInfo) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies System.Object
 namespace UnityEngine::UIElements::UIR {
@@ -265,6 +267,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshGenerationDeferrer, ___m_Fork) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshGenerationDeferrer, ___m_WorkThenFork) == 0x18, "Offset mismatch!");
@@ -285,4 +288,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::MeshGenerationDeferrer, _
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::MeshGenerationDeferrer) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

@@ -64,6 +64,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::VertexPath_Vertex, position) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::VertexPath_Vertex, tangent) == 0xc, "Offset mismatch!");
@@ -72,6 +73,7 @@ static_assert(offsetof(::GlobalNamespace::VertexPath_Vertex, normal) == 0x18, "O
 
 static_assert(sizeof(::GlobalNamespace::VertexPath_Vertex) == 0x24, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object, UnityEngine.Vector3, VertexPath::Vertex
 namespace GlobalNamespace {
@@ -199,6 +201,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::VertexPath, ___vertexCount) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::VertexPath, ____localVertices) == 0x18, "Offset mismatch!");
@@ -211,4 +214,5 @@ static_assert(offsetof(::GlobalNamespace::VertexPath, ____anchorVertexMap) == 0x
 
 static_assert(sizeof(::GlobalNamespace::VertexPath) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

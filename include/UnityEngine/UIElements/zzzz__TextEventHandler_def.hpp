@@ -286,6 +286,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TextEventHandler, ___m_TextElement) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TextEventHandler, ___m_LinkTagOnPointerDown) == 0x18, "Offset mismatch!");
@@ -314,4 +315,5 @@ static_assert(offsetof(::UnityEngine::UIElements::TextEventHandler, ___hasATag) 
 
 static_assert(sizeof(::UnityEngine::UIElements::TextEventHandler) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

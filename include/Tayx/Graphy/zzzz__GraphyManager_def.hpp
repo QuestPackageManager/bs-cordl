@@ -150,10 +150,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::GraphyManager_Mode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Tayx::Graphy::GraphyManager_Mode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy
 // Dependencies
 namespace Tayx::Graphy {
@@ -213,10 +215,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::GraphyManager_ModuleType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Tayx::Graphy::GraphyManager_ModuleType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy
 // Dependencies
 namespace Tayx::Graphy {
@@ -280,10 +284,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::GraphyManager_ModuleState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Tayx::Graphy::GraphyManager_ModuleState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy
 // Dependencies
 namespace Tayx::Graphy {
@@ -347,10 +353,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::GraphyManager_ModulePosition, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Tayx::Graphy::GraphyManager_ModulePosition) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy
 // Dependencies
 namespace Tayx::Graphy {
@@ -406,10 +414,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::GraphyManager_LookForAudioListener, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Tayx::Graphy::GraphyManager_LookForAudioListener) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy
 // Dependencies
 namespace Tayx::Graphy {
@@ -501,10 +511,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::GraphyManager_ModulePreset, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Tayx::Graphy::GraphyManager_ModulePreset) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy
 // Dependencies Tayx.Graphy.GraphyManager::LookForAudioListener, Tayx.Graphy.GraphyManager::Mode, Tayx.Graphy.GraphyManager::ModulePosition, Tayx.Graphy.GraphyManager::ModulePreset,
 // Tayx.Graphy.GraphyManager::ModuleState, Tayx.Graphy.Utils.G_Singleton`1<T>, UnityEngine.Color, UnityEngine.FFTWindow, UnityEngine.InputSystem.Key
@@ -1505,6 +1517,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::GraphyManager, ___m_graphyMode) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Tayx::Graphy::GraphyManager, ___m_enableOnStartup) == 0x24, "Offset mismatch!");
@@ -1603,4 +1616,5 @@ static_assert(offsetof(::Tayx::Graphy::GraphyManager, ___m_modulePresetState) ==
 
 static_assert(sizeof(::Tayx::Graphy::GraphyManager) == 0x150, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy

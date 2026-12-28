@@ -119,6 +119,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DecalEntityManager_CombinedChunks, entityChunk) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DecalEntityManager_CombinedChunks, cachedChunk) == 0x8, "Offset mismatch!");
@@ -133,6 +134,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::DecalEntityManager_C
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::DecalEntityManager_CombinedChunks) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -184,8 +186,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::DecalEntityManager___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object
 namespace UnityEngine::Rendering::Universal {
@@ -437,6 +441,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DecalEntityManager, ___entityChunks) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DecalEntityManager, ___cachedChunks) == 0x18, "Offset mismatch!");
@@ -467,4 +472,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::DecalEntityManager, 
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::DecalEntityManager) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

@@ -88,6 +88,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Hierarchy::HierarchyNodeTypeHandlerBaseEnumerable_Enumerator, m_Handlers) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Hierarchy::HierarchyNodeTypeHandlerBaseEnumerable_Enumerator, m_Count) == 0x8, "Offset mismatch!");
@@ -96,6 +97,7 @@ static_assert(offsetof(::Unity::Hierarchy::HierarchyNodeTypeHandlerBaseEnumerabl
 
 static_assert(sizeof(::Unity::Hierarchy::HierarchyNodeTypeHandlerBaseEnumerable_Enumerator) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Hierarchy
 // [IsReadOnly]
 // Dependencies
@@ -132,8 +134,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Hierarchy::HierarchyNodeTypeHandlerBaseEnumerable, m_Hierarchy) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Hierarchy::HierarchyNodeTypeHandlerBaseEnumerable) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Hierarchy

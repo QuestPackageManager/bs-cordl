@@ -82,10 +82,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::Utility::VFXEnabledBinder_Check, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::VFX::Utility::VFXEnabledBinder_Check) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX::Utility
 // [AddComponentMenu("VFX/Property Binders/Enabled Binder")]
 // [VFXBinder("GameObject/Enabled")]
@@ -179,6 +181,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::Utility::VFXEnabledBinder, ___check) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::VFX::Utility::VFXEnabledBinder, ___m_Property) == 0x30, "Offset mismatch!");
@@ -187,4 +190,5 @@ static_assert(offsetof(::UnityEngine::VFX::Utility::VFXEnabledBinder, ___Target)
 
 static_assert(sizeof(::UnityEngine::VFX::Utility::VFXEnabledBinder) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX::Utility

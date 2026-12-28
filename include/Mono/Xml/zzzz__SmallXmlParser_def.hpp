@@ -227,12 +227,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Xml::SmallXmlParser_AttrListImpl, ___attrNames) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Xml::SmallXmlParser_AttrListImpl, ___attrValues) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Xml::SmallXmlParser_AttrListImpl) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Xml
 // Dependencies System.Object
 namespace Mono::Xml {
@@ -482,6 +484,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Xml::SmallXmlParser, ___handler) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Xml::SmallXmlParser, ___reader) == 0x18, "Offset mismatch!");
@@ -508,4 +511,5 @@ static_assert(offsetof(::Mono::Xml::SmallXmlParser, ___resetColumn) == 0x60, "Of
 
 static_assert(sizeof(::Mono::Xml::SmallXmlParser) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Xml

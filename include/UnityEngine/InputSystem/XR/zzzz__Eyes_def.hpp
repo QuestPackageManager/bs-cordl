@@ -126,6 +126,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::XR::Eyes, m_LeftEyePosition) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::XR::Eyes, m_LeftEyeRotation) == 0xc, "Offset mismatch!");
@@ -142,4 +143,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::XR::Eyes, m_RightEyeOpenAmoun
 
 static_assert(sizeof(::UnityEngine::InputSystem::XR::Eyes) == 0x4c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::XR

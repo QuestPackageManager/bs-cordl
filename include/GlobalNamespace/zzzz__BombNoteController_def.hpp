@@ -74,8 +74,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::BombNoteController_Pool) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies NoteController
 namespace GlobalNamespace {
@@ -164,10 +166,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BombNoteController, ____cuttableBySaber) == 0x88, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BombNoteController, ____wrapperGO) == 0x90, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BombNoteController) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

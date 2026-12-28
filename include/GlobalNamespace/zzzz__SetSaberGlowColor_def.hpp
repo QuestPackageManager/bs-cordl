@@ -96,12 +96,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SetSaberGlowColor_PropertyTintColorPair, ___tintColor) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SetSaberGlowColor_PropertyTintColorPair, ___property) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::SetSaberGlowColor_PropertyTintColorPair) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/SetSaberGlowColor")]
 // [DisallowMultipleComponent]
@@ -230,6 +232,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SetSaberGlowColor, ____saberTypeObject) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SetSaberGlowColor, ____meshRenderer) == 0x28, "Offset mismatch!");
@@ -244,4 +247,5 @@ static_assert(offsetof(::GlobalNamespace::SetSaberGlowColor, ____saberType) == 0
 
 static_assert(sizeof(::GlobalNamespace::SetSaberGlowColor) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -78,10 +78,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::HowToPlayViewController_HowToPlayOptions, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::HowToPlayViewController_HowToPlayOptions) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies HMUI.ViewController
 namespace GlobalNamespace {
@@ -178,6 +180,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::HowToPlayViewController, ____tutorialButton) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::HowToPlayViewController, ____creditsButton) == 0x80, "Offset mismatch!");
@@ -186,4 +189,5 @@ static_assert(offsetof(::GlobalNamespace::HowToPlayViewController, ___didFinishE
 
 static_assert(sizeof(::GlobalNamespace::HowToPlayViewController) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

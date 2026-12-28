@@ -198,8 +198,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::ModestTree::Util::UnityUtil___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace ModestTree::Util
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -373,6 +375,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::ModestTree::Util::UnityUtil__GetDirectChildren_d__21, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::ModestTree::Util::UnityUtil__GetDirectChildren_d__21, _____2__current) == 0x18, "Offset mismatch!");
@@ -387,6 +390,7 @@ static_assert(offsetof(::ModestTree::Util::UnityUtil__GetDirectChildren_d__21, _
 
 static_assert(sizeof(::ModestTree::Util::UnityUtil__GetDirectChildren_d__21) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace ModestTree::Util
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -560,6 +564,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::ModestTree::Util::UnityUtil__GetDirectChildrenAndSelf_d__20, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::ModestTree::Util::UnityUtil__GetDirectChildrenAndSelf_d__20, _____2__current) == 0x18, "Offset mismatch!");
@@ -574,6 +579,7 @@ static_assert(offsetof(::ModestTree::Util::UnityUtil__GetDirectChildrenAndSelf_d
 
 static_assert(sizeof(::ModestTree::Util::UnityUtil__GetDirectChildrenAndSelf_d__20) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace ModestTree::Util
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -747,6 +753,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::ModestTree::Util::UnityUtil__GetParents_d__16, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::ModestTree::Util::UnityUtil__GetParents_d__16, _____2__current) == 0x18, "Offset mismatch!");
@@ -761,6 +768,7 @@ static_assert(offsetof(::ModestTree::Util::UnityUtil__GetParents_d__16, _____7__
 
 static_assert(sizeof(::ModestTree::Util::UnityUtil__GetParents_d__16) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace ModestTree::Util
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -934,6 +942,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::ModestTree::Util::UnityUtil__GetParentsAndSelf_d__17, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::ModestTree::Util::UnityUtil__GetParentsAndSelf_d__17, _____2__current) == 0x18, "Offset mismatch!");
@@ -948,6 +957,7 @@ static_assert(offsetof(::ModestTree::Util::UnityUtil__GetParentsAndSelf_d__17, _
 
 static_assert(sizeof(::ModestTree::Util::UnityUtil__GetParentsAndSelf_d__17) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace ModestTree::Util
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.SceneManagement.Scene
@@ -1094,6 +1104,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::ModestTree::Util::UnityUtil__get_AllScenes_d__1, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::ModestTree::Util::UnityUtil__get_AllScenes_d__1, _____2__current) == 0x14, "Offset mismatch!");
@@ -1104,6 +1115,7 @@ static_assert(offsetof(::ModestTree::Util::UnityUtil__get_AllScenes_d__1, ____i_
 
 static_assert(sizeof(::ModestTree::Util::UnityUtil__get_AllScenes_d__1) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace ModestTree::Util
 // Dependencies System.Object
 namespace ModestTree::Util {
@@ -1200,6 +1212,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::ModestTree::Util::UnityUtil) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace ModestTree::Util

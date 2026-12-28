@@ -121,10 +121,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::TimelinePlayable_TrackCacheManager, trackCache) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Timeline::TimelinePlayable_TrackCacheManager) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // Dependencies Unity.Profiling.ProfilerMarker, UnityEngine.Playables.PlayableBehaviour
 namespace UnityEngine::Timeline {
@@ -389,6 +391,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::TimelinePlayable, ___m_IntervalTree) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Timeline::TimelinePlayable, ___m_ActiveClips) == 0x18, "Offset mismatch!");
@@ -411,4 +414,5 @@ static_assert(offsetof(::UnityEngine::Timeline::TimelinePlayable, ___m_ActiveTra
 
 static_assert(sizeof(::UnityEngine::Timeline::TimelinePlayable) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline

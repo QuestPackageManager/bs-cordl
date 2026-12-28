@@ -229,6 +229,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::Audio::G_AudioGraph, ___m_imageGraph) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Tayx::Graphy::Audio::G_AudioGraph, ___m_imageGraphHighestValues) == 0x28, "Offset mismatch!");
@@ -255,4 +256,5 @@ static_assert(offsetof(::Tayx::Graphy::Audio::G_AudioGraph, ___m_graphArrayHighe
 
 static_assert(sizeof(::Tayx::Graphy::Audio::G_AudioGraph) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy::Audio

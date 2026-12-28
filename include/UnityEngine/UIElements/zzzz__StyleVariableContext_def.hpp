@@ -56,10 +56,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StyleVariableContext___c__DisplayClass7_0, hash) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::StyleVariableContext___c__DisplayClass7_0) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule" })]
 // Dependencies System.Object
@@ -175,6 +177,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StyleVariableContext, ___m_VariableHash) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::StyleVariableContext, ___m_Variables) == 0x18, "Offset mismatch!");
@@ -185,4 +188,5 @@ static_assert(offsetof(::UnityEngine::UIElements::StyleVariableContext, ___m_Uns
 
 static_assert(sizeof(::UnityEngine::UIElements::StyleVariableContext) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

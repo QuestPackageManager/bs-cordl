@@ -134,6 +134,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapSaveDataVersion3::SliderData, ___mu) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::BeatmapSaveDataVersion3::SliderData, ___tmu) == 0x34, "Offset mismatch!");
@@ -144,4 +145,5 @@ static_assert(offsetof(::BeatmapSaveDataVersion3::SliderData, ___m) == 0x3c, "Of
 
 static_assert(sizeof(::BeatmapSaveDataVersion3::SliderData) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapSaveDataVersion3

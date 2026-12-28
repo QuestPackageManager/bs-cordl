@@ -74,6 +74,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::RenderTargetBufferSystem_SwapBuffer, rtMSAA) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::RenderTargetBufferSystem_SwapBuffer, rtResolve) == 0x8, "Offset mismatch!");
@@ -84,6 +85,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::RenderTarg
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::RenderTargetBufferSystem_SwapBuffer) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // Dependencies System.Object, UnityEngine.FilterMode, UnityEngine.RenderTextureDescriptor, UnityEngine.Rendering.Universal.Internal.RenderTargetBufferSystem::SwapBuffer
 namespace UnityEngine::Rendering::Universal::Internal {
@@ -221,6 +223,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::RenderTargetBufferSystem, ___m_A) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::RenderTargetBufferSystem, ___m_B) == 0x30, "Offset mismatch!");
@@ -231,4 +234,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::RenderTarg
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::RenderTargetBufferSystem) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal

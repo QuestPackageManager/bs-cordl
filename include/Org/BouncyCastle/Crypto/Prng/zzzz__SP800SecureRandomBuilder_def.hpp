@@ -155,6 +155,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Prng::SP800SecureRandomBuilder_HashDrbgProvider, ___mDigest) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Prng::SP800SecureRandomBuilder_HashDrbgProvider, ___mNonce) == 0x18, "Offset mismatch!");
@@ -165,6 +166,7 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Prng::SP800SecureRandomBuild
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Prng::SP800SecureRandomBuilder_HashDrbgProvider) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Prng
 // Dependencies System.Object
 namespace Org::BouncyCastle::Crypto::Prng {
@@ -256,6 +258,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Prng::SP800SecureRandomBuilder_HMacDrbgProvider, ___mHMac) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Prng::SP800SecureRandomBuilder_HMacDrbgProvider, ___mNonce) == 0x18, "Offset mismatch!");
@@ -266,6 +269,7 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Prng::SP800SecureRandomBuild
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Prng::SP800SecureRandomBuilder_HMacDrbgProvider) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Prng
 // Dependencies System.Object
 namespace Org::BouncyCastle::Crypto::Prng {
@@ -369,6 +373,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Prng::SP800SecureRandomBuilder_CtrDrbgProvider, ___mBlockCipher) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Prng::SP800SecureRandomBuilder_CtrDrbgProvider, ___mKeySizeInBits) == 0x18, "Offset mismatch!");
@@ -381,6 +386,7 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Prng::SP800SecureRandomBuild
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Prng::SP800SecureRandomBuilder_CtrDrbgProvider) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Prng
 // Dependencies System.Object
 namespace Org::BouncyCastle::Crypto::Prng {
@@ -509,6 +515,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Prng::SP800SecureRandomBuilder, ___mRandom) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Prng::SP800SecureRandomBuilder, ___mEntropySourceProvider) == 0x18, "Offset mismatch!");
@@ -521,4 +528,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Prng::SP800SecureRandomBuild
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Prng::SP800SecureRandomBuilder) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Prng

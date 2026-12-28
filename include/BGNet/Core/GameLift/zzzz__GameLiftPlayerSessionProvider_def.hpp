@@ -243,8 +243,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGNet::Core::GameLift
 // [CompilerGenerated]
 // Dependencies AuthenticationToken::PlatformType, BGNet.Core.GameLift.GetMultiplayerInstanceResponse, BeatmapLevelSelectionMask, GameplayServerConfiguration, System.Nullable`1<T>,
@@ -371,6 +373,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__GetGameLiftPlayerSessionInfo_d__23, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__GetGameLiftPlayerSessionInfo_d__23, __t__builder) == 0x8, "Offset mismatch!");
@@ -415,6 +418,7 @@ static_assert(offsetof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__G
 
 static_assert(sizeof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__GetGameLiftPlayerSessionInfo_d__23) == 0x118, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGNet::Core::GameLift
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -470,6 +474,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__GetMultiplayerStatusData_d__21, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__GetMultiplayerStatusData_d__21, __t__builder) == 0x8, "Offset mismatch!");
@@ -480,6 +485,7 @@ static_assert(offsetof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__G
 
 static_assert(sizeof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__GetMultiplayerStatusData_d__21) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGNet::Core::GameLift
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -536,6 +542,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__PingAllAwsGameLiftRegions_d__24, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__PingAllAwsGameLiftRegions_d__24, __t__builder) == 0x8, "Offset mismatch!");
@@ -546,6 +553,7 @@ static_assert(offsetof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__P
 
 static_assert(sizeof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__PingAllAwsGameLiftRegions_d__24) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGNet::Core::GameLift
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -602,6 +610,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__PingAllAwsGameLiftRegionsUsingGameLiftUdpPingBeacons_d__28, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__PingAllAwsGameLiftRegionsUsingGameLiftUdpPingBeacons_d__28, __t__builder) == 0x8, "Offset mismatch!");
@@ -612,6 +621,7 @@ static_assert(offsetof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__P
 
 static_assert(sizeof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__PingAllAwsGameLiftRegionsUsingGameLiftUdpPingBeacons_d__28) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGNet::Core::GameLift
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>, System.ValueTuple`2<T1, T2>
@@ -668,6 +678,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__PingRegionAsync_d__26, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__PingRegionAsync_d__26, __t__builder) == 0x8, "Offset mismatch!");
@@ -678,6 +689,7 @@ static_assert(offsetof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__P
 
 static_assert(sizeof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__PingRegionAsync_d__26) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGNet::Core::GameLift
 // [CompilerGenerated]
 // Dependencies System.Net.Sockets.UdpReceiveResult, System.Nullable`1<T>, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>,
@@ -756,6 +768,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__PingRegionUsingGameLiftUdpPingBeaconAsync_d__29, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__PingRegionUsingGameLiftUdpPingBeaconAsync_d__29, __t__builder) == 0x8, "Offset mismatch!");
@@ -776,6 +789,7 @@ static_assert(offsetof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__P
 
 static_assert(sizeof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider__PingRegionUsingGameLiftUdpPingBeaconAsync_d__29) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGNet::Core::GameLift
 // Dependencies System.Object
 namespace BGNet::Core::GameLift {
@@ -1062,6 +1076,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider, ____udpPingEndpoints) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider, ____udpPingClients) == 0x18, "Offset mismatch!");
@@ -1086,4 +1101,5 @@ static_assert(offsetof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider, _
 
 static_assert(sizeof(::BGNet::Core::GameLift::GameLiftPlayerSessionProvider) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGNet::Core::GameLift

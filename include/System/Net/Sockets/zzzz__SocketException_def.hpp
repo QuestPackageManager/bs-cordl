@@ -109,8 +109,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Sockets::SocketException, ___m_EndPoint) == 0x90, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::Sockets::SocketException) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Sockets

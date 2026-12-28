@@ -124,6 +124,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::LongList, ___m_values) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Serialization::LongList, ___m_count) == 0x18, "Offset mismatch!");
@@ -134,4 +135,5 @@ static_assert(offsetof(::System::Runtime::Serialization::LongList, ___m_currentI
 
 static_assert(sizeof(::System::Runtime::Serialization::LongList) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization

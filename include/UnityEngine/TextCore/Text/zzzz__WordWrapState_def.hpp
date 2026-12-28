@@ -325,6 +325,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::Text::WordWrapState, previousWordBreak) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::Text::WordWrapState, totalCharacterCount) == 0x4, "Offset mismatch!");
@@ -457,4 +458,5 @@ static_assert(offsetof(::UnityEngine::TextCore::Text::WordWrapState, fxRotation)
 
 static_assert(sizeof(::UnityEngine::TextCore::Text::WordWrapState) == 0x398, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::Text

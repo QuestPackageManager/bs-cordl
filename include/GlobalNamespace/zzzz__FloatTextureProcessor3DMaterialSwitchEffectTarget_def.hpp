@@ -135,6 +135,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FloatTextureProcessor3DMaterialSwitchEffectTarget, ____materialArray) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FloatTextureProcessor3DMaterialSwitchEffectTarget, ____valueBounds) == 0x28, "Offset mismatch!");
@@ -147,4 +148,5 @@ static_assert(offsetof(::GlobalNamespace::FloatTextureProcessor3DMaterialSwitchE
 
 static_assert(sizeof(::GlobalNamespace::FloatTextureProcessor3DMaterialSwitchEffectTarget) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

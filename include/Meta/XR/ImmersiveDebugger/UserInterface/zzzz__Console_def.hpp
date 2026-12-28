@@ -130,10 +130,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::Console___c__DisplayClass47_0, ___logEntry) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::UserInterface::Console___c__DisplayClass47_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::UserInterface
 // [DefaultExecutionOrder(1)]
 // Dependencies Meta.XR.ImmersiveDebugger.UserInterface.DebugPanel, UnityEngine.Vector3
@@ -593,6 +595,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::Console, ____Dirty_k__BackingField) == 0xe0, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::Console, ____scrollView) == 0xe8, "Offset mismatch!");
@@ -643,4 +646,5 @@ static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::Console, __
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::UserInterface::Console) == 0x198, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::UserInterface

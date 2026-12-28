@@ -112,6 +112,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::VRUIControls::ButtonState, ____button) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::VRUIControls::ButtonState, ____eventData) == 0x18, "Offset mismatch!");
@@ -120,4 +121,5 @@ static_assert(offsetof(::VRUIControls::ButtonState, ____pressedValue) == 0x20, "
 
 static_assert(sizeof(::VRUIControls::ButtonState) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace VRUIControls

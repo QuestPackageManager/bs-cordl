@@ -73,8 +73,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::BeatLine_Pool) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies LightWithIdMonoBehaviour, UnityEngine.Color
 namespace GlobalNamespace {
@@ -247,6 +249,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatLine, ____tubeBloomPrePassLight) == 0x40, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatLine, ____arriveFadeCurve) == 0x48, "Offset mismatch!");
@@ -267,4 +270,5 @@ static_assert(offsetof(::GlobalNamespace::BeatLine, ____rotation) == 0x80, "Offs
 
 static_assert(sizeof(::GlobalNamespace::BeatLine) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

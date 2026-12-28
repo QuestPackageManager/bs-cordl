@@ -137,6 +137,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ParticleSystemLightWithIds, ____particleSystem) == 0x50, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ParticleSystemLightWithIds, ____setOnlyOnce) == 0x58, "Offset mismatch!");
@@ -151,4 +152,5 @@ static_assert(offsetof(::GlobalNamespace::ParticleSystemLightWithIds, ____partic
 
 static_assert(sizeof(::GlobalNamespace::ParticleSystemLightWithIds) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

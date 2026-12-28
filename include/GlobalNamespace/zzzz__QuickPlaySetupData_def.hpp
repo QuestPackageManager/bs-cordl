@@ -106,12 +106,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::QuickPlaySongPacksOverride_QuickPlaySetupData_LocalizedCustomPackName, ___language) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::QuickPlaySongPacksOverride_QuickPlaySetupData_LocalizedCustomPackName, ___packName) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::QuickPlaySongPacksOverride_QuickPlaySetupData_LocalizedCustomPackName) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies QuickPlaySetupData::QuickPlaySongPacksOverride::LocalizedCustomPackName, System.Object
 namespace GlobalNamespace {
@@ -195,6 +197,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::QuickPlaySongPacksOverride_QuickPlaySetupData_LocalizedCustomPack, ___serializedName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::QuickPlaySongPacksOverride_QuickPlaySetupData_LocalizedCustomPack, ___order) == 0x18, "Offset mismatch!");
@@ -205,6 +208,7 @@ static_assert(offsetof(::GlobalNamespace::QuickPlaySongPacksOverride_QuickPlaySe
 
 static_assert(sizeof(::GlobalNamespace::QuickPlaySongPacksOverride_QuickPlaySetupData_LocalizedCustomPack) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -262,12 +266,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::QuickPlaySongPacksOverride_QuickPlaySetupData_PredefinedPack, ___order) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::QuickPlaySongPacksOverride_QuickPlaySetupData_PredefinedPack, ___packId) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::QuickPlaySongPacksOverride_QuickPlaySetupData_PredefinedPack) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -335,12 +341,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::QuickPlaySetupData_QuickPlaySongPacksOverride, ___predefinedPackIds) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::QuickPlaySetupData_QuickPlaySongPacksOverride, ___localizedCustomPacks) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::QuickPlaySetupData_QuickPlaySongPacksOverride) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Preserve]
 // Dependencies System.Object
@@ -395,8 +403,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::QuickPlaySetupData, ___quickPlayAvailablePacksOverride) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::QuickPlaySetupData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

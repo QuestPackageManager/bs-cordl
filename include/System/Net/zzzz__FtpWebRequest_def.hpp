@@ -180,10 +180,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::FtpWebRequest_RequestStage, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::FtpWebRequest_RequestStage) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter
@@ -242,6 +244,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::FtpWebRequest__CreateConnectionAsync_d__86, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::FtpWebRequest__CreateConnectionAsync_d__86, __t__builder) == 0x8, "Offset mismatch!");
@@ -254,6 +257,7 @@ static_assert(offsetof(::System::Net::FtpWebRequest__CreateConnectionAsync_d__86
 
 static_assert(sizeof(::System::Net::FtpWebRequest__CreateConnectionAsync_d__86) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -305,8 +309,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::FtpWebRequest___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.DateTime, System.Net.FtpWebRequest::RequestStage, System.Net.WebRequest
 namespace System::Net {
@@ -951,6 +957,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::FtpWebRequest, ____syncObject) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::FtpWebRequest, ____authInfo) == 0x40, "Offset mismatch!");
@@ -1019,4 +1026,5 @@ static_assert(offsetof(::System::Net::FtpWebRequest, ____requestCompleteAsyncRes
 
 static_assert(sizeof(::System::Net::FtpWebRequest) == 0x110, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

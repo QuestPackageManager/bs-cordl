@@ -79,8 +79,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Internal::Cryptography::OidLookup___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Internal::Cryptography
 // Dependencies System.Object
 namespace Internal::Cryptography {
@@ -163,6 +165,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Internal::Cryptography::OidLookup) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Internal::Cryptography

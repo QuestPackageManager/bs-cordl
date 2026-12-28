@@ -106,6 +106,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeBrickPool_BrickChunkAlloc, x) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeBrickPool_BrickChunkAlloc, y) == 0x4, "Offset mismatch!");
@@ -114,6 +115,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeBrickPool_BrickChunkAlloc,
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeBrickPool_BrickChunkAlloc) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -195,6 +197,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeBrickPool_DataLocation, TexL0_L1rx) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeBrickPool_DataLocation, TexL1_G_ry) == 0x8, "Offset mismatch!");
@@ -225,6 +228,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeBrickPool_DataLocation, de
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeBrickPool_DataLocation) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.Rendering.LocalKeyword, UnityEngine.Rendering.ProbeBrickPool::BrickChunkAlloc, UnityEngine.Rendering.ProbeBrickPool::DataLocation,
 // UnityEngine.Rendering.ProbeVolumeSHBands
@@ -677,6 +681,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeBrickPool, ____estimatedVMemCost_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeBrickPool, ___m_Pool) == 0x18, "Offset mismatch!");
@@ -701,4 +706,5 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeBrickPool, ___m_ContainsSk
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeBrickPool) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

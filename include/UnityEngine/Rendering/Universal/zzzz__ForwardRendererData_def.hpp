@@ -239,6 +239,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ForwardRendererData_ShaderResources, ___blitPS) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ForwardRendererData_ShaderResources, ___copyDepthPS) == 0x18, "Offset mismatch!");
@@ -265,6 +266,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::ForwardRendererData_
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::ForwardRendererData_ShaderResources) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [Obsolete("ForwardRendererData has been deprecated #from(2021.2) #breakingFrom(2021.2) (UnityUpgradable) -> UniversalRendererData", true)]
 // [ReloadGroup]
@@ -511,6 +513,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ForwardRendererData, ___shaders) == 0x48, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ForwardRendererData, ___postProcessData) == 0x50, "Offset mismatch!");
@@ -537,4 +540,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::ForwardRendererData,
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::ForwardRendererData) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

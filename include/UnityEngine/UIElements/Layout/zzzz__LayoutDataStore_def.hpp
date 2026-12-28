@@ -84,10 +84,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutDataStore_Chunk, Buffer) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::Layout::LayoutDataStore_Chunk) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Layout
 // Dependencies Unity.Collections.MemoryLabel
 namespace UnityEngine::UIElements::Layout {
@@ -149,6 +151,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutDataStore_ComponentDataStore, MemoryLabel) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutDataStore_ComponentDataStore, Size) == 0x10, "Offset mismatch!");
@@ -161,6 +164,7 @@ static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutDataStore_Compon
 
 static_assert(sizeof(::UnityEngine::UIElements::Layout::LayoutDataStore_ComponentDataStore) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Layout
 // Dependencies
 namespace UnityEngine::UIElements::Layout {
@@ -205,6 +209,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutDataStore_Data, Capacity) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutDataStore_Data, NextFreeIndex) == 0x4, "Offset mismatch!");
@@ -217,6 +222,7 @@ static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutDataStore_Data, 
 
 static_assert(sizeof(::UnityEngine::UIElements::Layout::LayoutDataStore_Data) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Layout
 // Dependencies Unity.Collections.MemoryLabel
 namespace UnityEngine::UIElements::Layout {
@@ -312,10 +318,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutDataStore, m_MemoryLabel) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutDataStore, m_Data) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::Layout::LayoutDataStore) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Layout

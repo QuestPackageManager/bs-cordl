@@ -105,10 +105,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::CultureInfoConverter_CultureComparer, ____converter) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::ComponentModel::CultureInfoConverter_CultureComparer) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel
 // Dependencies System.Object
 namespace System::ComponentModel {
@@ -150,8 +152,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::ComponentModel::CultureInfoConverter_CultureInfoMapper) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel
 // Dependencies System.ComponentModel.TypeConverter
 namespace System::ComponentModel {
@@ -234,8 +238,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::CultureInfoConverter, ____values) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::ComponentModel::CultureInfoConverter) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel

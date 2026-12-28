@@ -164,6 +164,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Ice::FloorLightStreakTileEffect_Element, ___didMoveToNextTile) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Ice::FloorLightStreakTileEffect_Element, ____currentTileY) == 0x18, "Offset mismatch!");
@@ -178,6 +179,7 @@ static_assert(offsetof(::Ice::FloorLightStreakTileEffect_Element, ____color) == 
 
 static_assert(sizeof(::Ice::FloorLightStreakTileEffect_Element) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Ice
 // Dependencies AbstractPoolContainer
 namespace Ice {
@@ -289,6 +291,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Ice::FloorLightStreakTileEffect, ____stayOnTileDuration) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Ice::FloorLightStreakTileEffect, ____floorLightTilesGrid) == 0x28, "Offset mismatch!");
@@ -299,4 +302,5 @@ static_assert(offsetof(::Ice::FloorLightStreakTileEffect, ____elementsPool) == 0
 
 static_assert(sizeof(::Ice::FloorLightStreakTileEffect) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Ice

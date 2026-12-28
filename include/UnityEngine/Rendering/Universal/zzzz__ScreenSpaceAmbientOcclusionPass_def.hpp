@@ -160,10 +160,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOcclusionPass_BlurTypes, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOcclusionPass_BlurTypes) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies
 namespace UnityEngine::Rendering::Universal {
@@ -247,10 +249,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOcclusionPass_ShaderPasses, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOcclusionPass_ShaderPasses) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies UnityEngine.Vector4
 namespace UnityEngine::Rendering::Universal {
@@ -320,6 +324,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOcclusionPass_SSAOMaterialParams, orthographicCamera) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOcclusionPass_SSAOMaterialParams, aoBlueNoise) == 0x1, "Offset mismatch!");
@@ -344,6 +349,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOc
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOcclusionPass_SSAOMaterialParams) == 0x1c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.TextureHandle, UnityEngine.Rendering.Universal.ScreenSpaceAmbientOcclusionSettings::BlurQualityOptions
 namespace UnityEngine::Rendering::Universal {
@@ -499,6 +505,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOcclusionPass_SSAOPassData, ___afterOpaque) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOcclusionPass_SSAOPassData, ___BlurQuality) == 0x14, "Offset mismatch!");
@@ -521,6 +528,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOc
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOcclusionPass_SSAOPassData) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -578,8 +586,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOcclusionPass___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies UnityEngine.Matrix4x4, UnityEngine.RenderTextureDescriptor, UnityEngine.Rendering.Universal.ScreenSpaceAmbientOcclusionPass::BlurTypes,
 // UnityEngine.Rendering.Universal.ScreenSpaceAmbientOcclusionPass::SSAOMaterialParams, UnityEngine.Rendering.Universal.ScriptableRenderPass, UnityEngine.Texture2D, UnityEngine.Vector4
@@ -915,6 +925,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOcclusionPass, ___m_SupportsR8RenderTextureFormat) == 0x5c, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOcclusionPass, ___m_BlueNoiseTextureIndex) == 0x60, "Offset mismatch!");
@@ -945,4 +956,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOc
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOcclusionPass) == 0x110, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

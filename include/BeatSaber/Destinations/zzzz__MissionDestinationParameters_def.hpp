@@ -63,8 +63,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Destinations::MissionDestinationParameters, ___objectives) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Destinations::MissionDestinationParameters) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Destinations

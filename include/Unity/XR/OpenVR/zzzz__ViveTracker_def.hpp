@@ -101,10 +101,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::XR::OpenVR::ViveTracker, ____deviceVelocity_k__BackingField) == 0x1a8, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::XR::OpenVR::ViveTracker, ____deviceAngularVelocity_k__BackingField) == 0x1b0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::XR::OpenVR::ViveTracker) == 0x1b8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::XR::OpenVR

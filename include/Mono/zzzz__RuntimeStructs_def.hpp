@@ -91,6 +91,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::RuntimeStructs_RemoteClass, default_vtable) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::RuntimeStructs_RemoteClass, xdomain_vtable) == 0x8, "Offset mismatch!");
@@ -103,6 +104,7 @@ static_assert(offsetof(::Mono::RuntimeStructs_RemoteClass, interface_count) == 0
 
 static_assert(sizeof(::Mono::RuntimeStructs_RemoteClass) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono
 // Dependencies
 namespace Mono {
@@ -129,8 +131,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::RuntimeStructs_MonoClass) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono
 // Dependencies System.IntPtr
 namespace Mono {
@@ -172,6 +176,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::RuntimeStructs_GenericParamInfo, pklass) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::RuntimeStructs_GenericParamInfo, name) == 0x8, "Offset mismatch!");
@@ -184,6 +189,7 @@ static_assert(offsetof(::Mono::RuntimeStructs_GenericParamInfo, constraints) == 
 
 static_assert(sizeof(::Mono::RuntimeStructs_GenericParamInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono
 // Dependencies
 namespace Mono {
@@ -215,12 +221,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::RuntimeStructs_GPtrArray, data) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::RuntimeStructs_GPtrArray, len) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::RuntimeStructs_GPtrArray) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono
 // Dependencies System.Object
 namespace Mono {
@@ -257,6 +265,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::RuntimeStructs) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono

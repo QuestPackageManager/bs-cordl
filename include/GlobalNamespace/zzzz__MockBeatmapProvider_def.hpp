@@ -96,8 +96,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MockBeatmapProvider, ____beatmapLevelsModel) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MockBeatmapProvider) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

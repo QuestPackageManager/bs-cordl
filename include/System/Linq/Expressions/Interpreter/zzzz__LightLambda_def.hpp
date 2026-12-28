@@ -181,6 +181,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::LightLambda_DebugViewPrinter, ____interpreter) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::LightLambda_DebugViewPrinter, ____tryStart) == 0x18, "Offset mismatch!");
@@ -193,6 +194,7 @@ static_assert(offsetof(::System::Linq::Expressions::Interpreter::LightLambda_Deb
 
 static_assert(sizeof(::System::Linq::Expressions::Interpreter::LightLambda_DebugViewPrinter) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions::Interpreter
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -254,12 +256,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::LightLambda___c__DisplayClass74_0, ___targetMethod) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::LightLambda___c__DisplayClass74_0, ___delegateType) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Linq::Expressions::Interpreter::LightLambda___c__DisplayClass74_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions::Interpreter
 // Dependencies System.Object, System.Runtime.CompilerServices.IStrongBox
 namespace System::Linq::Expressions::Interpreter {
@@ -606,6 +610,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::LightLambda, ____closure) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::LightLambda, ____interpreter) == 0x18, "Offset mismatch!");
@@ -614,4 +619,5 @@ static_assert(offsetof(::System::Linq::Expressions::Interpreter::LightLambda, __
 
 static_assert(sizeof(::System::Linq::Expressions::Interpreter::LightLambda) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions::Interpreter

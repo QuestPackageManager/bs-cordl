@@ -100,8 +100,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::Row_UIRAtlasAllocator___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object
 namespace UnityEngine::UIElements {
@@ -254,6 +256,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIRAtlasAllocator_Row, ____offsetX_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIRAtlasAllocator_Row, ____offsetY_k__BackingField) == 0x14, "Offset mismatch!");
@@ -266,6 +269,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UIRAtlasAllocator_Row, ___Curs
 
 static_assert(sizeof(::UnityEngine::UIElements::UIRAtlasAllocator_Row) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -310,8 +314,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::AreaNode_UIRAtlasAllocator___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object, UnityEngine.RectInt
 namespace UnityEngine::UIElements {
@@ -402,6 +408,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIRAtlasAllocator_AreaNode, ___rect) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIRAtlasAllocator_AreaNode, ___previous) == 0x20, "Offset mismatch!");
@@ -410,6 +417,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UIRAtlasAllocator_AreaNode, __
 
 static_assert(sizeof(::UnityEngine::UIElements::UIRAtlasAllocator_AreaNode) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object, Unity.Profiling.ProfilerMarker, UnityEngine.UIElements.UIRAtlasAllocator::Row
 namespace UnityEngine::UIElements {
@@ -707,6 +715,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIRAtlasAllocator, ____maxAtlasSize_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIRAtlasAllocator, ____maxImageWidth_k__BackingField) == 0x14, "Offset mismatch!");
@@ -733,4 +742,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIRAtlasAllocator, ____dispose
 
 static_assert(sizeof(::UnityEngine::UIElements::UIRAtlasAllocator) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

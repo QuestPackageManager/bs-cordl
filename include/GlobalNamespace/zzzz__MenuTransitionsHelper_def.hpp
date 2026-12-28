@@ -234,8 +234,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::MenuTransitionsHelper___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -340,6 +342,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MenuTransitionsHelper___c__DisplayClass21_0, ___stopwatch) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MenuTransitionsHelper___c__DisplayClass21_0, _____4__this) == 0x18, "Offset mismatch!");
@@ -352,6 +355,7 @@ static_assert(offsetof(::GlobalNamespace::MenuTransitionsHelper___c__DisplayClas
 
 static_assert(sizeof(::GlobalNamespace::MenuTransitionsHelper___c__DisplayClass21_0) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -430,6 +434,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MenuTransitionsHelper___c__DisplayClass31_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MenuTransitionsHelper___c__DisplayClass31_0, ___standardLevelScenesTransitionSetupData) == 0x18, "Offset mismatch!");
@@ -438,6 +443,7 @@ static_assert(offsetof(::GlobalNamespace::MenuTransitionsHelper___c__DisplayClas
 
 static_assert(sizeof(::GlobalNamespace::MenuTransitionsHelper___c__DisplayClass31_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -516,6 +522,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MenuTransitionsHelper___c__DisplayClass32_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MenuTransitionsHelper___c__DisplayClass32_0, ___multiplayerLevelScenesTransitionSetupData) == 0x18, "Offset mismatch!");
@@ -524,6 +531,7 @@ static_assert(offsetof(::GlobalNamespace::MenuTransitionsHelper___c__DisplayClas
 
 static_assert(sizeof(::GlobalNamespace::MenuTransitionsHelper___c__DisplayClass32_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies DisconnectedReason, System.Object
@@ -587,12 +595,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MenuTransitionsHelper___c__DisplayClass33_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MenuTransitionsHelper___c__DisplayClass33_0, ___disconnectedReason) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MenuTransitionsHelper___c__DisplayClass33_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -671,6 +681,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MenuTransitionsHelper___c__DisplayClass34_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MenuTransitionsHelper___c__DisplayClass34_0, ___missionLevelScenesTransitionSetupData) == 0x18, "Offset mismatch!");
@@ -679,6 +690,7 @@ static_assert(offsetof(::GlobalNamespace::MenuTransitionsHelper___c__DisplayClas
 
 static_assert(sizeof(::GlobalNamespace::MenuTransitionsHelper___c__DisplayClass34_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -1106,6 +1118,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MenuTransitionsHelper, ____appInitScenesTransitionSetupData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MenuTransitionsHelper, ____standardLevelScenesTransitionSetupData) == 0x18, "Offset mismatch!");
@@ -1148,4 +1161,5 @@ static_assert(offsetof(::GlobalNamespace::MenuTransitionsHelper, ____missionLeve
 
 static_assert(sizeof(::GlobalNamespace::MenuTransitionsHelper) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

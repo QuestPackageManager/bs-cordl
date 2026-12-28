@@ -137,6 +137,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::CoreUnsafeUtils_FixedBufferStringQueue, m_ReadCursor) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::CoreUnsafeUtils_FixedBufferStringQueue, m_WriteCursor) == 0x8, "Offset mismatch!");
@@ -151,6 +152,7 @@ static_assert(offsetof(::UnityEngine::Rendering::CoreUnsafeUtils_FixedBufferStri
 
 static_assert(sizeof(::UnityEngine::Rendering::CoreUnsafeUtils_FixedBufferStringQueue) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -243,8 +245,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::CoreUnsafeUtils_UintKeyGetter) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -280,8 +284,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::CoreUnsafeUtils_UlongKeyGetter) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [Extension]
 // Dependencies System.IComparable`1<T>, System.IEquatable`1<T>, System.Object, UnityEngine.Hash128, UnityEngine.Rendering.CoreUnsafeUtils::IKeyGetter`2<TValue, TKey>
@@ -438,6 +444,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::CoreUnsafeUtils) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

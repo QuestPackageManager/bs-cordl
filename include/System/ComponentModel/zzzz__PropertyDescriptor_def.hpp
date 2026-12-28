@@ -194,6 +194,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::PropertyDescriptor, ____converter) == 0x60, "Offset mismatch!");
 
 static_assert(offsetof(::System::ComponentModel::PropertyDescriptor, ____valueChangedHandlers) == 0x68, "Offset mismatch!");
@@ -206,4 +207,5 @@ static_assert(offsetof(::System::ComponentModel::PropertyDescriptor, ____editorC
 
 static_assert(sizeof(::System::ComponentModel::PropertyDescriptor) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel

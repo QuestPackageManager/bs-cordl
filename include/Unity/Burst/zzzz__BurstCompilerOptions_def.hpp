@@ -659,6 +659,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Burst::BurstCompilerOptions, ____enableBurstCompilation) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Burst::BurstCompilerOptions, ____enableBurstCompileSynchronously) == 0x11, "Offset mismatch!");
@@ -677,4 +678,5 @@ static_assert(offsetof(::Unity::Burst::BurstCompilerOptions, ____OptionsChanged_
 
 static_assert(sizeof(::Unity::Burst::BurstCompilerOptions) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst

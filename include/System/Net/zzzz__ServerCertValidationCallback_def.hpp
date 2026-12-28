@@ -134,6 +134,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::ServerCertValidationCallback_CallbackContext, ___request) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::ServerCertValidationCallback_CallbackContext, ___certificate) == 0x18, "Offset mismatch!");
@@ -146,6 +147,7 @@ static_assert(offsetof(::System::Net::ServerCertValidationCallback_CallbackConte
 
 static_assert(sizeof(::System::Net::ServerCertValidationCallback_CallbackContext) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Object
 namespace System::Net {
@@ -218,10 +220,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::ServerCertValidationCallback, ___m_ValidationCallback) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::ServerCertValidationCallback, ___m_Context) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::ServerCertValidationCallback) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

@@ -239,6 +239,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRRuntimeSettings, ___handSkeletonVersion) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRRuntimeSettings, ___colorSpace) == 0x1c, "Offset mismatch!");
@@ -257,4 +258,5 @@ static_assert(offsetof(::GlobalNamespace::OVRRuntimeSettings, ___bodyTrackingJoi
 
 static_assert(sizeof(::GlobalNamespace::OVRRuntimeSettings) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

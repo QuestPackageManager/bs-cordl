@@ -98,8 +98,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Globalization::Unicode::MSCompatUnicodeTable___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Globalization::Unicode
 // Dependencies Mono.Globalization.Unicode.TailoringInfo, System.Object
 namespace Mono::Globalization::Unicode {
@@ -327,6 +329,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Globalization::Unicode::MSCompatUnicodeTable) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Globalization::Unicode

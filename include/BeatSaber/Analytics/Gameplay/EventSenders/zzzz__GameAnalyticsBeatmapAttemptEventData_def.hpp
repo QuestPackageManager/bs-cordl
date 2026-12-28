@@ -260,6 +260,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapAttemptEventData, ___duration) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapAttemptEventData, ___isClear) == 0x14, "Offset mismatch!");
@@ -296,4 +297,5 @@ static_assert(offsetof(::BeatSaber::Analytics::Gameplay::EventSenders::GameAnaly
 
 static_assert(sizeof(::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapAttemptEventData) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Analytics::Gameplay::EventSenders

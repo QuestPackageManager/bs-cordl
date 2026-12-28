@@ -635,8 +635,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_ShaderConstants) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object
 namespace UnityEngine::Rendering::Universal {
@@ -698,8 +700,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_Constants) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Vector2Int
 namespace UnityEngine::Rendering::Universal {
@@ -745,10 +749,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_UpdateCameraResolutionPassData, ___newCameraTargetSize) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_UpdateCameraResolutionPassData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.TextureHandle
 namespace UnityEngine::Rendering::Universal {
@@ -806,12 +812,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_StopNaNsPassData, ___sourceTexture) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_StopNaNsPassData, ___stopNaN) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_StopNaNsPassData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Rendering.Universal.AntialiasingQuality, UnityEngine.Vector4
 namespace UnityEngine::Rendering::Universal {
@@ -929,6 +937,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_SMAASetupPassData, ___metrics) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_SMAASetupPassData, ___areaTexture) == 0x20, "Offset mismatch!");
@@ -945,6 +954,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRende
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_SMAASetupPassData) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.TextureHandle
 namespace UnityEngine::Rendering::Universal {
@@ -1014,6 +1024,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_SMAAPassData, ___sourceTexture) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_SMAAPassData, ___blendTexture) == 0x20, "Offset mismatch!");
@@ -1022,6 +1033,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRende
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_SMAAPassData) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.TextureHandle, UnityEngine.Vector4
 namespace UnityEngine::Rendering::Universal {
@@ -1139,6 +1151,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_UberSetupBloomPassData, ___bloomParams) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_UberSetupBloomPassData, ___dirtScaleOffset) == 0x20, "Offset mismatch!");
@@ -1155,6 +1168,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRende
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_UberSetupBloomPassData) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Material, UnityEngine.Rendering.RenderGraphModule.TextureHandle
 namespace UnityEngine::Rendering::Universal {
@@ -1260,6 +1274,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_BloomPassData, ___mipCount) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_BloomPassData, ___material) == 0x18, "Offset mismatch!");
@@ -1274,6 +1289,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRende
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_BloomPassData) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies UnityEngine.Rendering.Universal.BloomFilterMode, UnityEngine.Vector4
 namespace UnityEngine::Rendering::Universal {
@@ -1320,6 +1336,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_BloomMaterialParams, parameters) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_BloomMaterialParams, parameters2) == 0x10, "Offset mismatch!");
@@ -1332,6 +1349,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRende
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_BloomMaterialParams) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.TextureHandle, UnityEngine.Rendering.RenderTargetIdentifier, UnityEngine.Rendering.Universal.RenderingData, UnityEngine.Vector3
 namespace UnityEngine::Rendering::Universal {
@@ -1534,6 +1552,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_DoFGaussianPassData, ___downsample) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_DoFGaussianPassData, ___renderingData) == 0x18, "Offset mismatch!");
@@ -1564,6 +1583,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRende
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_DoFGaussianPassData) == 0xd8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.TextureHandle, UnityEngine.Vector4
 namespace UnityEngine::Rendering::Universal {
@@ -1765,6 +1785,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_DoFBokehPassData, ___bokehKernel) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_DoFBokehPassData, ___downSample) == 0x18, "Offset mismatch!");
@@ -1795,6 +1816,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRende
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_DoFBokehPassData) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.TextureHandle, UnityEngine.Vector4
 namespace UnityEngine::Rendering::Universal {
@@ -1888,6 +1910,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_PaniniProjectionPassData, ___destinationTexture) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_PaniniProjectionPassData, ___sourceTexture) == 0x20, "Offset mismatch!");
@@ -1900,6 +1923,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRende
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_PaniniProjectionPassData) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.TextureHandle
 namespace UnityEngine::Rendering::Universal {
@@ -2041,6 +2065,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_MotionBlurPassData, ___sourceTexture) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_MotionBlurPassData, ___motionVectors) == 0x20, "Offset mismatch!");
@@ -2061,6 +2086,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRende
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_MotionBlurPassData) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Rect, UnityEngine.Rendering.RenderGraphModule.TextureHandle
 namespace UnityEngine::Rendering::Universal {
@@ -2202,6 +2228,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_LensFlarePassData, ___destinationTexture) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_LensFlarePassData, ___cameraData) == 0x20, "Offset mismatch!");
@@ -2222,6 +2249,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRende
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_LensFlarePassData) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.TextureHandle
 namespace UnityEngine::Rendering::Universal {
@@ -2390,6 +2418,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_LensFlareScreenSpacePassData, ___streakTmpTexture) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_LensFlareScreenSpacePassData, ___streakTmpTexture2) == 0x20, "Offset mismatch!");
@@ -2414,6 +2443,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRende
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_LensFlareScreenSpacePassData) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.TextureHandle
 namespace UnityEngine::Rendering::Universal {
@@ -2507,6 +2537,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_PostProcessingFinalSetupPassData, ___destinationTexture) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_PostProcessingFinalSetupPassData, ___sourceTexture) == 0x20, "Offset mismatch!");
@@ -2519,6 +2550,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRende
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_PostProcessingFinalSetupPassData) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.TextureHandle, UnityEngine.Vector2
 namespace UnityEngine::Rendering::Universal {
@@ -2612,6 +2644,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_PostProcessingFinalFSRScalePassData, ___sourceTexture) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_PostProcessingFinalFSRScalePassData, ___material) == 0x20, "Offset mismatch!");
@@ -2624,6 +2657,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRende
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_PostProcessingFinalFSRScalePassData) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies UnityEngine.Rendering.HDROutputUtils::Operation
 namespace UnityEngine::Rendering::Universal {
@@ -2673,6 +2707,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_FinalBlitSettings, isFxaaEnabled) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_FinalBlitSettings, isFsrEnabled) == 0x1, "Offset mismatch!");
@@ -2687,6 +2722,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRende
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_FinalBlitSettings) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.TextureHandle, UnityEngine.Rendering.Universal.PostProcessPassRenderGraph::FinalBlitSettings
 namespace UnityEngine::Rendering::Universal {
@@ -2780,6 +2816,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_PostProcessingFinalBlitPassData, ___destinationTexture) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_PostProcessingFinalBlitPassData, ___sourceTexture) == 0x20, "Offset mismatch!");
@@ -2792,6 +2829,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRende
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_PostProcessingFinalBlitPassData) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.TextureHandle, UnityEngine.Rendering.Universal.TonemappingMode, UnityEngine.Vector4
 namespace UnityEngine::Rendering::Universal {
@@ -2993,6 +3031,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_UberPostPassData, ___destinationTexture) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_UberPostPassData, ___sourceTexture) == 0x20, "Offset mismatch!");
@@ -3023,6 +3062,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRende
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_UberPostPassData) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object
 namespace UnityEngine::Rendering::Universal {
@@ -3056,8 +3096,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph_PostFXSetupPassData) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -3444,8 +3486,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Experimental.Rendering.GraphicsFormat, UnityEngine.Rendering.RenderGraphModule.TextureHandle,
 // UnityEngine.Rendering.Universal.PostProcessPassRenderGraph::BloomMaterialParams, UnityEngine.Vector4
@@ -4196,6 +4240,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph, ___m_Materials) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph, ___m_DepthOfField) == 0x18, "Offset mismatch!");
@@ -4268,4 +4313,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::PostProcessPassRende
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::PostProcessPassRenderGraph) == 0x108, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

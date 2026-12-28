@@ -116,10 +116,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlaybackScreenshot_PlaybackRenderer_Type, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PlaybackScreenshot_PlaybackRenderer_Type) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies PlaybackRenderer::PlaybackScreenshot::Type, System.Object, UnityEngine.Color, UnityEngine.LayerMask
 namespace GlobalNamespace {
@@ -267,6 +269,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlaybackRenderer_PlaybackScreenshot, ____name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlaybackRenderer_PlaybackScreenshot, ____layerMask) == 0x18, "Offset mismatch!");
@@ -281,6 +284,7 @@ static_assert(offsetof(::GlobalNamespace::PlaybackRenderer_PlaybackScreenshot, _
 
 static_assert(sizeof(::GlobalNamespace::PlaybackRenderer_PlaybackScreenshot) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [DefaultExecutionOrder(30400)]
 // Dependencies PlaybackRenderer::PlaybackScreenshot, UnityEngine.MonoBehaviour
@@ -469,6 +473,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlaybackRenderer, ___texturesReadyEvent) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlaybackRenderer, ____clearBackgroundShader) == 0x28, "Offset mismatch!");
@@ -489,4 +494,5 @@ static_assert(offsetof(::GlobalNamespace::PlaybackRenderer, ____screenshots) == 
 
 static_assert(sizeof(::GlobalNamespace::PlaybackRenderer) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

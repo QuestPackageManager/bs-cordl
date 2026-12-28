@@ -161,6 +161,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::Utility::VFXInputKeyBinder, ___m_KeyProperty) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::VFX::Utility::VFXInputKeyBinder, ___m_KeySmoothProperty) == 0x30, "Offset mismatch!");
@@ -175,4 +176,5 @@ static_assert(offsetof(::UnityEngine::VFX::Utility::VFXInputKeyBinder, ___m_Cach
 
 static_assert(sizeof(::UnityEngine::VFX::Utility::VFXInputKeyBinder) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX::Utility

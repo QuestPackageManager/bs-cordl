@@ -318,8 +318,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::UnifiedRayTracing::GeometryPool_GeoPoolShaderIDs) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UnifiedRayTracing
 // Dependencies UnityEngine.Rendering.UnifiedRayTracing.BlockAllocator::Allocation
 namespace UnityEngine::Rendering::UnifiedRayTracing {
@@ -358,12 +360,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::GeometryPool_MeshChunk, vertexAlloc) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::GeometryPool_MeshChunk, indexAlloc) == 0xc, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::UnifiedRayTracing::GeometryPool_MeshChunk) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UnifiedRayTracing
 // Dependencies Unity.Collections.NativeArray`1<T>, UnityEngine.Rendering.UnifiedRayTracing.BlockAllocator::Allocation, UnityEngine.Rendering.UnifiedRayTracing.GeometryPool::MeshChunk
 namespace UnityEngine::Rendering::UnifiedRayTracing {
@@ -419,6 +423,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::GeometryPool_GeometrySlot, refCount) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::GeometryPool_GeometrySlot, hash) == 0x4, "Offset mismatch!");
@@ -431,6 +436,7 @@ static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::GeometryPool
 
 static_assert(sizeof(::UnityEngine::Rendering::UnifiedRayTracing::GeometryPool_GeometrySlot) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UnifiedRayTracing
 // Dependencies
 namespace UnityEngine::Rendering::UnifiedRayTracing {
@@ -477,6 +483,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::GeometryPool_GeoPoolEntrySlot, refCount) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::GeometryPool_GeoPoolEntrySlot, hash) == 0x4, "Offset mismatch!");
@@ -485,6 +492,7 @@ static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::GeometryPool
 
 static_assert(sizeof(::UnityEngine::Rendering::UnifiedRayTracing::GeometryPool_GeoPoolEntrySlot) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UnifiedRayTracing
 // Dependencies
 namespace UnityEngine::Rendering::UnifiedRayTracing {
@@ -528,6 +536,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::GeometryPool_VertexBufferAttribInfo, buffer) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::GeometryPool_VertexBufferAttribInfo, stride) == 0x8, "Offset mismatch!");
@@ -538,6 +547,7 @@ static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::GeometryPool
 
 static_assert(sizeof(::UnityEngine::Rendering::UnifiedRayTracing::GeometryPool_VertexBufferAttribInfo) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UnifiedRayTracing
 // Dependencies System.Object, Unity.Collections.NativeList`1<T>, Unity.Collections.NativeParallelHashMap`2<TKey, TValue>, UnityEngine.GraphicsBuffer::Target,
 // UnityEngine.Rendering.UnifiedRayTracing.BlockAllocator, UnityEngine.Rendering.UnifiedRayTracing.GeometryPool::GeoPoolEntrySlot, UnityEngine.Rendering.UnifiedRayTracing.GeometryPoolHandle
@@ -1061,6 +1071,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::GeometryPool, ___m_GlobalIndexBuffer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::GeometryPool, ___m_GlobalVertexBuffer) == 0x18, "Offset mismatch!");
@@ -1113,4 +1124,5 @@ static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::GeometryPool
 
 static_assert(sizeof(::UnityEngine::Rendering::UnifiedRayTracing::GeometryPool) == 0x118, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UnifiedRayTracing

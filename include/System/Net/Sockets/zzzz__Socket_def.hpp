@@ -365,6 +365,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Sockets::Socket_CachedEventArgs, ___TaskAccept) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Sockets::Socket_CachedEventArgs, ___TaskReceive) == 0x18, "Offset mismatch!");
@@ -377,6 +378,7 @@ static_assert(offsetof(::System::Net::Sockets::Socket_CachedEventArgs, ___ValueT
 
 static_assert(sizeof(::System::Net::Sockets::Socket_CachedEventArgs) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Sockets
 // Dependencies System.Net.Sockets.SocketAsyncEventArgs, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>
 namespace System::Net::Sockets {
@@ -484,10 +486,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Sockets::Socket_Int32TaskSocketAsyncEventArgs, ____wrapExceptionsInIOExceptions) == 0xd1, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::Sockets::Socket_Int32TaskSocketAsyncEventArgs) == 0xd8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Sockets
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -555,8 +559,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::Sockets::AwaitableSocketAsyncEventArgs_Socket___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Sockets
 // Dependencies System.Net.Sockets.SocketAsyncEventArgs
 namespace System::Net::Sockets {
@@ -739,6 +745,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Sockets::Socket_AwaitableSocketAsyncEventArgs, ____continuation) == 0xb8, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Sockets::Socket_AwaitableSocketAsyncEventArgs, ____executionContext) == 0xc0, "Offset mismatch!");
@@ -751,6 +758,7 @@ static_assert(offsetof(::System::Net::Sockets::Socket_AwaitableSocketAsyncEventA
 
 static_assert(sizeof(::System::Net::Sockets::Socket_AwaitableSocketAsyncEventArgs) == 0xd8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Sockets
 // Dependencies System.IntPtr
 namespace System::Net::Sockets {
@@ -782,12 +790,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Sockets::Socket_WSABUF, len) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Sockets::Socket_WSABUF, buf) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::Sockets::Socket_WSABUF) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Sockets
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -993,8 +1003,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::Sockets::Socket___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Sockets
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1044,10 +1056,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Sockets::Socket___c__DisplayClass240_0, ___sockares) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::Sockets::Socket___c__DisplayClass240_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Sockets
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1097,10 +1111,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Sockets::Socket___c__DisplayClass298_0, ___sent_so_far) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::Sockets::Socket___c__DisplayClass298_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Sockets
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1150,10 +1166,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Sockets::Socket___c__DisplayClass311_0, ___sent_so_far) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::Sockets::Socket___c__DisplayClass311_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Sockets
 // [CompilerGenerated]
 // Dependencies System.IntPtr, System.Object
@@ -1227,6 +1245,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Sockets::Socket___c__DisplayClass355_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Sockets::Socket___c__DisplayClass355_0, ___job) == 0x18, "Offset mismatch!");
@@ -1235,6 +1254,7 @@ static_assert(offsetof(::System::Net::Sockets::Socket___c__DisplayClass355_0, __
 
 static_assert(sizeof(::System::Net::Sockets::Socket___c__DisplayClass355_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Sockets
 // Dependencies System.Net.Sockets.AddressFamily, System.Net.Sockets.ProtocolType, System.Net.Sockets.SocketType, System.Object
 namespace System::Net::Sockets {
@@ -2287,6 +2307,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Sockets::Socket, ____cachedTaskEventArgs) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Sockets::Socket, ___is_closed) == 0x18, "Offset mismatch!");
@@ -2325,4 +2346,5 @@ static_assert(offsetof(::System::Net::Sockets::Socket, ____cordl_ID) == 0x5c, "O
 
 static_assert(sizeof(::System::Net::Sockets::Socket) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Sockets

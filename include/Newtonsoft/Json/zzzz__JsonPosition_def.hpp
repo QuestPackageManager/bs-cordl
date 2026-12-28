@@ -100,6 +100,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonPosition, Type) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonPosition, Position) == 0x4, "Offset mismatch!");
@@ -110,4 +111,5 @@ static_assert(offsetof(::Newtonsoft::Json::JsonPosition, HasIndex) == 0x10, "Off
 
 static_assert(sizeof(::Newtonsoft::Json::JsonPosition) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json

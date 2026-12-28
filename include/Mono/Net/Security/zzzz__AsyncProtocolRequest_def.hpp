@@ -131,6 +131,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Net::Security::AsyncProtocolRequest__StartOperation_d__23, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Net::Security::AsyncProtocolRequest__StartOperation_d__23, __t__builder) == 0x8, "Offset mismatch!");
@@ -143,6 +144,7 @@ static_assert(offsetof(::Mono::Net::Security::AsyncProtocolRequest__StartOperati
 
 static_assert(sizeof(::Mono::Net::Security::AsyncProtocolRequest__StartOperation_d__23) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Net::Security
 // [CompilerGenerated]
 // Dependencies Mono.Net.Security.AsyncOperationStatus, System.Nullable`1<T>, System.Runtime.CompilerServices.AsyncTaskMethodBuilder,
@@ -217,6 +219,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Net::Security::AsyncProtocolRequest__ProcessOperation_d__24, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Net::Security::AsyncProtocolRequest__ProcessOperation_d__24, __t__builder) == 0x8, "Offset mismatch!");
@@ -235,6 +238,7 @@ static_assert(offsetof(::Mono::Net::Security::AsyncProtocolRequest__ProcessOpera
 
 static_assert(sizeof(::Mono::Net::Security::AsyncProtocolRequest__ProcessOperation_d__24) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Net::Security
 // [CompilerGenerated]
 // Dependencies System.Nullable`1<T>, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>,
@@ -303,6 +307,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Net::Security::AsyncProtocolRequest__InnerRead_d__25, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Net::Security::AsyncProtocolRequest__InnerRead_d__25, __t__builder) == 0x8, "Offset mismatch!");
@@ -319,6 +324,7 @@ static_assert(offsetof(::Mono::Net::Security::AsyncProtocolRequest__InnerRead_d_
 
 static_assert(sizeof(::Mono::Net::Security::AsyncProtocolRequest__InnerRead_d__25) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Net::Security
 // Dependencies System.Object
 namespace Mono::Net::Security {
@@ -497,6 +503,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Net::Security::AsyncProtocolRequest, ____Parent_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Net::Security::AsyncProtocolRequest, ____RunSynchronously_k__BackingField) == 0x18, "Offset mismatch!");
@@ -513,4 +520,5 @@ static_assert(offsetof(::Mono::Net::Security::AsyncProtocolRequest, ___locker) =
 
 static_assert(sizeof(::Mono::Net::Security::AsyncProtocolRequest) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Net::Security

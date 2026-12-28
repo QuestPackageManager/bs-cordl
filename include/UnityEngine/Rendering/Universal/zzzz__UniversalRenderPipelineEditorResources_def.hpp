@@ -177,6 +177,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderPipelineEditorResources_ShaderResources, ___autodeskInteractivePS) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderPipelineEditorResources_ShaderResources, ___autodeskInteractiveTransparentPS) == 0x18, "Offset mismatch!");
@@ -195,6 +196,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderPipel
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalRenderPipelineEditorResources_ShaderResources) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [ReloadGroup]
 // [Obsolete("UniversalRenderPipelineEditorResources.MaterialResources is obsolete GraphicsSettings.TryGetRenderPipelineSettings<UniversalRenderPipelineEditorMaterials>(). #from(2023.3)")]
@@ -282,6 +284,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderPipelineEditorResources_MaterialResources, ___lit) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderPipelineEditorResources_MaterialResources, ___particleLit) == 0x18, "Offset mismatch!");
@@ -292,6 +295,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderPipel
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalRenderPipelineEditorResources_MaterialResources) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [Obsolete("Moved to GraphicsSettings. #from(2023.3)")]
 // Dependencies UnityEngine.ScriptableObject
@@ -357,10 +361,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderPipelineEditorResources, ___shaders) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderPipelineEditorResources, ___materials) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalRenderPipelineEditorResources) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

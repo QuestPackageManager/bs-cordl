@@ -183,8 +183,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::GPUInstanceDataBufferUploader_UploadKernelIDs) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -262,6 +264,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUInstanceDataBufferUploader_GPUResources, instanceData) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GPUInstanceDataBufferUploader_GPUResources, instanceIndices) == 0x8, "Offset mismatch!");
@@ -284,6 +287,7 @@ static_assert(offsetof(::UnityEngine::Rendering::GPUInstanceDataBufferUploader_G
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUInstanceDataBufferUploader_GPUResources) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [BurstCompile(DisableSafetyChecks = true, OptimizeFor = (Unity.Burst.OptimizeFor)1)]
 // Dependencies Unity.Collections.NativeArray`1<T>
@@ -365,6 +369,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUInstanceDataBufferUploader_WriteInstanceDataParameterJob, gatherData) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GPUInstanceDataBufferUploader_WriteInstanceDataParameterJob, parameterIndex) == 0x4, "Offset mismatch!");
@@ -383,6 +388,7 @@ static_assert(offsetof(::UnityEngine::Rendering::GPUInstanceDataBufferUploader_W
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUInstanceDataBufferUploader_WriteInstanceDataParameterJob) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies Unity.Collections.NativeArray`1<T>, Unity.Collections.NativeList`1<T>
 namespace UnityEngine::Rendering {
@@ -497,6 +503,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUInstanceDataBufferUploader, m_UintPerInstance) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GPUInstanceDataBufferUploader, m_Capacity) == 0x4, "Offset mismatch!");
@@ -517,4 +524,5 @@ static_assert(offsetof(::UnityEngine::Rendering::GPUInstanceDataBufferUploader, 
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUInstanceDataBufferUploader) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

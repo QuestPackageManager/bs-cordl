@@ -178,6 +178,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Linq::Expressions::BlockExpressionList__GetEnumerator_d__18, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Linq::Expressions::BlockExpressionList__GetEnumerator_d__18, _____2__current) == 0x18, "Offset mismatch!");
@@ -188,6 +189,7 @@ static_assert(offsetof(::System::Linq::Expressions::BlockExpressionList__GetEnum
 
 static_assert(sizeof(::System::Linq::Expressions::BlockExpressionList__GetEnumerator_d__18) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // [DefaultMember("Item")]
 // Dependencies System.Object
@@ -330,10 +332,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Linq::Expressions::BlockExpressionList, ____block) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Linq::Expressions::BlockExpressionList, ____arg0) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Linq::Expressions::BlockExpressionList) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions

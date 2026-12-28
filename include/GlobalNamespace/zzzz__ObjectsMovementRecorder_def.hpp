@@ -127,10 +127,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ObjectsMovementRecorder_Mode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ObjectsMovementRecorder_Mode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -182,10 +184,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ObjectsMovementRecorder_CameraView, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ObjectsMovementRecorder_CameraView) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ObjectsMovementRecorder::CameraView, ObjectsMovementRecorder::Mode, PlaybackRenderer::PlaybackScreenshot, System.Object
 namespace GlobalNamespace {
@@ -371,6 +375,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ObjectsMovementRecorder_InitData, ___mode) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ObjectsMovementRecorder_InitData, ___recordingPath) == 0x18, "Offset mismatch!");
@@ -397,6 +402,7 @@ static_assert(offsetof(::GlobalNamespace::ObjectsMovementRecorder_InitData, ___l
 
 static_assert(sizeof(::GlobalNamespace::ObjectsMovementRecorder_InitData) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [DefaultExecutionOrder(-4900)]
 // Dependencies ObjectsMovementRecorder::CameraView, ObjectsMovementRecorder::Mode, PoseObject, UnityEngine.MonoBehaviour
@@ -654,6 +660,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ObjectsMovementRecorder, ____poseObjects) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ObjectsMovementRecorder, ____livPoseObjectId) == 0x28, "Offset mismatch!");
@@ -688,4 +695,5 @@ static_assert(offsetof(::GlobalNamespace::ObjectsMovementRecorder, ____posesSeri
 
 static_assert(sizeof(::GlobalNamespace::ObjectsMovementRecorder) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

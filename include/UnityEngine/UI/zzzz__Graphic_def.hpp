@@ -595,6 +595,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::Graphic, ___m_Material) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::Graphic, ___m_Color) == 0x28, "Offset mismatch!");
@@ -635,4 +636,5 @@ static_assert(offsetof(::UnityEngine::UI::Graphic, ____useLegacyMeshGeneration_k
 
 static_assert(sizeof(::UnityEngine::UI::Graphic) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI

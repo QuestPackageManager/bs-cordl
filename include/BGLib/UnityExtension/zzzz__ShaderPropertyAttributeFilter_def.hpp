@@ -93,10 +93,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::UnityExtension::ShaderPropertyAttributeFilter_PropType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BGLib::UnityExtension::ShaderPropertyAttributeFilter_PropType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::UnityExtension
 // Dependencies BGLib.UnityExtension.ShaderPropertyAttributeFilter::PropType, System.Object
 namespace BGLib::UnityExtension {
@@ -156,10 +158,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::UnityExtension::ShaderPropertyAttributeFilter, ___propType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::UnityExtension::ShaderPropertyAttributeFilter, ___nameFilter) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::BGLib::UnityExtension::ShaderPropertyAttributeFilter) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::UnityExtension

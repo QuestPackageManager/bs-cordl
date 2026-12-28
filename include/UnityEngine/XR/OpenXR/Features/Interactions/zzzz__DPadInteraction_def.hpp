@@ -326,6 +326,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::Interactions::DPadInteraction_DPad, ____thumbstickDpadUp_k__BackingField) == 0x1a8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::Interactions::DPadInteraction_DPad, ____thumbstickDpadDown_k__BackingField) == 0x1b0, "Offset mismatch!");
@@ -346,6 +347,7 @@ static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::Interactions::DPadIn
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::Interactions::DPadInteraction_DPad) == 0x1f0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features::Interactions
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -427,8 +429,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::Interactions::DPadInteraction___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features::Interactions
 // Dependencies UnityEngine.XR.OpenXR.Features.OpenXRInteractionFeature
 namespace UnityEngine::XR::OpenXR::Features::Interactions {
@@ -661,6 +665,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::Interactions::DPadInteraction, ___forceThresholdLeft) == 0x6c, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::Interactions::DPadInteraction, ___forceThresholdReleaseLeft) == 0x70, "Offset mismatch!");
@@ -685,4 +690,5 @@ static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::Interactions::DPadIn
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::Interactions::DPadInteraction) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features::Interactions

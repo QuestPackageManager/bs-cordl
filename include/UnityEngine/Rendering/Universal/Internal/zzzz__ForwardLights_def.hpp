@@ -228,8 +228,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::ForwardLights_LightConstantBuffer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // Dependencies
 namespace UnityEngine::Rendering::Universal::Internal {
@@ -264,12 +266,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::ForwardLights_InitParams, lightCookieManager) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::ForwardLights_InitParams, forwardPlus) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::ForwardLights_InitParams) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // Dependencies System.Object
 namespace UnityEngine::Rendering::Universal::Internal {
@@ -351,6 +355,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::ForwardLights_SetupLightPassData, ___renderingData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::ForwardLights_SetupLightPassData, ___cameraData) == 0x18, "Offset mismatch!");
@@ -361,6 +366,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::ForwardLig
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::ForwardLights_SetupLightPassData) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -418,8 +424,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::ForwardLights___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // Dependencies System.Object, Unity.Collections.NativeArray`1<T>, Unity.Jobs.JobHandle, Unity.Mathematics.int2, UnityEngine.Rendering.Universal.MixedLightingSetup,
 // UnityEngine.Rendering.Universal.ReflectionProbeManager, UnityEngine.Vector4
@@ -890,6 +898,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::ForwardLights, ___m_AdditionalLightsBufferId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::ForwardLights, ___m_AdditionalLightsIndicesId) == 0x14, "Offset mismatch!");
@@ -944,4 +953,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::ForwardLig
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::ForwardLights) == 0x158, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal

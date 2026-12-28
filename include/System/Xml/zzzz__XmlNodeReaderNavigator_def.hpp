@@ -90,12 +90,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlNodeReaderNavigator_VirtualAttribute, name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlNodeReaderNavigator_VirtualAttribute, value) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlNodeReaderNavigator_VirtualAttribute) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Object, System.Xml.XmlNodeReaderNavigator::VirtualAttribute
 namespace System::Xml {
@@ -523,6 +525,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlNodeReaderNavigator, ___curNode) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlNodeReaderNavigator, ___elemNode) == 0x18, "Offset mismatch!");
@@ -559,4 +562,5 @@ static_assert(offsetof(::System::Xml::XmlNodeReaderNavigator, ___bOnAttrVal) == 
 
 static_assert(sizeof(::System::Xml::XmlNodeReaderNavigator) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

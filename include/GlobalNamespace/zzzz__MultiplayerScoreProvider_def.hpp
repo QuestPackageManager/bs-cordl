@@ -192,12 +192,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerScoreProvider_RankedPlayer, ____multiplayerSyncState) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerScoreProvider_RankedPlayer, ____scoreSyncManager) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerScoreProvider_RankedPlayer) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -249,8 +251,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::MultiplayerScoreProvider___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -300,10 +304,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerScoreProvider___c__DisplayClass18_0, ___userId) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerScoreProvider___c__DisplayClass18_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -459,6 +465,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerScoreProvider, ____scoreSyncStateManager) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerScoreProvider, ____firstPlayer_k__BackingField) == 0x28, "Offset mismatch!");
@@ -473,4 +480,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerScoreProvider, ____players)
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerScoreProvider) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

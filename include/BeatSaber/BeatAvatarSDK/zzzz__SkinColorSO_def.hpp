@@ -85,10 +85,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::BeatAvatarSDK::SkinColorSO, ____id) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::BeatAvatarSDK::SkinColorSO, ____color) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::BeatAvatarSDK::SkinColorSO) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::BeatAvatarSDK

@@ -118,6 +118,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::CultureInfo_Data, ansi) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Globalization::CultureInfo_Data, ebcdic) == 0x4, "Offset mismatch!");
@@ -132,6 +133,7 @@ static_assert(offsetof(::System::Globalization::CultureInfo_Data, list_sep) == 0
 
 static_assert(sizeof(::System::Globalization::CultureInfo_Data) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization
 // Dependencies System.MulticastDelegate
 namespace System::Globalization {
@@ -168,8 +170,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Globalization::CultureInfo_OnCultureInfoChangedDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization
 // [ComVisible(true)]
 // Dependencies System.Object
@@ -874,6 +878,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::CultureInfo, ___m_isReadOnly) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Globalization::CultureInfo, ___cultureID) == 0x14, "Offset mismatch!");
@@ -930,4 +935,5 @@ static_assert(offsetof(::System::Globalization::CultureInfo, ___m_isInherited) =
 
 static_assert(sizeof(::System::Globalization::CultureInfo) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization

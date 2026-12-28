@@ -165,8 +165,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Timeline::AnimationTrack_AnimationTrackUpgrade) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.Playables.PlayableBinding
@@ -315,6 +317,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::AnimationTrack__get_outputs_d__49, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Timeline::AnimationTrack__get_outputs_d__49, _____2__current) == 0x18, "Offset mismatch!");
@@ -325,6 +328,7 @@ static_assert(offsetof(::UnityEngine::Timeline::AnimationTrack__get_outputs_d__4
 
 static_assert(sizeof(::UnityEngine::Timeline::AnimationTrack__get_outputs_d__49) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // [TrackClipType(typeof(UnityEngine.Timeline.AnimationPlayableAsset), false)]
 // [TrackBindingType(typeof(UnityEngine.Animator))]
@@ -945,6 +949,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::AnimationTrack, ___m_InfiniteClipPreExtrapolation) == 0xa0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Timeline::AnimationTrack, ___m_InfiniteClipPostExtrapolation) == 0xa4, "Offset mismatch!");
@@ -983,4 +988,5 @@ static_assert(offsetof(::UnityEngine::Timeline::AnimationTrack, ___m_ApplyOffset
 
 static_assert(sizeof(::UnityEngine::Timeline::AnimationTrack) == 0x130, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline

@@ -120,6 +120,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TestFlowCoordinator, ____viewController) == 0xa8, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TestFlowCoordinator, ____leftViewController) == 0xb0, "Offset mismatch!");
@@ -132,4 +133,5 @@ static_assert(offsetof(::GlobalNamespace::TestFlowCoordinator, ____topScreenView
 
 static_assert(sizeof(::GlobalNamespace::TestFlowCoordinator) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

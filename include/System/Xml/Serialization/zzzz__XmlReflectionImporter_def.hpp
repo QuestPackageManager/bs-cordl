@@ -117,8 +117,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Xml::Serialization::XmlReflectionImporter___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Serialization
 // Dependencies System.Object
 namespace System::Xml::Serialization {
@@ -337,6 +339,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Serialization::XmlReflectionImporter, ___initialDefaultNamespace) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Serialization::XmlReflectionImporter, ___attributeOverrides) == 0x18, "Offset mismatch!");
@@ -353,4 +356,5 @@ static_assert(offsetof(::System::Xml::Serialization::XmlReflectionImporter, ___a
 
 static_assert(sizeof(::System::Xml::Serialization::XmlReflectionImporter) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Serialization

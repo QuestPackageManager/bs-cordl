@@ -167,6 +167,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::CPUSharedInstanceData_ReadOnly, instanceIndices) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::CPUSharedInstanceData_ReadOnly, instances) == 0x10, "Offset mismatch!");
@@ -191,6 +192,7 @@ static_assert(offsetof(::UnityEngine::Rendering::CPUSharedInstanceData_ReadOnly,
 
 static_assert(sizeof(::UnityEngine::Rendering::CPUSharedInstanceData_ReadOnly) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies Unity.Collections.NativeArray`1<T>, Unity.Collections.NativeList`1<T>, UnityEngine.EntityId, UnityEngine.Rendering.AABB, UnityEngine.Rendering.CPUSharedInstanceFlags,
 // UnityEngine.Rendering.GPUDrivenMeshLodInfo, UnityEngine.Rendering.SharedInstanceHandle, UnityEngine.Rendering.SmallEntityIdArray
@@ -411,6 +413,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::CPUSharedInstanceData, m_StructData) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::CPUSharedInstanceData, m_InstanceIndices) == 0x10, "Offset mismatch!");
@@ -437,4 +440,5 @@ static_assert(offsetof(::UnityEngine::Rendering::CPUSharedInstanceData, refCount
 
 static_assert(sizeof(::UnityEngine::Rendering::CPUSharedInstanceData) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

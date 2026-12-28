@@ -128,6 +128,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::XR::Oculus::Input::OculusRemote, ____back_k__BackingField) == 0x188, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::XR::Oculus::Input::OculusRemote, ____start_k__BackingField) == 0x190, "Offset mismatch!");
@@ -136,4 +137,5 @@ static_assert(offsetof(::Unity::XR::Oculus::Input::OculusRemote, ____touchpad_k_
 
 static_assert(sizeof(::Unity::XR::Oculus::Input::OculusRemote) == 0x1a0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::XR::Oculus::Input

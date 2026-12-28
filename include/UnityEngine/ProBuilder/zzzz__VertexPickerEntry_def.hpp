@@ -55,6 +55,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::VertexPickerEntry, mesh) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::VertexPickerEntry, vertex) == 0x8, "Offset mismatch!");
@@ -65,4 +66,5 @@ static_assert(offsetof(::UnityEngine::ProBuilder::VertexPickerEntry, worldPositi
 
 static_assert(sizeof(::UnityEngine::ProBuilder::VertexPickerEntry) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder

@@ -112,8 +112,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::ConsoleCommandBase___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -164,10 +166,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ConsoleCommandBase___c__DisplayClass23_0, ___matchedArguments) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ConsoleCommandBase___c__DisplayClass23_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ArgumentBase, System.Object
 namespace GlobalNamespace {
@@ -342,6 +346,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ConsoleCommandBase, ____console) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ConsoleCommandBase, ____argumentsText) == 0x18, "Offset mismatch!");
@@ -354,4 +359,5 @@ static_assert(offsetof(::GlobalNamespace::ConsoleCommandBase, ____unknownArgumen
 
 static_assert(sizeof(::GlobalNamespace::ConsoleCommandBase) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

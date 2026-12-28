@@ -668,6 +668,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Apache::Bzip2::CBZip2InputStream, ___last) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Apache::Bzip2::CBZip2InputStream, ___origPtr) == 0x2c, "Offset mismatch!");
@@ -746,4 +747,5 @@ static_assert(offsetof(::Org::BouncyCastle::Apache::Bzip2::CBZip2InputStream, __
 
 static_assert(sizeof(::Org::BouncyCastle::Apache::Bzip2::CBZip2InputStream) == 0x100, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Apache::Bzip2

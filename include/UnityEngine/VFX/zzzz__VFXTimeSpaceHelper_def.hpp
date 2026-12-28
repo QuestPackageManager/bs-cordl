@@ -253,6 +253,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::VFXTimeSpaceHelper__CollectClipEvents_d__1, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::VFX::VFXTimeSpaceHelper__CollectClipEvents_d__1, _____2__current) == 0x18, "Offset mismatch!");
@@ -269,6 +270,7 @@ static_assert(offsetof(::UnityEngine::VFX::VFXTimeSpaceHelper__CollectClipEvents
 
 static_assert(sizeof(::UnityEngine::VFX::VFXTimeSpaceHelper__CollectClipEvents_d__1) == 0xf0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.VFX.PlayableTimeSpace, UnityEngine.VFX.VisualEffectPlayableSerializedEvent
@@ -520,6 +522,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::VFXTimeSpaceHelper__GetEventNormalizedSpace_d__3, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::VFX::VFXTimeSpaceHelper__GetEventNormalizedSpace_d__3, _____2__current) == 0x18, "Offset mismatch!");
@@ -546,6 +549,7 @@ static_assert(offsetof(::UnityEngine::VFX::VFXTimeSpaceHelper__GetEventNormalize
 
 static_assert(sizeof(::UnityEngine::VFX::VFXTimeSpaceHelper__GetEventNormalizedSpace_d__3) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX
 // Dependencies System.Object
 namespace UnityEngine::VFX {
@@ -599,6 +603,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::VFX::VFXTimeSpaceHelper) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX

@@ -615,6 +615,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::CollectionDataContract_CollectionDataContractCriticalHelper, ___itemType) == 0x48, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Serialization::CollectionDataContract_CollectionDataContractCriticalHelper, ___isItemTypeNullable) == 0x50, "Offset mismatch!");
@@ -663,6 +664,7 @@ static_assert(offsetof(::System::Runtime::Serialization::CollectionDataContract_
 
 static_assert(sizeof(::System::Runtime::Serialization::CollectionDataContract_CollectionDataContractCriticalHelper) == 0xf8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization
 // Dependencies System.Object
 namespace System::Runtime::Serialization {
@@ -746,10 +748,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::CollectionDataContract_DictionaryEnumerator, ___enumerator) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::Serialization::CollectionDataContract_DictionaryEnumerator) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization
 // Dependencies System.Object
 namespace System::Runtime::Serialization {
@@ -1158,6 +1162,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::CollectionDataContract, ___collectionItemName) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Serialization::CollectionDataContract, ___childElementNamespace) == 0x30, "Offset mismatch!");
@@ -1168,4 +1173,5 @@ static_assert(offsetof(::System::Runtime::Serialization::CollectionDataContract,
 
 static_assert(sizeof(::System::Runtime::Serialization::CollectionDataContract) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization

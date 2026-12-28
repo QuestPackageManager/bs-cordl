@@ -89,10 +89,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::Utility::VFXAudioSpectrumBinder_AudioSourceMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::VFX::Utility::VFXAudioSpectrumBinder_AudioSourceMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX::Utility
 // [AddComponentMenu("VFX/Property Binders/Audio Spectrum Binder")]
 // [VFXBinder("Audio/Audio Spectrum to AttributeMap")]
@@ -272,6 +274,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::Utility::VFXAudioSpectrumBinder, ___m_CountProperty) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::VFX::Utility::VFXAudioSpectrumBinder, ___m_TextureProperty) == 0x30, "Offset mismatch!");
@@ -292,4 +295,5 @@ static_assert(offsetof(::UnityEngine::VFX::Utility::VFXAudioSpectrumBinder, ___m
 
 static_assert(sizeof(::UnityEngine::VFX::Utility::VFXAudioSpectrumBinder) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX::Utility

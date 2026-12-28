@@ -145,6 +145,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModelInitialDataSO, ____useCustomEntitlement) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModelInitialDataSO, ____levelsEntitlements) == 0x20, "Offset mismatch!");
@@ -157,4 +158,5 @@ static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModelInit
 
 static_assert(sizeof(::GlobalNamespace::MockPlatformAdditionalContentModelInitialDataSO) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -77,6 +77,7 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVR::OpenVR::VRControllerState_t_Packed, unPacketNum) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OVR::OpenVR::VRControllerState_t_Packed, ulButtonPressed) == 0x4, "Offset mismatch!");
@@ -95,4 +96,5 @@ static_assert(offsetof(::OVR::OpenVR::VRControllerState_t_Packed, rAxis4) == 0x3
 
 static_assert(sizeof(::OVR::OpenVR::VRControllerState_t_Packed) == 0x3c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR

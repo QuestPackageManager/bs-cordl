@@ -144,10 +144,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PackDefinitionSO_Tags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PackDefinitionSO_Tags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -247,6 +249,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PackDefinitionSO_LeaderboardIds, ____riftLeaderboardIds) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PackDefinitionSO_LeaderboardIds, ____questLeaderboardIds) == 0x18, "Offset mismatch!");
@@ -255,6 +258,7 @@ static_assert(offsetof(::GlobalNamespace::PackDefinitionSO_LeaderboardIds, ____s
 
 static_assert(sizeof(::GlobalNamespace::PackDefinitionSO_LeaderboardIds) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -334,12 +338,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PackDefinitionSO_LevelProductPacks, ____steamLevelProductPacks) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PackDefinitionSO_LevelProductPacks, ____oculusLevelProductPacks) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PackDefinitionSO_LevelProductPacks) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -397,12 +403,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PackDefinitionSO_Credits, ___order) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PackDefinitionSO_Credits, ___creditsPrefab) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PackDefinitionSO_Credits) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies PackDefinitionSO::Tags, PersistentScriptableObject
 namespace GlobalNamespace {
@@ -703,6 +711,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PackDefinitionSO, ____beatmapLevelPack) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PackDefinitionSO, ____allowUnsortedLevels) == 0x20, "Offset mismatch!");
@@ -723,4 +732,5 @@ static_assert(offsetof(::GlobalNamespace::PackDefinitionSO, ____credits) == 0x50
 
 static_assert(sizeof(::GlobalNamespace::PackDefinitionSO) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

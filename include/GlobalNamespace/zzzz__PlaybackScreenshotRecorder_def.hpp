@@ -115,6 +115,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlaybackScreenshotRecorder, ____directory) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlaybackScreenshotRecorder, ____playbackRenderer) == 0x28, "Offset mismatch!");
@@ -123,4 +124,5 @@ static_assert(offsetof(::GlobalNamespace::PlaybackScreenshotRecorder, ____frameN
 
 static_assert(sizeof(::GlobalNamespace::PlaybackScreenshotRecorder) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

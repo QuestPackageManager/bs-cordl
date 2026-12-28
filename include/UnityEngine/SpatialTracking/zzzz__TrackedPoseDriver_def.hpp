@@ -116,10 +116,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::SpatialTracking::TrackedPoseDriver_DeviceType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::SpatialTracking::TrackedPoseDriver_DeviceType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::SpatialTracking
 // Dependencies
 namespace UnityEngine::SpatialTracking {
@@ -207,10 +209,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::SpatialTracking::TrackedPoseDriver_TrackedPose, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::SpatialTracking::TrackedPoseDriver_TrackedPose) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::SpatialTracking
 // Dependencies
 namespace UnityEngine::SpatialTracking {
@@ -266,10 +270,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::SpatialTracking::TrackedPoseDriver_TrackingType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::SpatialTracking::TrackedPoseDriver_TrackingType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::SpatialTracking
 // Dependencies
 namespace UnityEngine::SpatialTracking {
@@ -325,10 +331,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::SpatialTracking::TrackedPoseDriver_UpdateType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::SpatialTracking::TrackedPoseDriver_UpdateType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::SpatialTracking
 // [DefaultExecutionOrder(-30000)]
 // [AddComponentMenu("XR/Tracked Pose Driver")]
@@ -568,6 +576,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::SpatialTracking::TrackedPoseDriver, ___m_Device) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::SpatialTracking::TrackedPoseDriver, ___m_PoseSource) == 0x24, "Offset mismatch!");
@@ -584,4 +593,5 @@ static_assert(offsetof(::UnityEngine::SpatialTracking::TrackedPoseDriver, ___m_O
 
 static_assert(sizeof(::UnityEngine::SpatialTracking::TrackedPoseDriver) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::SpatialTracking

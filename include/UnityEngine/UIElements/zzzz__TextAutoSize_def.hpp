@@ -162,6 +162,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TextAutoSize, _mode_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TextAutoSize, _minSize_k__BackingField) == 0x4, "Offset mismatch!");
@@ -170,6 +171,7 @@ static_assert(offsetof(::UnityEngine::UIElements::TextAutoSize, _maxSize_k__Back
 
 static_assert(sizeof(::UnityEngine::UIElements::TextAutoSize) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies Unity.Properties.Property`2<TContainer, TValue>, UnityEngine.UIElements.TextAutoSize, UnityEngine.UIElements.TextAutoSizeMode
 namespace UnityEngine::UIElements {
@@ -249,12 +251,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_TextAutoSize_ModeProperty, ____Name_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_TextAutoSize_ModeProperty, ____IsReadOnly_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::PropertyBag_TextAutoSize_ModeProperty) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies Unity.Properties.Property`2<TContainer, TValue>, UnityEngine.UIElements.Length, UnityEngine.UIElements.TextAutoSize
 namespace UnityEngine::UIElements {
@@ -334,12 +338,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_TextAutoSize_MinSizeProperty, ____Name_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_TextAutoSize_MinSizeProperty, ____IsReadOnly_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::PropertyBag_TextAutoSize_MinSizeProperty) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies Unity.Properties.Property`2<TContainer, TValue>, UnityEngine.UIElements.Length, UnityEngine.UIElements.TextAutoSize
 namespace UnityEngine::UIElements {
@@ -419,12 +425,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_TextAutoSize_MaxSizeProperty, ____Name_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::PropertyBag_TextAutoSize_MaxSizeProperty, ____IsReadOnly_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::PropertyBag_TextAutoSize_MaxSizeProperty) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies Unity.Properties.ContainerPropertyBag`1<TContainer>, UnityEngine.UIElements.TextAutoSize
 namespace UnityEngine::UIElements {
@@ -464,6 +472,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::TextAutoSize_PropertyBag) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

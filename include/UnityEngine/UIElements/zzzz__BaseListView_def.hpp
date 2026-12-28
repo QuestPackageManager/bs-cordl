@@ -244,6 +244,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BaseListView_UxmlTraits, ___m_ShowFoldoutHeader) == 0xc8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::BaseListView_UxmlTraits, ___m_HeaderTitle) == 0xd0, "Offset mismatch!");
@@ -262,6 +263,7 @@ static_assert(offsetof(::UnityEngine::UIElements::BaseListView_UxmlTraits, ___m_
 
 static_assert(sizeof(::UnityEngine::UIElements::BaseListView_UxmlTraits) == 0x108, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -323,12 +325,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BaseListView___c__DisplayClass82_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::BaseListView___c__DisplayClass82_0, ___itemsCountPreCallback) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::BaseListView___c__DisplayClass82_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.BaseVerticalCollectionView, UnityEngine.UIElements.BindingId, UnityEngine.UIElements.BindingSourceSelectionMode, UnityEngine.UIElements.ListViewReorderMode
 namespace UnityEngine::UIElements {
@@ -1287,6 +1291,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BaseListView, ___m_ShowBoundCollectionSize) == 0x3c4, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::BaseListView, ___m_ShowFoldoutHeader) == 0x3c5, "Offset mismatch!");
@@ -1359,4 +1364,5 @@ static_assert(offsetof(::UnityEngine::UIElements::BaseListView, ___m_MaxMultiEdi
 
 static_assert(sizeof(::UnityEngine::UIElements::BaseListView) == 0x4d0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

@@ -109,6 +109,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionLevelReturnToMenuController, ____prepareLevelCompletionResults) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissionLevelReturnToMenuController, ____missionObjectiveCheckersManager) == 0x28, "Offset mismatch!");
@@ -117,4 +118,5 @@ static_assert(offsetof(::GlobalNamespace::MissionLevelReturnToMenuController, __
 
 static_assert(sizeof(::GlobalNamespace::MissionLevelReturnToMenuController) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

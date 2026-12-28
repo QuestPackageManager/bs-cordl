@@ -283,8 +283,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::TMPro::TMP_Text_MissingCharacterEventCallback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies
 namespace TMPro {
@@ -319,12 +321,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_Text_CharacterSubstitution, index) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_Text_CharacterSubstitution, unicode) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::TMP_Text_CharacterSubstitution) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies
 namespace TMPro {
@@ -384,10 +388,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_Text_TextInputSources, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::TMP_Text_TextInputSources) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // [DebuggerDisplay("Unicode ({unicode})  \'{(char)unicode}\'")]
 // Dependencies TMPro.TextProcessingElementType
@@ -427,6 +433,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_Text_TextProcessingElement, elementType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_Text_TextProcessingElement, unicode) == 0x4, "Offset mismatch!");
@@ -437,6 +444,7 @@ static_assert(offsetof(::TMPro::TMP_Text_TextProcessingElement, length) == 0xc, 
 
 static_assert(sizeof(::TMPro::TMP_Text_TextProcessingElement) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies
 namespace TMPro {
@@ -478,6 +486,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_Text_SpecialCharacter, character) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_Text_SpecialCharacter, fontAsset) == 0x8, "Offset mismatch!");
@@ -488,6 +497,7 @@ static_assert(offsetof(::TMPro::TMP_Text_SpecialCharacter, materialIndex) == 0x1
 
 static_assert(sizeof(::TMPro::TMP_Text_SpecialCharacter) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // [DefaultMember("Item")]
 // Dependencies
@@ -552,12 +562,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_Text_TextBackingContainer, m_Array) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_Text_TextBackingContainer, m_Index) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::TMP_Text_TextBackingContainer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -609,8 +621,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::TMPro::TMP_Text___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies System.Decimal, TMPro.ColorMode, TMPro.Extents, TMPro.FontStyles, TMPro.FontWeight, TMPro.HighlightState, TMPro.HorizontalAlignmentOptions, TMPro.MaterialReference,
 // TMPro.RichTextTagAttribute, TMPro.TMP_CharacterInfo, TMPro.TMP_FontStyleStack, TMPro.TMP_Text::SpecialCharacter, TMPro.TMP_Text::TextBackingContainer, TMPro.TMP_Text::TextInputSources,
@@ -4619,6 +4633,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_Text, ___m_text) == 0xd8, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_Text, ___m_IsTextBackingStringDirty) == 0xe0, "Offset mismatch!");
@@ -5051,4 +5066,5 @@ static_assert(offsetof(::TMPro::TMP_Text, ___k_Power) == 0x6e0, "Offset mismatch
 
 static_assert(sizeof(::TMPro::TMP_Text) == 0x6e8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

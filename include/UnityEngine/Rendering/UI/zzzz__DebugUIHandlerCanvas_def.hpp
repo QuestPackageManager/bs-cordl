@@ -125,8 +125,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::UI::DebugUIHandlerCanvas___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -176,10 +178,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::UI::DebugUIHandlerCanvas___c__DisplayClass14_0, ___queryPath) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::UI::DebugUIHandlerCanvas___c__DisplayClass14_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UI
 // Dependencies UnityEngine.MonoBehaviour
 namespace UnityEngine::Rendering::UI {
@@ -367,6 +371,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::UI::DebugUIHandlerCanvas, ___m_DebugTreeState) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::UI::DebugUIHandlerCanvas, ___m_PrefabsMap) == 0x28, "Offset mismatch!");
@@ -385,4 +390,5 @@ static_assert(offsetof(::UnityEngine::Rendering::UI::DebugUIHandlerCanvas, ___m_
 
 static_assert(sizeof(::UnityEngine::Rendering::UI::DebugUIHandlerCanvas) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UI

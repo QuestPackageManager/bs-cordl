@@ -161,6 +161,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::DynamicAtlas_TextureInfo, ___page) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::DynamicAtlas_TextureInfo, ___counter) == 0x20, "Offset mismatch!");
@@ -171,6 +172,7 @@ static_assert(offsetof(::UnityEngine::UIElements::DynamicAtlas_TextureInfo, ___r
 
 static_assert(sizeof(::UnityEngine::UIElements::DynamicAtlas_TextureInfo) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.ColorSpace, UnityEngine.UIElements.AtlasBase, UnityEngine.UIElements.DynamicAtlasFilters
 namespace UnityEngine::UIElements {
@@ -395,6 +397,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::DynamicAtlas, ___m_Database) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::DynamicAtlas, ___m_PointPage) == 0x20, "Offset mismatch!");
@@ -417,4 +420,5 @@ static_assert(offsetof(::UnityEngine::UIElements::DynamicAtlas, ___m_CustomFilte
 
 static_assert(sizeof(::UnityEngine::UIElements::DynamicAtlas) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

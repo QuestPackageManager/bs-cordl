@@ -97,10 +97,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::Utility::VFXHierarchyAttributeMapBinder_RadiusMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::VFX::Utility::VFXHierarchyAttributeMapBinder_RadiusMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX::Utility
 // Dependencies
 namespace UnityEngine::VFX::Utility {
@@ -139,6 +141,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::Utility::VFXHierarchyAttributeMapBinder_Bone, source) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::VFX::Utility::VFXHierarchyAttributeMapBinder_Bone, sourceRadius) == 0x8, "Offset mismatch!");
@@ -149,6 +152,7 @@ static_assert(offsetof(::UnityEngine::VFX::Utility::VFXHierarchyAttributeMapBind
 
 static_assert(sizeof(::UnityEngine::VFX::Utility::VFXHierarchyAttributeMapBinder_Bone) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX::Utility
 // [AddComponentMenu("VFX/Property Binders/Hierarchy to Attribute Map Binder")]
 // [VFXBinder("Point Cache/Hierarchy to Attribute Map")]
@@ -365,6 +369,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::Utility::VFXHierarchyAttributeMapBinder, ___m_BoneCount) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::VFX::Utility::VFXHierarchyAttributeMapBinder, ___m_PositionMap) == 0x30, "Offset mismatch!");
@@ -391,4 +396,5 @@ static_assert(offsetof(::UnityEngine::VFX::Utility::VFXHierarchyAttributeMapBind
 
 static_assert(sizeof(::UnityEngine::VFX::Utility::VFXHierarchyAttributeMapBinder) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX::Utility

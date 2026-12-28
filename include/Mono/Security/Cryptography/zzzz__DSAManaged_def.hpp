@@ -76,8 +76,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Security::Cryptography::DSAManaged_KeyGeneratedEventHandler) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security::Cryptography
 // Dependencies System.Security.Cryptography.DSA
 namespace Mono::Security::Cryptography {
@@ -323,6 +325,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Security::Cryptography::DSAManaged, ___keypairGenerated) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Security::Cryptography::DSAManaged, ___m_disposed) == 0x21, "Offset mismatch!");
@@ -351,4 +354,5 @@ static_assert(offsetof(::Mono::Security::Cryptography::DSAManaged, ___KeyGenerat
 
 static_assert(sizeof(::Mono::Security::Cryptography::DSAManaged) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security::Cryptography

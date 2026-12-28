@@ -87,10 +87,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::DebugInspector_InspectionRegistry, ___handles) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::DebugInspector_InspectionRegistry) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger
 // [ExecuteInEditMode]
 // Dependencies UnityEngine.MonoBehaviour
@@ -176,10 +178,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::DebugInspector, ____category) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::DebugInspector, ___registry) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::DebugInspector) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger

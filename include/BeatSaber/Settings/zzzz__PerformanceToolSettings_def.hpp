@@ -48,6 +48,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::PerformanceToolSettings, recordFps) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Settings::PerformanceToolSettings, showFps) == 0x1, "Offset mismatch!");
@@ -58,4 +59,5 @@ static_assert(offsetof(::BeatSaber::Settings::PerformanceToolSettings, saveScree
 
 static_assert(sizeof(::BeatSaber::Settings::PerformanceToolSettings) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings

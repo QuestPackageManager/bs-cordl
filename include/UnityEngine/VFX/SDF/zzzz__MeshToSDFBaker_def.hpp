@@ -454,8 +454,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::VFX::SDF::MeshToSDFBaker_ShaderProperties) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX::SDF
 // Dependencies System.Object
 namespace UnityEngine::VFX::SDF {
@@ -741,6 +743,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::SDF::MeshToSDFBaker_Kernels, ___inBucketSum) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::VFX::SDF::MeshToSDFBaker_Kernels, ___blockSums) == 0x14, "Offset mismatch!");
@@ -785,6 +788,7 @@ static_assert(offsetof(::UnityEngine::VFX::SDF::MeshToSDFBaker_Kernels, ___surfa
 
 static_assert(sizeof(::UnityEngine::VFX::SDF::MeshToSDFBaker_Kernels) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX::SDF
 // Dependencies System.Object, UnityEngine.Material, UnityEngine.Matrix4x4, UnityEngine.RenderTexture, UnityEngine.Vector3
 namespace UnityEngine::VFX::SDF {
@@ -1600,6 +1604,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::SDF::MeshToSDFBaker, ___m_RayMaps) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::VFX::SDF::MeshToSDFBaker, ___m_SignMaps) == 0x18, "Offset mismatch!");
@@ -1700,4 +1705,5 @@ static_assert(offsetof(::UnityEngine::VFX::SDF::MeshToSDFBaker, ___m_RuntimeReso
 
 static_assert(sizeof(::UnityEngine::VFX::SDF::MeshToSDFBaker) == 0x178, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX::SDF

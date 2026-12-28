@@ -268,6 +268,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::HydraulicCarSuspensionEffect, ____contractEvent) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::HydraulicCarSuspensionEffect, ____contractEventValues) == 0x28, "Offset mismatch!");
@@ -296,4 +297,5 @@ static_assert(offsetof(::GlobalNamespace::HydraulicCarSuspensionEffect, ____expa
 
 static_assert(sizeof(::GlobalNamespace::HydraulicCarSuspensionEffect) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

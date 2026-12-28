@@ -103,10 +103,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::EncodingStreamWrapper_SupportedEncoding, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::EncodingStreamWrapper_SupportedEncoding) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.IO.Stream, System.Xml.EncodingStreamWrapper::SupportedEncoding
 namespace System::Xml {
@@ -481,6 +483,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::EncodingStreamWrapper, ___encodingCode) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::EncodingStreamWrapper, ___encoding) == 0x30, "Offset mismatch!");
@@ -505,4 +508,5 @@ static_assert(offsetof(::System::Xml::EncodingStreamWrapper, ___byteBuffer) == 0
 
 static_assert(sizeof(::System::Xml::EncodingStreamWrapper) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

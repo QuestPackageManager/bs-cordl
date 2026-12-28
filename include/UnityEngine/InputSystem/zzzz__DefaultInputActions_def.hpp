@@ -159,10 +159,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::DefaultInputActions_PlayerActions, m_Wrapper) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::DefaultInputActions_PlayerActions) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies
 namespace UnityEngine::InputSystem {
@@ -263,10 +265,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::DefaultInputActions_UIActions, m_Wrapper) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::DefaultInputActions_UIActions) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies
 namespace UnityEngine::InputSystem {
@@ -787,6 +791,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::DefaultInputActions, ____asset_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::DefaultInputActions, ___m_Player) == 0x18, "Offset mismatch!");
@@ -835,4 +840,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::DefaultInputActions, ___m_XRS
 
 static_assert(sizeof(::UnityEngine::InputSystem::DefaultInputActions) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem

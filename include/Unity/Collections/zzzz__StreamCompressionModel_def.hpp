@@ -92,10 +92,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::StreamCompressionModel__bucketOffsets_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::StreamCompressionModel__bucketOffsets_e__FixedBuffer) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [CompilerGenerated]
 // [UnsafeValueType]
@@ -130,10 +132,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::StreamCompressionModel__bucketSizes_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::StreamCompressionModel__bucketSizes_e__FixedBuffer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [CompilerGenerated]
 // [UnsafeValueType]
@@ -168,10 +172,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::StreamCompressionModel__decodeTable_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::StreamCompressionModel__decodeTable_e__FixedBuffer) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [CompilerGenerated]
 // [UnsafeValueType]
@@ -206,10 +212,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::StreamCompressionModel__encodeTable_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::StreamCompressionModel__encodeTable_e__FixedBuffer) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [GenerateTestsForBurstCompatibility]
 // Dependencies Unity.Collections.StreamCompressionModel::<bucketOffsets>e__FixedBuffer, Unity.Collections.StreamCompressionModel::<bucketSizes>e__FixedBuffer,
@@ -354,6 +362,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::StreamCompressionModel, m_Initialized) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::StreamCompressionModel, encodeTable) == 0x2, "Offset mismatch!");
@@ -366,6 +375,7 @@ static_assert(offsetof(::Unity::Collections::StreamCompressionModel, bucketOffse
 
 static_assert(sizeof(::Unity::Collections::StreamCompressionModel) == 0xf4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // Dependencies System.Object, Unity.Burst.SharedStatic`1<T>, Unity.Collections.StreamCompressionModel
 namespace Unity::Collections {
@@ -401,6 +411,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::StreamCompressionModel_SharedStaticCompressionModel) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections

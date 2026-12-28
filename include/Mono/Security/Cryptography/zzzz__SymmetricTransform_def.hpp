@@ -289,6 +289,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Security::Cryptography::SymmetricTransform, ___algo) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Security::Cryptography::SymmetricTransform, ___encrypt) == 0x18, "Offset mismatch!");
@@ -315,4 +316,5 @@ static_assert(offsetof(::Mono::Security::Cryptography::SymmetricTransform, ____r
 
 static_assert(sizeof(::Mono::Security::Cryptography::SymmetricTransform) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security::Cryptography

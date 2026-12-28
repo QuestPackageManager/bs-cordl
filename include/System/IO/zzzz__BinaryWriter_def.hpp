@@ -256,6 +256,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::BinaryWriter, ___OutStream) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::BinaryWriter, ____buffer) == 0x18, "Offset mismatch!");
@@ -272,4 +273,5 @@ static_assert(offsetof(::System::IO::BinaryWriter, ____maxChars) == 0x40, "Offse
 
 static_assert(sizeof(::System::IO::BinaryWriter) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO

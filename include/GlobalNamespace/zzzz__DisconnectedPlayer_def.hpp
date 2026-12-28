@@ -176,6 +176,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DisconnectedPlayer, ____userId_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DisconnectedPlayer, ____userName_k__BackingField) == 0x18, "Offset mismatch!");
@@ -184,4 +185,5 @@ static_assert(offsetof(::GlobalNamespace::DisconnectedPlayer, ____sortIndex_k__B
 
 static_assert(sizeof(::GlobalNamespace::DisconnectedPlayer) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

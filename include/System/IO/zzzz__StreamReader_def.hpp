@@ -160,6 +160,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::StreamReader__ReadAsyncInternal_d__66, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::StreamReader__ReadAsyncInternal_d__66, __t__builder) == 0x8, "Offset mismatch!");
@@ -188,6 +189,7 @@ static_assert(offsetof(::System::IO::StreamReader__ReadAsyncInternal_d__66, __u_
 
 static_assert(sizeof(::System::IO::StreamReader__ReadAsyncInternal_d__66) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredValueTaskAwaitable`1::ConfiguredValueTaskAwaiter<TResult>
@@ -250,6 +252,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::StreamReader__ReadBufferAsync_d__69, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::StreamReader__ReadBufferAsync_d__69, __t__builder) == 0x8, "Offset mismatch!");
@@ -264,6 +267,7 @@ static_assert(offsetof(::System::IO::StreamReader__ReadBufferAsync_d__69, __u__1
 
 static_assert(sizeof(::System::IO::StreamReader__ReadBufferAsync_d__69) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO
 // Dependencies System.IO.TextReader
 namespace System::IO {
@@ -628,6 +632,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::StreamReader, ____stream) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::StreamReader, ____encoding) == 0x20, "Offset mismatch!");
@@ -660,4 +665,5 @@ static_assert(offsetof(::System::IO::StreamReader, ____asyncReadTask) == 0x58, "
 
 static_assert(sizeof(::System::IO::StreamReader) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO

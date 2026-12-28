@@ -200,6 +200,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Joystick, ____trigger_k__BackingField) == 0x188, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Joystick, ____stick_k__BackingField) == 0x190, "Offset mismatch!");
@@ -210,4 +211,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::Joystick, ____hatswitch_k__Ba
 
 static_assert(sizeof(::UnityEngine::InputSystem::Joystick) == 0x1a8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem

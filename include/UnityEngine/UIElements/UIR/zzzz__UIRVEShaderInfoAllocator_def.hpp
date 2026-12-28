@@ -422,6 +422,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::UIRVEShaderInfoAllocator, ___m_Storage) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::UIRVEShaderInfoAllocator, ___m_TransformAllocator) == 0x18, "Offset mismatch!");
@@ -440,4 +441,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::UIRVEShaderInfoAllocator,
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::UIRVEShaderInfoAllocator) == 0xc0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

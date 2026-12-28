@@ -129,8 +129,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::LODGroupDataPool_LodGroupShaderIDs) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, Unity.Collections.NativeList`1<T>, Unity.Collections.NativeParallelHashMap`2<TKey, TValue>, UnityEngine.Rendering.GPUInstanceIndex,
 // UnityEngine.Rendering.LODGroupCullingData, UnityEngine.Rendering.LODGroupData
@@ -283,6 +285,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::LODGroupDataPool, ___m_LODGroupData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::LODGroupDataPool, ___m_LODGroupDataHash) == 0x18, "Offset mismatch!");
@@ -297,4 +300,5 @@ static_assert(offsetof(::UnityEngine::Rendering::LODGroupDataPool, ___m_SupportD
 
 static_assert(sizeof(::UnityEngine::Rendering::LODGroupDataPool) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

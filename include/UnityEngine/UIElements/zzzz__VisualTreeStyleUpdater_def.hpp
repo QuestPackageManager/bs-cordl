@@ -193,6 +193,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeStyleUpdater, ___m_ApplyStyleUpdateList) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::VisualTreeStyleUpdater, ___m_TransitionPropertyUpdateList) == 0x30, "Offset mismatch!");
@@ -209,4 +210,5 @@ static_assert(offsetof(::UnityEngine::UIElements::VisualTreeStyleUpdater, ____di
 
 static_assert(sizeof(::UnityEngine::UIElements::VisualTreeStyleUpdater) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

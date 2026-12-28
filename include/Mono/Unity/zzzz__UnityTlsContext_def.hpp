@@ -392,6 +392,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Unity::UnityTlsContext, ___tlsContext) == 0x58, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Unity::UnityTlsContext, ___requestedClientCertChain) == 0x60, "Offset mismatch!");
@@ -428,4 +429,5 @@ static_assert(offsetof(::Mono::Unity::UnityTlsContext, ___lastException) == 0xc8
 
 static_assert(sizeof(::Mono::Unity::UnityTlsContext) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity

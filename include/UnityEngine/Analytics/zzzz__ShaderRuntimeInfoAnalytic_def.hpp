@@ -279,6 +279,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Analytics::ShaderRuntimeInfoAnalytic, ___VariantsRequested) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Analytics::ShaderRuntimeInfoAnalytic, ___VariantsRequestedMissing) == 0x38, "Offset mismatch!");
@@ -319,4 +320,5 @@ static_assert(offsetof(::UnityEngine::Analytics::ShaderRuntimeInfoAnalytic, ___S
 
 static_assert(sizeof(::UnityEngine::Analytics::ShaderRuntimeInfoAnalytic) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Analytics

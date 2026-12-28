@@ -127,6 +127,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::JobMerger, ___m_Jobs) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::JobMerger, ___m_JobCount) == 0x20, "Offset mismatch!");
@@ -135,4 +136,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::JobMerger, ____disposed_k
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::JobMerger) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

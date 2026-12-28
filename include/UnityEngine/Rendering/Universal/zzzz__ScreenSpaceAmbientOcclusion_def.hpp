@@ -176,6 +176,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOcclusion, ___m_Settings) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOcclusion, ___m_Material) == 0x28, "Offset mismatch!");
@@ -188,4 +189,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOc
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOcclusion) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

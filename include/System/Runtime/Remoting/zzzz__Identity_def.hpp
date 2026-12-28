@@ -199,6 +199,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Remoting::Identity, ____objectUri) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Remoting::Identity, ____channelSink) == 0x18, "Offset mismatch!");
@@ -215,4 +216,5 @@ static_assert(offsetof(::System::Runtime::Remoting::Identity, ____disposed) == 0
 
 static_assert(sizeof(::System::Runtime::Remoting::Identity) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Remoting

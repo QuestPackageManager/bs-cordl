@@ -210,8 +210,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::MainLightShadowCasterPass_MainLightShadowConstantBuffer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.RendererListHandle, UnityEngine.Rendering.RenderGraphModule.TextureHandle, UnityEngine.Rendering.RendererList
 namespace UnityEngine::Rendering::Universal::Internal {
@@ -367,6 +369,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::MainLightShadowCasterPass_PassData, ___emptyShadowmap) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::MainLightShadowCasterPass_PassData, ___setKeywordForEmptyShadowmap) == 0x11, "Offset mismatch!");
@@ -389,6 +392,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::MainLightS
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::MainLightShadowCasterPass_PassData) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -445,8 +449,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::MainLightShadowCasterPass___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // Dependencies UnityEngine.Matrix4x4, UnityEngine.RenderTextureDescriptor, UnityEngine.Rendering.Universal.ScriptableRenderPass, UnityEngine.Rendering.Universal.ShadowSliceData, UnityEngine.Vector4
 namespace UnityEngine::Rendering::Universal::Internal {
@@ -720,6 +726,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::MainLightShadowCasterPass, ___m_MainLightShadowmapTexture) == 0x60, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::MainLightShadowCasterPass, ___m_RenderTargetWidth) == 0x68, "Offset mismatch!");
@@ -748,4 +755,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::MainLightS
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::MainLightShadowCasterPass) == 0xd8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal

@@ -103,10 +103,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::XR::Oculus::Input::OculusHMDExtended, ____back_k__BackingField) == 0x240, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::XR::Oculus::Input::OculusHMDExtended, ____touchpad_k__BackingField) == 0x248, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::XR::Oculus::Input::OculusHMDExtended) == 0x250, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::XR::Oculus::Input

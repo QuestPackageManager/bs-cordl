@@ -114,6 +114,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Remoting::Contexts::CrossContextChannel_ContextRestoreSink, ____next) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Remoting::Contexts::CrossContextChannel_ContextRestoreSink, ____context) == 0x18, "Offset mismatch!");
@@ -122,6 +123,7 @@ static_assert(offsetof(::System::Runtime::Remoting::Contexts::CrossContextChanne
 
 static_assert(sizeof(::System::Runtime::Remoting::Contexts::CrossContextChannel_ContextRestoreSink) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Remoting::Contexts
 // Dependencies System.Object
 namespace System::Runtime::Remoting::Contexts {
@@ -170,6 +172,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Runtime::Remoting::Contexts::CrossContextChannel) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Remoting::Contexts

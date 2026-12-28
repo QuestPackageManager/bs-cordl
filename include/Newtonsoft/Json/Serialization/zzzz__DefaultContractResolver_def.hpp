@@ -557,8 +557,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Newtonsoft::Json::Serialization::DefaultContractResolver___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Serialization
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -609,10 +611,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Serialization::DefaultContractResolver___c__DisplayClass42_0, ___namingStrategy) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Serialization::DefaultContractResolver___c__DisplayClass42_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Serialization
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -674,12 +678,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Serialization::DefaultContractResolver___c__DisplayClass45_0, ___getExtensionDataDictionary) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Serialization::DefaultContractResolver___c__DisplayClass45_0, ___member) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Serialization::DefaultContractResolver___c__DisplayClass45_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Serialization
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -773,6 +779,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Serialization::DefaultContractResolver___c__DisplayClass45_1, ___setExtensionDataDictionary) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Serialization::DefaultContractResolver___c__DisplayClass45_1, ___createExtensionDataDictionary) == 0x18, "Offset mismatch!");
@@ -783,6 +790,7 @@ static_assert(offsetof(::Newtonsoft::Json::Serialization::DefaultContractResolve
 
 static_assert(sizeof(::Newtonsoft::Json::Serialization::DefaultContractResolver___c__DisplayClass45_1) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Serialization
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -848,12 +856,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Serialization::DefaultContractResolver___c__DisplayClass45_2, ___createEnumerableWrapper) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Serialization::DefaultContractResolver___c__DisplayClass45_2, ___CS$__8__locals2) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Serialization::DefaultContractResolver___c__DisplayClass45_2) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Serialization
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -904,10 +914,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Serialization::DefaultContractResolver___c__DisplayClass62_0, ___namingStrategy) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Serialization::DefaultContractResolver___c__DisplayClass62_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Serialization
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -958,10 +970,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Serialization::DefaultContractResolver___c__DisplayClass67_0, ___namingStrategy) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Serialization::DefaultContractResolver___c__DisplayClass67_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Serialization
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1013,10 +1027,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Serialization::DefaultContractResolver___c__DisplayClass80_0, ___shouldSerializeCall) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Serialization::DefaultContractResolver___c__DisplayClass80_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Serialization
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1067,10 +1083,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Serialization::DefaultContractResolver___c__DisplayClass81_0, ___specifiedPropertyGet) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Serialization::DefaultContractResolver___c__DisplayClass81_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Serialization
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -1510,6 +1528,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Serialization::DefaultContractResolver, ____nameTable) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Serialization::DefaultContractResolver, ____contractCache) == 0x18, "Offset mismatch!");
@@ -1530,4 +1549,5 @@ static_assert(offsetof(::Newtonsoft::Json::Serialization::DefaultContractResolve
 
 static_assert(sizeof(::Newtonsoft::Json::Serialization::DefaultContractResolver) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Serialization

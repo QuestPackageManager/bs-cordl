@@ -82,8 +82,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Threading::Tasks::SynchronizationContextAwaitTaskContinuation___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading::Tasks
 // Dependencies System.Threading.Tasks.AwaitTaskContinuation
 namespace System::Threading::Tasks {
@@ -155,8 +157,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::Tasks::SynchronizationContextAwaitTaskContinuation, ___m_syncContext) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::System::Threading::Tasks::SynchronizationContextAwaitTaskContinuation) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading::Tasks

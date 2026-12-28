@@ -288,6 +288,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_Dropdown_DropdownItem, ___m_Text) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_Dropdown_DropdownItem, ___m_Image) == 0x28, "Offset mismatch!");
@@ -298,6 +299,7 @@ static_assert(offsetof(::TMPro::TMP_Dropdown_DropdownItem, ___m_Toggle) == 0x38,
 
 static_assert(sizeof(::TMPro::TMP_Dropdown_DropdownItem) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies System.Object, UnityEngine.Color
 namespace TMPro {
@@ -409,6 +411,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_Dropdown_OptionData, ___m_Text) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_Dropdown_OptionData, ___m_Image) == 0x18, "Offset mismatch!");
@@ -417,6 +420,7 @@ static_assert(offsetof(::TMPro::TMP_Dropdown_OptionData, ___m_Color) == 0x20, "O
 
 static_assert(sizeof(::TMPro::TMP_Dropdown_OptionData) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies System.Object
 namespace TMPro {
@@ -471,10 +475,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_Dropdown_OptionDataList, ___m_Options) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::TMP_Dropdown_OptionDataList) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies UnityEngine.Events.UnityEvent`1<T0>
 namespace TMPro {
@@ -508,8 +514,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::TMPro::TMP_Dropdown_DropdownEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -586,6 +594,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_Dropdown___c__DisplayClass76_0, ___nothingToggle) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_Dropdown___c__DisplayClass76_0, ___everythingToggle) == 0x18, "Offset mismatch!");
@@ -594,6 +603,7 @@ static_assert(offsetof(::TMPro::TMP_Dropdown___c__DisplayClass76_0, _____4__this
 
 static_assert(sizeof(::TMPro::TMP_Dropdown___c__DisplayClass76_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -655,12 +665,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_Dropdown___c__DisplayClass76_1, ___item) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_Dropdown___c__DisplayClass76_1, _____4__this) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::TMP_Dropdown___c__DisplayClass76_1) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -786,6 +798,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_Dropdown__DelayedDestroyDropdownList_d__90, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_Dropdown__DelayedDestroyDropdownList_d__90, _____2__current) == 0x18, "Offset mismatch!");
@@ -796,6 +809,7 @@ static_assert(offsetof(::TMPro::TMP_Dropdown__DelayedDestroyDropdownList_d__90, 
 
 static_assert(sizeof(::TMPro::TMP_Dropdown__DelayedDestroyDropdownList_d__90) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // [AddComponentMenu("UI (Canvas)/Dropdown - TextMeshPro", 35)]
 // [RequireComponent(typeof(UnityEngine.RectTransform))]
@@ -1312,6 +1326,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_Dropdown, ___m_Template) == 0x100, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_Dropdown, ___m_CaptionText) == 0x108, "Offset mismatch!");
@@ -1348,4 +1363,5 @@ static_assert(offsetof(::TMPro::TMP_Dropdown, ___m_Coroutine) == 0x178, "Offset 
 
 static_assert(sizeof(::TMPro::TMP_Dropdown) == 0x180, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

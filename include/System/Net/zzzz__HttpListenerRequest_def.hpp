@@ -363,6 +363,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::HttpListenerRequest, ___accept_types) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::HttpListenerRequest, ___content_length) == 0x18, "Offset mismatch!");
@@ -399,4 +400,5 @@ static_assert(offsetof(::System::Net::HttpListenerRequest, ___keep_alive) == 0x8
 
 static_assert(sizeof(::System::Net::HttpListenerRequest) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

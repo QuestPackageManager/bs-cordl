@@ -116,6 +116,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::BlendState, m_BlendState0) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::BlendState, m_BlendState1) == 0x8, "Offset mismatch!");
@@ -140,4 +141,5 @@ static_assert(offsetof(::UnityEngine::Rendering::BlendState, m_Padding) == 0x42,
 
 static_assert(sizeof(::UnityEngine::Rendering::BlendState) == 0x44, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

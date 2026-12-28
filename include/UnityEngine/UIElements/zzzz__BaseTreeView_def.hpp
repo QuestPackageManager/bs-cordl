@@ -116,10 +116,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BaseTreeView_UxmlTraits, ___m_AutoExpand) == 0xc8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::BaseTreeView_UxmlTraits) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Nullable`1<T>, UnityEngine.UIElements.BaseVerticalCollectionView, UnityEngine.UIElements.BindingId, UnityEngine.UIElements.CustomStyleProperty`1<T>
 namespace UnityEngine::UIElements {
@@ -377,6 +379,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BaseTreeView, ___itemExpandedChanged) == 0x3c8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::BaseTreeView, ___m_AutoExpand) == 0x3d0, "Offset mismatch!");
@@ -387,4 +390,5 @@ static_assert(offsetof(::UnityEngine::UIElements::BaseTreeView, ____customIdent_
 
 static_assert(sizeof(::UnityEngine::UIElements::BaseTreeView) == 0x3e8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

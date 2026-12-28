@@ -53,6 +53,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::RealtimeAccess, m_Realtime) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Audio::RealtimeAccess, m_Frame) == 0x8, "Offset mismatch!");
@@ -61,4 +62,5 @@ static_assert(offsetof(::UnityEngine::Audio::RealtimeAccess, m_DTM) == 0xc, "Off
 
 static_assert(sizeof(::UnityEngine::Audio::RealtimeAccess) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio

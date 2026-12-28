@@ -124,6 +124,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameObjectSwitchEventEffect, ____deactivateOnBoostObjects) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameObjectSwitchEventEffect, ____activateOnBoostObjects) == 0x28, "Offset mismatch!");
@@ -134,4 +135,5 @@ static_assert(offsetof(::GlobalNamespace::GameObjectSwitchEventEffect, ____beatm
 
 static_assert(sizeof(::GlobalNamespace::GameObjectSwitchEventEffect) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

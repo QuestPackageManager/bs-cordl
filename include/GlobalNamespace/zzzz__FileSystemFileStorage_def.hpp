@@ -136,12 +136,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FileSystemFileStorage_SaveFileCommand, ____filePath) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FileSystemFileStorage_SaveFileCommand, ____value) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::FileSystemFileStorage_SaveFileCommand) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Nullable(new[] { 0, 2 })]
 // Dependencies SyncBackgroundCommand`1<T>
@@ -192,10 +194,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FileSystemFileStorage_LoadFileCommand, ____filePath) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::FileSystemFileStorage_LoadFileCommand) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Nullable(0)]
 // Dependencies SyncBackgroundCommand
@@ -245,10 +249,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FileSystemFileStorage_DeleteFileCommand, ____filePath) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::FileSystemFileStorage_DeleteFileCommand) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Nullable(0)]
 // Dependencies SyncBackgroundCommand`1<T>
@@ -298,10 +304,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FileSystemFileStorage_FileExistsCommand, ____filePath) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::FileSystemFileStorage_FileExistsCommand) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -353,8 +361,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::FileSystemFileStorage___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -455,10 +465,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FileSystemFileStorage, ____persistentDataPath) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FileSystemFileStorage, ____commandQueueMap) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::FileSystemFileStorage) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

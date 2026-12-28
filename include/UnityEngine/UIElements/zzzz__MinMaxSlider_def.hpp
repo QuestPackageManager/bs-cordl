@@ -112,8 +112,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::MinMaxSlider_UxmlFactory) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", false)]
 // Dependencies UnityEngine.UIElements.BaseField`1::UxmlTraits<TValueType>, UnityEngine.Vector2
@@ -199,6 +201,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::MinMaxSlider_UxmlTraits, ___m_MinValue) == 0x98, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::MinMaxSlider_UxmlTraits, ___m_MaxValue) == 0xa0, "Offset mismatch!");
@@ -209,6 +212,7 @@ static_assert(offsetof(::UnityEngine::UIElements::MinMaxSlider_UxmlTraits, ___m_
 
 static_assert(sizeof(::UnityEngine::UIElements::MinMaxSlider_UxmlTraits) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies
 namespace UnityEngine::UIElements {
@@ -268,10 +272,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::MinMaxSlider_DragState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::MinMaxSlider_DragState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.BaseField`1<TValueType>, UnityEngine.UIElements.BindingId, UnityEngine.UIElements.MinMaxSlider::DragState, UnityEngine.Vector2
 namespace UnityEngine::UIElements {
@@ -681,6 +687,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::MinMaxSlider, ____dragElement_k__BackingField) == 0x358, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::MinMaxSlider, ____dragMinThumb_k__BackingField) == 0x360, "Offset mismatch!");
@@ -701,4 +708,5 @@ static_assert(offsetof(::UnityEngine::UIElements::MinMaxSlider, ___m_MaxLimit) =
 
 static_assert(sizeof(::UnityEngine::UIElements::MinMaxSlider) == 0x398, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

@@ -201,6 +201,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ObstacleData, ____endBeat_k__BackingField) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ObstacleData, ____lineIndex_k__BackingField) == 0x34, "Offset mismatch!");
@@ -215,4 +216,5 @@ static_assert(offsetof(::GlobalNamespace::ObstacleData, ____height_k__BackingFie
 
 static_assert(sizeof(::GlobalNamespace::ObstacleData) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

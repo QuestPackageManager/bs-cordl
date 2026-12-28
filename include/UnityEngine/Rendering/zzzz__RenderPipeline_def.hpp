@@ -118,6 +118,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RenderPipeline_StandardRequest, ___destination) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RenderPipeline_StandardRequest, ___mipLevel) == 0x18, "Offset mismatch!");
@@ -128,6 +129,7 @@ static_assert(offsetof(::UnityEngine::Rendering::RenderPipeline_StandardRequest,
 
 static_assert(sizeof(::UnityEngine::Rendering::RenderPipeline_StandardRequest) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -236,8 +238,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RenderPipeline, ____disposed_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::RenderPipeline) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

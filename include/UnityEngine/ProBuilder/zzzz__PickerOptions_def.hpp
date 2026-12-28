@@ -99,10 +99,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::PickerOptions, _depthTest_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::PickerOptions, _rectSelectMode_k__BackingField) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ProBuilder::PickerOptions) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder

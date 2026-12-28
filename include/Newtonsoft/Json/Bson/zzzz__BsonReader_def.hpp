@@ -132,10 +132,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Bson::BsonReader_BsonReaderState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Bson::BsonReader_BsonReaderState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Bson
 // Dependencies Newtonsoft.Json.Bson.BsonType, System.Object
 namespace Newtonsoft::Json::Bson {
@@ -205,6 +207,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Bson::BsonReader_ContainerContext, ___Type) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Bson::BsonReader_ContainerContext, ___Length) == 0x14, "Offset mismatch!");
@@ -213,6 +216,7 @@ static_assert(offsetof(::Newtonsoft::Json::Bson::BsonReader_ContainerContext, __
 
 static_assert(sizeof(::Newtonsoft::Json::Bson::BsonReader_ContainerContext) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Bson
 // [Obsolete("BSON reading and writing has been moved to its own package. See https://www.nuget.org/packages/Newtonsoft.Json.Bson for more details.")]
 // Dependencies Newtonsoft.Json.Bson.BsonReader::BsonReaderState, Newtonsoft.Json.Bson.BsonType, Newtonsoft.Json.JsonReader, System.DateTimeKind
@@ -511,6 +515,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Bson::BsonReader, ____reader) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Bson::BsonReader, ____stack) == 0x80, "Offset mismatch!");
@@ -533,4 +538,5 @@ static_assert(offsetof(::Newtonsoft::Json::Bson::BsonReader, ____dateTimeKindHan
 
 static_assert(sizeof(::Newtonsoft::Json::Bson::BsonReader) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Bson

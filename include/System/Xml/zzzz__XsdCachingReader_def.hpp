@@ -118,10 +118,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XsdCachingReader_CachingReaderState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XsdCachingReader_CachingReaderState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // [DefaultMember("Item")]
 // Dependencies System.Xml.ValidatingReaderNodeData, System.Xml.XmlReader, System.Xml.XsdCachingReader::CachingReaderState
@@ -540,6 +542,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XsdCachingReader, ___coreReader) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XsdCachingReader, ___coreReaderNameTable) == 0x18, "Offset mismatch!");
@@ -572,4 +575,5 @@ static_assert(offsetof(::System::Xml::XsdCachingReader, ___textNode) == 0x68, "O
 
 static_assert(sizeof(::System::Xml::XsdCachingReader) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

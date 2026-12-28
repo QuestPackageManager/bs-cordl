@@ -142,10 +142,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::CommandStream_PipelineInstruction, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::CommandStream_PipelineInstruction) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [Flags]
 // Dependencies
@@ -206,10 +208,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::CommandStream_PipelineEntryFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::CommandStream_PipelineEntryFlags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Net.CommandStream::PipelineEntryFlags, System.Object
 namespace System::Net {
@@ -275,12 +279,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::CommandStream_PipelineEntry, ___Command) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::CommandStream_PipelineEntry, ___Flags) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::CommandStream_PipelineEntry) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Net.CommandStream::PipelineEntry, System.Net.NetworkStreamWrapper
 namespace System::Net {
@@ -564,6 +570,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::CommandStream, ____recoverableFailure) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::CommandStream, ____request) == 0x40, "Offset mismatch!");
@@ -592,4 +599,5 @@ static_assert(offsetof(::System::Net::CommandStream, ____decoder) == 0x80, "Offs
 
 static_assert(sizeof(::System::Net::CommandStream) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

@@ -69,10 +69,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::KeyboardNavigationManipulator___c__DisplayClass4_0, evt) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::KeyboardNavigationManipulator___c__DisplayClass4_0) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.Manipulator
 namespace UnityEngine::UIElements {
@@ -148,8 +150,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::KeyboardNavigationManipulator, ___m_Action) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::KeyboardNavigationManipulator) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

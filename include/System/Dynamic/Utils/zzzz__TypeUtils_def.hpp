@@ -79,8 +79,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Dynamic::Utils::TypeUtils___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Dynamic::Utils
 // [Extension]
 // Dependencies System.Object, System.Type
@@ -263,6 +265,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Dynamic::Utils::TypeUtils) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Dynamic::Utils

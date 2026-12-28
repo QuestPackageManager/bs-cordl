@@ -176,6 +176,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Controls::ButtonControl, ___m_NeedsToCheckFramePress) == 0x12c, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Controls::ButtonControl, ___m_UpdateCountLastPressed) == 0x130, "Offset mismatch!");
@@ -190,4 +191,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::Controls::ButtonControl, ___p
 
 static_assert(sizeof(::UnityEngine::InputSystem::Controls::ButtonControl) == 0x140, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Controls

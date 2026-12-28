@@ -91,10 +91,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::AppFlow::Initialization::AsyncLoader_SynchronizationStep, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BGLib::AppFlow::Initialization::AsyncLoader_SynchronizationStep) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::AppFlow::Initialization
 // Dependencies UnityEngine.MonoBehaviour
 namespace BGLib::AppFlow::Initialization {
@@ -175,10 +177,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::AppFlow::Initialization::AsyncLoader, ____initializationTask) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::AppFlow::Initialization::AsyncLoader, ____cancellationTokenSource) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::BGLib::AppFlow::Initialization::AsyncLoader) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::AppFlow::Initialization

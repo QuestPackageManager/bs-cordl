@@ -343,6 +343,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Cryptography::X509Certificates::X509Certificate, ___impl) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Cryptography::X509Certificates::X509Certificate, ___lazyCertHash) == 0x18, "Offset mismatch!");
@@ -365,4 +366,5 @@ static_assert(offsetof(::System::Security::Cryptography::X509Certificates::X509C
 
 static_assert(sizeof(::System::Security::Cryptography::X509Certificates::X509Certificate) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Cryptography::X509Certificates

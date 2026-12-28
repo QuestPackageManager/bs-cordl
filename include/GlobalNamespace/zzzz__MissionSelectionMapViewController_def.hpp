@@ -136,12 +136,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionSelectionMapViewController___c__DisplayClass16_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissionSelectionMapViewController___c__DisplayClass16_0, ___level) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MissionSelectionMapViewController___c__DisplayClass16_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -209,6 +211,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionSelectionMapViewController__SongPlayerCrossfadeToLevelAsync_d__16, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissionSelectionMapViewController__SongPlayerCrossfadeToLevelAsync_d__16, __t__builder) == 0x8, "Offset mismatch!");
@@ -225,6 +228,7 @@ static_assert(offsetof(::GlobalNamespace::MissionSelectionMapViewController__Son
 
 static_assert(sizeof(::GlobalNamespace::MissionSelectionMapViewController__SongPlayerCrossfadeToLevelAsync_d__16) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies HMUI.ViewController
 namespace GlobalNamespace {
@@ -416,6 +420,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionSelectionMapViewController, ____mapScrollView) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissionSelectionMapViewController, ____missionNodeSelectionManager) == 0x80, "Offset mismatch!");
@@ -436,4 +441,5 @@ static_assert(offsetof(::GlobalNamespace::MissionSelectionMapViewController, ___
 
 static_assert(sizeof(::GlobalNamespace::MissionSelectionMapViewController) == 0xc0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

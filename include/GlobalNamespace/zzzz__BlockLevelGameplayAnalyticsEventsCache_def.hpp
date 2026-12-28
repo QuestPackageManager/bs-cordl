@@ -136,6 +136,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BlockLevelGameplayAnalyticsEventsCache_GoodHitBlockData, Beat) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BlockLevelGameplayAnalyticsEventsCache_GoodHitBlockData, Score) == 0x4, "Offset mismatch!");
@@ -150,6 +151,7 @@ static_assert(offsetof(::GlobalNamespace::BlockLevelGameplayAnalyticsEventsCache
 
 static_assert(sizeof(::GlobalNamespace::BlockLevelGameplayAnalyticsEventsCache_GoodHitBlockData) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [IsReadOnly]
 // Dependencies System.Nullable`1<T>
@@ -203,6 +205,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BlockLevelGameplayAnalyticsEventsCache_BadHitBlockData, Beat) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BlockLevelGameplayAnalyticsEventsCache_BadHitBlockData, FailReason) == 0x4, "Offset mismatch!");
@@ -217,6 +220,7 @@ static_assert(offsetof(::GlobalNamespace::BlockLevelGameplayAnalyticsEventsCache
 
 static_assert(sizeof(::GlobalNamespace::BlockLevelGameplayAnalyticsEventsCache_BadHitBlockData) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [IsReadOnly]
 // Dependencies System.Nullable`1<T>
@@ -266,6 +270,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BlockLevelGameplayAnalyticsEventsCache_MissedBlockData, Beat) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BlockLevelGameplayAnalyticsEventsCache_MissedBlockData, ColorType) == 0x4, "Offset mismatch!");
@@ -278,6 +283,7 @@ static_assert(offsetof(::GlobalNamespace::BlockLevelGameplayAnalyticsEventsCache
 
 static_assert(sizeof(::GlobalNamespace::BlockLevelGameplayAnalyticsEventsCache_MissedBlockData) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [IsReadOnly]
 // Dependencies
@@ -312,10 +318,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BlockLevelGameplayAnalyticsEventsCache_BombHitData, Beat) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BlockLevelGameplayAnalyticsEventsCache_BombHitData) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [IsReadOnly]
 // Dependencies
@@ -354,12 +362,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BlockLevelGameplayAnalyticsEventsCache_ObstacleHitData, Beat) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BlockLevelGameplayAnalyticsEventsCache_ObstacleHitData, Duration) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BlockLevelGameplayAnalyticsEventsCache_ObstacleHitData) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -531,6 +541,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BlockLevelGameplayAnalyticsEventsCache, ____goodCuts) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BlockLevelGameplayAnalyticsEventsCache, ____badCuts) == 0x18, "Offset mismatch!");
@@ -543,4 +554,5 @@ static_assert(offsetof(::GlobalNamespace::BlockLevelGameplayAnalyticsEventsCache
 
 static_assert(sizeof(::GlobalNamespace::BlockLevelGameplayAnalyticsEventsCache) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

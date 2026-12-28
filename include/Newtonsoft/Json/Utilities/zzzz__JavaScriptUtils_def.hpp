@@ -142,6 +142,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Utilities::JavaScriptUtils__WriteCharAsync_d__14, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Utilities::JavaScriptUtils__WriteCharAsync_d__14, __t__builder) == 0x8, "Offset mismatch!");
@@ -158,6 +159,7 @@ static_assert(offsetof(::Newtonsoft::Json::Utilities::JavaScriptUtils__WriteChar
 
 static_assert(sizeof(::Newtonsoft::Json::Utilities::JavaScriptUtils__WriteCharAsync_d__14) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Utilities
 // [CompilerGenerated]
 // Dependencies Newtonsoft.Json.StringEscapeHandling, System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -260,6 +262,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Utilities::JavaScriptUtils__WriteDefinitelyEscapedJavaScriptStringWithoutDelimitersAsync_d__16, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Utilities::JavaScriptUtils__WriteDefinitelyEscapedJavaScriptStringWithoutDelimitersAsync_d__16, __t__builder) == 0x8, "Offset mismatch!");
@@ -290,6 +293,7 @@ static_assert(offsetof(::Newtonsoft::Json::Utilities::JavaScriptUtils__WriteDefi
 
 static_assert(sizeof(::Newtonsoft::Json::Utilities::JavaScriptUtils__WriteDefinitelyEscapedJavaScriptStringWithoutDelimitersAsync_d__16) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Utilities
 // [CompilerGenerated]
 // Dependencies Newtonsoft.Json.StringEscapeHandling, System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -383,6 +387,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Utilities::JavaScriptUtils__WriteEscapedJavaScriptStringWithDelimitersAsync_d__13, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Utilities::JavaScriptUtils__WriteEscapedJavaScriptStringWithDelimitersAsync_d__13, __t__builder) == 0x8, "Offset mismatch!");
@@ -409,6 +414,7 @@ static_assert(offsetof(::Newtonsoft::Json::Utilities::JavaScriptUtils__WriteEsca
 
 static_assert(sizeof(::Newtonsoft::Json::Utilities::JavaScriptUtils__WriteEscapedJavaScriptStringWithDelimitersAsync_d__13) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Utilities
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -537,6 +543,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Newtonsoft::Json::Utilities::JavaScriptUtils) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Utilities

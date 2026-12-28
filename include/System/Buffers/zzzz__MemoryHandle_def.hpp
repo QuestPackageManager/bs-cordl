@@ -74,6 +74,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Buffers::MemoryHandle, _pointer) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Buffers::MemoryHandle, _handle) == 0x8, "Offset mismatch!");
@@ -82,4 +83,5 @@ static_assert(offsetof(::System::Buffers::MemoryHandle, _pinnable) == 0x10, "Off
 
 static_assert(sizeof(::System::Buffers::MemoryHandle) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Buffers

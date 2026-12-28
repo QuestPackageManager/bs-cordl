@@ -221,10 +221,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameLiftConnectionManager_ConnectionState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::GameLiftConnectionManager_ConnectionState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapLevelSelectionMask, GameplayServerConfiguration, System.Object
 namespace GlobalNamespace {
@@ -316,6 +318,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameLiftConnectionManager_GameLiftConnectionManagerParamsBase, ___authenticationTokenProviderTask) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameLiftConnectionManager_GameLiftConnectionManagerParamsBase, ___gameLiftPlayerSessionProvider) == 0x18, "Offset mismatch!");
@@ -326,6 +329,7 @@ static_assert(offsetof(::GlobalNamespace::GameLiftConnectionManager_GameLiftConn
 
 static_assert(sizeof(::GlobalNamespace::GameLiftConnectionManager_GameLiftConnectionManagerParamsBase) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies GameLiftConnectionManager::GameLiftConnectionManagerParamsBase
 namespace GlobalNamespace {
@@ -383,12 +387,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameLiftConnectionManager_ConnectToServerParams, ___secret) == 0x60, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameLiftConnectionManager_ConnectToServerParams, ___code) == 0x68, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::GameLiftConnectionManager_ConnectToServerParams) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies GameLiftConnectionManager::GameLiftConnectionManagerParamsBase
 namespace GlobalNamespace {
@@ -422,8 +428,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::GameLiftConnectionManager_StartClientParams) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>, System.Threading.CancellationToken
@@ -495,6 +503,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameLiftConnectionManager__GameLiftConnectToServer_d__83, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameLiftConnectionManager__GameLiftConnectToServer_d__83, __t__builder) == 0x8, "Offset mismatch!");
@@ -513,6 +522,7 @@ static_assert(offsetof(::GlobalNamespace::GameLiftConnectionManager__GameLiftCon
 
 static_assert(sizeof(::GlobalNamespace::GameLiftConnectionManager__GameLiftConnectToServer_d__83) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>, System.Threading.CancellationToken
@@ -586,6 +596,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameLiftConnectionManager__GetGameLiftPlayerSessionInfo_d__82, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameLiftConnectionManager__GetGameLiftPlayerSessionInfo_d__82, __t__builder) == 0x8, "Offset mismatch!");
@@ -604,6 +615,7 @@ static_assert(offsetof(::GlobalNamespace::GameLiftConnectionManager__GetGameLift
 
 static_assert(sizeof(::GlobalNamespace::GameLiftConnectionManager__GetGameLiftPlayerSessionInfo_d__82) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapLevelSelectionMask, GameLiftConnectionManager::ConnectionState, GameplayServerConfiguration, IConnectionManager, System.Object
 namespace GlobalNamespace {
@@ -1117,6 +1129,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameLiftConnectionManager, ____timeProvider) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameLiftConnectionManager, ____taskUtility) == 0x18, "Offset mismatch!");
@@ -1157,4 +1170,5 @@ static_assert(offsetof(::GlobalNamespace::GameLiftConnectionManager, ___onReceiv
 
 static_assert(sizeof(::GlobalNamespace::GameLiftConnectionManager) == 0xd8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

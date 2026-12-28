@@ -138,6 +138,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SliderParticleInteractionEffect, ____particleSystems) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SliderParticleInteractionEffect, ____colorManager) == 0x30, "Offset mismatch!");
@@ -150,4 +151,5 @@ static_assert(offsetof(::GlobalNamespace::SliderParticleInteractionEffect, ____s
 
 static_assert(sizeof(::GlobalNamespace::SliderParticleInteractionEffect) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

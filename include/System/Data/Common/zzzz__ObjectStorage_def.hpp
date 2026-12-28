@@ -134,10 +134,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::Common::ObjectStorage_Families, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Data::Common::ObjectStorage_Families) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data::Common
 // Dependencies System.Object
 namespace System::Data::Common {
@@ -195,8 +197,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Data::Common::ObjectStorage_TempAssemblyComparer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data::Common
 // Dependencies System.Data.Common.DataStorage, System.Object
 namespace System::Data::Common {
@@ -354,10 +358,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::Common::ObjectStorage, ____values) == 0x50, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::Common::ObjectStorage, ____implementsIXmlSerializable) == 0x58, "Offset mismatch!");
 
 static_assert(sizeof(::System::Data::Common::ObjectStorage) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data::Common

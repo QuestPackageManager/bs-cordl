@@ -121,12 +121,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeBrickIndex_Brick, position) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeBrickIndex_Brick, subdivisionLevel) == 0xc, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeBrickIndex_Brick) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Vector3Int
 namespace UnityEngine::Rendering {
@@ -178,6 +180,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeBrickIndex_IndirectionEntryUpdateInfo, firstChunkIndex) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeBrickIndex_IndirectionEntryUpdateInfo, numberOfChunks) == 0x4, "Offset mismatch!");
@@ -194,6 +197,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeBrickIndex_IndirectionEntr
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeBrickIndex_IndirectionEntryUpdateInfo) == 0x34, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.ProbeBrickIndex::IndirectionEntryUpdateInfo
 namespace UnityEngine::Rendering {
@@ -224,10 +228,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeBrickIndex_CellIndexUpdateInfo, entriesInfo) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeBrickIndex_CellIndexUpdateInfo) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, Unity.Collections.NativeArray`1<T>, UnityEngine.Vector3Int
 namespace UnityEngine::Rendering {
@@ -526,6 +532,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeBrickIndex, ___m_IndexChunks) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeBrickIndex, ___m_IndexChunksCopyForChecks) == 0x18, "Offset mismatch!");
@@ -556,4 +563,5 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeBrickIndex, ___m_CenterRS)
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeBrickIndex) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

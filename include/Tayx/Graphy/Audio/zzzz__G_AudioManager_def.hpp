@@ -260,6 +260,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::Audio::G_AudioManager, ___m_audioGraphGameObject) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Tayx::Graphy::Audio::G_AudioManager, ___m_audioDbText) == 0x28, "Offset mismatch!");
@@ -284,4 +285,5 @@ static_assert(offsetof(::Tayx::Graphy::Audio::G_AudioManager, ___m_currentModule
 
 static_assert(sizeof(::Tayx::Graphy::Audio::G_AudioManager) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy::Audio

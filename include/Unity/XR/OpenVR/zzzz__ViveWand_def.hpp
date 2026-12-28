@@ -309,6 +309,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::XR::OpenVR::ViveWand, ____grip_k__BackingField) == 0x1a8, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::XR::OpenVR::ViveWand, ____gripPressed_k__BackingField) == 0x1b0, "Offset mismatch!");
@@ -331,4 +332,5 @@ static_assert(offsetof(::Unity::XR::OpenVR::ViveWand, ____deviceAngularVelocity_
 
 static_assert(sizeof(::Unity::XR::OpenVR::ViveWand) == 0x1f8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::XR::OpenVR

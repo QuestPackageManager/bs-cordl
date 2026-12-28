@@ -76,6 +76,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AnimatorStateInfo, m_Name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AnimatorStateInfo, m_Path) == 0x4, "Offset mismatch!");
@@ -96,4 +97,5 @@ static_assert(offsetof(::UnityEngine::AnimatorStateInfo, m_Loop) == 0x20, "Offse
 
 static_assert(sizeof(::UnityEngine::AnimatorStateInfo) == 0x24, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

@@ -101,10 +101,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LocalServerNetworkPlayerModel_LocalServerJoinMatchmakingPartyConfig, ___localPort) == 0x68, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LocalServerNetworkPlayerModel_LocalServerJoinMatchmakingPartyConfig) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies INetworkPlayerModel, NetworkPlayerModel`1<T>
 namespace GlobalNamespace {
@@ -222,6 +224,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LocalServerNetworkPlayerModel, ____cachedConnectToServerParams) == 0x108, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LocalServerNetworkPlayerModel, ____cachedStartClientParams) == 0x110, "Offset mismatch!");
@@ -230,4 +233,5 @@ static_assert(offsetof(::GlobalNamespace::LocalServerNetworkPlayerModel, ____loc
 
 static_assert(sizeof(::GlobalNamespace::LocalServerNetworkPlayerModel) == 0x120, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

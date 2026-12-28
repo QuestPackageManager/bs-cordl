@@ -152,6 +152,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatSaberDisconnectedPlayer, ____multiplayerAvatarsData_k__BackingField) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatSaberDisconnectedPlayer, ____activeHand_k__BackingField) == 0x40, "Offset mismatch!");
@@ -160,4 +161,5 @@ static_assert(offsetof(::GlobalNamespace::BeatSaberDisconnectedPlayer, ____exten
 
 static_assert(sizeof(::GlobalNamespace::BeatSaberDisconnectedPlayer) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

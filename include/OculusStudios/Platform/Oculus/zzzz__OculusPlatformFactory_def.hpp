@@ -99,6 +99,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::Platform::Oculus::OculusPlatformFactory__CreateAsync_d__0, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::Platform::Oculus::OculusPlatformFactory__CreateAsync_d__0, __t__builder) == 0x8, "Offset mismatch!");
@@ -111,6 +112,7 @@ static_assert(offsetof(::OculusStudios::Platform::Oculus::OculusPlatformFactory_
 
 static_assert(sizeof(::OculusStudios::Platform::Oculus::OculusPlatformFactory__CreateAsync_d__0) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::Platform::Oculus
 // Dependencies System.Object
 namespace OculusStudios::Platform::Oculus {
@@ -160,6 +162,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OculusStudios::Platform::Oculus::OculusPlatformFactory) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::Platform::Oculus

@@ -94,10 +94,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerStatusData_AvailabilityStatus, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerStatusData_AvailabilityStatus) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -155,12 +157,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::UserMessage_MultiplayerStatusData_LocalizedMessage, ___language) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::UserMessage_MultiplayerStatusData_LocalizedMessage, ___message) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::UserMessage_MultiplayerStatusData_LocalizedMessage) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies MultiplayerStatusData::UserMessage::LocalizedMessage, System.Object
 namespace GlobalNamespace {
@@ -209,10 +213,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerStatusData_UserMessage, ___localizations) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerStatusData_UserMessage) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Preserve]
 // Dependencies MultiplayerStatusData::AvailabilityStatus, System.Object
@@ -423,6 +429,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerStatusData, ___minimum_app_version) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerStatusData, ___status) == 0x18, "Offset mismatch!");
@@ -443,4 +450,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerStatusData, ___use_gamelift
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerStatusData) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

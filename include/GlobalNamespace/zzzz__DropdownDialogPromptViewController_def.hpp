@@ -127,12 +127,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DropdownDialogPromptViewController_ButtonAndLabel, ____component) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DropdownDialogPromptViewController_ButtonAndLabel, ____label) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::DropdownDialogPromptViewController_ButtonAndLabel) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -184,8 +186,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::DropdownDialogPromptViewController___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -247,12 +251,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DropdownDialogPromptViewController___c__DisplayClass13_0, ___buttonNum) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DropdownDialogPromptViewController___c__DisplayClass13_0, _____4__this) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::DropdownDialogPromptViewController___c__DisplayClass13_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies DropdownDialogPromptViewController::ButtonAndLabel, HMUI.ViewController, System.ValueTuple`2<T1, T2>
 namespace GlobalNamespace {
@@ -412,6 +418,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DropdownDialogPromptViewController, ____titleText) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DropdownDialogPromptViewController, ____messageText) == 0x80, "Offset mismatch!");
@@ -428,4 +435,5 @@ static_assert(offsetof(::GlobalNamespace::DropdownDialogPromptViewController, __
 
 static_assert(sizeof(::GlobalNamespace::DropdownDialogPromptViewController) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

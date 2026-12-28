@@ -113,8 +113,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Properties::GetPropertyVisitor_PropertyContainer___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Properties
 // Dependencies Unity.Properties.PathVisitor
 namespace Unity::Properties {
@@ -175,10 +177,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Properties::PropertyContainer_GetPropertyVisitor, ___Property) == 0xb8, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Properties::PropertyContainer_GetPropertyVisitor) == 0xc0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Properties
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -350,6 +354,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Properties::PropertyContainer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Properties

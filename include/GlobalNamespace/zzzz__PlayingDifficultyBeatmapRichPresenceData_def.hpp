@@ -125,6 +125,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayingDifficultyBeatmapRichPresenceData, ____apiName_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayingDifficultyBeatmapRichPresenceData, ____localizedDescription) == 0x18, "Offset mismatch!");
@@ -135,4 +136,5 @@ static_assert(offsetof(::GlobalNamespace::PlayingDifficultyBeatmapRichPresenceDa
 
 static_assert(sizeof(::GlobalNamespace::PlayingDifficultyBeatmapRichPresenceData) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

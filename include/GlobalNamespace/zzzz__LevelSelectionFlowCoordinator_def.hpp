@@ -172,6 +172,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelSelectionFlowCoordinator_State, ___levelCategory) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelSelectionFlowCoordinator_State, ___beatmapLevelPack) == 0x18, "Offset mismatch!");
@@ -182,6 +183,7 @@ static_assert(offsetof(::GlobalNamespace::LevelSelectionFlowCoordinator_State, _
 
 static_assert(sizeof(::GlobalNamespace::LevelSelectionFlowCoordinator_State) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies HMUI.FlowCoordinator
 namespace GlobalNamespace {
@@ -436,6 +438,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelSelectionFlowCoordinator, ___playerDataModel) == 0xa8, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelSelectionFlowCoordinator, ___levelSelectionNavigationController) == 0xb0, "Offset mismatch!");
@@ -448,4 +451,5 @@ static_assert(offsetof(::GlobalNamespace::LevelSelectionFlowCoordinator, ____sta
 
 static_assert(sizeof(::GlobalNamespace::LevelSelectionFlowCoordinator) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -1008,6 +1008,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerData, ____playerId_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerData, ____playerName_k__BackingField) == 0x18, "Offset mismatch!");
@@ -1074,4 +1075,5 @@ static_assert(offsetof(::GlobalNamespace::PlayerData, ___gameplayModifiersDidCha
 
 static_assert(sizeof(::GlobalNamespace::PlayerData) == 0xe0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

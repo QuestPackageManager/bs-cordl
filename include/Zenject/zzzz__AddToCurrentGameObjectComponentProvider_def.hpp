@@ -145,6 +145,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::AddToCurrentGameObjectComponentProvider___c__DisplayClass15_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::AddToCurrentGameObjectComponentProvider___c__DisplayClass15_0, ___args) == 0x18, "Offset mismatch!");
@@ -155,6 +156,7 @@ static_assert(offsetof(::Zenject::AddToCurrentGameObjectComponentProvider___c__D
 
 static_assert(sizeof(::Zenject::AddToCurrentGameObjectComponentProvider___c__DisplayClass15_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [NoReflectionBaking]
 // Dependencies System.Object
@@ -289,6 +291,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::AddToCurrentGameObjectComponentProvider, ____componentType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::AddToCurrentGameObjectComponentProvider, ____container) == 0x18, "Offset mismatch!");
@@ -301,4 +304,5 @@ static_assert(offsetof(::Zenject::AddToCurrentGameObjectComponentProvider, ____i
 
 static_assert(sizeof(::Zenject::AddToCurrentGameObjectComponentProvider) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

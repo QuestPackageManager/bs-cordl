@@ -580,6 +580,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlAttribute, ____layout_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlAttribute, ____variants_k__BackingField) == 0x20, "Offset mismatch!");
@@ -628,4 +629,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::Layouts::InputControlAttribut
 
 static_assert(sizeof(::UnityEngine::InputSystem::Layouts::InputControlAttribute) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Layouts

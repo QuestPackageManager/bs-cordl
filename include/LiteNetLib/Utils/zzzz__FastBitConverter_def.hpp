@@ -108,8 +108,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::LiteNetLib::Utils::FastBitConverter_ConverterHelperDouble) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib::Utils
 // Dependencies
 namespace LiteNetLib::Utils {
@@ -187,8 +189,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::LiteNetLib::Utils::FastBitConverter_ConverterHelperFloat) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib::Utils
 // Dependencies System.Object
 namespace LiteNetLib::Utils {
@@ -254,6 +258,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::LiteNetLib::Utils::FastBitConverter) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib::Utils

@@ -97,10 +97,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::PolyShape_PolyEditMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ProBuilder::PolyShape_PolyEditMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder
 // [AddComponentMenu("")]
 // [HelpURL("https://docs.unity3d.com/Packages/com.unity.probuilder@latest")]
@@ -272,6 +274,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::PolyShape, ___m_Mesh) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::PolyShape, ___m_Points) == 0x28, "Offset mismatch!");
@@ -286,4 +289,5 @@ static_assert(offsetof(::UnityEngine::ProBuilder::PolyShape, ___isOnGrid) == 0x3
 
 static_assert(sizeof(::UnityEngine::ProBuilder::PolyShape) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder

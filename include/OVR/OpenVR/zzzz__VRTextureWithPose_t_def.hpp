@@ -39,8 +39,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVR::OpenVR::VRTextureWithPose_t, mDeviceToAbsoluteTracking) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::OVR::OpenVR::VRTextureWithPose_t) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR

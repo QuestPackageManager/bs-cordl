@@ -81,10 +81,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRCustomFace_RetargetingType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRCustomFace_RetargetingType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [RequireComponent(typeof(UnityEngine.SkinnedMeshRenderer))]
 // [HelpURL("https://developer.oculus.com/documentation/unity/move-face-tracking/")]
@@ -198,6 +200,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRCustomFace, ____mappings) == 0x48, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRCustomFace, ___retargetingType) == 0x50, "Offset mismatch!");
@@ -206,4 +209,5 @@ static_assert(offsetof(::GlobalNamespace::OVRCustomFace, ____allowDuplicateMappi
 
 static_assert(sizeof(::GlobalNamespace::OVRCustomFace) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

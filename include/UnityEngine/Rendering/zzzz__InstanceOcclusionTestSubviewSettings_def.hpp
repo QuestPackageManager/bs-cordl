@@ -62,6 +62,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceOcclusionTestSubviewSettings, testCount) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceOcclusionTestSubviewSettings, occluderSubviewIndices) == 0x4, "Offset mismatch!");
@@ -74,4 +75,5 @@ static_assert(offsetof(::UnityEngine::Rendering::InstanceOcclusionTestSubviewSet
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceOcclusionTestSubviewSettings) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

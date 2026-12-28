@@ -151,12 +151,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Security::PKCS7_ContentInfo, ___contentType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Security::PKCS7_ContentInfo, ___content) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Security::PKCS7_ContentInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security
 // Dependencies System.Object
 namespace Mono::Security {
@@ -253,6 +255,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Security::PKCS7_EncryptedData, ____version) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Security::PKCS7_EncryptedData, ____content) == 0x18, "Offset mismatch!");
@@ -263,6 +266,7 @@ static_assert(offsetof(::Mono::Security::PKCS7_EncryptedData, ____encrypted) == 
 
 static_assert(sizeof(::Mono::Security::PKCS7_EncryptedData) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security
 // Dependencies System.Object
 namespace Mono::Security {
@@ -403,6 +407,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Security::PKCS7_SignedData, ___version) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Security::PKCS7_SignedData, ___hashAlgorithm) == 0x18, "Offset mismatch!");
@@ -419,6 +424,7 @@ static_assert(offsetof(::Mono::Security::PKCS7_SignedData, ___mda) == 0x40, "Off
 
 static_assert(sizeof(::Mono::Security::PKCS7_SignedData) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security
 // Dependencies System.Object
 namespace Mono::Security {
@@ -591,6 +597,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Security::PKCS7_SignerInfo, ___version) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Security::PKCS7_SignerInfo, ___hashAlgorithm) == 0x18, "Offset mismatch!");
@@ -609,6 +616,7 @@ static_assert(offsetof(::Mono::Security::PKCS7_SignerInfo, ___ski) == 0x48, "Off
 
 static_assert(sizeof(::Mono::Security::PKCS7_SignerInfo) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security
 // Dependencies System.Object
 namespace Mono::Security {
@@ -645,6 +653,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Security::PKCS7) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security

@@ -199,6 +199,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Internal::TypePathVisitor, ____Path_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Internal::TypePathVisitor, ____resolvedType_k__BackingField) == 0xa0, "Offset mismatch!");
@@ -211,4 +212,5 @@ static_assert(offsetof(::UnityEngine::UIElements::Internal::TypePathVisitor, ___
 
 static_assert(sizeof(::UnityEngine::UIElements::Internal::TypePathVisitor) == 0xc0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Internal

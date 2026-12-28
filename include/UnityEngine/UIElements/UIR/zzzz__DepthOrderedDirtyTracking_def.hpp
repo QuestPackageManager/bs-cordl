@@ -89,6 +89,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::DepthOrderedDirtyTracking, owner) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::DepthOrderedDirtyTracking, heads) == 0x8, "Offset mismatch!");
@@ -103,4 +104,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::DepthOrderedDirtyTracking
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::DepthOrderedDirtyTracking) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

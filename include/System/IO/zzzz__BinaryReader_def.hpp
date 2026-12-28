@@ -284,6 +284,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::BinaryReader, ___m_stream) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::BinaryReader, ___m_buffer) == 0x18, "Offset mismatch!");
@@ -306,4 +307,5 @@ static_assert(offsetof(::System::IO::BinaryReader, ___m_leaveOpen) == 0x46, "Off
 
 static_assert(sizeof(::System::IO::BinaryReader) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO

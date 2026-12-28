@@ -95,12 +95,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapObjectSpawnCenter_PlayerCountToDistance, ____playerCount) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapObjectSpawnCenter_PlayerCountToDistance, ____distance) == 0x14, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BeatmapObjectSpawnCenter_PlayerCountToDistance) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapObjectSpawnCenter::PlayerCountToDistance, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -224,6 +226,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapObjectSpawnCenter, ____distances) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapObjectSpawnCenter, ____defaultDistnace) == 0x28, "Offset mismatch!");
@@ -236,4 +239,5 @@ static_assert(offsetof(::GlobalNamespace::BeatmapObjectSpawnCenter, ____spawnCen
 
 static_assert(sizeof(::GlobalNamespace::BeatmapObjectSpawnCenter) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

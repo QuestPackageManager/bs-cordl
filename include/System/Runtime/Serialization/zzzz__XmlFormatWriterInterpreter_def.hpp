@@ -126,10 +126,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::XmlFormatWriterInterpreter___c__DisplayClass24_0, ___currentValue) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::Serialization::XmlFormatWriterInterpreter___c__DisplayClass24_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -179,10 +181,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::XmlFormatWriterInterpreter___c__DisplayClass25_0, ___memberValue) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::Serialization::XmlFormatWriterInterpreter___c__DisplayClass25_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -232,10 +236,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::XmlFormatWriterInterpreter___c__DisplayClass33_0, ___memberValue) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::Serialization::XmlFormatWriterInterpreter___c__DisplayClass33_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization
 // Dependencies System.Object, System.Xml.XmlDictionaryString
 namespace System::Runtime::Serialization {
@@ -507,6 +513,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::XmlFormatWriterInterpreter, ___classContract) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Serialization::XmlFormatWriterInterpreter, ___collectionContract) == 0x18, "Offset mismatch!");
@@ -533,4 +540,5 @@ static_assert(offsetof(::System::Runtime::Serialization::XmlFormatWriterInterpre
 
 static_assert(sizeof(::System::Runtime::Serialization::XmlFormatWriterInterpreter) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization

@@ -69,10 +69,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Globalization::Unicode::Level2Map, ___Source) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Globalization::Unicode::Level2Map, ___Replace) == 0x11, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Globalization::Unicode::Level2Map) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Globalization::Unicode

@@ -79,6 +79,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Properties::PropertyPath___c__DisplayClass36_0, index) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Properties::PropertyPath___c__DisplayClass36_0, length) == 0x4, "Offset mismatch!");
@@ -89,6 +90,7 @@ static_assert(offsetof(::Unity::Properties::PropertyPath___c__DisplayClass36_0, 
 
 static_assert(sizeof(::Unity::Properties::PropertyPath___c__DisplayClass36_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Properties
 // [IsReadOnly]
 // [DefaultMember("Item")]
@@ -245,6 +247,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Properties::PropertyPath, m_Part0) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Properties::PropertyPath, m_Part1) == 0x20, "Offset mismatch!");
@@ -259,4 +262,5 @@ static_assert(offsetof(::Unity::Properties::PropertyPath, _Length_k__BackingFiel
 
 static_assert(sizeof(::Unity::Properties::PropertyPath) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Properties

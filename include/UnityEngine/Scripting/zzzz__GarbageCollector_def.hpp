@@ -79,10 +79,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Scripting::GarbageCollector_Mode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Scripting::GarbageCollector_Mode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Scripting
 // [NativeHeader("Runtime/Scripting/GarbageCollector.h")]
 // Dependencies System.Object
@@ -134,6 +136,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Scripting::GarbageCollector) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Scripting

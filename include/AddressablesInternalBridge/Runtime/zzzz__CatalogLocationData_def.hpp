@@ -107,6 +107,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::AddressablesInternalBridge::Runtime::CatalogLocationData, ____LocatorId_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::AddressablesInternalBridge::Runtime::CatalogLocationData, ____LocalHash_k__BackingField) == 0x18, "Offset mismatch!");
@@ -115,4 +116,5 @@ static_assert(offsetof(::AddressablesInternalBridge::Runtime::CatalogLocationDat
 
 static_assert(sizeof(::AddressablesInternalBridge::Runtime::CatalogLocationData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace AddressablesInternalBridge::Runtime

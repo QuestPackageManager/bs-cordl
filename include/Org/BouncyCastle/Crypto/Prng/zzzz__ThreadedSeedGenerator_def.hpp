@@ -90,12 +90,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Prng::ThreadedSeedGenerator_SeedGenerator, ___counter) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Prng::ThreadedSeedGenerator_SeedGenerator, ___stop) == 0x14, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Prng::ThreadedSeedGenerator_SeedGenerator) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Prng
 // Dependencies System.Object
 namespace Org::BouncyCastle::Crypto::Prng {
@@ -134,6 +136,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Prng::ThreadedSeedGenerator) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Prng

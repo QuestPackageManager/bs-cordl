@@ -136,6 +136,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::ChunkedInputStream_ReadBufferState, ___Buffer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::ChunkedInputStream_ReadBufferState, ___Offset) == 0x18, "Offset mismatch!");
@@ -148,6 +149,7 @@ static_assert(offsetof(::System::Net::ChunkedInputStream_ReadBufferState, ___Are
 
 static_assert(sizeof(::System::Net::ChunkedInputStream_ReadBufferState) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Net.RequestStream
 namespace System::Net {
@@ -246,6 +248,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::ChunkedInputStream, ___disposed) == 0x50, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::ChunkedInputStream, ___decoder) == 0x58, "Offset mismatch!");
@@ -256,4 +259,5 @@ static_assert(offsetof(::System::Net::ChunkedInputStream, ___no_more_data) == 0x
 
 static_assert(sizeof(::System::Net::ChunkedInputStream) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

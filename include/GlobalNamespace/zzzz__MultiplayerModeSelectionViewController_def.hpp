@@ -95,10 +95,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerModeSelectionViewController_MenuButton, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerModeSelectionViewController_MenuButton) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies HMUI.ViewController
 namespace GlobalNamespace {
@@ -278,6 +280,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerModeSelectionViewController, ____quickPlayButton) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerModeSelectionViewController, ____gameBrowserButton) == 0x80, "Offset mismatch!");
@@ -296,4 +299,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerModeSelectionViewController
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerModeSelectionViewController) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

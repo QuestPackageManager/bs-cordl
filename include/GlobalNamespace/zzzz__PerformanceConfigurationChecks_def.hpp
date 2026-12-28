@@ -110,12 +110,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationChecks_Mismatch, message) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationChecks_Mismatch, frames) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PerformanceConfigurationChecks_Mismatch) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.SystemLanguage, UnityEngine.ThreadPriority
 namespace GlobalNamespace {
@@ -155,6 +157,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationChecks_AppConfig, targetFrameRate) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationChecks_AppConfig, systemLanguage) == 0x4, "Offset mismatch!");
@@ -165,6 +168,7 @@ static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationChecks_AppConf
 
 static_assert(sizeof(::GlobalNamespace::PerformanceConfigurationChecks_AppConfig) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.Rendering.TextureDimension, UnityEngine.XR.XRSettings::StereoRenderingMode
 namespace GlobalNamespace {
@@ -231,6 +235,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationChecks_XRConfig, enabled) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationChecks_XRConfig, isDeviceActive) == 0x1, "Offset mismatch!");
@@ -255,6 +260,7 @@ static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationChecks_XRConfi
 
 static_assert(sizeof(::GlobalNamespace::PerformanceConfigurationChecks_XRConfig) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ArcVisibilityType, EnvironmentEffectsFilterPreset, NoteJumpDurationTypeSettings
 namespace GlobalNamespace {
@@ -355,6 +361,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationChecks_PlayerConfig, leftHanded) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationChecks_PlayerConfig, automaticPlayerHeight) == 0x1, "Offset mismatch!");
@@ -397,6 +404,7 @@ static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationChecks_PlayerC
 
 static_assert(sizeof(::GlobalNamespace::PerformanceConfigurationChecks_PlayerConfig) == 0x3c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies GameplayModifierMask
 namespace GlobalNamespace {
@@ -424,10 +432,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationChecks_LevelConfig, modifiers) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PerformanceConfigurationChecks_LevelConfig) == 0x2, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatSaber.Settings.Settings, PerformanceConfigurationChecks::AppConfig, PerformanceConfigurationChecks::LevelConfig, PerformanceConfigurationChecks::PlayerConfig,
 // PerformanceConfigurationChecks::XRConfig, System.Object
@@ -562,6 +572,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationChecks, ___appConfig) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationChecks, ___xrConfig) == 0x20, "Offset mismatch!");
@@ -576,4 +587,5 @@ static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationChecks, ___inv
 
 static_assert(sizeof(::GlobalNamespace::PerformanceConfigurationChecks) == 0x188, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

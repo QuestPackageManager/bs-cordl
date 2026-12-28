@@ -212,10 +212,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::VRControllersRecorder_Mode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::VRControllersRecorder_Mode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object, VRControllersRecorder::Mode
 namespace GlobalNamespace {
@@ -273,12 +275,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::VRControllersRecorder_InitData, ___recordingRelativePath) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::VRControllersRecorder_InitData, ___mode) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::VRControllersRecorder_InitData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Runtime.Serialization.SerializationBinder
 namespace GlobalNamespace {
@@ -315,8 +319,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::VRControllersRecorder_TypeSerializationBinder) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -614,6 +620,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SavedData_VRControllersRecorder_KeyframeSerializable, ____xPos1) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SavedData_VRControllersRecorder_KeyframeSerializable, ____yPos1) == 0x14, "Offset mismatch!");
@@ -660,6 +667,7 @@ static_assert(offsetof(::GlobalNamespace::SavedData_VRControllersRecorder_Keyfra
 
 static_assert(sizeof(::GlobalNamespace::SavedData_VRControllersRecorder_KeyframeSerializable) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object, VRControllersRecorder::SavedData::KeyframeSerializable
 namespace GlobalNamespace {
@@ -707,10 +715,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::VRControllersRecorder_SavedData, ____keyframes) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::VRControllersRecorder_SavedData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object, UnityEngine.Quaternion, UnityEngine.Vector3
 namespace GlobalNamespace {
@@ -886,6 +896,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::VRControllersRecorder_Keyframe, ___pos1) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::VRControllersRecorder_Keyframe, ___pos2) == 0x1c, "Offset mismatch!");
@@ -902,6 +913,7 @@ static_assert(offsetof(::GlobalNamespace::VRControllersRecorder_Keyframe, ___tim
 
 static_assert(sizeof(::GlobalNamespace::VRControllersRecorder_Keyframe) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -953,8 +965,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::State_VRControllersRecorder___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object, UnityEngine.Pose
 namespace GlobalNamespace {
@@ -1086,6 +1100,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::VRControllersRecorder_State, ____keyframes) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::VRControllersRecorder_State, ___leftControllerOffset) == 0x18, "Offset mismatch!");
@@ -1096,6 +1111,7 @@ static_assert(offsetof(::GlobalNamespace::VRControllersRecorder_State, ____versi
 
 static_assert(sizeof(::GlobalNamespace::VRControllersRecorder_State) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour, UnityEngine.Vector3, VRControllersRecorder::Mode
 namespace GlobalNamespace {
@@ -1605,6 +1621,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::VRControllersRecorder, ____dontMoveHead) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::VRControllersRecorder, ____changeToNonVRCamera) == 0x21, "Offset mismatch!");
@@ -1663,4 +1680,5 @@ static_assert(offsetof(::GlobalNamespace::VRControllersRecorder, ____hasStarted)
 
 static_assert(sizeof(::GlobalNamespace::VRControllersRecorder) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

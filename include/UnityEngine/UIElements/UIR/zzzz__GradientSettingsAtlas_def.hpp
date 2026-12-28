@@ -86,6 +86,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::GradientSettingsAtlas_RawTexture, rgba) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::GradientSettingsAtlas_RawTexture, width) == 0x8, "Offset mismatch!");
@@ -94,6 +95,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::GradientSettingsAtlas_Raw
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::GradientSettingsAtlas_RawTexture) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies System.Object, Unity.Profiling.ProfilerMarker, UnityEngine.UIElements.UIR.GradientSettingsAtlas::RawTexture
 namespace UnityEngine::UIElements::UIR {
@@ -298,6 +300,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::GradientSettingsAtlas, ___m_Length) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::GradientSettingsAtlas, ___m_ElemWidth) == 0x14, "Offset mismatch!");
@@ -314,4 +317,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::GradientSettingsAtlas, __
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::GradientSettingsAtlas) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

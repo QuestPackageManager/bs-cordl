@@ -106,6 +106,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelSelectionMask, difficulties) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelSelectionMask, modifiers) == 0x2, "Offset mismatch!");
@@ -114,4 +115,5 @@ static_assert(offsetof(::GlobalNamespace::BeatmapLevelSelectionMask, songPacks) 
 
 static_assert(sizeof(::GlobalNamespace::BeatmapLevelSelectionMask) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

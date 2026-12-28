@@ -692,6 +692,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRMixedRealityCaptureSettings, ___enableMixedReality) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRMixedRealityCaptureSettings, ___extraHiddenLayers) == 0x1c, "Offset mismatch!");
@@ -750,4 +751,5 @@ static_assert(offsetof(::GlobalNamespace::OVRMixedRealityCaptureSettings, ____OV
 
 static_assert(sizeof(::GlobalNamespace::OVRMixedRealityCaptureSettings) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

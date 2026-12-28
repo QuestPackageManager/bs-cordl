@@ -107,8 +107,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Zenject::ConventionAssemblySelectionBinder___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -165,10 +167,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::ConventionAssemblySelectionBinder___c__DisplayClass12_0, ___assemblies) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::ConventionAssemblySelectionBinder___c__DisplayClass12_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [NoReflectionBaking]
 // Dependencies System.Object
@@ -257,8 +261,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::ConventionAssemblySelectionBinder, ____BindInfo_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::ConventionAssemblySelectionBinder) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

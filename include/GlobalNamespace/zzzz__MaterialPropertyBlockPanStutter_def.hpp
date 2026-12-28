@@ -83,6 +83,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MaterialPropertyBlockPanStutter_PannedLayer, scaleOffsetPropertyId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MaterialPropertyBlockPanStutter_PannedLayer, speedPropertyId) == 0x4, "Offset mismatch!");
@@ -91,6 +92,7 @@ static_assert(offsetof(::GlobalNamespace::MaterialPropertyBlockPanStutter_Panned
 
 static_assert(sizeof(::GlobalNamespace::MaterialPropertyBlockPanStutter_PannedLayer) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.Vector4
 namespace GlobalNamespace {
@@ -125,6 +127,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MaterialPropertyBlockPanStutter_LayerCache, baseScaleOffset) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MaterialPropertyBlockPanStutter_LayerCache, panSpeed) == 0x10, "Offset mismatch!");
@@ -133,6 +136,7 @@ static_assert(offsetof(::GlobalNamespace::MaterialPropertyBlockPanStutter_LayerC
 
 static_assert(sizeof(::GlobalNamespace::MaterialPropertyBlockPanStutter_LayerCache) == 0x24, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [ExecuteAlways]
 // Dependencies MaterialPropertyBlockPanStutter::LayerCache, MaterialPropertyBlockPanStutter::PannedLayer, UnityEngine.MonoBehaviour
@@ -580,6 +584,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MaterialPropertyBlockPanStutter, ____materialPropertyBlockController) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MaterialPropertyBlockPanStutter, ____globalSpeedMultiplier) == 0x28, "Offset mismatch!");
@@ -634,4 +639,5 @@ static_assert(offsetof(::GlobalNamespace::MaterialPropertyBlockPanStutter, ____i
 
 static_assert(sizeof(::GlobalNamespace::MaterialPropertyBlockPanStutter) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

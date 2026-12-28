@@ -170,6 +170,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Ice::FloorLightTilesGrid, ____floorLightTileMemoryPool) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Ice::FloorLightTilesGrid, ____floorLightTileMemoryPoolContainer) == 0x28, "Offset mismatch!");
@@ -186,4 +187,5 @@ static_assert(offsetof(::Ice::FloorLightTilesGrid, ____ySize) == 0x4c, "Offset m
 
 static_assert(sizeof(::Ice::FloorLightTilesGrid) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Ice

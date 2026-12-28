@@ -66,8 +66,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeBitArrayDebugView, ___Data) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::LowLevel::Unsafe::UnsafeBitArrayDebugView) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections::LowLevel::Unsafe

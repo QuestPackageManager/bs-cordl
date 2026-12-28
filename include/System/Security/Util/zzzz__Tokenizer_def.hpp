@@ -130,10 +130,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Util::Tokenizer_TokenSource, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Security::Util::Tokenizer_TokenSource) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Util
 // Dependencies System.Object
 namespace System::Security::Util {
@@ -251,6 +253,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Util::Tokenizer_StringMaker, ___aStrings) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Util::Tokenizer_StringMaker, ___cStringsMax) == 0x18, "Offset mismatch!");
@@ -265,6 +268,7 @@ static_assert(offsetof(::System::Security::Util::Tokenizer_StringMaker, ____outI
 
 static_assert(sizeof(::System::Security::Util::Tokenizer_StringMaker) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Util
 // Dependencies
 namespace System::Security::Util {
@@ -357,12 +361,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Util::Tokenizer_StreamTokenReader, ____in) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Util::Tokenizer_StreamTokenReader, ____numCharRead) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Security::Util::Tokenizer_StreamTokenReader) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Util
 // Dependencies System.Object, System.Security.Util.Tokenizer::TokenSource
 namespace System::Security::Util {
@@ -611,6 +617,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Util::Tokenizer, ___LineNo) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Util::Tokenizer, ____inProcessingTag) == 0x14, "Offset mismatch!");
@@ -645,4 +652,5 @@ static_assert(offsetof(::System::Security::Util::Tokenizer, ____inNestedString) 
 
 static_assert(sizeof(::System::Security::Util::Tokenizer) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Util

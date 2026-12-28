@@ -110,6 +110,7 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::Interactions::AndroidMouseInteractionProfile_AndroidMouseInteractionState, click) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::Interactions::AndroidMouseInteractionProfile_AndroidMouseInteractionState, secondaryClick) == 0x1, "Offset mismatch!");
@@ -120,6 +121,7 @@ static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::Interactions::Androi
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::Interactions::AndroidMouseInteractionProfile_AndroidMouseInteractionState) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features::Interactions
 // [Preserve]
 // [InputControlLayout(displayName = "Android Mouse Interaction (OpenXR)", stateType = typeof(UnityEngine.XR.OpenXR.Features.Interactions.AndroidMouseInteractionProfile::AndroidMouseInteractionState),
@@ -255,6 +257,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::Interactions::AndroidMouseInteractionProfile_AndroidMouseInteraction, ____click_k__BackingField) == 0x188, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::Interactions::AndroidMouseInteractionProfile_AndroidMouseInteraction, ____secondaryClick_k__BackingField) == 0x190, "Offset mismatch!");
@@ -265,6 +268,7 @@ static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::Interactions::Androi
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::Interactions::AndroidMouseInteractionProfile_AndroidMouseInteraction) == 0x1a8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features::Interactions
 // Dependencies UnityEngine.XR.OpenXR.Features.OpenXRInteractionFeature
 namespace UnityEngine::XR::OpenXR::Features::Interactions {
@@ -347,6 +351,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::Interactions::AndroidMouseInteractionProfile) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features::Interactions

@@ -89,10 +89,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LightProbesQuery_LightProbesQueryDispose, m_LightProbeContextWrapper) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::LightProbesQuery_LightProbesQueryDispose) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies UnityEngine.LightProbesQuery::LightProbesQueryDispose
 namespace UnityEngine {
@@ -129,10 +131,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LightProbesQuery_LightProbesQueryDisposeJob, Data) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::LightProbesQuery_LightProbesQueryDisposeJob) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [NativeContainer]
 // [StaticAccessor("LightProbeContextWrapper", (UnityEngine.Bindings.StaticAccessorType)2)]
@@ -204,10 +208,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LightProbesQuery, m_LightProbeContextWrapper) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::LightProbesQuery, m_AllocatorLabel) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::LightProbesQuery) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

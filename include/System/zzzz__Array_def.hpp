@@ -218,6 +218,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Array_ArrayEnumerator, ____array) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Array_ArrayEnumerator, ____index) == 0x18, "Offset mismatch!");
@@ -226,6 +227,7 @@ static_assert(offsetof(::System::Array_ArrayEnumerator, ____endIndex) == 0x1c, "
 
 static_assert(sizeof(::System::Array_ArrayEnumerator) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies System.IntPtr, System.Object
 namespace System {
@@ -290,6 +292,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Array_RawData, ___Bounds) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Array_RawData, ___Count) == 0x18, "Offset mismatch!");
@@ -298,6 +301,7 @@ static_assert(offsetof(::System::Array_RawData, ___Data) == 0x20, "Offset mismat
 
 static_assert(sizeof(::System::Array_RawData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies
 namespace System {
@@ -514,6 +518,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Array_SorterObjectArray, keys) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Array_SorterObjectArray, items) == 0x8, "Offset mismatch!");
@@ -522,6 +527,7 @@ static_assert(offsetof(::System::Array_SorterObjectArray, comparer) == 0x10, "Of
 
 static_assert(sizeof(::System::Array_SorterObjectArray) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies
 namespace System {
@@ -586,6 +592,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Array_SorterGenericArray, keys) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Array_SorterGenericArray, items) == 0x8, "Offset mismatch!");
@@ -594,6 +601,7 @@ static_assert(offsetof(::System::Array_SorterGenericArray, comparer) == 0x10, "O
 
 static_assert(sizeof(::System::Array_SorterGenericArray) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies System.Object
 namespace System {
@@ -1169,6 +1177,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Array) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

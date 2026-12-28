@@ -97,6 +97,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::TextureBlitter_BlitInfo, src) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::TextureBlitter_BlitInfo, srcRect) == 0x8, "Offset mismatch!");
@@ -109,6 +110,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::TextureBlitter_BlitInfo, 
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::TextureBlitter_BlitInfo) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies System.Object, Unity.Profiling.ProfilerMarker, UnityEngine.RectInt, UnityEngine.UIElements.UIR.TextureBlitter::BlitInfo
 namespace UnityEngine::UIElements::UIR {
@@ -285,6 +287,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::TextureBlitter, ___m_SingleBlit) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::TextureBlitter, ___m_BlitMaterial) == 0x18, "Offset mismatch!");
@@ -301,4 +304,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::TextureBlitter, ____dispo
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::TextureBlitter) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

@@ -217,12 +217,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Burst::BurstCompiler_CommandBuilder, ____builder) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Burst::BurstCompiler_CommandBuilder, ____hasArgs) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Burst::BurstCompiler_CommandBuilder) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst
 // [AttributeUsage((System.AttributeTargets)1, AllowMultiple = true)]
 // Dependencies System.Attribute
@@ -269,10 +271,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Burst::BurstCompiler_StaticTypeReinitAttribute, ___reinitType) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Burst::BurstCompiler_StaticTypeReinitAttribute) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -316,8 +320,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::BurstCompilerHelper_BurstCompiler_IsBurstEnabledDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -362,8 +368,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::BurstCompilerHelper_BurstCompiler_IsBurstEnabled_00000145$PostfixBurstDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst
 // Dependencies System.IntPtr, System.Object
 namespace Unity::Burst {
@@ -409,8 +417,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::BurstCompilerHelper_BurstCompiler_IsBurstEnabled_00000145$BurstDirectCall) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst
 // [BurstCompile]
 // Dependencies System.Object
@@ -477,8 +487,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::BurstCompiler_BurstCompilerHelper) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst
 // Dependencies System.Object
 namespace Unity::Burst {
@@ -532,10 +544,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Burst::BurstCompiler_FakeDelegate, ____Method_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Burst::BurstCompiler_FakeDelegate) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -597,8 +611,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::BurstCompiler___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst
 // [CompilerGenerated]
 // Dependencies System.RuntimeMethodHandle, System.RuntimeTypeHandle
@@ -631,12 +647,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Burst::BurstCompiler___c__DisplayClass17_0, managedMethodHandle) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Burst::BurstCompiler___c__DisplayClass17_0, delegateTypeHandle) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Burst::BurstCompiler___c__DisplayClass17_0) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst
 // Dependencies System.Object
 namespace Unity::Burst {
@@ -842,6 +860,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::BurstCompiler) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst

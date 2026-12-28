@@ -152,10 +152,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::ModestTree::TypeExtensions___c__DisplayClass36_0, ___attributeTypes) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::ModestTree::TypeExtensions___c__DisplayClass36_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace ModestTree
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -205,10 +207,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::ModestTree::TypeExtensions___c__DisplayClass36_1, ___a) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::ModestTree::TypeExtensions___c__DisplayClass36_1) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace ModestTree
 // [CompilerGenerated]
 // Dependencies System.Object, System.Type
@@ -258,10 +262,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::ModestTree::TypeExtensions___c__DisplayClass40_0, ___attributeTypes) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::ModestTree::TypeExtensions___c__DisplayClass40_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace ModestTree
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -311,10 +317,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::ModestTree::TypeExtensions___c__DisplayClass40_1, ___a) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::ModestTree::TypeExtensions___c__DisplayClass40_1) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace ModestTree
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -487,6 +495,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::ModestTree::TypeExtensions__GetParentTypes_d__29, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::ModestTree::TypeExtensions__GetParentTypes_d__29, _____2__current) == 0x18, "Offset mismatch!");
@@ -501,6 +510,7 @@ static_assert(offsetof(::ModestTree::TypeExtensions__GetParentTypes_d__29, _____
 
 static_assert(sizeof(::ModestTree::TypeExtensions__GetParentTypes_d__29) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace ModestTree
 // [Extension]
 // Dependencies System.Attribute, System.Object
@@ -730,6 +740,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::ModestTree::TypeExtensions) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace ModestTree

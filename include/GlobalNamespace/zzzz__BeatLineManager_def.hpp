@@ -212,6 +212,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatLineManager, ____linesYPosition) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatLineManager, ____beatmapObjectManager) == 0x28, "Offset mismatch!");
@@ -232,4 +233,5 @@ static_assert(offsetof(::GlobalNamespace::BeatLineManager, ____rotationRange) ==
 
 static_assert(sizeof(::GlobalNamespace::BeatLineManager) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

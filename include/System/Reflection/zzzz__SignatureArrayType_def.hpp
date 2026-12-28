@@ -100,10 +100,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Reflection::SignatureArrayType, ____rank) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::System::Reflection::SignatureArrayType, ____isMultiDim) == 0x24, "Offset mismatch!");
 
 static_assert(sizeof(::System::Reflection::SignatureArrayType) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Reflection

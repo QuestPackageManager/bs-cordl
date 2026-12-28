@@ -152,6 +152,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::HSVPanelController, ____colorSaturationValueSlider) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::HSVPanelController, ____colorHueSlider) == 0x28, "Offset mismatch!");
@@ -162,4 +163,5 @@ static_assert(offsetof(::GlobalNamespace::HSVPanelController, ____hsvColor) == 0
 
 static_assert(sizeof(::GlobalNamespace::HSVPanelController) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

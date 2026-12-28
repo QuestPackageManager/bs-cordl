@@ -370,6 +370,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TabDragger, ___m_StartPos) == 0x24, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TabDragger, ___m_LastPos) == 0x28, "Offset mismatch!");
@@ -404,4 +405,5 @@ static_assert(offsetof(::UnityEngine::UIElements::TabDragger, ____isVertical_k__
 
 static_assert(sizeof(::UnityEngine::UIElements::TabDragger) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

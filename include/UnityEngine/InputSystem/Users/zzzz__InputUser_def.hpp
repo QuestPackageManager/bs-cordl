@@ -177,10 +177,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Users::InputUser_ControlSchemeChangeSyntax, m_UserIndex) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Users::InputUser_ControlSchemeChangeSyntax) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Users
 // [Flags]
 // Dependencies
@@ -233,10 +235,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Users::InputUser_UserFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Users::InputUser_UserFlags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Users
 // Dependencies System.Nullable`1<T>, UnityEngine.InputSystem.InputControlScheme, UnityEngine.InputSystem.InputControlScheme::MatchResult, UnityEngine.InputSystem.Users.InputUser::UserFlags,
 // UnityEngine.InputSystem.Users.InputUserAccountHandle
@@ -305,6 +309,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Users::InputUser_UserData, platformUserAccountHandle) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Users::InputUser_UserData, platformUserAccountName) == 0x18, "Offset mismatch!");
@@ -329,6 +334,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::Users::InputUser_UserData, fl
 
 static_assert(sizeof(::UnityEngine::InputSystem::Users::InputUser_UserData) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Users
 // Dependencies UnityEngine.InputSystem.Users.InputUserAccountHandle
 namespace UnityEngine::InputSystem::Users {
@@ -368,10 +374,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Users::InputUser_CompareDevicesByUserAccount, platformUserAccountHandle) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Users::InputUser_CompareDevicesByUserAccount) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Users
 // Dependencies
 namespace UnityEngine::InputSystem::Users {
@@ -403,12 +411,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Users::InputUser_OngoingAccountSelection, device) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Users::InputUser_OngoingAccountSelection, userId) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Users::InputUser_OngoingAccountSelection) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Users
 // Dependencies Unity.Profiling.ProfilerMarker, UnityEngine.InputSystem.Users.InputUser::GlobalState
 namespace UnityEngine::InputSystem::Users {
@@ -716,10 +726,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Users::InputUser, m_Id) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Users::InputUser) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Users
 // Dependencies UnityEngine.InputSystem.InputDevice, UnityEngine.InputSystem.Users.InputUser, UnityEngine.InputSystem.Users.InputUser::OngoingAccountSelection,
 // UnityEngine.InputSystem.Users.InputUser::UserData, UnityEngine.InputSystem.Utilities.CallbackArray`1<TDelegate>, UnityEngine.InputSystem.Utilities.InlinedArray`1<TValue>
@@ -841,6 +853,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Users::InputUser_GlobalState, pairingStateVersion) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Users::InputUser_GlobalState, lastUserId) == 0x4, "Offset mismatch!");
@@ -883,6 +896,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::Users::InputUser_GlobalState,
 
 static_assert(sizeof(::UnityEngine::InputSystem::Users::InputUser_GlobalState) == 0x168, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Users
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -945,6 +959,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::Users::InputUser___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Users

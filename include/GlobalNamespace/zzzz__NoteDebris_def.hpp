@@ -93,8 +93,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::NoteDebris_Pool) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/NoteDebris")]
 // Dependencies UnityEngine.MonoBehaviour, UnityEngine.Vector3
@@ -314,6 +316,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NoteDebris, ____meshTransform) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::NoteDebris, ____physics) == 0x28, "Offset mismatch!");
@@ -336,4 +339,5 @@ static_assert(offsetof(::GlobalNamespace::NoteDebris, ____didFinishEvent) == 0x6
 
 static_assert(sizeof(::GlobalNamespace::NoteDebris) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

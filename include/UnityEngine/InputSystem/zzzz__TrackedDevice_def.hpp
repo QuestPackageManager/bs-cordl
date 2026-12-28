@@ -160,6 +160,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::TrackedDevice, ____trackingState_k__BackingField) == 0x188, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::TrackedDevice, ____isTracked_k__BackingField) == 0x190, "Offset mismatch!");
@@ -170,4 +171,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::TrackedDevice, ____deviceRota
 
 static_assert(sizeof(::UnityEngine::InputSystem::TrackedDevice) == 0x1a8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem

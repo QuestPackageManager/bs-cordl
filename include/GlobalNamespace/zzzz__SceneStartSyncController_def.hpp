@@ -228,6 +228,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SceneStartSyncController, ____multiplayerSessionManager) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SceneStartSyncController, ____gameplayRpcManager) == 0x28, "Offset mismatch!");
@@ -248,4 +249,5 @@ static_assert(offsetof(::GlobalNamespace::SceneStartSyncController, ____sceneSyn
 
 static_assert(sizeof(::GlobalNamespace::SceneStartSyncController) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

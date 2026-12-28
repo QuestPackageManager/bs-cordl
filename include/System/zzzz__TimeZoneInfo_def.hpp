@@ -173,6 +173,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::TimeZoneInfo_TZifType, UtcOffset) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::TimeZoneInfo_TZifType, IsDst) == 0x8, "Offset mismatch!");
@@ -181,6 +182,7 @@ static_assert(offsetof(::System::TimeZoneInfo_TZifType, AbbreviationIndex) == 0x
 
 static_assert(sizeof(::System::TimeZoneInfo_TZifType) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies
 namespace System {
@@ -236,10 +238,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::TimeZoneInfo_TZVersion, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::TimeZoneInfo_TZVersion) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies System.TimeZoneInfo::TZVersion
 namespace System {
@@ -296,6 +300,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::TimeZoneInfo_TZifHead, Magic) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::TimeZoneInfo_TZifHead, Version) == 0x4, "Offset mismatch!");
@@ -314,6 +319,7 @@ static_assert(offsetof(::System::TimeZoneInfo_TZifHead, CharCount) == 0x1c, "Off
 
 static_assert(sizeof(::System::TimeZoneInfo_TZifHead) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // [IsReadOnly]
 // Dependencies System.DateTime, System.DayOfWeek
@@ -441,6 +447,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::TimeZoneInfo_TransitionTime, _timeOfDay) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::TimeZoneInfo_TransitionTime, _month) == 0x8, "Offset mismatch!");
@@ -455,6 +462,7 @@ static_assert(offsetof(::System::TimeZoneInfo_TransitionTime, _isFixedDateRule) 
 
 static_assert(sizeof(::System::TimeZoneInfo_TransitionTime) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies System.DateTime, System.Object, System.TimeSpan, System.TimeZoneInfo::TransitionTime
 namespace System {
@@ -674,6 +682,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::TimeZoneInfo_AdjustmentRule, ____dateStart) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::TimeZoneInfo_AdjustmentRule, ____dateEnd) == 0x18, "Offset mismatch!");
@@ -690,6 +699,7 @@ static_assert(offsetof(::System::TimeZoneInfo_AdjustmentRule, ____noDaylightTran
 
 static_assert(sizeof(::System::TimeZoneInfo_AdjustmentRule) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies System.Object
 namespace System {
@@ -746,10 +756,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::TimeZoneInfo_CachedData, ____localTimeZone) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::TimeZoneInfo_CachedData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -859,6 +871,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::TimeZoneInfo___c__DisplayClass16_0, ___localtimeFilePath) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::TimeZoneInfo___c__DisplayClass16_0, ___posixrulesFilePath) == 0x18, "Offset mismatch!");
@@ -873,6 +886,7 @@ static_assert(offsetof(::System::TimeZoneInfo___c__DisplayClass16_0, ___timeZone
 
 static_assert(sizeof(::System::TimeZoneInfo___c__DisplayClass16_0) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -974,8 +988,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::TimeZoneInfo___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // [TypeForwardedFrom("System.Core, Version=2.0.5.0, Culture=Neutral, PublicKeyToken=7cec85d7bea7798e")]
 // Dependencies System.DateTime, System.Object, System.TimeSpan, System.TimeZoneInfo::AdjustmentRule
@@ -1478,6 +1494,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::TimeZoneInfo, ____id) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::TimeZoneInfo, ____displayName) == 0x18, "Offset mismatch!");
@@ -1494,4 +1511,5 @@ static_assert(offsetof(::System::TimeZoneInfo, ____adjustmentRules) == 0x40, "Of
 
 static_assert(sizeof(::System::TimeZoneInfo) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

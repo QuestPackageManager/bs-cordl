@@ -174,6 +174,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Oculus::Haptics::HapticClipPlayer, ____clipId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Oculus::Haptics::HapticClipPlayer, ____playerId) == 0x14, "Offset mismatch!");
@@ -182,4 +183,5 @@ static_assert(offsetof(::Oculus::Haptics::HapticClipPlayer, ____haptics) == 0x18
 
 static_assert(sizeof(::Oculus::Haptics::HapticClipPlayer) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Haptics

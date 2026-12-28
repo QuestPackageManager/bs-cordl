@@ -267,6 +267,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PromoInfo_DlcPromoPanelModel_BannerData, image) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PromoInfo_DlcPromoPanelModel_BannerData, promoText) == 0x8, "Offset mismatch!");
@@ -275,6 +276,7 @@ static_assert(offsetof(::GlobalNamespace::PromoInfo_DlcPromoPanelModel_BannerDat
 
 static_assert(sizeof(::GlobalNamespace::PromoInfo_DlcPromoPanelModel_BannerData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [NullableContext(0)]
 // Dependencies
@@ -331,10 +333,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PromoInfo_DlcPromoPanelModel_PromoType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PromoInfo_DlcPromoPanelModel_PromoType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Nullable(0)]
 // Dependencies DlcPromoPanelModel::PromoInfo::BannerData, DlcPromoPanelModel::PromoInfo::PromoType, PlayerSensitivityFlag, System.Object
@@ -472,6 +476,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel_PromoInfo, ___promoType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel_PromoInfo, ___promoId) == 0x18, "Offset mismatch!");
@@ -490,6 +495,7 @@ static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel_PromoInfo, ___banne
 
 static_assert(sizeof(::GlobalNamespace::DlcPromoPanelModel_PromoInfo) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -552,8 +558,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::DlcPromoPanelModel___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -604,10 +612,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel___c__DisplayClass30_0, ___dlcPromoPanel) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::DlcPromoPanelModel___c__DisplayClass30_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies PlayerSensitivityFlag, System.Object
@@ -662,10 +672,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel___c__DisplayClass33_0, ___sensitivityFlag) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::DlcPromoPanelModel___c__DisplayClass33_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -717,10 +729,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel___c__DisplayClass33_1, ___priorityPromoInfo) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::DlcPromoPanelModel___c__DisplayClass33_1) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -775,6 +789,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel__HandleAdditionalContentModelDidInvalidateData_d__27, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel__HandleAdditionalContentModelDidInvalidateData_d__27, __t__builder) == 0x8, "Offset mismatch!");
@@ -785,6 +800,7 @@ static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel__HandleAdditionalCo
 
 static_assert(sizeof(::GlobalNamespace::DlcPromoPanelModel__HandleAdditionalContentModelDidInvalidateData_d__27) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -849,6 +865,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel__LoadPackPromoInfoAsync_d__31, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel__LoadPackPromoInfoAsync_d__31, __t__builder) == 0x8, "Offset mismatch!");
@@ -861,6 +878,7 @@ static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel__LoadPackPromoInfoA
 
 static_assert(sizeof(::GlobalNamespace::DlcPromoPanelModel__LoadPackPromoInfoAsync_d__31) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>,
@@ -927,6 +945,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel__UpdateDlcPromoPanelDataAsync_d__29, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel__UpdateDlcPromoPanelDataAsync_d__29, __t__builder) == 0x8, "Offset mismatch!");
@@ -941,6 +960,7 @@ static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel__UpdateDlcPromoPane
 
 static_assert(sizeof(::GlobalNamespace::DlcPromoPanelModel__UpdateDlcPromoPanelDataAsync_d__29) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter, System.Threading.CancellationToken
@@ -1005,6 +1025,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel__UpdateModelDataAsync_d__26, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel__UpdateModelDataAsync_d__26, __t__builder) == 0x8, "Offset mismatch!");
@@ -1019,6 +1040,7 @@ static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel__UpdateModelDataAsy
 
 static_assert(sizeof(::GlobalNamespace::DlcPromoPanelModel__UpdateModelDataAsync_d__26) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies DlcPromoPanelModel::PromoInfo, System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>, System.Threading.CancellationToken
@@ -1091,6 +1113,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel__UpdateOwnedPacksAsync_d__46, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel__UpdateOwnedPacksAsync_d__46, __t__builder) == 0x8, "Offset mismatch!");
@@ -1107,6 +1130,7 @@ static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel__UpdateOwnedPacksAs
 
 static_assert(sizeof(::GlobalNamespace::DlcPromoPanelModel__UpdateOwnedPacksAsync_d__46) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>, System.Threading.CancellationToken
@@ -1173,6 +1197,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel__UpdatePromoInfosAsync_d__30, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel__UpdatePromoInfosAsync_d__30, __t__builder) == 0x8, "Offset mismatch!");
@@ -1187,6 +1212,7 @@ static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel__UpdatePromoInfosAs
 
 static_assert(sizeof(::GlobalNamespace::DlcPromoPanelModel__UpdatePromoInfosAsync_d__30) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -1586,6 +1612,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel, ____additionalContentModel) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel, ____beatmapLevelsModel) == 0x18, "Offset mismatch!");
@@ -1624,4 +1651,5 @@ static_assert(offsetof(::GlobalNamespace::DlcPromoPanelModel, ___mainMenuPromo) 
 
 static_assert(sizeof(::GlobalNamespace::DlcPromoPanelModel) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

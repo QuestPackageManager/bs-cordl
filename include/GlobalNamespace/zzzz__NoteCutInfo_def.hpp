@@ -102,10 +102,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NoteCutInfo_FailReason, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::NoteCutInfo_FailReason) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [IsReadOnly]
 // Dependencies SaberType, UnityEngine.Quaternion, UnityEngine.Vector3
@@ -224,6 +226,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NoteCutInfo, noteData) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::NoteCutInfo, speedOK) == 0x8, "Offset mismatch!");
@@ -264,4 +267,5 @@ static_assert(offsetof(::GlobalNamespace::NoteCutInfo, saberMovementData) == 0x8
 
 static_assert(sizeof(::GlobalNamespace::NoteCutInfo) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

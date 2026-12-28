@@ -356,6 +356,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::DualShock::DualShockGamepad, ____touchpadButton_k__BackingField) == 0x208, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::DualShock::DualShockGamepad, ____optionsButton_k__BackingField) == 0x210, "Offset mismatch!");
@@ -378,4 +379,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::DualShock::DualShockGamepad, 
 
 static_assert(sizeof(::UnityEngine::InputSystem::DualShock::DualShockGamepad) == 0x280, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::DualShock

@@ -165,10 +165,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::Platform::Oculus::PlatformUser___c__DisplayClass19_0, ___achievementId) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::OculusStudios::Platform::Oculus::PlatformUser___c__DisplayClass19_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::Platform::Oculus
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -221,10 +223,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::Platform::Oculus::PlatformUser___c__DisplayClass20_0, ___achievementId) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::OculusStudios::Platform::Oculus::PlatformUser___c__DisplayClass20_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::Platform::Oculus
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -279,6 +283,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::Platform::Oculus::PlatformUser__GetAccessTokenAsync_d__12, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::Platform::Oculus::PlatformUser__GetAccessTokenAsync_d__12, __t__builder) == 0x8, "Offset mismatch!");
@@ -289,6 +294,7 @@ static_assert(offsetof(::OculusStudios::Platform::Oculus::PlatformUser__GetAcces
 
 static_assert(sizeof(::OculusStudios::Platform::Oculus::PlatformUser__GetAccessTokenAsync_d__12) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::Platform::Oculus
 // [CompilerGenerated]
 // Dependencies OculusStudios.Platform.Core.UserAgeCategory, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -340,6 +346,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::Platform::Oculus::PlatformUser__GetAgeCategoryInternalAsync_d__17, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::Platform::Oculus::PlatformUser__GetAgeCategoryInternalAsync_d__17, __t__builder) == 0x8, "Offset mismatch!");
@@ -348,6 +355,7 @@ static_assert(offsetof(::OculusStudios::Platform::Oculus::PlatformUser__GetAgeCa
 
 static_assert(sizeof(::OculusStudios::Platform::Oculus::PlatformUser__GetAgeCategoryInternalAsync_d__17) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::Platform::Oculus
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -404,6 +412,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::Platform::Oculus::PlatformUser__GetUnlockedAchievementIdsAsync_d__21, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::Platform::Oculus::PlatformUser__GetUnlockedAchievementIdsAsync_d__21, __t__builder) == 0x8, "Offset mismatch!");
@@ -414,6 +423,7 @@ static_assert(offsetof(::OculusStudios::Platform::Oculus::PlatformUser__GetUnloc
 
 static_assert(sizeof(::OculusStudios::Platform::Oculus::PlatformUser__GetUnlockedAchievementIdsAsync_d__21) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::Platform::Oculus
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -484,6 +494,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::Platform::Oculus::PlatformUser__InternalGetAccessTokenAsync_d__13, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::Platform::Oculus::PlatformUser__InternalGetAccessTokenAsync_d__13, __t__builder) == 0x8, "Offset mismatch!");
@@ -500,6 +511,7 @@ static_assert(offsetof(::OculusStudios::Platform::Oculus::PlatformUser__Internal
 
 static_assert(sizeof(::OculusStudios::Platform::Oculus::PlatformUser__InternalGetAccessTokenAsync_d__13) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::Platform::Oculus
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -563,6 +575,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::Platform::Oculus::PlatformUser__IsAchievementUnlockedAsync_d__20, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::Platform::Oculus::PlatformUser__IsAchievementUnlockedAsync_d__20, __t__builder) == 0x8, "Offset mismatch!");
@@ -577,6 +590,7 @@ static_assert(offsetof(::OculusStudios::Platform::Oculus::PlatformUser__IsAchiev
 
 static_assert(sizeof(::OculusStudios::Platform::Oculus::PlatformUser__IsAchievementUnlockedAsync_d__20) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::Platform::Oculus
 // Dependencies System.Object
 namespace OculusStudios::Platform::Oculus {
@@ -756,6 +770,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::Platform::Oculus::PlatformUser, ___logger) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::Platform::Oculus::PlatformUser, ___user) == 0x18, "Offset mismatch!");
@@ -770,4 +785,5 @@ static_assert(offsetof(::OculusStudios::Platform::Oculus::PlatformUser, ___ageCa
 
 static_assert(sizeof(::OculusStudios::Platform::Oculus::PlatformUser) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::Platform::Oculus

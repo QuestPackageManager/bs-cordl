@@ -204,6 +204,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::ListViewDraggerAnimated, ___m_DragStartIndex) == 0x80, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::ListViewDraggerAnimated, ___m_CurrentIndex) == 0x84, "Offset mismatch!");
@@ -222,4 +223,5 @@ static_assert(offsetof(::UnityEngine::UIElements::ListViewDraggerAnimated, ____i
 
 static_assert(sizeof(::UnityEngine::UIElements::ListViewDraggerAnimated) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

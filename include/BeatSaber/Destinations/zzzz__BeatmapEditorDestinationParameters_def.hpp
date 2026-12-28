@@ -109,6 +109,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Destinations::BeatmapEditorDestinationParameters, ___projectPath) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Destinations::BeatmapEditorDestinationParameters, ___ignoreTempFolder) == 0x18, "Offset mismatch!");
@@ -117,4 +118,5 @@ static_assert(offsetof(::BeatSaber::Destinations::BeatmapEditorDestinationParame
 
 static_assert(sizeof(::BeatSaber::Destinations::BeatmapEditorDestinationParameters) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Destinations

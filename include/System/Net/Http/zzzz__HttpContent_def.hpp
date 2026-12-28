@@ -149,10 +149,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Http::HttpContent_FixedMemoryStream, ___maxSize) == 0x50, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::Http::HttpContent_FixedMemoryStream) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter
@@ -208,6 +210,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Http::HttpContent__CreateContentReadStreamAsync_d__12, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Http::HttpContent__CreateContentReadStreamAsync_d__12, __t__builder) == 0x8, "Offset mismatch!");
@@ -218,6 +221,7 @@ static_assert(offsetof(::System::Net::Http::HttpContent__CreateContentReadStream
 
 static_assert(sizeof(::System::Net::Http::HttpContent__CreateContentReadStreamAsync_d__12) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter
@@ -275,6 +279,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Http::HttpContent__LoadIntoBufferAsync_d__17, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Http::HttpContent__LoadIntoBufferAsync_d__17, __t__builder) == 0x8, "Offset mismatch!");
@@ -287,6 +292,7 @@ static_assert(offsetof(::System::Net::Http::HttpContent__LoadIntoBufferAsync_d__
 
 static_assert(sizeof(::System::Net::Http::HttpContent__LoadIntoBufferAsync_d__17) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>
@@ -342,6 +348,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Http::HttpContent__ReadAsStreamAsync_d__18, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Http::HttpContent__ReadAsStreamAsync_d__18, __t__builder) == 0x8, "Offset mismatch!");
@@ -352,6 +359,7 @@ static_assert(offsetof(::System::Net::Http::HttpContent__ReadAsStreamAsync_d__18
 
 static_assert(sizeof(::System::Net::Http::HttpContent__ReadAsStreamAsync_d__18) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter
@@ -406,6 +414,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Http::HttpContent__ReadAsByteArrayAsync_d__19, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Http::HttpContent__ReadAsByteArrayAsync_d__19, __t__builder) == 0x8, "Offset mismatch!");
@@ -416,6 +425,7 @@ static_assert(offsetof(::System::Net::Http::HttpContent__ReadAsByteArrayAsync_d_
 
 static_assert(sizeof(::System::Net::Http::HttpContent__ReadAsByteArrayAsync_d__19) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter
@@ -470,6 +480,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Http::HttpContent__ReadAsStringAsync_d__20, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Http::HttpContent__ReadAsStringAsync_d__20, __t__builder) == 0x8, "Offset mismatch!");
@@ -480,6 +491,7 @@ static_assert(offsetof(::System::Net::Http::HttpContent__ReadAsStringAsync_d__20
 
 static_assert(sizeof(::System::Net::Http::HttpContent__ReadAsStringAsync_d__20) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http
 // Dependencies System.Object
 namespace System::Net::Http {
@@ -642,6 +654,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Http::HttpContent, ___buffer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Http::HttpContent, ___stream) == 0x18, "Offset mismatch!");
@@ -652,4 +665,5 @@ static_assert(offsetof(::System::Net::Http::HttpContent, ___headers) == 0x28, "O
 
 static_assert(sizeof(::System::Net::Http::HttpContent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http

@@ -123,10 +123,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::AudioRandomContainer_ChangeEventType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Audio::AudioRandomContainer_ChangeEventType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio
 // [NativeHeader("Modules/Audio/Public/AudioRandomContainer.h")]
 // [HelpURL("AudioRandomContainer-UI")]
@@ -459,6 +461,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Audio::AudioRandomContainer) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio

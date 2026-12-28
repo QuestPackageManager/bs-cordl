@@ -99,6 +99,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSimultaneousHandsAndControllersSample, ___enableButton) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSimultaneousHandsAndControllersSample, ___disableButton) == 0x28, "Offset mismatch!");
@@ -107,4 +108,5 @@ static_assert(offsetof(::GlobalNamespace::OVRSimultaneousHandsAndControllersSamp
 
 static_assert(sizeof(::GlobalNamespace::OVRSimultaneousHandsAndControllersSample) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -101,6 +101,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::InstantiationParameters, m_Position) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::InstantiationParameters, m_Rotation) == 0xc, "Offset mismatch!");
@@ -113,4 +114,5 @@ static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::Ins
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::ResourceProviders::InstantiationParameters) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::ResourceProviders

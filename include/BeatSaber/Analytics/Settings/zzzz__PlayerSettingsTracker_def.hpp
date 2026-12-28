@@ -312,6 +312,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Analytics::Settings::PlayerSettingsTracker, ____sender) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Analytics::Settings::PlayerSettingsTracker, ____hasSnapshot) == 0x18, "Offset mismatch!");
@@ -356,4 +357,5 @@ static_assert(offsetof(::BeatSaber::Analytics::Settings::PlayerSettingsTracker, 
 
 static_assert(sizeof(::BeatSaber::Analytics::Settings::PlayerSettingsTracker) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Analytics::Settings

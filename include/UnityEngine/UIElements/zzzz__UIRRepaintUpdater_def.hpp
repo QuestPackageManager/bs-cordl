@@ -300,6 +300,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIRRepaintUpdater, ___attachedPanel) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIRRepaintUpdater, ___renderTreeManager) == 0x30, "Offset mismatch!");
@@ -318,4 +319,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIRRepaintUpdater, ____dispose
 
 static_assert(sizeof(::UnityEngine::UIElements::UIRRepaintUpdater) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

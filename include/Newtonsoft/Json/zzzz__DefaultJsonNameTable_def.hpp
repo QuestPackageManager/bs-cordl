@@ -93,6 +93,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::DefaultJsonNameTable_Entry, ___Value) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::DefaultJsonNameTable_Entry, ___HashCode) == 0x18, "Offset mismatch!");
@@ -101,6 +102,7 @@ static_assert(offsetof(::Newtonsoft::Json::DefaultJsonNameTable_Entry, ___Next) 
 
 static_assert(sizeof(::Newtonsoft::Json::DefaultJsonNameTable_Entry) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -196,6 +198,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::DefaultJsonNameTable, ____count) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::DefaultJsonNameTable, ____entries) == 0x18, "Offset mismatch!");
@@ -204,4 +207,5 @@ static_assert(offsetof(::Newtonsoft::Json::DefaultJsonNameTable, ____mask) == 0x
 
 static_assert(sizeof(::Newtonsoft::Json::DefaultJsonNameTable) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json

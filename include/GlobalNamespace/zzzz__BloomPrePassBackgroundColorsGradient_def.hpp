@@ -102,6 +102,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomPrePassBackgroundColorsGradient_Element, ___color) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BloomPrePassBackgroundColorsGradient_Element, ___startT) == 0x20, "Offset mismatch!");
@@ -110,6 +111,7 @@ static_assert(offsetof(::GlobalNamespace::BloomPrePassBackgroundColorsGradient_E
 
 static_assert(sizeof(::GlobalNamespace::BloomPrePassBackgroundColorsGradient_Element) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BloomPrePassBackgroundColorsGradient::Element, BloomPrePassBackgroundTextureGradient
 namespace GlobalNamespace {
@@ -169,8 +171,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomPrePassBackgroundColorsGradient, ____elements) == 0x48, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BloomPrePassBackgroundColorsGradient) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

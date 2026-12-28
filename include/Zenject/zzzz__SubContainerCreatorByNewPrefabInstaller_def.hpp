@@ -116,12 +116,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::SubContainerCreatorByNewPrefabInstaller___c__DisplayClass3_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::SubContainerCreatorByNewPrefabInstaller___c__DisplayClass3_0, ___args) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::SubContainerCreatorByNewPrefabInstaller___c__DisplayClass3_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [NoReflectionBaking]
 // Dependencies Zenject.SubContainerCreatorByNewPrefabDynamicContext
@@ -188,10 +190,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::SubContainerCreatorByNewPrefabInstaller, ____installerType) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::SubContainerCreatorByNewPrefabInstaller, ____extraArgs) == 0x30, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::SubContainerCreatorByNewPrefabInstaller) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

@@ -166,8 +166,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::PlatformLoader___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -231,6 +233,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__16, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__16, __t__builder) == 0x8, "Offset mismatch!");
@@ -245,6 +248,7 @@ static_assert(offsetof(::GlobalNamespace::PlatformLoader__InitializeAnalyticsEve
 
 static_assert(sizeof(::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__16) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -300,6 +304,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__14, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__14, __t__builder) == 0x8, "Offset mismatch!");
@@ -310,6 +315,7 @@ static_assert(offsetof(::GlobalNamespace::PlatformLoader__InitializeMockedPlatfo
 
 static_assert(sizeof(::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__14) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -392,6 +398,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__12, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__12, __t__builder) == 0x8, "Offset mismatch!");
@@ -416,6 +423,7 @@ static_assert(offsetof(::GlobalNamespace::PlatformLoader__InitializePlatformAsyn
 
 static_assert(sizeof(::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__12) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -481,6 +489,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__11, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__11, __t__builder) == 0x8, "Offset mismatch!");
@@ -497,6 +506,7 @@ static_assert(offsetof(::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__1
 
 static_assert(sizeof(::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__11) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BGLib.AppFlow.Initialization.AsyncLoader
 namespace GlobalNamespace {
@@ -687,6 +697,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlatformLoader, ____appIdentification) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlatformLoader, ____mainSettingsAsyncLoader) == 0x38, "Offset mismatch!");
@@ -707,4 +718,5 @@ static_assert(offsetof(::GlobalNamespace::PlatformLoader, ____analyticsManager) 
 
 static_assert(sizeof(::GlobalNamespace::PlatformLoader) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

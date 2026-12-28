@@ -134,8 +134,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::IO::TextWriter___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO
 // Dependencies System.MarshalByRefObject
 namespace System::IO {
@@ -320,6 +322,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::TextWriter, ___CoreNewLine) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::TextWriter, ___CoreNewLineStr) == 0x20, "Offset mismatch!");
@@ -328,4 +331,5 @@ static_assert(offsetof(::System::IO::TextWriter, ____internalFormatProvider) == 
 
 static_assert(sizeof(::System::IO::TextWriter) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO

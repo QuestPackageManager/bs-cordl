@@ -215,6 +215,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Generators::KdfFeedbackBytesGenerator, ___prf) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Generators::KdfFeedbackBytesGenerator, ___h) == 0x18, "Offset mismatch!");
@@ -235,4 +236,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Generators::KdfFeedbackBytes
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Generators::KdfFeedbackBytesGenerator) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Generators

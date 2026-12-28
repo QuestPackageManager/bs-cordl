@@ -95,10 +95,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::URPSelectionPickerPass_PassData, ___rendererListHandle) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ProBuilder::URPSelectionPickerPass_PassData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -155,8 +157,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ProBuilder::URPSelectionPickerPass___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder
 // Dependencies UnityEngine.Rendering.Universal.ScriptableRenderPass
 namespace UnityEngine::ProBuilder {
@@ -217,8 +221,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::URPSelectionPickerPass, ___m_ShaderTagIdList) == 0x60, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ProBuilder::URPSelectionPickerPass) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder

@@ -75,10 +75,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::XRMeshSubsystem_MeshTransformList, m_Self) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::XRMeshSubsystem_MeshTransformList) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR
 // [NativeHeader("Modules/XR/XRPrefix.h")]
 // [UsedByNativeCode]
@@ -122,6 +124,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::XRMeshSubsystem) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR

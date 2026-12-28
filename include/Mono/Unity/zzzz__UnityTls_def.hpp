@@ -596,10 +596,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Unity::UnityTls_unitytls_error_code, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Unity::UnityTls_unitytls_error_code) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // Dependencies
 namespace Mono::Unity {
@@ -675,10 +677,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Unity::UnityTls_unitytls_log_level, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Unity::UnityTls_unitytls_log_level) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // Dependencies Mono.Unity.UnityTls::unitytls_error_code
 namespace Mono::Unity {
@@ -713,6 +717,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Unity::UnityTls_unitytls_errorstate, magic) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Unity::UnityTls_unitytls_errorstate, code) == 0x4, "Offset mismatch!");
@@ -721,6 +726,7 @@ static_assert(offsetof(::Mono::Unity::UnityTls_unitytls_errorstate, reserved) ==
 
 static_assert(sizeof(::Mono::Unity::UnityTls_unitytls_errorstate) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // Dependencies
 namespace Mono::Unity {
@@ -747,8 +753,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::UnityTls_unitytls_key) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // Dependencies
 namespace Mono::Unity {
@@ -776,10 +784,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Unity::UnityTls_unitytls_key_ref, handle) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Unity::UnityTls_unitytls_key_ref) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // Dependencies
 namespace Mono::Unity {
@@ -807,10 +817,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Unity::UnityTls_unitytls_x509_ref, handle) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Unity::UnityTls_unitytls_x509_ref) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // Dependencies
 namespace Mono::Unity {
@@ -837,8 +849,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::UnityTls_unitytls_x509list) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // Dependencies
 namespace Mono::Unity {
@@ -866,10 +880,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Unity::UnityTls_unitytls_x509list_ref, handle) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Unity::UnityTls_unitytls_x509list_ref) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [Flags]
 // Dependencies
@@ -1042,10 +1058,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Unity::UnityTls_unitytls_x509verify_result, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Unity::UnityTls_unitytls_x509verify_result) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -1084,8 +1102,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::UnityTls_unitytls_x509verify_callback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // Dependencies
 namespace Mono::Unity {
@@ -1112,8 +1132,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::UnityTls_unitytls_tlsctx) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // Dependencies
 namespace Mono::Unity {
@@ -1140,8 +1162,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::UnityTls_unitytls_x509name) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // Dependencies
 namespace Mono::Unity {
@@ -1189,10 +1213,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Unity::UnityTls_unitytls_ciphersuite, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Unity::UnityTls_unitytls_ciphersuite) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // Dependencies
 namespace Mono::Unity {
@@ -1252,10 +1278,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Unity::UnityTls_unitytls_protocol, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Unity::UnityTls_unitytls_protocol) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // Dependencies Mono.Unity.UnityTls::unitytls_protocol
 namespace Mono::Unity {
@@ -1287,12 +1315,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Unity::UnityTls_unitytls_tlsctx_protocolrange, min) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Unity::UnityTls_unitytls_tlsctx_protocolrange, max) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Unity::UnityTls_unitytls_tlsctx_protocolrange) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -1330,8 +1360,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::UnityTls_unitytls_tlsctx_write_callback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -1369,8 +1401,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::UnityTls_unitytls_tlsctx_read_callback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -1408,8 +1442,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::UnityTls_unitytls_tlsctx_trace_callback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -1448,8 +1484,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::UnityTls_unitytls_tlsctx_certificate_callback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -1487,8 +1525,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::UnityTls_unitytls_tlsctx_x509verify_callback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // Dependencies
 namespace Mono::Unity {
@@ -1523,6 +1563,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Unity::UnityTls_unitytls_tlsctx_callbacks, read) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Unity::UnityTls_unitytls_tlsctx_callbacks, write) == 0x8, "Offset mismatch!");
@@ -1531,6 +1572,7 @@ static_assert(offsetof(::Mono::Unity::UnityTls_unitytls_tlsctx_callbacks, data) 
 
 static_assert(sizeof(::Mono::Unity::UnityTls_unitytls_tlsctx_callbacks) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -1568,8 +1610,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_errorstate_create_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -1607,8 +1651,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_errorstate_raise_error_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -1646,8 +1692,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_key_get_ref_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -1686,8 +1734,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_key_parse_der_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -1726,8 +1776,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_key_parse_pem_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -1765,8 +1817,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_key_free_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -1804,8 +1858,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_x509_export_der_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -1843,8 +1899,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_x509list_get_ref_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -1882,8 +1940,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_x509list_get_x509_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -1921,8 +1981,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_x509list_create_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -1960,8 +2022,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_x509list_append_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -1999,8 +2063,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_x509list_append_der_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -2038,8 +2104,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_x509list_free_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -2078,8 +2146,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_x509verify_default_ca_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -2119,8 +2189,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_x509verify_explicit_ca_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -2159,8 +2231,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_tlsctx_create_server_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -2199,8 +2273,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_tlsctx_create_client_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -2238,8 +2314,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_tlsctx_server_require_client_authentication_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -2278,8 +2356,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_tlsctx_set_certificate_callback_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -2317,8 +2397,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_tlsctx_set_trace_callback_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -2357,8 +2439,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_tlsctx_set_x509verify_callback_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -2397,8 +2481,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_tlsctx_set_supported_ciphersuites_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -2436,8 +2522,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_tlsctx_get_ciphersuite_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -2475,8 +2563,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_tlsctx_get_protocol_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -2514,8 +2604,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_tlsctx_process_handshake_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -2553,8 +2645,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_tlsctx_read_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -2592,8 +2686,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_tlsctx_write_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -2631,8 +2727,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_tlsctx_notify_close_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -2670,8 +2768,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_tlsctx_free_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -2709,8 +2809,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_random_generate_bytes_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -2748,8 +2850,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_x509verify_result_to_string_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -2787,8 +2891,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::unitytls_interface_struct_UnityTls_unitytls_tlsctx_set_trace_level_t) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // Dependencies Mono.Unity.UnityTls::unitytls_tlsctx_protocolrange, System.Object
 namespace Mono::Unity {
@@ -3350,6 +3456,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Unity::UnityTls_unitytls_interface_struct, ___UNITYTLS_INVALID_HANDLE) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Unity::UnityTls_unitytls_interface_struct, ___UNITYTLS_TLSCTX_PROTOCOLRANGE_DEFAULT) == 0x18, "Offset mismatch!");
@@ -3422,6 +3529,7 @@ static_assert(offsetof(::Mono::Unity::UnityTls_unitytls_interface_struct, ___uni
 
 static_assert(sizeof(::Mono::Unity::UnityTls_unitytls_interface_struct) == 0x128, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity
 // Dependencies System.Object
 namespace Mono::Unity {
@@ -3510,6 +3618,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Unity::UnityTls) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Unity

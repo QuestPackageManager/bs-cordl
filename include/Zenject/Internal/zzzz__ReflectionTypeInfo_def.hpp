@@ -133,12 +133,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::Internal::ReflectionTypeInfo_InjectFieldInfo, ___FieldInfo) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::Internal::ReflectionTypeInfo_InjectFieldInfo, ___InjectableInfo) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::Internal::ReflectionTypeInfo_InjectFieldInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject::Internal
 // [NoReflectionBaking]
 // Dependencies System.Object
@@ -197,12 +199,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::Internal::ReflectionTypeInfo_InjectParameterInfo, ___ParameterInfo) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::Internal::ReflectionTypeInfo_InjectParameterInfo, ___InjectableInfo) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::Internal::ReflectionTypeInfo_InjectParameterInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject::Internal
 // [NoReflectionBaking]
 // Dependencies System.Object
@@ -261,12 +265,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::Internal::ReflectionTypeInfo_InjectPropertyInfo, ___PropertyInfo) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::Internal::ReflectionTypeInfo_InjectPropertyInfo, ___InjectableInfo) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::Internal::ReflectionTypeInfo_InjectPropertyInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject::Internal
 // [NoReflectionBaking]
 // Dependencies System.Object
@@ -327,12 +333,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::Internal::ReflectionTypeInfo_InjectMethodInfo, ___MethodInfo) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::Internal::ReflectionTypeInfo_InjectMethodInfo, ___Parameters) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::Internal::ReflectionTypeInfo_InjectMethodInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject::Internal
 // [NoReflectionBaking]
 // Dependencies System.Object
@@ -393,12 +401,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::Internal::ReflectionTypeInfo_InjectConstructorInfo, ___ConstructorInfo) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::Internal::ReflectionTypeInfo_InjectConstructorInfo, ___Parameters) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::Internal::ReflectionTypeInfo_InjectConstructorInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject::Internal
 // [NoReflectionBaking]
 // Dependencies System.Object
@@ -524,6 +534,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::Internal::ReflectionTypeInfo, ___Type) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::Internal::ReflectionTypeInfo, ___BaseType) == 0x18, "Offset mismatch!");
@@ -538,4 +549,5 @@ static_assert(offsetof(::Zenject::Internal::ReflectionTypeInfo, ___InjectMethods
 
 static_assert(sizeof(::Zenject::Internal::ReflectionTypeInfo) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject::Internal

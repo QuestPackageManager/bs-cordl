@@ -83,6 +83,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeGlobalIndirection_IndexMetaData, minLocalIdx) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeGlobalIndirection_IndexMetaData, maxLocalIdxPlusOne) == 0xc, "Offset mismatch!");
@@ -93,6 +94,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeGlobalIndirection_IndexMet
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeGlobalIndirection_IndexMetaData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.Vector3Int
 namespace UnityEngine::Rendering {
@@ -284,6 +286,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeGlobalIndirection, ____estimatedVMemCost_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeGlobalIndirection, ___m_IndexOfIndicesBuffer) == 0x18, "Offset mismatch!");
@@ -302,4 +305,5 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeGlobalIndirection, ___m_Ne
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeGlobalIndirection) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

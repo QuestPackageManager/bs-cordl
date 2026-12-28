@@ -184,6 +184,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::RaycastCommand, _from_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::RaycastCommand, _direction_k__BackingField) == 0xc, "Offset mismatch!");
@@ -196,4 +197,5 @@ static_assert(offsetof(::UnityEngine::RaycastCommand, queryParameters) == 0x24, 
 
 static_assert(sizeof(::UnityEngine::RaycastCommand) == 0x34, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

@@ -187,6 +187,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Haptics::KnucklesHapticImpulseTransmitter__HapticsCoroutine_d__9, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Haptics::KnucklesHapticImpulseTransmitter__HapticsCoroutine_d__9, _____2__current) == 0x18, "Offset mismatch!");
@@ -199,6 +200,7 @@ static_assert(offsetof(::BeatSaber::Haptics::KnucklesHapticImpulseTransmitter__H
 
 static_assert(sizeof(::BeatSaber::Haptics::KnucklesHapticImpulseTransmitter__HapticsCoroutine_d__9) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Haptics
 // Dependencies System.Object, UnityEngine.XR.XRNode
 namespace BeatSaber::Haptics {
@@ -322,6 +324,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Haptics::KnucklesHapticImpulseTransmitter, ____coroutineRunner) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Haptics::KnucklesHapticImpulseTransmitter, ____hapticsCoroutine) == 0x18, "Offset mismatch!");
@@ -334,4 +337,5 @@ static_assert(offsetof(::BeatSaber::Haptics::KnucklesHapticImpulseTransmitter, _
 
 static_assert(sizeof(::BeatSaber::Haptics::KnucklesHapticImpulseTransmitter) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Haptics

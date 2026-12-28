@@ -71,12 +71,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator_Block, offset) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator_Block, count) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator_Block) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UnifiedRayTracing
 // Dependencies UnityEngine.Rendering.UnifiedRayTracing.BlockAllocator::Block
 namespace UnityEngine::Rendering::UnifiedRayTracing {
@@ -121,12 +123,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator_Allocation, handle) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator_Allocation, block) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator_Allocation) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UnifiedRayTracing
 // Dependencies Unity.Collections.NativeList`1<T>, UnityEngine.Rendering.UnifiedRayTracing.BlockAllocator::Block
 namespace UnityEngine::Rendering::UnifiedRayTracing {
@@ -236,6 +240,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator, m_FreeElementCount) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator, m_MaxElementCount) == 0x4, "Offset mismatch!");
@@ -248,4 +253,5 @@ static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocat
 
 static_assert(sizeof(::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UnifiedRayTracing

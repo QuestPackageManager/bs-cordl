@@ -179,6 +179,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FlyingTextSpawner, ____duration) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FlyingTextSpawner, ____xSpread) == 0x24, "Offset mismatch!");
@@ -197,4 +198,5 @@ static_assert(offsetof(::GlobalNamespace::FlyingTextSpawner, ____flyingTextEffec
 
 static_assert(sizeof(::GlobalNamespace::FlyingTextSpawner) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

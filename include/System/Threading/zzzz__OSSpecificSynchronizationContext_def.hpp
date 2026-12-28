@@ -91,8 +91,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Threading::OSSpecificSynchronizationContext_InvocationEntryDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading
 // Dependencies System.Object
 namespace System::Threading {
@@ -153,12 +155,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::OSSpecificSynchronizationContext_InvocationContext, ___m_Delegate) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Threading::OSSpecificSynchronizationContext_InvocationContext, ___m_State) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Threading::OSSpecificSynchronizationContext_InvocationContext) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -213,8 +217,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Threading::OSSpecificSynchronizationContext___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading
 // Dependencies System.Threading.SynchronizationContext
 namespace System::Threading {
@@ -297,8 +303,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::OSSpecificSynchronizationContext, ___m_OSSynchronizationContext) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Threading::OSSpecificSynchronizationContext) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading

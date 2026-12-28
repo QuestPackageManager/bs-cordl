@@ -97,6 +97,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightTranslationBaseData, ___beat) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightTranslationBaseData, ___usePreviousEventTranslationValue) == 0x14, "Offset mismatch!");
@@ -107,4 +108,5 @@ static_assert(offsetof(::GlobalNamespace::LightTranslationBaseData, ___translati
 
 static_assert(sizeof(::GlobalNamespace::LightTranslationBaseData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

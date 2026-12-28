@@ -211,6 +211,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::ThreadPoolWorkQueue_WorkStealingQueue, ___m_array) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Threading::ThreadPoolWorkQueue_WorkStealingQueue, ___m_mask) == 0x18, "Offset mismatch!");
@@ -223,6 +224,7 @@ static_assert(offsetof(::System::Threading::ThreadPoolWorkQueue_WorkStealingQueu
 
 static_assert(sizeof(::System::Threading::ThreadPoolWorkQueue_WorkStealingQueue) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading
 // Dependencies System.Object, System.Threading.IThreadPoolWorkItem
 namespace System::Threading {
@@ -309,6 +311,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::ThreadPoolWorkQueue_QueueSegment, ___nodes) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Threading::ThreadPoolWorkQueue_QueueSegment, ___indexes) == 0x18, "Offset mismatch!");
@@ -317,6 +320,7 @@ static_assert(offsetof(::System::Threading::ThreadPoolWorkQueue_QueueSegment, __
 
 static_assert(sizeof(::System::Threading::ThreadPoolWorkQueue_QueueSegment) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading
 // Dependencies System.Object
 namespace System::Threading {
@@ -421,6 +425,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::ThreadPoolWorkQueue, ___queueHead) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Threading::ThreadPoolWorkQueue, ___queueTail) == 0x18, "Offset mismatch!");
@@ -429,4 +434,5 @@ static_assert(offsetof(::System::Threading::ThreadPoolWorkQueue, ___numOutstandi
 
 static_assert(sizeof(::System::Threading::ThreadPoolWorkQueue) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading

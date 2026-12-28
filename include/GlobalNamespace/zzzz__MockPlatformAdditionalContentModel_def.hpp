@@ -177,6 +177,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel__GetGameDlcEntitlementStatusInternalAsync_d__12, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel__GetGameDlcEntitlementStatusInternalAsync_d__12, __t__builder) == 0x8, "Offset mismatch!");
@@ -191,6 +192,7 @@ static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel__Ge
 
 static_assert(sizeof(::GlobalNamespace::MockPlatformAdditionalContentModel__GetGameDlcEntitlementStatusInternalAsync_d__12) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies EntitlementStatus, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter, System.Threading.CancellationToken
@@ -254,6 +256,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel__GetLevelEntitlementStatusInternalAsync_d__10, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel__GetLevelEntitlementStatusInternalAsync_d__10, __t__builder) == 0x8, "Offset mismatch!");
@@ -268,6 +271,7 @@ static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel__Ge
 
 static_assert(sizeof(::GlobalNamespace::MockPlatformAdditionalContentModel__GetLevelEntitlementStatusInternalAsync_d__10) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies EntitlementStatus, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter, System.Threading.CancellationToken
@@ -331,6 +335,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel__GetPackEntitlementStatusInternalAsync_d__11, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel__GetPackEntitlementStatusInternalAsync_d__11, __t__builder) == 0x8, "Offset mismatch!");
@@ -345,6 +350,7 @@ static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel__Ge
 
 static_assert(sizeof(::GlobalNamespace::MockPlatformAdditionalContentModel__GetPackEntitlementStatusInternalAsync_d__11) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies IsPackBetterBuyThanLevelResult, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter, System.Threading.CancellationToken
@@ -403,6 +409,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel__IsPackBetterBuyThanLevelAsync_d__14, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel__IsPackBetterBuyThanLevelAsync_d__14, __t__builder) == 0x8, "Offset mismatch!");
@@ -415,6 +422,7 @@ static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel__Is
 
 static_assert(sizeof(::GlobalNamespace::MockPlatformAdditionalContentModel__IsPackBetterBuyThanLevelAsync_d__14) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OpenProductStoreResult, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter, System.Threading.CancellationToken
@@ -478,6 +486,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel__OpenGameDlcProductStoreAsync_d__16, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel__OpenGameDlcProductStoreAsync_d__16, __t__builder) == 0x8, "Offset mismatch!");
@@ -492,6 +501,7 @@ static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel__Op
 
 static_assert(sizeof(::GlobalNamespace::MockPlatformAdditionalContentModel__OpenGameDlcProductStoreAsync_d__16) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OpenProductStoreResult, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter, System.Threading.CancellationToken
@@ -555,6 +565,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel__OpenLevelPackProductStoreAsync_d__21, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel__OpenLevelPackProductStoreAsync_d__21, __t__builder) == 0x8, "Offset mismatch!");
@@ -569,6 +580,7 @@ static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel__Op
 
 static_assert(sizeof(::GlobalNamespace::MockPlatformAdditionalContentModel__OpenLevelPackProductStoreAsync_d__21) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OpenProductStoreResult, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter, System.Threading.CancellationToken
@@ -632,6 +644,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel__OpenLevelProductStoreAsync_d__15, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel__OpenLevelProductStoreAsync_d__15, __t__builder) == 0x8, "Offset mismatch!");
@@ -646,6 +659,7 @@ static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel__Op
 
 static_assert(sizeof(::GlobalNamespace::MockPlatformAdditionalContentModel__OpenLevelProductStoreAsync_d__15) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies AdditionalContentModel, UnityEngine.RangeInt
 namespace GlobalNamespace {
@@ -824,6 +838,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel, ____hasAllEntitlements) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel, ____levelsEntitlements) == 0x20, "Offset mismatch!");
@@ -838,4 +853,5 @@ static_assert(offsetof(::GlobalNamespace::MockPlatformAdditionalContentModel, __
 
 static_assert(sizeof(::GlobalNamespace::MockPlatformAdditionalContentModel) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

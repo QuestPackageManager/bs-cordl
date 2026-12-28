@@ -111,10 +111,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature_MessageSeverity, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature_MessageSeverity) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features
 // [Flags]
 // Dependencies
@@ -175,10 +177,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature_MessageType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature_MessageType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features
 // Dependencies System.MulticastDelegate
 namespace UnityEngine::XR::OpenXR::Features {
@@ -221,8 +225,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature_DebugCallbackDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features
 // Dependencies UnityEngine.XR.OpenXR.Features.DebugUtilsFeature::MessageSeverity, UnityEngine.XR.OpenXR.Features.DebugUtilsFeature::MessageType, UnityEngine.XR.OpenXR.Features.OpenXRFeature
 namespace UnityEngine::XR::OpenXR::Features {
@@ -354,6 +360,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature, ___callback) == 0x70, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature, ___m_MessageSeverity) == 0x78, "Offset mismatch!");
@@ -362,4 +369,5 @@ static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature, _
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features

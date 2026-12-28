@@ -91,10 +91,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FloatTextureProcessor3DMappingFloatEffectTarget_TextureProcessor3DMapping, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::FloatTextureProcessor3DMappingFloatEffectTarget_TextureProcessor3DMapping) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies FloatFxGroupEffectTarget, FloatTextureProcessor3DMappingFloatEffectTarget::TextureProcessor3DMapping, UnityEngine.Vector2
 namespace GlobalNamespace {
@@ -239,6 +241,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FloatTextureProcessor3DMappingFloatEffectTarget, ____material) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FloatTextureProcessor3DMappingFloatEffectTarget, ____useSlave) == 0x28, "Offset mismatch!");
@@ -255,4 +258,5 @@ static_assert(offsetof(::GlobalNamespace::FloatTextureProcessor3DMappingFloatEff
 
 static_assert(sizeof(::GlobalNamespace::FloatTextureProcessor3DMappingFloatEffectTarget) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

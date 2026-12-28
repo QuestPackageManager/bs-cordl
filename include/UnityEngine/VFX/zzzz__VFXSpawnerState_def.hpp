@@ -64,8 +64,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::VFX::VFXSpawnerState_BindingsMarshaller) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX
 // [NativeType(Header = "Modules/VFX/Public/VFXSpawnerState.h")]
 // [RequiredByNativeCode]
@@ -238,6 +240,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::VFXSpawnerState, ___m_Ptr) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::VFX::VFXSpawnerState, ___m_Owner) == 0x18, "Offset mismatch!");
@@ -246,4 +249,5 @@ static_assert(offsetof(::UnityEngine::VFX::VFXSpawnerState, ___m_WrapEventAttrib
 
 static_assert(sizeof(::UnityEngine::VFX::VFXSpawnerState) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX

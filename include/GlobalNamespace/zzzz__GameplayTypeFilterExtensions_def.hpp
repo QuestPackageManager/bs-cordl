@@ -255,6 +255,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameplayTypeFilterExtensions__LevelsWithGameplayType_d__1, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameplayTypeFilterExtensions__LevelsWithGameplayType_d__1, _____2__current) == 0x18, "Offset mismatch!");
@@ -273,6 +274,7 @@ static_assert(offsetof(::GlobalNamespace::GameplayTypeFilterExtensions__LevelsWi
 
 static_assert(sizeof(::GlobalNamespace::GameplayTypeFilterExtensions__LevelsWithGameplayType_d__1) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies GameplayType, System.Object
@@ -473,6 +475,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameplayTypeFilterExtensions__PacksWithGameplayType_d__0, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameplayTypeFilterExtensions__PacksWithGameplayType_d__0, _____2__current) == 0x18, "Offset mismatch!");
@@ -491,6 +494,7 @@ static_assert(offsetof(::GlobalNamespace::GameplayTypeFilterExtensions__PacksWit
 
 static_assert(sizeof(::GlobalNamespace::GameplayTypeFilterExtensions__PacksWithGameplayType_d__0) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -542,6 +546,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::GameplayTypeFilterExtensions) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

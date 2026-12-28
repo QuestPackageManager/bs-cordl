@@ -72,10 +72,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Profiling::ProfilerMarker_AutoScope, m_Ptr) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Profiling::ProfilerMarker_AutoScope) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Profiling
 // [IgnoredByDeepProfiler]
 // [UsedByNativeCode]
@@ -118,8 +120,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Profiling::ProfilerMarker, m_Ptr) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Profiling::ProfilerMarker) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Profiling

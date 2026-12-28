@@ -128,6 +128,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::UI::DebugUIHandlerValue, ___nameLabel) == 0x60, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::UI::DebugUIHandlerValue, ___valueLabel) == 0x68, "Offset mismatch!");
@@ -138,4 +139,5 @@ static_assert(offsetof(::UnityEngine::Rendering::UI::DebugUIHandlerValue, ___m_T
 
 static_assert(sizeof(::UnityEngine::Rendering::UI::DebugUIHandlerValue) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UI

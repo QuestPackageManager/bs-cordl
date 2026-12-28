@@ -204,6 +204,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OSCE::Web::__c__DisplayClass10_0_REST___PostAsync_b__0_d, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OSCE::Web::__c__DisplayClass10_0_REST___PostAsync_b__0_d, __t__builder) == 0x8, "Offset mismatch!");
@@ -228,6 +229,7 @@ static_assert(offsetof(::OSCE::Web::__c__DisplayClass10_0_REST___PostAsync_b__0_
 
 static_assert(sizeof(::OSCE::Web::__c__DisplayClass10_0_REST___PostAsync_b__0_d) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OSCE::Web
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -353,6 +355,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OSCE::Web::REST___c__DisplayClass10_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::OSCE::Web::REST___c__DisplayClass10_0, ___metaApiUserAgentProvider) == 0x18, "Offset mismatch!");
@@ -369,6 +372,7 @@ static_assert(offsetof(::OSCE::Web::REST___c__DisplayClass10_0, ___response) == 
 
 static_assert(sizeof(::OSCE::Web::REST___c__DisplayClass10_0) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OSCE::Web
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -434,6 +438,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OSCE::Web::REST__BuildQueryString_d__12, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OSCE::Web::REST__BuildQueryString_d__12, __t__builder) == 0x8, "Offset mismatch!");
@@ -450,6 +455,7 @@ static_assert(offsetof(::OSCE::Web::REST__BuildQueryString_d__12, __u__1) == 0x4
 
 static_assert(sizeof(::OSCE::Web::REST__BuildQueryString_d__12) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OSCE::Web
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -515,6 +521,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OSCE::Web::REST__BuildUri_d__11, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OSCE::Web::REST__BuildUri_d__11, __t__builder) == 0x8, "Offset mismatch!");
@@ -531,6 +538,7 @@ static_assert(offsetof(::OSCE::Web::REST__BuildUri_d__11, __u__1) == 0x40, "Offs
 
 static_assert(sizeof(::OSCE::Web::REST__BuildUri_d__11) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OSCE::Web
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter, System.Threading.CancellationToken
@@ -629,6 +637,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OSCE::Web::REST__PostAsync_d__10, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OSCE::Web::REST__PostAsync_d__10, __t__builder) == 0x8, "Offset mismatch!");
@@ -661,6 +670,7 @@ static_assert(offsetof(::OSCE::Web::REST__PostAsync_d__10, __u__1) == 0x80, "Off
 
 static_assert(sizeof(::OSCE::Web::REST__PostAsync_d__10) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OSCE::Web
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -748,6 +758,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OSCE::Web::REST__PostRequest_d__7, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OSCE::Web::REST__PostRequest_d__7, __t__builder) == 0x8, "Offset mismatch!");
@@ -774,6 +785,7 @@ static_assert(offsetof(::OSCE::Web::REST__PostRequest_d__7, __u__1) == 0x70, "Of
 
 static_assert(sizeof(::OSCE::Web::REST__PostRequest_d__7) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OSCE::Web
 // Dependencies System.Object
 namespace OSCE::Web {
@@ -899,6 +911,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OSCE::Web::REST, ____handler) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::OSCE::Web::REST, ____timer) == 0x18, "Offset mismatch!");
@@ -907,4 +920,5 @@ static_assert(offsetof(::OSCE::Web::REST, ____lock) == 0x20, "Offset mismatch!")
 
 static_assert(sizeof(::OSCE::Web::REST) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OSCE::Web

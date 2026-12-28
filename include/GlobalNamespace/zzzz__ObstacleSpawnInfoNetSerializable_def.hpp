@@ -219,6 +219,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ObstacleSpawnInfoNetSerializable, ___time) == 0x14, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ObstacleSpawnInfoNetSerializable, ___startBeat) == 0x18, "Offset mismatch!");
@@ -245,4 +246,5 @@ static_assert(offsetof(::GlobalNamespace::ObstacleSpawnInfoNetSerializable, ___r
 
 static_assert(sizeof(::GlobalNamespace::ObstacleSpawnInfoNetSerializable) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

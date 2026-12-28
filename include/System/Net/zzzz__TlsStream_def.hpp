@@ -137,6 +137,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::TlsStream, ____sslStream) == 0x48, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::TlsStream, ____host) == 0x50, "Offset mismatch!");
@@ -145,4 +146,5 @@ static_assert(offsetof(::System::Net::TlsStream, ____clientCertificates) == 0x58
 
 static_assert(sizeof(::System::Net::TlsStream) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

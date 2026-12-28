@@ -49,8 +49,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Threading::SpinLock_SystemThreading_SpinLockDebugView) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading
 // [DebuggerTypeProxy(typeof(System.Threading.SpinLock::SystemThreading_SpinLockDebugView))]
 // [ComVisible(false)]
@@ -131,8 +133,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::SpinLock, m_owner) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Threading::SpinLock) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading

@@ -104,8 +104,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Threading::Timer_TimerComparer) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading
 // Dependencies System.Object
 namespace System::Threading {
@@ -227,6 +229,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::Timer_Scheduler, ___needReSort) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Threading::Timer_Scheduler, ___list) == 0x18, "Offset mismatch!");
@@ -237,6 +240,7 @@ static_assert(offsetof(::System::Threading::Timer_Scheduler, ___changed) == 0x28
 
 static_assert(sizeof(::System::Threading::Timer_Scheduler) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading
 // [ComVisible(true)]
 // Dependencies System.MarshalByRefObject
@@ -415,6 +419,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::Timer, ___callback) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::System::Threading::Timer, ___state) == 0x20, "Offset mismatch!");
@@ -433,4 +438,5 @@ static_assert(offsetof(::System::Threading::Timer, ___is_added) == 0x42, "Offset
 
 static_assert(sizeof(::System::Threading::Timer) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading

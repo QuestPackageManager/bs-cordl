@@ -93,10 +93,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Reflection::CustomAttributeTypedArgument, _ArgumentType_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Reflection::CustomAttributeTypedArgument, _Value_k__BackingField) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::System::Reflection::CustomAttributeTypedArgument) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Reflection

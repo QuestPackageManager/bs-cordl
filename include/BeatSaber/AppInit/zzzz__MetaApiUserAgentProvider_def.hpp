@@ -83,8 +83,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatSaber::AppInit::MetaApiUserAgentProvider___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::AppInit
 // Dependencies OculusStudios.MetaNetworking.Utils.MetaApiUserAgentProviderBase
 namespace BeatSaber::AppInit {
@@ -213,6 +215,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::AppInit::MetaApiUserAgentProvider, ____baseUserAgent) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::AppInit::MetaApiUserAgentProvider, ____appVersion) == 0x28, "Offset mismatch!");
@@ -229,4 +232,5 @@ static_assert(offsetof(::BeatSaber::AppInit::MetaApiUserAgentProvider, ____local
 
 static_assert(sizeof(::BeatSaber::AppInit::MetaApiUserAgentProvider) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::AppInit

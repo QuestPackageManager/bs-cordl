@@ -113,6 +113,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::LiteNetLib::NatPunchModule_RequestEventData, LocalEndPoint) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::LiteNetLib::NatPunchModule_RequestEventData, RemoteEndPoint) == 0x8, "Offset mismatch!");
@@ -121,6 +122,7 @@ static_assert(offsetof(::LiteNetLib::NatPunchModule_RequestEventData, Token) == 
 
 static_assert(sizeof(::LiteNetLib::NatPunchModule_RequestEventData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib
 // Dependencies LiteNetLib.NatAddressType
 namespace LiteNetLib {
@@ -155,6 +157,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::LiteNetLib::NatPunchModule_SuccessEventData, TargetEndPoint) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::LiteNetLib::NatPunchModule_SuccessEventData, Type) == 0x8, "Offset mismatch!");
@@ -163,6 +166,7 @@ static_assert(offsetof(::LiteNetLib::NatPunchModule_SuccessEventData, Token) == 
 
 static_assert(sizeof(::LiteNetLib::NatPunchModule_SuccessEventData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib
 // Dependencies System.Object
 namespace LiteNetLib {
@@ -242,12 +246,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::LiteNetLib::NatPunchModule_NatIntroduceRequestPacket, ____Internal_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::LiteNetLib::NatPunchModule_NatIntroduceRequestPacket, ____Token_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::LiteNetLib::NatPunchModule_NatIntroduceRequestPacket) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib
 // Dependencies System.Object
 namespace LiteNetLib {
@@ -350,6 +356,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::LiteNetLib::NatPunchModule_NatIntroduceResponsePacket, ____Internal_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::LiteNetLib::NatPunchModule_NatIntroduceResponsePacket, ____External_k__BackingField) == 0x18, "Offset mismatch!");
@@ -358,6 +365,7 @@ static_assert(offsetof(::LiteNetLib::NatPunchModule_NatIntroduceResponsePacket, 
 
 static_assert(sizeof(::LiteNetLib::NatPunchModule_NatIntroduceResponsePacket) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib
 // Dependencies System.Object
 namespace LiteNetLib {
@@ -437,12 +445,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::LiteNetLib::NatPunchModule_NatPunchPacket, ____Token_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::LiteNetLib::NatPunchModule_NatPunchPacket, ____IsExternal_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::LiteNetLib::NatPunchModule_NatPunchPacket) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib
 // Dependencies System.Object
 namespace LiteNetLib {
@@ -608,6 +618,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::LiteNetLib::NatPunchModule, ____socket) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::LiteNetLib::NatPunchModule, ____requestEvents) == 0x18, "Offset mismatch!");
@@ -624,4 +635,5 @@ static_assert(offsetof(::LiteNetLib::NatPunchModule, ____natPunchListener) == 0x
 
 static_assert(sizeof(::LiteNetLib::NatPunchModule) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib

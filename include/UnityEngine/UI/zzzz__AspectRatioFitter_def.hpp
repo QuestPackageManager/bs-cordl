@@ -98,10 +98,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::AspectRatioFitter_AspectMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UI::AspectRatioFitter_AspectMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // [AddComponentMenu("Layout/Aspect Ratio Fitter", 142)]
 // [ExecuteAlways]
@@ -293,6 +295,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::AspectRatioFitter, ___m_AspectMode) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::AspectRatioFitter, ___m_AspectRatio) == 0x24, "Offset mismatch!");
@@ -307,4 +310,5 @@ static_assert(offsetof(::UnityEngine::UI::AspectRatioFitter, ___m_Tracker) == 0x
 
 static_assert(sizeof(::UnityEngine::UI::AspectRatioFitter) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI

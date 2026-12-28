@@ -91,6 +91,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Base64Encoder, ___leftOverBytes) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Base64Encoder, ___leftOverBytesCount) == 0x18, "Offset mismatch!");
@@ -99,4 +100,5 @@ static_assert(offsetof(::System::Xml::Base64Encoder, ___charsLine) == 0x20, "Off
 
 static_assert(sizeof(::System::Xml::Base64Encoder) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

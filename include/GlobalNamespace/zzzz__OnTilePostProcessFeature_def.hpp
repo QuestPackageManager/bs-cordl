@@ -157,6 +157,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OnTilePostProcessFeature, ___m_PostProcessData) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OnTilePostProcessFeature, ___m_UberPostShader) == 0x28, "Offset mismatch!");
@@ -171,4 +172,5 @@ static_assert(offsetof(::GlobalNamespace::OnTilePostProcessFeature, ___m_OnTileP
 
 static_assert(sizeof(::GlobalNamespace::OnTilePostProcessFeature) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

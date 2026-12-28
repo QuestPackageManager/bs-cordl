@@ -128,6 +128,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Bindings::NativeTypeAttribute, ____Header_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Bindings::NativeTypeAttribute, ____IntermediateScriptingStructName_k__BackingField) == 0x18, "Offset mismatch!");
@@ -136,4 +137,5 @@ static_assert(offsetof(::UnityEngine::Bindings::NativeTypeAttribute, ____Codegen
 
 static_assert(sizeof(::UnityEngine::Bindings::NativeTypeAttribute) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Bindings

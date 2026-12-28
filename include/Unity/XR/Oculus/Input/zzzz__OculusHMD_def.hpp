@@ -381,6 +381,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::XR::Oculus::Input::OculusHMD, ____userPresence_k__BackingField) == 0x1d8, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::XR::Oculus::Input::OculusHMD, ____deviceAngularVelocity_k__BackingField) == 0x1e0, "Offset mismatch!");
@@ -409,4 +410,5 @@ static_assert(offsetof(::Unity::XR::Oculus::Input::OculusHMD, ____centerEyeAngul
 
 static_assert(sizeof(::Unity::XR::Oculus::Input::OculusHMD) == 0x240, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::XR::Oculus::Input

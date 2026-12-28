@@ -180,8 +180,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::LiteNetLib::NetManager_IPEndPointComparer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib
 // Dependencies
 namespace LiteNetLib {
@@ -253,12 +255,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::LiteNetLib::NetManager_NetPeerEnumerator, _initialPeer) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::LiteNetLib::NetManager_NetPeerEnumerator, _p) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::LiteNetLib::NetManager_NetPeerEnumerator) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib
 // Dependencies LiteNetLib.NetPeer, System.Object, System.Threading.ThreadPriority
 namespace LiteNetLib {
@@ -1025,6 +1029,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::LiteNetLib::NetManager, ____socket) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::LiteNetLib::NetManager, ____logicThread) == 0x18, "Offset mismatch!");
@@ -1107,4 +1112,5 @@ static_assert(offsetof(::LiteNetLib::NetManager, ___ThreadPriority) == 0xec, "Of
 
 static_assert(sizeof(::LiteNetLib::NetManager) == 0xf0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib

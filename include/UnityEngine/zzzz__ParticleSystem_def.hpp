@@ -632,10 +632,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_MainModule, m_ParticleSystem) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_MainModule) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -695,10 +697,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_EmissionModule, m_ParticleSystem) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_EmissionModule) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -753,10 +757,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_ShapeModule, m_ParticleSystem) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_ShapeModule) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -787,10 +793,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_CollisionModule, m_ParticleSystem) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_CollisionModule) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -821,10 +829,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_TriggerModule, m_ParticleSystem) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_TriggerModule) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -867,10 +877,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_SubEmittersModule, m_ParticleSystem) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_SubEmittersModule) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -901,10 +913,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_TextureSheetAnimationModule, m_ParticleSystem) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_TextureSheetAnimationModule) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [RequiredByNativeCode("particleSystemParticle", Optional = true)]
 // Dependencies UnityEngine.Color32, UnityEngine.Vector3
@@ -1044,6 +1058,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_Particle, m_Position) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ParticleSystem_Particle, m_Velocity) == 0xc, "Offset mismatch!");
@@ -1080,6 +1095,7 @@ static_assert(offsetof(::UnityEngine::ParticleSystem_Particle, m_Flags) == 0x80,
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_Particle) == 0x84, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies UnityEngine.ParticleSystemCurveMode
 namespace UnityEngine {
@@ -1151,6 +1167,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_MinMaxCurve, m_Mode) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ParticleSystem_MinMaxCurve, m_CurveMultiplier) == 0x4, "Offset mismatch!");
@@ -1165,6 +1182,7 @@ static_assert(offsetof(::UnityEngine::ParticleSystem_MinMaxCurve, m_ConstantMax)
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_MinMaxCurve) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [RequiredByNativeCode]
 // [NativeType((UnityEngine.Bindings.CodegenOptions)1, "MonoMinMaxCurve", Header = "Runtime/Scripting/ScriptingCommonStructDefinitions.h")]
@@ -1219,6 +1237,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_MinMaxCurveBlittable, m_Mode) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ParticleSystem_MinMaxCurveBlittable, m_CurveMultiplier) == 0x4, "Offset mismatch!");
@@ -1233,6 +1252,7 @@ static_assert(offsetof(::UnityEngine::ParticleSystem_MinMaxCurveBlittable, m_Con
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_MinMaxCurveBlittable) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies UnityEngine.Color, UnityEngine.ParticleSystemGradientMode
 namespace UnityEngine {
@@ -1292,6 +1312,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_MinMaxGradient, m_Mode) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ParticleSystem_MinMaxGradient, m_GradientMin) == 0x8, "Offset mismatch!");
@@ -1304,6 +1325,7 @@ static_assert(offsetof(::UnityEngine::ParticleSystem_MinMaxGradient, m_ColorMax)
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_MinMaxGradient) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [NativeType((UnityEngine.Bindings.CodegenOptions)1, "MonoMinMaxGradient", Header = "Runtime/Scripting/ScriptingCommonStructDefinitions.h")]
 // [RequiredByNativeCode]
@@ -1361,6 +1383,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_MinMaxGradientBlittable, m_Mode) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ParticleSystem_MinMaxGradientBlittable, m_GradientMin) == 0x8, "Offset mismatch!");
@@ -1373,6 +1396,7 @@ static_assert(offsetof(::UnityEngine::ParticleSystem_MinMaxGradientBlittable, m_
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_MinMaxGradientBlittable) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies UnityEngine.ParticleSystem::Particle
 namespace UnityEngine {
@@ -1473,6 +1497,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_EmitParams, m_Particle) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ParticleSystem_EmitParams, m_PositionSet) == 0x84, "Offset mismatch!");
@@ -1499,6 +1524,7 @@ static_assert(offsetof(::UnityEngine::ParticleSystem_EmitParams, m_ApplyShapeToP
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_EmitParams) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -1536,6 +1562,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::PlaybackState_ParticleSystem_Seed, x) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::PlaybackState_ParticleSystem_Seed, y) == 0x4, "Offset mismatch!");
@@ -1546,6 +1573,7 @@ static_assert(offsetof(::UnityEngine::PlaybackState_ParticleSystem_Seed, w) == 0
 
 static_assert(sizeof(::UnityEngine::PlaybackState_ParticleSystem_Seed) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies UnityEngine.ParticleSystem::PlaybackState::Seed
 namespace UnityEngine {
@@ -1585,6 +1613,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::PlaybackState_ParticleSystem_Seed4, x) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::PlaybackState_ParticleSystem_Seed4, y) == 0x10, "Offset mismatch!");
@@ -1595,6 +1624,7 @@ static_assert(offsetof(::UnityEngine::PlaybackState_ParticleSystem_Seed4, w) == 
 
 static_assert(sizeof(::UnityEngine::PlaybackState_ParticleSystem_Seed4) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies UnityEngine.ParticleSystem::PlaybackState::Seed
 namespace UnityEngine {
@@ -1629,6 +1659,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::PlaybackState_ParticleSystem_Emission, m_ParticleSpacing) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::PlaybackState_ParticleSystem_Emission, m_ToEmitAccumulator) == 0x4, "Offset mismatch!");
@@ -1637,6 +1668,7 @@ static_assert(offsetof(::UnityEngine::PlaybackState_ParticleSystem_Emission, m_R
 
 static_assert(sizeof(::UnityEngine::PlaybackState_ParticleSystem_Emission) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies UnityEngine.ParticleSystem::PlaybackState::Seed4
 namespace UnityEngine {
@@ -1664,10 +1696,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::PlaybackState_ParticleSystem_Initial, m_Random) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::PlaybackState_ParticleSystem_Initial) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies UnityEngine.ParticleSystem::PlaybackState::Seed4
 namespace UnityEngine {
@@ -1721,6 +1755,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::PlaybackState_ParticleSystem_Shape, m_Random) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::PlaybackState_ParticleSystem_Shape, m_RadiusTimer) == 0x40, "Offset mismatch!");
@@ -1739,6 +1774,7 @@ static_assert(offsetof(::UnityEngine::PlaybackState_ParticleSystem_Shape, m_Orde
 
 static_assert(sizeof(::UnityEngine::PlaybackState_ParticleSystem_Shape) == 0x5c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies UnityEngine.ParticleSystem::PlaybackState::Seed4
 namespace UnityEngine {
@@ -1766,10 +1802,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::PlaybackState_ParticleSystem_Force, m_Random) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::PlaybackState_ParticleSystem_Force) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies UnityEngine.ParticleSystem::PlaybackState::Seed4
 namespace UnityEngine {
@@ -1797,10 +1835,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::PlaybackState_ParticleSystem_Collision, m_Random) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::PlaybackState_ParticleSystem_Collision) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -1828,10 +1868,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::PlaybackState_ParticleSystem_Noise, m_ScrollOffset) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::PlaybackState_ParticleSystem_Noise) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies UnityEngine.ParticleSystem::PlaybackState::Seed
 namespace UnityEngine {
@@ -1863,12 +1905,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::PlaybackState_ParticleSystem_Lights, m_Random) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::PlaybackState_ParticleSystem_Lights, m_ParticleEmissionCounter) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::PlaybackState_ParticleSystem_Lights) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -1896,10 +1940,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::PlaybackState_ParticleSystem_Trail, m_Timer) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::PlaybackState_ParticleSystem_Trail) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies UnityEngine.ParticleSystem::PlaybackState::Collision, UnityEngine.ParticleSystem::PlaybackState::Emission, UnityEngine.ParticleSystem::PlaybackState::Force,
 // UnityEngine.ParticleSystem::PlaybackState::Initial, UnityEngine.ParticleSystem::PlaybackState::Lights, UnityEngine.ParticleSystem::PlaybackState::Noise,
@@ -1994,6 +2040,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_PlaybackState, m_AccumulatedDt) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ParticleSystem_PlaybackState, m_StartDelay) == 0x4, "Offset mismatch!");
@@ -2020,6 +2067,7 @@ static_assert(offsetof(::UnityEngine::ParticleSystem_PlaybackState, m_Trail) == 
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_PlaybackState) == 0x160, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [NativeType((UnityEngine.Bindings.CodegenOptions)1, "MonoParticleTrails")]
 // Dependencies
@@ -2076,6 +2124,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_Trails, positions) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ParticleSystem_Trails, frontPositions) == 0x8, "Offset mismatch!");
@@ -2092,6 +2141,7 @@ static_assert(offsetof(::UnityEngine::ParticleSystem_Trails, maxPositionsPerTrai
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_Trails) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -2122,10 +2172,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_VelocityOverLifetimeModule, m_ParticleSystem) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_VelocityOverLifetimeModule) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -2156,10 +2208,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_LimitVelocityOverLifetimeModule, m_ParticleSystem) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_LimitVelocityOverLifetimeModule) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -2190,10 +2244,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_InheritVelocityModule, m_ParticleSystem) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_InheritVelocityModule) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -2224,10 +2280,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_LifetimeByEmitterSpeedModule, m_ParticleSystem) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_LifetimeByEmitterSpeedModule) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -2258,10 +2316,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_ForceOverLifetimeModule, m_ParticleSystem) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_ForceOverLifetimeModule) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -2292,10 +2352,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_ColorOverLifetimeModule, m_ParticleSystem) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_ColorOverLifetimeModule) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -2326,10 +2388,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_ColorBySpeedModule, m_ParticleSystem) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_ColorBySpeedModule) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -2360,10 +2424,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_SizeOverLifetimeModule, m_ParticleSystem) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_SizeOverLifetimeModule) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -2394,10 +2460,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_SizeBySpeedModule, m_ParticleSystem) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_SizeBySpeedModule) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -2428,10 +2496,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_RotationOverLifetimeModule, m_ParticleSystem) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_RotationOverLifetimeModule) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -2462,10 +2532,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_RotationBySpeedModule, m_ParticleSystem) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_RotationBySpeedModule) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -2496,10 +2568,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_ExternalForcesModule, m_ParticleSystem) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_ExternalForcesModule) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -2530,10 +2604,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_NoiseModule, m_ParticleSystem) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_NoiseModule) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -2564,10 +2640,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_LightsModule, m_ParticleSystem) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_LightsModule) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -2598,10 +2676,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_TrailModule, m_ParticleSystem) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_TrailModule) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -2632,10 +2712,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ParticleSystem_CustomDataModule, m_ParticleSystem) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ParticleSystem_CustomDataModule) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [NativeHeader("ParticleSystemScriptingClasses.h")]
 // [NativeHeader("Modules/ParticleSystem/ParticleSystem.h")]
@@ -3504,6 +3586,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ParticleSystem) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

@@ -152,10 +152,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalAdditionalCameraData_Version, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalAdditionalCameraData_Version) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -207,8 +209,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalAdditionalCameraData___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [DisallowMultipleComponent]
 // [RequireComponent(typeof(UnityEngine.Camera))]
@@ -911,6 +915,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalAdditionalCameraData, ___m_RenderShadows) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalAdditionalCameraData, ___m_RequiresDepthTextureOption) == 0x24, "Offset mismatch!");
@@ -969,4 +974,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalAdditionalC
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalAdditionalCameraData) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

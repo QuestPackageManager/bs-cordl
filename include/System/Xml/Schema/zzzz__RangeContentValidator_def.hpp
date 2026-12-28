@@ -178,6 +178,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::RangeContentValidator, ___firstpos) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::RangeContentValidator, ___followpos) == 0x20, "Offset mismatch!");
@@ -194,4 +195,5 @@ static_assert(offsetof(::System::Xml::Schema::RangeContentValidator, ___endMarke
 
 static_assert(sizeof(::System::Xml::Schema::RangeContentValidator) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema

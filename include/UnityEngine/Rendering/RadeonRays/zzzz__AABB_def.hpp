@@ -89,10 +89,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::AABB, ___Min) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::AABB, ___Max) == 0x1c, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::RadeonRays::AABB) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::RadeonRays

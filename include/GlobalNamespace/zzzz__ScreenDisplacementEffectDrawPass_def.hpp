@@ -102,10 +102,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ScreenDisplacementEffectDrawPass_PassData, ___rendererListHandle) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ScreenDisplacementEffectDrawPass_PassData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -162,8 +164,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::ScreenDisplacementEffectDrawPass___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.Rendering.FilteringSettings, UnityEngine.Rendering.Universal.ScriptableRenderPass
 namespace GlobalNamespace {
@@ -242,8 +246,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ScreenDisplacementEffectDrawPass, ____filteringSettings) == 0x5c, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ScreenDisplacementEffectDrawPass) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

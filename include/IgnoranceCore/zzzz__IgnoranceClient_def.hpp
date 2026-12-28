@@ -106,6 +106,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::IgnoranceCore::IgnoranceClient_ThreadParamInfo, Channels) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::IgnoranceCore::IgnoranceClient_ThreadParamInfo, PollTime) == 0x4, "Offset mismatch!");
@@ -128,6 +129,7 @@ static_assert(offsetof(::IgnoranceCore::IgnoranceClient_ThreadParamInfo, RootCer
 
 static_assert(sizeof(::IgnoranceCore::IgnoranceClient_ThreadParamInfo) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace IgnoranceCore
 // Dependencies System.Object
 namespace IgnoranceCore {
@@ -422,6 +424,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::IgnoranceCore::IgnoranceClient, ___ConnectAddress) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::IgnoranceCore::IgnoranceClient, ___ConnectPort) == 0x18, "Offset mismatch!");
@@ -464,4 +467,5 @@ static_assert(offsetof(::IgnoranceCore::IgnoranceClient, ___WorkerThread) == 0x8
 
 static_assert(sizeof(::IgnoranceCore::IgnoranceClient) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace IgnoranceCore

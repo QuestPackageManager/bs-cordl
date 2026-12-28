@@ -151,12 +151,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::PropertyDescriptorCollection_PropertyDescriptorEnumerator, ____owner) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::ComponentModel::PropertyDescriptorCollection_PropertyDescriptorEnumerator, ____index) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::ComponentModel::PropertyDescriptorCollection_PropertyDescriptorEnumerator) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel
 // [DefaultMember("Item")]
 // Dependencies System.ComponentModel.PropertyDescriptor, System.Object
@@ -521,6 +523,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::PropertyDescriptorCollection, ____cachedFoundProperties) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::ComponentModel::PropertyDescriptorCollection, ____cachedIgnoreCase) == 0x18, "Offset mismatch!");
@@ -543,4 +546,5 @@ static_assert(offsetof(::System::ComponentModel::PropertyDescriptorCollection, _
 
 static_assert(sizeof(::System::ComponentModel::PropertyDescriptorCollection) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel

@@ -109,8 +109,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::Http::HttpClientHandler___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http
 // Dependencies System.Net.Http.ClientCertificateOption, System.Net.Http.HttpMessageHandler
 namespace System::Net::Http {
@@ -221,10 +223,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Http::HttpClientHandler, ____delegatingHandler) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Http::HttpClientHandler, ____clientCertificateOptions) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::Http::HttpClientHandler) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http

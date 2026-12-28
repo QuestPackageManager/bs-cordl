@@ -171,6 +171,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MenuLightsManager__Start_d__8, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MenuLightsManager__Start_d__8, _____2__current) == 0x18, "Offset mismatch!");
@@ -179,6 +180,7 @@ static_assert(offsetof(::GlobalNamespace::MenuLightsManager__Start_d__8, _____4_
 
 static_assert(sizeof(::GlobalNamespace::MenuLightsManager__Start_d__8) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/MenuLightsManager")]
 // Dependencies UnityEngine.MonoBehaviour
@@ -358,6 +360,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MenuLightsManager, ____defaultPreset) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MenuLightsManager, ____lightManager) == 0x28, "Offset mismatch!");
@@ -374,4 +377,5 @@ static_assert(offsetof(::GlobalNamespace::MenuLightsManager, ____alphaMultiplier
 
 static_assert(sizeof(::GlobalNamespace::MenuLightsManager) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

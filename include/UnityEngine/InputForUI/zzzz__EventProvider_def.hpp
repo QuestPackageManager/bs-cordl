@@ -103,6 +103,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputForUI::EventProvider_Registration, handler) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputForUI::EventProvider_Registration, priority) == 0x8, "Offset mismatch!");
@@ -113,6 +114,7 @@ static_assert(offsetof(::UnityEngine::InputForUI::EventProvider_Registration, _t
 
 static_assert(sizeof(::UnityEngine::InputForUI::EventProvider_Registration) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputForUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -164,8 +166,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputForUI::EventProvider___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputForUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -215,10 +219,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputForUI::EventProvider___c__DisplayClass8_0, ___handler) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputForUI::EventProvider___c__DisplayClass8_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputForUI
 // [VisibleToOtherModules(new[] { "UnityEngine.UIElementsModule" })]
 // Dependencies System.Object, UnityEngine.InputForUI.EventSanitizer
@@ -335,6 +341,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputForUI::EventProvider) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputForUI

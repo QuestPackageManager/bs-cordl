@@ -82,6 +82,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Assets::OVR::Scripts::Record, ___sortOrder) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Assets::OVR::Scripts::Record, ___category) == 0x18, "Offset mismatch!");
@@ -90,4 +91,5 @@ static_assert(offsetof(::Assets::OVR::Scripts::Record, ___message) == 0x20, "Off
 
 static_assert(sizeof(::Assets::OVR::Scripts::Record) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Assets::OVR::Scripts

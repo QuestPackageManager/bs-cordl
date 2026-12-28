@@ -189,6 +189,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AnimationEvent, ___m_Time) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AnimationEvent, ___m_FunctionName) == 0x18, "Offset mismatch!");
@@ -213,4 +214,5 @@ static_assert(offsetof(::UnityEngine::AnimationEvent, ___m_AnimatorClipInfo) == 
 
 static_assert(sizeof(::UnityEngine::AnimationEvent) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

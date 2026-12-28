@@ -178,6 +178,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerSpectatorController__SwitchToDefaultSpotCoroutine_d__18, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerSpectatorController__SwitchToDefaultSpotCoroutine_d__18, _____2__current) == 0x18, "Offset mismatch!");
@@ -186,6 +187,7 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerSpectatorController__Switch
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerSpectatorController__SwitchToDefaultSpotCoroutine_d__18) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -311,6 +313,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerSpectatorController__SwitchToDefaultSpotWithFadeCoroutine_d__17, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerSpectatorController__SwitchToDefaultSpotWithFadeCoroutine_d__17, _____2__current) == 0x18, "Offset mismatch!");
@@ -321,6 +324,7 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerSpectatorController__Switch
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerSpectatorController__SwitchToDefaultSpotWithFadeCoroutine_d__17) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/MultiplayerSpectatorController")]
 // Dependencies UnityEngine.MonoBehaviour
@@ -495,6 +499,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerSpectatorController, ____spotManager) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerSpectatorController, ____songController) == 0x28, "Offset mismatch!");
@@ -511,4 +516,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerSpectatorController, ____cu
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerSpectatorController) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

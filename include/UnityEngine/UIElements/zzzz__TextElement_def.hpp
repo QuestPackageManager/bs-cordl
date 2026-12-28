@@ -215,6 +215,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TextElement_GlyphsEnumerable, Count) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TextElement_GlyphsEnumerable, m_Vertices) == 0x8, "Offset mismatch!");
@@ -223,6 +224,7 @@ static_assert(offsetof(::UnityEngine::UIElements::TextElement_GlyphsEnumerable, 
 
 static_assert(sizeof(::UnityEngine::UIElements::TextElement_GlyphsEnumerable) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", false)]
 // Dependencies UnityEngine.UIElements.UxmlFactory`2<TCreatedType, TTraits>
@@ -257,8 +259,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::TextElement_UxmlFactory) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", false)]
 // Dependencies UnityEngine.UIElements.BindableElement::UxmlTraits
@@ -397,6 +401,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TextElement_UxmlTraits, ___m_Text) == 0x90, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TextElement_UxmlTraits, ___m_EnableRichText) == 0x98, "Offset mismatch!");
@@ -415,6 +420,7 @@ static_assert(offsetof(::UnityEngine::UIElements::TextElement_UxmlTraits, ___m_D
 
 static_assert(sizeof(::UnityEngine::UIElements::TextElement_UxmlTraits) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -473,12 +479,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TextElement___c__DisplayClass135_0, ___evt) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TextElement___c__DisplayClass135_0, _____4__this) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::TextElement___c__DisplayClass135_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -540,12 +548,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TextElement___c__DisplayClass135_1, ___evtTimestamp) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TextElement___c__DisplayClass135_1, ___CS$__8__locals1) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::TextElement___c__DisplayClass135_1) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.Color, UnityEngine.TouchScreenKeyboardType, UnityEngine.UIElements.BindableElement, UnityEngine.UIElements.BindingId
 namespace UnityEngine::UIElements {
@@ -2063,6 +2073,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TextElement, ____PostProcessTextVertices_k__BackingField) == 0x2d8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TextElement, ____uitkTextHandle_k__BackingField) == 0x2e0, "Offset mismatch!");
@@ -2153,4 +2164,5 @@ static_assert(offsetof(::UnityEngine::UIElements::TextElement, ___m_CursorWidth)
 
 static_assert(sizeof(::UnityEngine::UIElements::TextElement) == 0x3d0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

@@ -119,6 +119,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputForUI::NavigationEventRepeatHelper, ___m_ConsecutiveMoveCount) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputForUI::NavigationEventRepeatHelper, ___m_LastDirection) == 0x14, "Offset mismatch!");
@@ -131,4 +132,5 @@ static_assert(offsetof(::UnityEngine::InputForUI::NavigationEventRepeatHelper, _
 
 static_assert(sizeof(::UnityEngine::InputForUI::NavigationEventRepeatHelper) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputForUI

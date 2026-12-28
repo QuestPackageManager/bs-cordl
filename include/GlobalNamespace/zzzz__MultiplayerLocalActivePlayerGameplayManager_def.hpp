@@ -95,10 +95,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerLocalActivePlayerGameplayManager_InitData, ___continueGameplayWith0Energy) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerLocalActivePlayerGameplayManager_InitData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/MultiplayerLocalActivePlayerGameplayManager")]
 // Dependencies UnityEngine.MonoBehaviour
@@ -311,6 +313,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerLocalActivePlayerGameplayManager, ____gameSongController) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerLocalActivePlayerGameplayManager, ____multiplayerSessionManager) == 0x28, "Offset mismatch!");
@@ -335,4 +338,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerLocalActivePlayerGameplayMa
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerLocalActivePlayerGameplayManager) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

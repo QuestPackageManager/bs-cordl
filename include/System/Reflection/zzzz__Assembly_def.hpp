@@ -112,8 +112,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Reflection::Assembly_ResolveEventHolder) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Reflection
 // [ComDefaultInterface(typeof(System.Runtime.InteropServices._Assembly))]
 // [ComVisible(true)]
@@ -337,6 +339,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Reflection::Assembly) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Reflection

@@ -143,12 +143,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CampaignFlowCoordinator___c__DisplayClass22_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CampaignFlowCoordinator___c__DisplayClass22_0, ___viewController) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::CampaignFlowCoordinator___c__DisplayClass22_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -210,12 +212,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CampaignFlowCoordinator___c__DisplayClass24_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CampaignFlowCoordinator___c__DisplayClass24_0, ___viewController) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::CampaignFlowCoordinator___c__DisplayClass24_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies HMUI.FlowCoordinator
 namespace GlobalNamespace {
@@ -522,6 +526,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CampaignFlowCoordinator, ____defaultLightsPreset) == 0xa8, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CampaignFlowCoordinator, ____resultsClearedLightsPreset) == 0xb0, "Offset mismatch!");
@@ -556,4 +561,5 @@ static_assert(offsetof(::GlobalNamespace::CampaignFlowCoordinator, ____showCredi
 
 static_assert(sizeof(::GlobalNamespace::CampaignFlowCoordinator) == 0x128, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

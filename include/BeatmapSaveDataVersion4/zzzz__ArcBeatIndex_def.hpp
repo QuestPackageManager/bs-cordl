@@ -153,6 +153,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapSaveDataVersion4::ArcBeatIndex, ___hb) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatmapSaveDataVersion4::ArcBeatIndex, ___hi) == 0x14, "Offset mismatch!");
@@ -169,4 +170,5 @@ static_assert(offsetof(::BeatmapSaveDataVersion4::ArcBeatIndex, ___ai) == 0x28, 
 
 static_assert(sizeof(::BeatmapSaveDataVersion4::ArcBeatIndex) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapSaveDataVersion4

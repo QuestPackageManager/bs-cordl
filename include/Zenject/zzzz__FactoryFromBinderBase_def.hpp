@@ -259,12 +259,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass20_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass20_0, ___instance) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::FactoryFromBinderBase___c__DisplayClass20_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -333,12 +335,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass21_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass21_0, ___subIdentifier) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::FactoryFromBinderBase___c__DisplayClass21_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -407,12 +411,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass23_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass23_0, ___gameObject) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::FactoryFromBinderBase___c__DisplayClass23_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -482,12 +488,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass24_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass24_0, ___gameObjectGetter) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::FactoryFromBinderBase___c__DisplayClass24_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -556,12 +564,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass26_0, ___gameObject) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass26_0, _____4__this) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::FactoryFromBinderBase___c__DisplayClass26_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -631,12 +641,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass27_0, ___gameObjectGetter) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass27_0, _____4__this) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::FactoryFromBinderBase___c__DisplayClass27_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -717,6 +729,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass28_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass28_0, ___gameObjectInfo) == 0x18, "Offset mismatch!");
@@ -725,6 +738,7 @@ static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass28_0, _
 
 static_assert(sizeof(::Zenject::FactoryFromBinderBase___c__DisplayClass28_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -805,6 +819,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass29_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass29_0, ___gameObjectInfo) == 0x18, "Offset mismatch!");
@@ -813,6 +828,7 @@ static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass29_0, _
 
 static_assert(sizeof(::Zenject::FactoryFromBinderBase___c__DisplayClass29_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -893,6 +909,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass30_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass30_0, ___gameObjectInfo) == 0x18, "Offset mismatch!");
@@ -901,6 +918,7 @@ static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass30_0, _
 
 static_assert(sizeof(::Zenject::FactoryFromBinderBase___c__DisplayClass30_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -981,6 +999,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass31_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass31_0, ___gameObjectInfo) == 0x18, "Offset mismatch!");
@@ -989,6 +1008,7 @@ static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass31_0, _
 
 static_assert(sizeof(::Zenject::FactoryFromBinderBase___c__DisplayClass31_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1057,12 +1077,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass32_0, ___resourcePath) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass32_0, _____4__this) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::FactoryFromBinderBase___c__DisplayClass32_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1131,12 +1153,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass33_0, ___resourcePath) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass33_0, _____4__this) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::FactoryFromBinderBase___c__DisplayClass33_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1205,12 +1229,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass34_0, ___resourcePath) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::FactoryFromBinderBase___c__DisplayClass34_0, _____4__this) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::FactoryFromBinderBase___c__DisplayClass34_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Collections.Generic.List`1::Enumerator<T>, System.Object
@@ -1378,6 +1404,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::FactoryFromBinderBase__get_AllParentTypes_d__17, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::FactoryFromBinderBase__get_AllParentTypes_d__17, _____2__current) == 0x18, "Offset mismatch!");
@@ -1390,6 +1417,7 @@ static_assert(offsetof(::Zenject::FactoryFromBinderBase__get_AllParentTypes_d__1
 
 static_assert(sizeof(::Zenject::FactoryFromBinderBase__get_AllParentTypes_d__17) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [NoReflectionBaking]
 // Dependencies Zenject.ScopeConcreteIdArgConditionCopyNonLazyBinder
@@ -1596,6 +1624,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::FactoryFromBinderBase, ____BindContainer_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::FactoryFromBinderBase, ____FactoryBindInfo_k__BackingField) == 0x28, "Offset mismatch!");
@@ -1604,4 +1633,5 @@ static_assert(offsetof(::Zenject::FactoryFromBinderBase, ____ContractType_k__Bac
 
 static_assert(sizeof(::Zenject::FactoryFromBinderBase) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

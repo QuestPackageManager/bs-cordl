@@ -107,10 +107,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NoteData_GameplayType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::NoteData_GameplayType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -202,10 +204,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NoteData_ScoringType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::NoteData_ScoringType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapObjectData, ColorType, NoteCutDirection, NoteData::GameplayType, NoteData::ScoringType, NoteLineLayer
 namespace GlobalNamespace {
@@ -672,6 +676,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NoteData, ____gameplayType_k__BackingField) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::NoteData, ____scoringType_k__BackingField) == 0x34, "Offset mismatch!");
@@ -704,4 +709,5 @@ static_assert(offsetof(::GlobalNamespace::NoteData, ____isArcTail_k__BackingFiel
 
 static_assert(sizeof(::GlobalNamespace::NoteData) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

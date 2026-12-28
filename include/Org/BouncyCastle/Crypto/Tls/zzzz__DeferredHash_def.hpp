@@ -180,6 +180,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::DeferredHash, ___mContext) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::DeferredHash, ___mBuf) == 0x18, "Offset mismatch!");
@@ -190,4 +191,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::DeferredHash, ___mPrfHa
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Tls::DeferredHash) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Tls

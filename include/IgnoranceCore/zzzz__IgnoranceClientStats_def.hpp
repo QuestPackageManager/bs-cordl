@@ -57,6 +57,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::IgnoranceCore::IgnoranceClientStats, RTT) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::IgnoranceCore::IgnoranceClientStats, BytesReceived) == 0x8, "Offset mismatch!");
@@ -71,4 +72,5 @@ static_assert(offsetof(::IgnoranceCore::IgnoranceClientStats, PacketsLost) == 0x
 
 static_assert(sizeof(::IgnoranceCore::IgnoranceClientStats) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace IgnoranceCore

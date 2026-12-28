@@ -325,6 +325,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JsonPath::ArraySliceFilter__ExecuteFilter_d__12, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JsonPath::ArraySliceFilter__ExecuteFilter_d__12, _____2__current) == 0x18, "Offset mismatch!");
@@ -355,6 +356,7 @@ static_assert(offsetof(::Newtonsoft::Json::Linq::JsonPath::ArraySliceFilter__Exe
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JsonPath::ArraySliceFilter__ExecuteFilter_d__12) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq::JsonPath
 // Dependencies Newtonsoft.Json.Linq.JsonPath.PathFilter, System.Nullable`1<T>
 namespace Newtonsoft::Json::Linq::JsonPath {
@@ -469,6 +471,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JsonPath::ArraySliceFilter, ____Start_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JsonPath::ArraySliceFilter, ____End_k__BackingField) == 0x18, "Offset mismatch!");
@@ -477,4 +480,5 @@ static_assert(offsetof(::Newtonsoft::Json::Linq::JsonPath::ArraySliceFilter, ___
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JsonPath::ArraySliceFilter) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq::JsonPath

@@ -89,12 +89,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Remoting::SoapServices_TypeInfo, ___Attributes) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Remoting::SoapServices_TypeInfo, ___Elements) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::Remoting::SoapServices_TypeInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Remoting
 // [ComVisible(true)]
 // Dependencies System.Object
@@ -206,6 +208,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Runtime::Remoting::SoapServices) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Remoting

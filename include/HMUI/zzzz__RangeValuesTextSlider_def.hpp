@@ -204,6 +204,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::RangeValuesTextSlider, ____minValue) == 0x144, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::RangeValuesTextSlider, ____maxValue) == 0x148, "Offset mismatch!");
@@ -218,4 +219,5 @@ static_assert(offsetof(::HMUI::RangeValuesTextSlider, ____buttonBinder) == 0x168
 
 static_assert(sizeof(::HMUI::RangeValuesTextSlider) == 0x170, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

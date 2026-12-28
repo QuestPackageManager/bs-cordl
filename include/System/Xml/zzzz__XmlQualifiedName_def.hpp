@@ -70,8 +70,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Xml::XmlQualifiedName_HashCodeOfStringDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Object
 namespace System::Xml {
@@ -227,6 +229,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlQualifiedName, ___name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlQualifiedName, ___ns) == 0x18, "Offset mismatch!");
@@ -235,4 +238,5 @@ static_assert(offsetof(::System::Xml::XmlQualifiedName, ___hash) == 0x20, "Offse
 
 static_assert(sizeof(::System::Xml::XmlQualifiedName) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

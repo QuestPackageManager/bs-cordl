@@ -125,6 +125,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRTriangleMesh_GetMeshJob, Space) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRTriangleMesh_GetMeshJob, Positions) == 0x8, "Offset mismatch!");
@@ -133,6 +134,7 @@ static_assert(offsetof(::GlobalNamespace::OVRTriangleMesh_GetMeshJob, Indices) =
 
 static_assert(sizeof(::GlobalNamespace::OVRTriangleMesh_GetMeshJob) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -167,6 +169,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRTriangleMesh_Triangle, A) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRTriangleMesh_Triangle, B) == 0x4, "Offset mismatch!");
@@ -175,6 +178,7 @@ static_assert(offsetof(::GlobalNamespace::OVRTriangleMesh_Triangle, C) == 0x8, "
 
 static_assert(sizeof(::GlobalNamespace::OVRTriangleMesh_Triangle) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRTriangleMesh::Triangle, Unity.Collections.NativeArray`1<T>
 namespace GlobalNamespace {
@@ -211,10 +215,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRTriangleMesh_FlipTriangleWindingJob, Triangles) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRTriangleMesh_FlipTriangleWindingJob) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies Unity.Collections.NativeArray`1<T>, UnityEngine.Vector3
 namespace GlobalNamespace {
@@ -251,10 +257,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRTriangleMesh_NegateXJob, Positions) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRTriangleMesh_NegateXJob) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [IsReadOnly]
 // Dependencies
@@ -382,8 +390,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRTriangleMesh, _Handle_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRTriangleMesh) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

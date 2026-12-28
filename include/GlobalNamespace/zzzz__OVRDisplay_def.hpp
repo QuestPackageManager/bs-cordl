@@ -86,6 +86,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDisplay_EyeFov, UpFov) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDisplay_EyeFov, DownFov) == 0x4, "Offset mismatch!");
@@ -96,6 +97,7 @@ static_assert(offsetof(::GlobalNamespace::OVRDisplay_EyeFov, RightFov) == 0xc, "
 
 static_assert(sizeof(::GlobalNamespace::OVRDisplay_EyeFov) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRDisplay::EyeFov, UnityEngine.Vector2
 namespace GlobalNamespace {
@@ -130,6 +132,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDisplay_EyeRenderDesc, resolution) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDisplay_EyeRenderDesc, fov) == 0x8, "Offset mismatch!");
@@ -138,6 +141,7 @@ static_assert(offsetof(::GlobalNamespace::OVRDisplay_EyeRenderDesc, fullFov) == 
 
 static_assert(sizeof(::GlobalNamespace::OVRDisplay_EyeRenderDesc) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -179,6 +183,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDisplay_LatencyData, render) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDisplay_LatencyData, timeWarp) == 0x4, "Offset mismatch!");
@@ -191,6 +196,7 @@ static_assert(offsetof(::GlobalNamespace::OVRDisplay_LatencyData, timeWarpError)
 
 static_assert(sizeof(::GlobalNamespace::OVRDisplay_LatencyData) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [HelpURL("https://developer.oculus.com/reference/unity/v67/class_o_v_r_display")]
 // Dependencies OVRDisplay::EyeRenderDesc, System.Object
@@ -377,6 +383,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDisplay, ___needsConfigureTexture) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDisplay, ___eyeDescs) == 0x18, "Offset mismatch!");
@@ -391,4 +398,5 @@ static_assert(offsetof(::GlobalNamespace::OVRDisplay, ___RecenteredPose) == 0x30
 
 static_assert(sizeof(::GlobalNamespace::OVRDisplay) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -126,6 +126,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalCameraHistory_Item, storage) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalCameraHistory_Item, requestVersion) == 0x8, "Offset mismatch!");
@@ -134,6 +135,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalCameraHisto
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalCameraHistory_Item) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Rendering.ContextItem, UnityEngine.Rendering.Universal.UniversalCameraHistory::Item
 namespace UnityEngine::Rendering::Universal {
@@ -306,6 +308,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalCameraHistory, ___m_Items) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalCameraHistory, ___m_Version) == 0x18, "Offset mismatch!");
@@ -316,4 +319,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalCameraHisto
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalCameraHistory) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

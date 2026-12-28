@@ -351,10 +351,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_InputField_ContentType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::TMP_InputField_ContentType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies
 namespace TMPro {
@@ -410,10 +412,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_InputField_InputType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::TMP_InputField_InputType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies
 namespace TMPro {
@@ -493,10 +497,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_InputField_CharacterValidation, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::TMP_InputField_CharacterValidation) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies
 namespace TMPro {
@@ -552,10 +558,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_InputField_LineType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::TMP_InputField_LineType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies System.MulticastDelegate
 namespace TMPro {
@@ -598,8 +606,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::TMPro::TMP_InputField_OnValidateInput) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies UnityEngine.Events.UnityEvent`1<T0>
 namespace TMPro {
@@ -633,8 +643,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::TMPro::TMP_InputField_SubmitEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies UnityEngine.Events.UnityEvent`1<T0>
 namespace TMPro {
@@ -668,8 +680,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::TMPro::TMP_InputField_OnChangeEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies UnityEngine.Events.UnityEvent`1<T0>
 namespace TMPro {
@@ -703,8 +717,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::TMPro::TMP_InputField_SelectionEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies UnityEngine.Events.UnityEvent`3<T0, T1, T2>
 namespace TMPro {
@@ -738,8 +754,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::TMPro::TMP_InputField_TextSelectionEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies UnityEngine.Events.UnityEvent`1<T0>, UnityEngine.TouchScreenKeyboard::Status
 namespace TMPro {
@@ -773,8 +791,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::TMPro::TMP_InputField_TouchScreenKeyboardEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies
 namespace TMPro {
@@ -826,10 +846,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_InputField_EditState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::TMP_InputField_EditState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -943,6 +965,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_InputField__CaretBlink_d__295, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_InputField__CaretBlink_d__295, _____2__current) == 0x18, "Offset mismatch!");
@@ -951,6 +974,7 @@ static_assert(offsetof(::TMPro::TMP_InputField__CaretBlink_d__295, _____4__this)
 
 static_assert(sizeof(::TMPro::TMP_InputField__CaretBlink_d__295) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1076,6 +1100,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_InputField__MouseDragOutsideRect_d__316, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_InputField__MouseDragOutsideRect_d__316, _____2__current) == 0x18, "Offset mismatch!");
@@ -1086,6 +1111,7 @@ static_assert(offsetof(::TMPro::TMP_InputField__MouseDragOutsideRect_d__316, ___
 
 static_assert(sizeof(::TMPro::TMP_InputField__MouseDragOutsideRect_d__316) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // [AddComponentMenu("UI (Canvas)/TextMeshPro - Input Field", 11)]
 // [HelpURL("https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/TextMeshPro/index.html")]
@@ -3299,6 +3325,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_InputField, ___m_SoftKeyboard) == 0x100, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_InputField, ___m_RectTransform) == 0x108, "Offset mismatch!");
@@ -3493,4 +3520,5 @@ static_assert(offsetof(::TMPro::TMP_InputField, ___m_ProcessingEvent) == 0x2f0, 
 
 static_assert(sizeof(::TMPro::TMP_InputField) == 0x2f8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

@@ -102,10 +102,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CreditsData_TextStyle, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::CreditsData_TextStyle) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies CreditsData::TextStyle, System.Object
 namespace GlobalNamespace {
@@ -181,6 +183,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CreditsData_Text, ___text) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CreditsData_Text, ___localized) == 0x18, "Offset mismatch!");
@@ -189,6 +192,7 @@ static_assert(offsetof(::GlobalNamespace::CreditsData_Text, ___style) == 0x1c, "
 
 static_assert(sizeof(::GlobalNamespace::CreditsData_Text) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -252,12 +256,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CreditsData_ChildCreditsItem, ___title) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CreditsData_ChildCreditsItem, ___text) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::CreditsData_ChildCreditsItem) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies CreditsData::ChildCreditsItem, System.Object
 namespace GlobalNamespace {
@@ -348,6 +354,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CreditsData_RootCreditsItem, ___title) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CreditsData_RootCreditsItem, ___text) == 0x18, "Offset mismatch!");
@@ -358,6 +365,7 @@ static_assert(offsetof(::GlobalNamespace::CreditsData_RootCreditsItem, ___credit
 
 static_assert(sizeof(::GlobalNamespace::CreditsData_RootCreditsItem) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies CreditsData::RootCreditsItem, System.Object
 namespace GlobalNamespace {
@@ -414,8 +422,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CreditsData, ___creditsItems) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::CreditsData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

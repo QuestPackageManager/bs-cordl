@@ -94,8 +94,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BGLib::UnityExtension::BezierCurves::CurveAnimation_CurveEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::UnityExtension::BezierCurves
 // Dependencies UnityEngine.Events.UnityEvent`1<T0>
 namespace BGLib::UnityExtension::BezierCurves {
@@ -268,6 +270,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::UnityExtension::BezierCurves::CurveAnimation__Animate_d__20, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::UnityExtension::BezierCurves::CurveAnimation__Animate_d__20, _____2__current) == 0x18, "Offset mismatch!");
@@ -280,6 +283,7 @@ static_assert(offsetof(::BGLib::UnityExtension::BezierCurves::CurveAnimation__An
 
 static_assert(sizeof(::BGLib::UnityExtension::BezierCurves::CurveAnimation__Animate_d__20) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::UnityExtension::BezierCurves
 // [ExecuteInEditMode]
 // Dependencies UnityEngine.MonoBehaviour
@@ -498,6 +502,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::UnityExtension::BezierCurves::CurveAnimation, ____bezierCurve) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::UnityExtension::BezierCurves::CurveAnimation, ____duration) == 0x28, "Offset mismatch!");
@@ -524,4 +529,5 @@ static_assert(offsetof(::BGLib::UnityExtension::BezierCurves::CurveAnimation, __
 
 static_assert(sizeof(::BGLib::UnityExtension::BezierCurves::CurveAnimation) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::UnityExtension::BezierCurves

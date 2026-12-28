@@ -140,6 +140,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Security::X509::X509Chain, ___roots) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Security::X509::X509Chain, ___certs) == 0x18, "Offset mismatch!");
@@ -152,4 +153,5 @@ static_assert(offsetof(::Mono::Security::X509::X509Chain, ____status) == 0x30, "
 
 static_assert(sizeof(::Mono::Security::X509::X509Chain) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security::X509

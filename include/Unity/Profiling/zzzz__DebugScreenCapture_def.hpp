@@ -91,6 +91,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Profiling::DebugScreenCapture, _RawImageDataReference_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Profiling::DebugScreenCapture, _ImageFormat_k__BackingField) == 0x10, "Offset mismatch!");
@@ -101,4 +102,5 @@ static_assert(offsetof(::Unity::Profiling::DebugScreenCapture, _Height_k__Backin
 
 static_assert(sizeof(::Unity::Profiling::DebugScreenCapture) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Profiling

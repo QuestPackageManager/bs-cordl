@@ -133,10 +133,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::X509CertificateUtility_PasswordFinder, ____password) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::X509CertificateUtility_PasswordFinder) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -200,10 +202,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::X509CertificateUtility_RSACertificateEncryptionProvider, ____signer) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::X509CertificateUtility_RSACertificateEncryptionProvider) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -420,6 +424,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::X509CertificateUtility__GetCertificateList_d__5, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::X509CertificateUtility__GetCertificateList_d__5, _____2__current) == 0x18, "Offset mismatch!");
@@ -440,6 +445,7 @@ static_assert(offsetof(::GlobalNamespace::X509CertificateUtility__GetCertificate
 
 static_assert(sizeof(::GlobalNamespace::X509CertificateUtility__GetCertificateList_d__5) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -493,6 +499,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::X509CertificateUtility) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

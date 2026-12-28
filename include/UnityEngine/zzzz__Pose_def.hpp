@@ -97,10 +97,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Pose, position) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Pose, rotation) == 0xc, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Pose) == 0x1c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

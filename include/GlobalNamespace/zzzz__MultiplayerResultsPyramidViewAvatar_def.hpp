@@ -96,8 +96,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::MultiplayerResultsPyramidViewAvatar_Factory) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapKey, GhostDuplicationEffect::GhostEffectParams, HMUI.ImageView, TMPro.TextMeshProUGUI, UnityEngine.Color, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -493,6 +495,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerResultsPyramidViewAvatar, ____badgeDirector) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerResultsPyramidViewAvatar, ____ghostFirstTrackName) == 0x28, "Offset mismatch!");
@@ -547,4 +550,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerResultsPyramidViewAvatar, _
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerResultsPyramidViewAvatar) == 0x190, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

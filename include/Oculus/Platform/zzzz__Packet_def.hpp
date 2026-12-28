@@ -102,10 +102,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Oculus::Platform::Packet, ___size) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Oculus::Platform::Packet, ___packetHandle) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Oculus::Platform::Packet) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Platform

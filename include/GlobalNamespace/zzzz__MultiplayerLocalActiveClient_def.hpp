@@ -234,6 +234,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerLocalActiveClient, ____playerTransforms) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerLocalActiveClient, ____audioTimeSyncController) == 0x28, "Offset mismatch!");
@@ -252,4 +253,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerLocalActiveClient, ____comb
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerLocalActiveClient) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

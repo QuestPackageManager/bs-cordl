@@ -262,6 +262,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GamePause, ___didPauseEvent) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GamePause, ___willResumeEvent) == 0x18, "Offset mismatch!");
@@ -286,4 +287,5 @@ static_assert(offsetof(::GlobalNamespace::GamePause, ____pause) == 0x60, "Offset
 
 static_assert(sizeof(::GlobalNamespace::GamePause) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

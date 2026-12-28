@@ -358,6 +358,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::GUILayoutGroup, ___entries) == 0x48, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::GUILayoutGroup, ___isVertical) == 0x50, "Offset mismatch!");
@@ -400,4 +401,5 @@ static_assert(offsetof(::UnityEngine::GUILayoutGroup, ___m_MarginBottom) == 0x8c
 
 static_assert(sizeof(::UnityEngine::GUILayoutGroup) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

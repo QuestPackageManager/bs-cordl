@@ -78,6 +78,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ShaderVariablesProbeVolumes, _Offset_LayerCount) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ShaderVariablesProbeVolumes, _MinLoadedCellInEntries_IndirectionEntryDim) == 0x10, "Offset mismatch!");
@@ -100,4 +101,5 @@ static_assert(offsetof(::UnityEngine::Rendering::ShaderVariablesProbeVolumes, _P
 
 static_assert(sizeof(::UnityEngine::Rendering::ShaderVariablesProbeVolumes) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

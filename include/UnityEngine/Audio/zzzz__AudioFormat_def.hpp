@@ -82,8 +82,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::AudioFormat, m_Config) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Audio::AudioFormat) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio

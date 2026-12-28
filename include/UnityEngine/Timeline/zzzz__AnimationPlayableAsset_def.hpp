@@ -170,10 +170,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::AnimationPlayableAsset_LoopMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Timeline::AnimationPlayableAsset_LoopMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // Dependencies
 namespace UnityEngine::Timeline {
@@ -225,10 +227,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::AnimationPlayableAsset_Versions, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Timeline::AnimationPlayableAsset_Versions) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // Dependencies System.Object
 namespace UnityEngine::Timeline {
@@ -260,8 +264,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Timeline::AnimationPlayableAsset_AnimationPlayableAssetUpgrade) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.Playables.PlayableBinding
@@ -410,6 +416,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::AnimationPlayableAsset__get_outputs_d__45, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Timeline::AnimationPlayableAsset__get_outputs_d__45, _____2__current) == 0x18, "Offset mismatch!");
@@ -420,6 +427,7 @@ static_assert(offsetof(::UnityEngine::Timeline::AnimationPlayableAsset__get_outp
 
 static_assert(sizeof(::UnityEngine::Timeline::AnimationPlayableAsset__get_outputs_d__45) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // [NotKeyable]
 // Dependencies UnityEngine.Playables.PlayableAsset, UnityEngine.Quaternion, UnityEngine.Timeline.AnimationPlayableAsset::LoopMode, UnityEngine.Timeline.AppliedOffsetMode,
@@ -770,6 +778,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::AnimationPlayableAsset, ___m_Clip) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Timeline::AnimationPlayableAsset, ___m_Position) == 0x20, "Offset mismatch!");
@@ -794,4 +803,5 @@ static_assert(offsetof(::UnityEngine::Timeline::AnimationPlayableAsset, ___m_Rot
 
 static_assert(sizeof(::UnityEngine::Timeline::AnimationPlayableAsset) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline

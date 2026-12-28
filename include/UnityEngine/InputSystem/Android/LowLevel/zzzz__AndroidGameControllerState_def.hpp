@@ -99,8 +99,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::Android::LowLevel::AndroidGameControllerState_Variants) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Android::LowLevel
 // [CompilerGenerated]
 // [UnsafeValueType]
@@ -135,10 +137,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Android::LowLevel::AndroidGameControllerState__axis_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Android::LowLevel::AndroidGameControllerState__axis_e__FixedBuffer) == 0xc0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Android::LowLevel
 // [CompilerGenerated]
 // [UnsafeValueType]
@@ -173,10 +177,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Android::LowLevel::AndroidGameControllerState__buttons_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Android::LowLevel::AndroidGameControllerState__buttons_e__FixedBuffer) == 0x1c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Android::LowLevel
 // Dependencies UnityEngine.InputSystem.Android.LowLevel.AndroidGameControllerState::<axis>e__FixedBuffer, UnityEngine.InputSystem.Android.LowLevel.AndroidGameControllerState::<buttons>e__FixedBuffer,
 // UnityEngine.InputSystem.Utilities.FourCC
@@ -282,10 +288,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Android::LowLevel::AndroidGameControllerState, buttons) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Android::LowLevel::AndroidGameControllerState, axis) == 0x1c, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Android::LowLevel::AndroidGameControllerState) == 0xdc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Android::LowLevel

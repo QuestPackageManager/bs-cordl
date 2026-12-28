@@ -340,12 +340,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::EnhancedTouch::Touch, m_Finger) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::EnhancedTouch::Touch, m_TouchRecord) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::EnhancedTouch::Touch) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::EnhancedTouch
 // Dependencies UnityEngine.InputSystem.EnhancedTouch.Finger, UnityEngine.InputSystem.EnhancedTouch.Touch, UnityEngine.InputSystem.LowLevel.InputUpdateType
 namespace UnityEngine::InputSystem::EnhancedTouch {
@@ -429,6 +431,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::EnhancedTouch::Touch_FingerAndTouchState, updateMask) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::EnhancedTouch::Touch_FingerAndTouchState, fingers) == 0x8, "Offset mismatch!");
@@ -453,6 +456,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::EnhancedTouch::Touch_FingerAn
 
 static_assert(sizeof(::UnityEngine::InputSystem::EnhancedTouch::Touch_FingerAndTouchState) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::EnhancedTouch
 // Dependencies UnityEngine.InputSystem.EnhancedTouch.Touch::FingerAndTouchState, UnityEngine.InputSystem.Utilities.CallbackArray`1<TDelegate>, UnityEngine.InputSystem.Utilities.InlinedArray`1<TValue>
 namespace UnityEngine::InputSystem::EnhancedTouch {
@@ -504,6 +508,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::EnhancedTouch::Touch_GlobalState, touchscreens) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::EnhancedTouch::Touch_GlobalState, historyLengthPerFinger) == 0x18, "Offset mismatch!");
@@ -518,6 +523,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::EnhancedTouch::Touch_GlobalSt
 
 static_assert(sizeof(::UnityEngine::InputSystem::EnhancedTouch::Touch_GlobalState) == 0x150, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::EnhancedTouch
 // Dependencies UnityEngine.Vector2
 namespace UnityEngine::InputSystem::EnhancedTouch {
@@ -549,12 +555,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::EnhancedTouch::Touch_ExtraDataPerTouchState, accumulatedDelta) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::EnhancedTouch::Touch_ExtraDataPerTouchState, uniqueId) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::EnhancedTouch::Touch_ExtraDataPerTouchState) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::EnhancedTouch
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -617,6 +625,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::EnhancedTouch::Touch___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::EnhancedTouch

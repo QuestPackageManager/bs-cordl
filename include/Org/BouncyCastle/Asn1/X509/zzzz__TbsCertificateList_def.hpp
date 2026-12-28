@@ -129,10 +129,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Asn1::X509::RevokedCertificatesEnumeration_TbsCertificateList_RevokedCertificatesEnumerator, ___e) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Asn1::X509::RevokedCertificatesEnumeration_TbsCertificateList_RevokedCertificatesEnumerator) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Asn1::X509
 // Dependencies System.Object
 namespace Org::BouncyCastle::Asn1::X509 {
@@ -189,10 +191,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Asn1::X509::TbsCertificateList_RevokedCertificatesEnumeration, ___en) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Asn1::X509::TbsCertificateList_RevokedCertificatesEnumeration) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Asn1::X509
 // Dependencies Org.BouncyCastle.Asn1.Asn1Encodable
 namespace Org::BouncyCastle::Asn1::X509 {
@@ -374,6 +378,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Asn1::X509::TbsCertificateList, ___seq) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Asn1::X509::TbsCertificateList, ___version) == 0x18, "Offset mismatch!");
@@ -392,4 +397,5 @@ static_assert(offsetof(::Org::BouncyCastle::Asn1::X509::TbsCertificateList, ___c
 
 static_assert(sizeof(::Org::BouncyCastle::Asn1::X509::TbsCertificateList) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Asn1::X509

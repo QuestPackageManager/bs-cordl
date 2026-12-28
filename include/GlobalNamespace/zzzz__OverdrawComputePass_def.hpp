@@ -134,6 +134,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OverdrawComputePass_PassData, ___colorTexture) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OverdrawComputePass_PassData, ___width) == 0x20, "Offset mismatch!");
@@ -144,6 +145,7 @@ static_assert(offsetof(::GlobalNamespace::OverdrawComputePass_PassData, ___recor
 
 static_assert(sizeof(::GlobalNamespace::OverdrawComputePass_PassData) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -199,8 +201,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OverdrawComputePass___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.Rendering.Universal.ScriptableRenderPass
 namespace GlobalNamespace {
@@ -261,8 +265,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OverdrawComputePass, ____recordOverdrawCompute) == 0x60, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OverdrawComputePass) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

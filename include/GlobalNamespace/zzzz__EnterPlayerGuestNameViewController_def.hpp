@@ -114,8 +114,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::EnterPlayerGuestNameViewController_FinishDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -177,12 +179,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::EnterPlayerGuestNameViewController___c__DisplayClass11_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::EnterPlayerGuestNameViewController___c__DisplayClass11_0, ___guestPlayerNames) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::EnterPlayerGuestNameViewController___c__DisplayClass11_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -245,12 +249,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::EnterPlayerGuestNameViewController___c__DisplayClass11_1, ___guestPlayerName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::EnterPlayerGuestNameViewController___c__DisplayClass11_1, ___CS$__8__locals1) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::EnterPlayerGuestNameViewController___c__DisplayClass11_1) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies HMUI.ViewController
 namespace GlobalNamespace {
@@ -393,6 +399,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::EnterPlayerGuestNameViewController, ____playerNameWasEnteredSignal) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::EnterPlayerGuestNameViewController, ____uiKeyboard) == 0x80, "Offset mismatch!");
@@ -407,4 +414,5 @@ static_assert(offsetof(::GlobalNamespace::EnterPlayerGuestNameViewController, __
 
 static_assert(sizeof(::GlobalNamespace::EnterPlayerGuestNameViewController) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

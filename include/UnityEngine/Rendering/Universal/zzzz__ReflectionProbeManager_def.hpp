@@ -117,10 +117,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::CachedProbe_ReflectionProbeManager__dataIndices_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::CachedProbe_ReflectionProbeManager__dataIndices_e__FixedBuffer) == 0x1c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [CompilerGenerated]
 // [UnsafeValueType]
@@ -155,10 +157,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::CachedProbe_ReflectionProbeManager__levels_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::CachedProbe_ReflectionProbeManager__levels_e__FixedBuffer) == 0x1c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies UnityEngine.Hash128, UnityEngine.Rendering.Universal.ReflectionProbeManager::CachedProbe::<dataIndices>e__FixedBuffer,
 // UnityEngine.Rendering.Universal.ReflectionProbeManager::CachedProbe::<levels>e__FixedBuffer, UnityEngine.Vector4
@@ -225,6 +229,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ReflectionProbeManager_CachedProbe, updateCount) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ReflectionProbeManager_CachedProbe, imageContentsHash) == 0x8, "Offset mismatch!");
@@ -245,6 +250,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::ReflectionProbeManag
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::ReflectionProbeManager_CachedProbe) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object
 namespace UnityEngine::Rendering::Universal {
@@ -322,8 +328,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::ReflectionProbeManager_ShaderProperties) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies Unity.Mathematics.int2, UnityEngine.Rendering.Universal.BuddyAllocator, UnityEngine.Vector4
 namespace UnityEngine::Rendering::Universal {
@@ -446,6 +454,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ReflectionProbeManager, m_Resolution) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ReflectionProbeManager, m_AtlasTexture0) == 0x8, "Offset mismatch!");
@@ -476,4 +485,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::ReflectionProbeManag
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::ReflectionProbeManager) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

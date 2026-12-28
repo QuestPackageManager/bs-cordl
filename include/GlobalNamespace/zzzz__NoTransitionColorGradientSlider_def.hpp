@@ -200,6 +200,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NoTransitionColorGradientSlider, ____textPrefix) == 0x158, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::NoTransitionColorGradientSlider, ____color0) == 0x160, "Offset mismatch!");
@@ -216,4 +217,5 @@ static_assert(offsetof(::GlobalNamespace::NoTransitionColorGradientSlider, ___co
 
 static_assert(sizeof(::GlobalNamespace::NoTransitionColorGradientSlider) == 0x1b0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

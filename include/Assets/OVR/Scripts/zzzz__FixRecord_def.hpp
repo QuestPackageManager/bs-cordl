@@ -114,6 +114,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Assets::OVR::Scripts::FixRecord, ___fixMethod) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::Assets::OVR::Scripts::FixRecord, ___targetObject) == 0x30, "Offset mismatch!");
@@ -126,4 +127,5 @@ static_assert(offsetof(::Assets::OVR::Scripts::FixRecord, ___complete) == 0x41, 
 
 static_assert(sizeof(::Assets::OVR::Scripts::FixRecord) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Assets::OVR::Scripts

@@ -178,6 +178,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapBasicData, ___noteJumpMovementSpeed) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapBasicData, ___noteJumpStartBeatOffset) == 0x14, "Offset mismatch!");
@@ -200,4 +201,5 @@ static_assert(offsetof(::GlobalNamespace::BeatmapBasicData, ___lighters) == 0x40
 
 static_assert(sizeof(::GlobalNamespace::BeatmapBasicData) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

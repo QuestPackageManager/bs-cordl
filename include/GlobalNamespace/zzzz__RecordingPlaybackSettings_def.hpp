@@ -123,6 +123,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RecordingPlaybackSettings, ___headPositionOffset) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RecordingPlaybackSettings, ___headRotationOffset) == 0x1c, "Offset mismatch!");
@@ -137,4 +138,5 @@ static_assert(offsetof(::GlobalNamespace::RecordingPlaybackSettings, ___cameraFo
 
 static_assert(sizeof(::GlobalNamespace::RecordingPlaybackSettings) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

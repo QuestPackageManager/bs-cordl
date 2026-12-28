@@ -86,10 +86,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::StartupErrorViewController, ____text) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::StartupErrorViewController, ____quitButton) == 0x80, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::StartupErrorViewController) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

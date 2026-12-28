@@ -107,10 +107,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Diagnostics::EtwProvider, ___invokeControllerCallback) == 0x50, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Diagnostics::EtwProvider, ___end2EndActivityTracingEnabled) == 0x58, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::Diagnostics::EtwProvider) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Diagnostics

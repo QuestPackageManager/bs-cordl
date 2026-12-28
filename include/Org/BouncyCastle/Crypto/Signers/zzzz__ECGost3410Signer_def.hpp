@@ -138,6 +138,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Signers::ECGost3410Signer, ___key) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Signers::ECGost3410Signer, ___random) == 0x18, "Offset mismatch!");
@@ -146,4 +147,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Signers::ECGost3410Signer, _
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Signers::ECGost3410Signer) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Signers

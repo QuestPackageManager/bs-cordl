@@ -105,10 +105,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::QuickPlaySetupModel_QuickPlaySetupDataFB, ___data) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::QuickPlaySetupModel_QuickPlaySetupDataFB) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -167,6 +169,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::QuickPlaySetupModel__GetQuickPlaySetupInternal_d__10, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::QuickPlaySetupModel__GetQuickPlaySetupInternal_d__10, __t__builder) == 0x8, "Offset mismatch!");
@@ -179,6 +182,7 @@ static_assert(offsetof(::GlobalNamespace::QuickPlaySetupModel__GetQuickPlaySetup
 
 static_assert(sizeof(::GlobalNamespace::QuickPlaySetupModel__GetQuickPlaySetupInternal_d__10) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.DateTime, System.Object
 namespace GlobalNamespace {
@@ -297,6 +301,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::QuickPlaySetupModel, ____networkConfig) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::QuickPlaySetupModel, ____client) == 0x18, "Offset mismatch!");
@@ -307,4 +312,5 @@ static_assert(offsetof(::GlobalNamespace::QuickPlaySetupModel, ____lastRequestTi
 
 static_assert(sizeof(::GlobalNamespace::QuickPlaySetupModel) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

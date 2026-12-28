@@ -187,6 +187,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRRestarter__PauseAndRetryInitializationCoroutine_d__35, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRRestarter__PauseAndRetryInitializationCoroutine_d__35, _____2__current) == 0x18, "Offset mismatch!");
@@ -197,6 +198,7 @@ static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRRestarter__PauseAndRetry
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::OpenXRRestarter__PauseAndRetryInitializationCoroutine_d__35) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -325,6 +327,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRRestarter__PauseAndShutdownAndRestartCoroutine_d__34, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRRestarter__PauseAndShutdownAndRestartCoroutine_d__34, _____2__current) == 0x18, "Offset mismatch!");
@@ -335,6 +338,7 @@ static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRRestarter__PauseAndShutd
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::OpenXRRestarter__PauseAndShutdownAndRestartCoroutine_d__34) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -475,6 +479,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRRestarter__RestartCoroutine_d__36, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRRestarter__RestartCoroutine_d__36, _____2__current) == 0x18, "Offset mismatch!");
@@ -487,6 +492,7 @@ static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRRestarter__RestartCorout
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::OpenXRRestarter__RestartCoroutine_d__36) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // Dependencies UnityEngine.MonoBehaviour
 namespace UnityEngine::XR::OpenXR {
@@ -709,6 +715,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRRestarter, ___onAfterRestart) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRRestarter, ___onAfterShutdown) == 0x28, "Offset mismatch!");
@@ -725,4 +732,5 @@ static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRRestarter, ___m_PauseAnd
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::OpenXRRestarter) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR

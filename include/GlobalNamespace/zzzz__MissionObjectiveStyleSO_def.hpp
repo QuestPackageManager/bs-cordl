@@ -86,6 +86,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionObjectiveStyleSO, ___titleTextStyle) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissionObjectiveStyleSO, ___titleColorStyle) == 0x20, "Offset mismatch!");
@@ -94,4 +95,5 @@ static_assert(offsetof(::GlobalNamespace::MissionObjectiveStyleSO, ___background
 
 static_assert(sizeof(::GlobalNamespace::MissionObjectiveStyleSO) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

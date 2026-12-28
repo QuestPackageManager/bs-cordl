@@ -88,10 +88,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::DecoderFallbackException, ____bytesUnknown) == 0x98, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::DecoderFallbackException, ____index) == 0xa0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Text::DecoderFallbackException) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text

@@ -137,6 +137,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::Tasks::TaskToApm_TaskWrapperAsyncResult, ___Task) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Threading::Tasks::TaskToApm_TaskWrapperAsyncResult, ____state) == 0x18, "Offset mismatch!");
@@ -145,6 +146,7 @@ static_assert(offsetof(::System::Threading::Tasks::TaskToApm_TaskWrapperAsyncRes
 
 static_assert(sizeof(::System::Threading::Tasks::TaskToApm_TaskWrapperAsyncResult) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading::Tasks
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -206,12 +208,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::Tasks::TaskToApm___c__DisplayClass3_0, ___callback) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Threading::Tasks::TaskToApm___c__DisplayClass3_0, ___asyncResult) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Threading::Tasks::TaskToApm___c__DisplayClass3_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading::Tasks
 // Dependencies System.Object
 namespace System::Threading::Tasks {
@@ -256,6 +260,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Threading::Tasks::TaskToApm) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading::Tasks

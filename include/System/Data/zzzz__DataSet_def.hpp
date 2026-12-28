@@ -814,6 +814,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::DataSet, ____defaultViewManager) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::DataSet, ____tableCollection) == 0x28, "Offset mismatch!");
@@ -870,4 +871,5 @@ static_assert(offsetof(::System::Data::DataSet, ___ClearFunctionCalled) == 0xa8,
 
 static_assert(sizeof(::System::Data::DataSet) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data

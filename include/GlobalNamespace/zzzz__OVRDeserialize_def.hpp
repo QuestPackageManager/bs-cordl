@@ -272,12 +272,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_DisplayRefreshRateChangedData, FromRefreshRate) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_DisplayRefreshRateChangedData, ToRefreshRate) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_DisplayRefreshRateChangedData) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -305,10 +307,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpaceQueryResultsData, RequestId) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_SpaceQueryResultsData) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -340,12 +344,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpaceQueryCompleteData, RequestId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpaceQueryCompleteData, Result) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_SpaceQueryCompleteData) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -377,12 +383,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SceneCaptureCompleteData, RequestId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SceneCaptureCompleteData, Result) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_SceneCaptureCompleteData) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Guid
 namespace GlobalNamespace {
@@ -420,6 +428,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpatialAnchorCreateCompleteData, RequestId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpatialAnchorCreateCompleteData, Result) == 0x8, "Offset mismatch!");
@@ -430,6 +439,7 @@ static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpatialAnchorCreateComp
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_SpatialAnchorCreateCompleteData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::SpaceComponentType, System.Guid
 namespace GlobalNamespace {
@@ -476,6 +486,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpaceSetComponentStatusCompleteData, RequestId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpaceSetComponentStatusCompleteData, Result) == 0x8, "Offset mismatch!");
@@ -490,6 +501,7 @@ static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpaceSetComponentStatus
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_SpaceSetComponentStatusCompleteData) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Guid
 namespace GlobalNamespace {
@@ -527,6 +539,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpaceSaveCompleteData, RequestId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpaceSaveCompleteData, Space) == 0x8, "Offset mismatch!");
@@ -537,6 +550,7 @@ static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpaceSaveCompleteData, 
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_SpaceSaveCompleteData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::SpaceStorageLocation, System.Guid
 namespace GlobalNamespace {
@@ -575,6 +589,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpaceEraseCompleteData, RequestId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpaceEraseCompleteData, Result) == 0x8, "Offset mismatch!");
@@ -585,6 +600,7 @@ static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpaceEraseCompleteData,
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_SpaceEraseCompleteData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -616,12 +632,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpaceShareResultData, RequestId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpaceShareResultData, Result) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_SpaceShareResultData) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -653,12 +671,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpaceListSaveResultData, RequestId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpaceListSaveResultData, Result) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_SpaceListSaveResultData) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::EventType, OVRPlugin::Result, System.Guid
 namespace GlobalNamespace {
@@ -698,6 +718,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_StartColocationSessionAdvertisementCompleteData, EventType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_StartColocationSessionAdvertisementCompleteData, RequestId) == 0x8, "Offset mismatch!");
@@ -708,6 +729,7 @@ static_assert(offsetof(::GlobalNamespace::OVRDeserialize_StartColocationSessionA
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_StartColocationSessionAdvertisementCompleteData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::EventType, OVRPlugin::Result
 namespace GlobalNamespace {
@@ -742,6 +764,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_StopColocationSessionAdvertisementCompleteData, EventType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_StopColocationSessionAdvertisementCompleteData, RequestId) == 0x8, "Offset mismatch!");
@@ -750,6 +773,7 @@ static_assert(offsetof(::GlobalNamespace::OVRDeserialize_StopColocationSessionAd
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_StopColocationSessionAdvertisementCompleteData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::EventType, OVRPlugin::Result
 namespace GlobalNamespace {
@@ -784,6 +808,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_StartColocationSessionDiscoveryCompleteData, EventType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_StartColocationSessionDiscoveryCompleteData, RequestId) == 0x8, "Offset mismatch!");
@@ -792,6 +817,7 @@ static_assert(offsetof(::GlobalNamespace::OVRDeserialize_StartColocationSessionD
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_StartColocationSessionDiscoveryCompleteData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::EventType, OVRPlugin::Result
 namespace GlobalNamespace {
@@ -826,6 +852,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_StopColocationSessionDiscoveryCompleteData, EventType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_StopColocationSessionDiscoveryCompleteData, RequestId) == 0x8, "Offset mismatch!");
@@ -834,6 +861,7 @@ static_assert(offsetof(::GlobalNamespace::OVRDeserialize_StopColocationSessionDi
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_StopColocationSessionDiscoveryCompleteData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // [UnsafeValueType]
@@ -868,10 +896,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ColocationSessionDiscoveryResultData_OVRDeserialize__AdvertisementMetadata_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ColocationSessionDiscoveryResultData_OVRDeserialize__AdvertisementMetadata_e__FixedBuffer) == 0x400, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRDeserialize::ColocationSessionDiscoveryResultData::<AdvertisementMetadata>e__FixedBuffer, OVRPlugin::EventType, System.Guid
 namespace GlobalNamespace {
@@ -919,6 +949,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_ColocationSessionDiscoveryResultData, EventType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_ColocationSessionDiscoveryResultData, RequestId) == 0x8, "Offset mismatch!");
@@ -931,6 +962,7 @@ static_assert(offsetof(::GlobalNamespace::OVRDeserialize_ColocationSessionDiscov
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_ColocationSessionDiscoveryResultData) == 0x428, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::EventType, OVRPlugin::Result
 namespace GlobalNamespace {
@@ -965,6 +997,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_ColocationSessionAdvertisementCompleteData, EventType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_ColocationSessionAdvertisementCompleteData, RequestId) == 0x8, "Offset mismatch!");
@@ -973,6 +1006,7 @@ static_assert(offsetof(::GlobalNamespace::OVRDeserialize_ColocationSessionAdvert
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_ColocationSessionAdvertisementCompleteData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::EventType, OVRPlugin::Result
 namespace GlobalNamespace {
@@ -1007,6 +1041,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_ColocationSessionDiscoveryCompleteData, EventType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_ColocationSessionDiscoveryCompleteData, RequestId) == 0x8, "Offset mismatch!");
@@ -1015,6 +1050,7 @@ static_assert(offsetof(::GlobalNamespace::OVRDeserialize_ColocationSessionDiscov
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_ColocationSessionDiscoveryCompleteData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::EventType, OVRPlugin::Result
 namespace GlobalNamespace {
@@ -1049,6 +1085,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_ShareSpacesToGroupsCompleteData, EventType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_ShareSpacesToGroupsCompleteData, RequestId) == 0x8, "Offset mismatch!");
@@ -1057,6 +1094,7 @@ static_assert(offsetof(::GlobalNamespace::OVRDeserialize_ShareSpacesToGroupsComp
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_ShareSpacesToGroupsCompleteData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -1088,12 +1126,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpaceDiscoveryCompleteData, RequestId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpaceDiscoveryCompleteData, Result) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_SpaceDiscoveryCompleteData) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -1121,10 +1161,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpaceDiscoveryResultsData, RequestId) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_SpaceDiscoveryResultsData) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRAnchor::SaveResult
 namespace GlobalNamespace {
@@ -1156,12 +1198,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpacesSaveResultData, RequestId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpacesSaveResultData, Result) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_SpacesSaveResultData) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRAnchor::EraseResult
 namespace GlobalNamespace {
@@ -1193,12 +1237,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpacesEraseResultData, RequestId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SpacesEraseResultData, Result) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_SpacesEraseResultData) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -1226,10 +1272,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_PassthroughLayerResumedData, LayerId) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_PassthroughLayerResumedData) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::BoundaryVisibility
 namespace GlobalNamespace {
@@ -1257,10 +1305,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_BoundaryVisibilityChangedData, BoundaryVisibility) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_BoundaryVisibilityChangedData) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::EventType, OVRPlugin::Result
 namespace GlobalNamespace {
@@ -1295,6 +1345,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_CreateDynamicObjectTrackerResultData, EventType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_CreateDynamicObjectTrackerResultData, Tracker) == 0x8, "Offset mismatch!");
@@ -1303,6 +1354,7 @@ static_assert(offsetof(::GlobalNamespace::OVRDeserialize_CreateDynamicObjectTrac
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_CreateDynamicObjectTrackerResultData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::EventType, OVRPlugin::Result
 namespace GlobalNamespace {
@@ -1337,6 +1389,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SetDynamicObjectTrackedClassesResultData, EventType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SetDynamicObjectTrackedClassesResultData, Tracker) == 0x8, "Offset mismatch!");
@@ -1345,6 +1398,7 @@ static_assert(offsetof(::GlobalNamespace::OVRDeserialize_SetDynamicObjectTracked
 
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize_SetDynamicObjectTrackedClassesResultData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Extension]
 // Dependencies System.Object
@@ -1435,6 +1489,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRDeserialize) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

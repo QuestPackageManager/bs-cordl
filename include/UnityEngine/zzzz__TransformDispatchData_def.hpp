@@ -77,6 +77,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TransformDispatchData, transformedID) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TransformDispatchData, parentID) == 0x10, "Offset mismatch!");
@@ -91,4 +92,5 @@ static_assert(offsetof(::UnityEngine::TransformDispatchData, scales) == 0x50, "O
 
 static_assert(sizeof(::UnityEngine::TransformDispatchData) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

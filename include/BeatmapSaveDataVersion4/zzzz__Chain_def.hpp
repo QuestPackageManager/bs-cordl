@@ -50,6 +50,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapSaveDataVersion4::Chain, tx) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatmapSaveDataVersion4::Chain, ty) == 0x4, "Offset mismatch!");
@@ -60,4 +61,5 @@ static_assert(offsetof(::BeatmapSaveDataVersion4::Chain, s) == 0xc, "Offset mism
 
 static_assert(sizeof(::BeatmapSaveDataVersion4::Chain) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapSaveDataVersion4

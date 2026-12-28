@@ -145,8 +145,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::TMPro::TMP_FontFeatureTable___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies System.Object
 namespace TMPro {
@@ -363,6 +365,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_FontFeatureTable, ___m_MultipleSubstitutionRecords) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_FontFeatureTable, ___m_LigatureSubstitutionRecords) == 0x18, "Offset mismatch!");
@@ -383,4 +386,5 @@ static_assert(offsetof(::TMPro::TMP_FontFeatureTable, ___m_MarkToMarkAdjustmentR
 
 static_assert(sizeof(::TMPro::TMP_FontFeatureTable) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

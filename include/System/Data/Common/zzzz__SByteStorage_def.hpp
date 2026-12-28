@@ -110,8 +110,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::Common::SByteStorage, ____values) == 0x50, "Offset mismatch!");
 
 static_assert(sizeof(::System::Data::Common::SByteStorage) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data::Common

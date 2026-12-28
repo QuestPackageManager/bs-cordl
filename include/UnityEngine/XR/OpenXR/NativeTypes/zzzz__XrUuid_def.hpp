@@ -80,10 +80,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::NativeTypes::XrUuid, _dataPart1_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::NativeTypes::XrUuid, _dataPart2_k__BackingField) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::NativeTypes::XrUuid) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::NativeTypes

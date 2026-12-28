@@ -73,6 +73,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Hierarchy::HierarchyFlattenedChildrenEnumerable, m_HierarchyFlattened) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Hierarchy::HierarchyFlattenedChildrenEnumerable, m_ParentNode) == 0x8, "Offset mismatch!");
@@ -81,6 +82,7 @@ static_assert(offsetof(::Unity::Hierarchy::HierarchyFlattenedChildrenEnumerable,
 
 static_assert(sizeof(::Unity::Hierarchy::HierarchyFlattenedChildrenEnumerable) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Hierarchy
 // Dependencies Unity.Hierarchy.HierarchyFlattenedChildrenEnumerable
 namespace Unity::Hierarchy {
@@ -138,6 +140,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Hierarchy::HierarchyFlattenedChildrenEnumerable_Enumerator, m_Enumerable) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Hierarchy::HierarchyFlattenedChildrenEnumerable_Enumerator, m_End) == 0x30, "Offset mismatch!");
@@ -150,4 +153,5 @@ static_assert(offsetof(::Unity::Hierarchy::HierarchyFlattenedChildrenEnumerable_
 
 static_assert(sizeof(::Unity::Hierarchy::HierarchyFlattenedChildrenEnumerable_Enumerator) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Hierarchy

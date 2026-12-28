@@ -185,6 +185,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::CachedFileProvider_InternalOp, ___m_Provider) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::CachedFileProvider_InternalOp, ___m_RequestOperation) == 0x18, "Offset mismatch!");
@@ -203,6 +204,7 @@ static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::Cac
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::ResourceProviders::CachedFileProvider_InternalOp) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::ResourceProviders
 // [DisplayName("Cached File Provider")]
 // Dependencies UnityEngine.ResourceManagement.ResourceProviders.ResourceProviderBase
@@ -242,6 +244,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ResourceManagement::ResourceProviders::CachedFileProvider) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::ResourceProviders

@@ -156,6 +156,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Vector3TransitionSO, ____normalState) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::Vector3TransitionSO, ____highlightedState) == 0x2c, "Offset mismatch!");
@@ -170,4 +171,5 @@ static_assert(offsetof(::GlobalNamespace::Vector3TransitionSO, ____selectedAndHi
 
 static_assert(sizeof(::GlobalNamespace::Vector3TransitionSO) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

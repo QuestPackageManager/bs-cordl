@@ -86,10 +86,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::ContentSizeFitter_FitMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UI::ContentSizeFitter_FitMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // [AddComponentMenu("Layout/Content Size Fitter", 141)]
 // [ExecuteAlways]
@@ -232,6 +234,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::ContentSizeFitter, ___m_HorizontalFit) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::ContentSizeFitter, ___m_VerticalFit) == 0x24, "Offset mismatch!");
@@ -242,4 +245,5 @@ static_assert(offsetof(::UnityEngine::UI::ContentSizeFitter, ___m_Tracker) == 0x
 
 static_assert(sizeof(::UnityEngine::UI::ContentSizeFitter) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI

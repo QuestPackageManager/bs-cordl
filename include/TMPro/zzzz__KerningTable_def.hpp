@@ -118,8 +118,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::TMPro::KerningTable___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -181,12 +183,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::KerningTable___c__DisplayClass3_0, ___first) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::KerningTable___c__DisplayClass3_0, ___second) == 0x14, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::KerningTable___c__DisplayClass3_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -248,12 +252,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::KerningTable___c__DisplayClass4_0, ___first) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::KerningTable___c__DisplayClass4_0, ___second) == 0x14, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::KerningTable___c__DisplayClass4_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -315,12 +321,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::KerningTable___c__DisplayClass5_0, ___left) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::KerningTable___c__DisplayClass5_0, ___right) == 0x14, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::KerningTable___c__DisplayClass5_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // Dependencies System.Object
 namespace TMPro {
@@ -392,8 +400,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::KerningTable, ___kerningPairs) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::KerningTable) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

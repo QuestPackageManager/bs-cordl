@@ -245,6 +245,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSkeleton_SkeletonPoseData, _RootPose_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSkeleton_SkeletonPoseData, _RootScale_k__BackingField) == 0x1c, "Offset mismatch!");
@@ -261,6 +262,7 @@ static_assert(offsetof(::GlobalNamespace::OVRSkeleton_SkeletonPoseData, _Skeleto
 
 static_assert(sizeof(::GlobalNamespace::OVRSkeleton_SkeletonPoseData) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -332,10 +334,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSkeleton_SkeletonType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRSkeleton_SkeletonType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -1243,10 +1247,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSkeleton_BoneId, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRSkeleton_BoneId) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Skeleton2, OVRSkeleton::SkeletonType, UnityEngine.MonoBehaviour, UnityEngine.Quaternion
 namespace GlobalNamespace {
@@ -1699,6 +1705,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSkeleton, ____skeletonType) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSkeleton, ____dataProvider) == 0x28, "Offset mismatch!");
@@ -1743,4 +1750,5 @@ static_assert(offsetof(::GlobalNamespace::OVRSkeleton, ____SkeletonChangedCount_
 
 static_assert(sizeof(::GlobalNamespace::OVRSkeleton) == 0xc0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

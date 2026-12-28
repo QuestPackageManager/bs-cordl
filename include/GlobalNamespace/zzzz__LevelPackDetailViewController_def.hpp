@@ -143,10 +143,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelPackDetailViewController_ContentType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LevelPackDetailViewController_ContentType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OpenProductStoreResult, System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -202,6 +204,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelPackDetailViewController__OpenLevelPackProductStoreAsync_d__27, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelPackDetailViewController__OpenLevelPackProductStoreAsync_d__27, __t__builder) == 0x8, "Offset mismatch!");
@@ -212,6 +215,7 @@ static_assert(offsetof(::GlobalNamespace::LevelPackDetailViewController__OpenLev
 
 static_assert(sizeof(::GlobalNamespace::LevelPackDetailViewController__OpenLevelPackProductStoreAsync_d__27) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies EntitlementStatus, System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -277,6 +281,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelPackDetailViewController__RefreshAvailabilityAsync_d__25, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelPackDetailViewController__RefreshAvailabilityAsync_d__25, __t__builder) == 0x8, "Offset mismatch!");
@@ -291,6 +296,7 @@ static_assert(offsetof(::GlobalNamespace::LevelPackDetailViewController__Refresh
 
 static_assert(sizeof(::GlobalNamespace::LevelPackDetailViewController__RefreshAvailabilityAsync_d__25) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies EntitlementStatus, HMUI.ViewController
 namespace GlobalNamespace {
@@ -608,6 +614,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelPackDetailViewController, ____detailWrapper) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelPackDetailViewController, ____packImage) == 0x80, "Offset mismatch!");
@@ -646,4 +653,5 @@ static_assert(offsetof(::GlobalNamespace::LevelPackDetailViewController, ____ent
 
 static_assert(sizeof(::GlobalNamespace::LevelPackDetailViewController) == 0x108, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -104,12 +104,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::PoolableManager_PoolableInfo, Poolable) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::PoolableManager_PoolableInfo, Priority) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::PoolableManager_PoolableInfo) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -188,8 +190,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Zenject::PoolableManager___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -259,12 +263,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::PoolableManager___c__DisplayClass2_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::PoolableManager___c__DisplayClass2_0, ___priorities) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::PoolableManager___c__DisplayClass2_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -321,10 +327,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::PoolableManager___c__DisplayClass3_0, ___poolable) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::PoolableManager___c__DisplayClass3_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // Dependencies System.Object
 namespace Zenject {
@@ -410,10 +418,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::PoolableManager, ____poolables) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::PoolableManager, ____isSpawned) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::PoolableManager) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

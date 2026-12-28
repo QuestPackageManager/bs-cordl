@@ -101,6 +101,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameplayServerFiniteStateMachine_InitParams, taskUtility) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameplayServerFiniteStateMachine_InitParams, multiplayerSessionManager) == 0x8, "Offset mismatch!");
@@ -115,6 +116,7 @@ static_assert(offsetof(::GlobalNamespace::GameplayServerFiniteStateMachine_InitP
 
 static_assert(sizeof(::GlobalNamespace::GameplayServerFiniteStateMachine_InitParams) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapLevelSelectionMask, GameplayServerConfiguration, System.Object
 namespace GlobalNamespace {
@@ -364,6 +366,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameplayServerFiniteStateMachine, ____taskUtility_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameplayServerFiniteStateMachine, ____multiplayerSessionManager_k__BackingField) == 0x18, "Offset mismatch!");
@@ -386,4 +389,5 @@ static_assert(offsetof(::GlobalNamespace::GameplayServerFiniteStateMachine, ___e
 
 static_assert(sizeof(::GlobalNamespace::GameplayServerFiniteStateMachine) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -266,6 +266,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::BuildingBlocks::RoomMeshController__LoadRoomMesh_d__6, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::BuildingBlocks::RoomMeshController__LoadRoomMesh_d__6, _____2__current) == 0x18, "Offset mismatch!");
@@ -286,6 +287,7 @@ static_assert(offsetof(::Meta::XR::BuildingBlocks::RoomMeshController__LoadRoomM
 
 static_assert(sizeof(::Meta::XR::BuildingBlocks::RoomMeshController__LoadRoomMesh_d__6) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::BuildingBlocks
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -423,6 +425,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::BuildingBlocks::RoomMeshController__Start_d__4, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::BuildingBlocks::RoomMeshController__Start_d__4, _____2__current) == 0x18, "Offset mismatch!");
@@ -435,6 +438,7 @@ static_assert(offsetof(::Meta::XR::BuildingBlocks::RoomMeshController__Start_d__
 
 static_assert(sizeof(::Meta::XR::BuildingBlocks::RoomMeshController__Start_d__4) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::BuildingBlocks
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -548,6 +552,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::BuildingBlocks::RoomMeshController__UpdateVolume_d__5, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::BuildingBlocks::RoomMeshController__UpdateVolume_d__5, _____2__current) == 0x18, "Offset mismatch!");
@@ -556,6 +561,7 @@ static_assert(offsetof(::Meta::XR::BuildingBlocks::RoomMeshController__UpdateVol
 
 static_assert(sizeof(::Meta::XR::BuildingBlocks::RoomMeshController__UpdateVolume_d__5) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::BuildingBlocks
 // Dependencies UnityEngine.MonoBehaviour
 namespace Meta::XR::BuildingBlocks {
@@ -650,6 +656,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::BuildingBlocks::RoomMeshController, ____meshPrefab) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::BuildingBlocks::RoomMeshController, ____roomMeshEvent) == 0x28, "Offset mismatch!");
@@ -658,4 +665,5 @@ static_assert(offsetof(::Meta::XR::BuildingBlocks::RoomMeshController, ____roomM
 
 static_assert(sizeof(::Meta::XR::BuildingBlocks::RoomMeshController) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::BuildingBlocks

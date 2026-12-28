@@ -191,6 +191,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DecalCreateDrawCallSystem_DrawCallJob, decalToWorlds) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DecalCreateDrawCallSystem_DrawCallJob, normalToWorlds) == 0x10, "Offset mismatch!");
@@ -237,6 +238,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::DecalCreateDrawCallS
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::DecalCreateDrawCallSystem_DrawCallJob) == 0x138, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object
 namespace UnityEngine::Rendering::Universal {
@@ -323,6 +325,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DecalCreateDrawCallSystem, ___m_EntityManager) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DecalCreateDrawCallSystem, ___m_Sampler) == 0x18, "Offset mismatch!");
@@ -331,4 +334,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::DecalCreateDrawCallS
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::DecalCreateDrawCallSystem) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

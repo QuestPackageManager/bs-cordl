@@ -53,6 +53,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVR::OpenVR::DriverDirectMode_FrameTiming, m_nSize) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OVR::OpenVR::DriverDirectMode_FrameTiming, m_nNumFramePresents) == 0x4, "Offset mismatch!");
@@ -65,4 +66,5 @@ static_assert(offsetof(::OVR::OpenVR::DriverDirectMode_FrameTiming, m_nReproject
 
 static_assert(sizeof(::OVR::OpenVR::DriverDirectMode_FrameTiming) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR

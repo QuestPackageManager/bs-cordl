@@ -106,8 +106,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::BoolMonitor_OVRHandTest_BoolGenerator) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -233,6 +235,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRHandTest_BoolMonitor, ___m_name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRHandTest_BoolMonitor, ___m_generator) == 0x18, "Offset mismatch!");
@@ -249,6 +252,7 @@ static_assert(offsetof(::GlobalNamespace::OVRHandTest_BoolMonitor, ___m_displayT
 
 static_assert(sizeof(::GlobalNamespace::OVRHandTest_BoolMonitor) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -303,8 +307,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRHandTest___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Feature((Meta.XR.Util.Feature)4)]
 // Dependencies OVRPlugin::HandState, OVRPlugin::Skeleton, UnityEngine.MonoBehaviour
@@ -519,6 +525,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRHandTest, ___uiText) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRHandTest, ___monitors) == 0x28, "Offset mismatch!");
@@ -547,4 +554,5 @@ static_assert(offsetof(::GlobalNamespace::OVRHandTest, ___result_mesh_RH) == 0x1
 
 static_assert(sizeof(::GlobalNamespace::OVRHandTest) == 0x190, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

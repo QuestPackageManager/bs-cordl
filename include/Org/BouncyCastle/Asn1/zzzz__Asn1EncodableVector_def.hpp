@@ -162,6 +162,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Asn1::Asn1EncodableVector, ___elements) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Asn1::Asn1EncodableVector, ___elementCount) == 0x18, "Offset mismatch!");
@@ -170,4 +171,5 @@ static_assert(offsetof(::Org::BouncyCastle::Asn1::Asn1EncodableVector, ___copyOn
 
 static_assert(sizeof(::Org::BouncyCastle::Asn1::Asn1EncodableVector) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Asn1

@@ -67,10 +67,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::EnvironmentBrandingManager_InitData, ___hideBranding) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::EnvironmentBrandingManager_InitData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.GameObject, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -149,6 +151,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::EnvironmentBrandingManager, ____brandingObjects) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::EnvironmentBrandingManager, ____replacementBrandingObjects) == 0x28, "Offset mismatch!");
@@ -157,4 +160,5 @@ static_assert(offsetof(::GlobalNamespace::EnvironmentBrandingManager, ____initDa
 
 static_assert(sizeof(::GlobalNamespace::EnvironmentBrandingManager) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

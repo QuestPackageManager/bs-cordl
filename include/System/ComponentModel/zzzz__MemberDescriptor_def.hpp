@@ -277,6 +277,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::MemberDescriptor, ___name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::ComponentModel::MemberDescriptor, ___displayName) == 0x18, "Offset mismatch!");
@@ -303,4 +304,5 @@ static_assert(offsetof(::System::ComponentModel::MemberDescriptor, ___lockCookie
 
 static_assert(sizeof(::System::ComponentModel::MemberDescriptor) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel

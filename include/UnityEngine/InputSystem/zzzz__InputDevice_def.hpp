@@ -165,10 +165,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputDevice_DeviceFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputDevice_DeviceFlags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies
 namespace UnityEngine::InputSystem {
@@ -212,6 +214,7 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputDevice_ControlBitRangeNode, endBitOffset) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputDevice_ControlBitRangeNode, leftChildIndex) == 0x2, "Offset mismatch!");
@@ -222,6 +225,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputDevice_ControlBitRangeNo
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputDevice_ControlBitRangeNode) == 0x7, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.InputControl, UnityEngine.InputSystem.InputDevice::ControlBitRangeNode, UnityEngine.InputSystem.InputDevice::DeviceFlags,
 // UnityEngine.InputSystem.Layouts.InputDeviceDescription, UnityEngine.InputSystem.LowLevel.IInputDeviceCommandInfo, UnityEngine.InputSystem.Utilities.InternedString
@@ -736,6 +740,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputDevice, ___m_DeviceFlags) == 0xdc, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputDevice, ___m_DeviceId) == 0xe0, "Offset mismatch!");
@@ -774,4 +779,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputDevice, ___m_ControlTree
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputDevice) == 0x188, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem

@@ -152,8 +152,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Zenject::Internal::ZenUtilInternal___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject::Internal
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.SceneManagement.Scene
@@ -203,10 +205,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::Internal::ZenUtilInternal___c__DisplayClass10_0, ___scene) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::Internal::ZenUtilInternal___c__DisplayClass10_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject::Internal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -356,6 +360,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::Internal::ZenUtilInternal__GetAllSceneContexts_d__3, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::Internal::ZenUtilInternal__GetAllSceneContexts_d__3, _____2__current) == 0x18, "Offset mismatch!");
@@ -366,6 +371,7 @@ static_assert(offsetof(::Zenject::Internal::ZenUtilInternal__GetAllSceneContexts
 
 static_assert(sizeof(::Zenject::Internal::ZenUtilInternal__GetAllSceneContexts_d__3) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject::Internal
 // Dependencies System.Object
 namespace Zenject::Internal {
@@ -436,6 +442,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Zenject::Internal::ZenUtilInternal) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject::Internal

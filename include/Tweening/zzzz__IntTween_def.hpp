@@ -86,10 +86,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tweening::IntTween_RoundingType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Tweening::IntTween_RoundingType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tweening
 // Dependencies Tweening.IntTween::RoundingType, Tweening.Tween`1<T>
 namespace Tweening {
@@ -154,8 +156,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tweening::IntTween, ____roundingType) == 0x60, "Offset mismatch!");
 
 static_assert(sizeof(::Tweening::IntTween) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tweening

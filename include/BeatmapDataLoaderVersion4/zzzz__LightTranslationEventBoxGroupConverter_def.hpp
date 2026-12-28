@@ -73,6 +73,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatmapDataLoaderVersion4::LightTranslationEventBoxGroupConverter) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion4

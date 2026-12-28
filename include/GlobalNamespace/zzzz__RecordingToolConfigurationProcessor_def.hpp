@@ -156,6 +156,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RecordingToolConfigurationProcessor_ColorSaveData, ___r) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RecordingToolConfigurationProcessor_ColorSaveData, ___g) == 0x14, "Offset mismatch!");
@@ -164,6 +165,7 @@ static_assert(offsetof(::GlobalNamespace::RecordingToolConfigurationProcessor_Co
 
 static_assert(sizeof(::GlobalNamespace::RecordingToolConfigurationProcessor_ColorSaveData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -257,6 +259,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RecordingToolConfigurationProcessor_PlaybackScreenshot, ___name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RecordingToolConfigurationProcessor_PlaybackScreenshot, ___type) == 0x18, "Offset mismatch!");
@@ -269,6 +272,7 @@ static_assert(offsetof(::GlobalNamespace::RecordingToolConfigurationProcessor_Pl
 
 static_assert(sizeof(::GlobalNamespace::RecordingToolConfigurationProcessor_PlaybackScreenshot) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies RecordingToolConfigurationProcessor::PlaybackScreenshot, System.Object
 namespace GlobalNamespace {
@@ -580,6 +584,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RecordingToolConfigurationProcessor_RecordingConfiguration, ___mode) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RecordingToolConfigurationProcessor_RecordingConfiguration, ___packID) == 0x18, "Offset mismatch!");
@@ -628,6 +633,7 @@ static_assert(offsetof(::GlobalNamespace::RecordingToolConfigurationProcessor_Re
 
 static_assert(sizeof(::GlobalNamespace::RecordingToolConfigurationProcessor_RecordingConfiguration) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies RecordingToolConfigurationProcessor::RecordingConfiguration, System.Object
 namespace GlobalNamespace {
@@ -675,10 +681,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RecordingToolConfigurationProcessor_RecordingToolConfiguration, ___recordingConfigurations) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::RecordingToolConfigurationProcessor_RecordingToolConfiguration) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BGLib.DotnetExtension.CommandLine.CommandLineParserResult, System.Object
 namespace GlobalNamespace {
@@ -841,6 +849,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RecordingToolConfigurationProcessor, ____commandLineParserResult) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RecordingToolConfigurationProcessor, ____logger) == 0x28, "Offset mismatch!");
@@ -853,4 +862,5 @@ static_assert(offsetof(::GlobalNamespace::RecordingToolConfigurationProcessor, _
 
 static_assert(sizeof(::GlobalNamespace::RecordingToolConfigurationProcessor) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

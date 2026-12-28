@@ -236,10 +236,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard_TrackedKeyboardState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRTrackedKeyboard_TrackedKeyboardState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -291,10 +293,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard_KeyboardPresentation, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRTrackedKeyboard_KeyboardPresentation) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRTrackedKeyboard::TrackedKeyboardState
 namespace GlobalNamespace {
@@ -333,6 +337,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard_TrackedKeyboardVisibilityChangedEvent, ActiveKeyboardName) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard_TrackedKeyboardVisibilityChangedEvent, State) == 0x8, "Offset mismatch!");
@@ -341,6 +346,7 @@ static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard_TrackedKeyboardVisi
 
 static_assert(sizeof(::GlobalNamespace::OVRTrackedKeyboard_TrackedKeyboardVisibilityChangedEvent) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -371,10 +377,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard_TrackedKeyboardSetActiveEvent, IsEnabled) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRTrackedKeyboard_TrackedKeyboardSetActiveEvent) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -436,8 +444,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRTrackedKeyboard___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -551,6 +561,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard__InitializeHandPresenceData_d__86, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard__InitializeHandPresenceData_d__86, _____2__current) == 0x18, "Offset mismatch!");
@@ -559,6 +570,7 @@ static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard__InitializeHandPres
 
 static_assert(sizeof(::GlobalNamespace::OVRTrackedKeyboard__InitializeHandPresenceData_d__86) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -672,6 +684,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard__Start_d__85, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard__Start_d__85, _____2__current) == 0x18, "Offset mismatch!");
@@ -680,6 +693,7 @@ static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard__Start_d__85, _____
 
 static_assert(sizeof(::GlobalNamespace::OVRTrackedKeyboard__Start_d__85) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -793,6 +807,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard__StartKeyboardTrackingCoroutine_d__93, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard__StartKeyboardTrackingCoroutine_d__93, _____2__current) == 0x18, "Offset mismatch!");
@@ -801,6 +816,7 @@ static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard__StartKeyboardTrack
 
 static_assert(sizeof(::GlobalNamespace::OVRTrackedKeyboard__StartKeyboardTrackingCoroutine_d__93) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -914,6 +930,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard__UpdateKeyboardPose_d__95, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard__UpdateKeyboardPose_d__95, _____2__current) == 0x18, "Offset mismatch!");
@@ -922,6 +939,7 @@ static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard__UpdateKeyboardPose
 
 static_assert(sizeof(::GlobalNamespace::OVRTrackedKeyboard__UpdateKeyboardPose_d__95) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRKeyboard::TrackedKeyboardInfo, System.Object
@@ -1047,6 +1065,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard__UpdateTrackingStateCoroutine_d__92, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard__UpdateTrackingStateCoroutine_d__92, _____2__current) == 0x18, "Offset mismatch!");
@@ -1057,6 +1076,7 @@ static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard__UpdateTrackingStat
 
 static_assert(sizeof(::GlobalNamespace::OVRTrackedKeyboard__UpdateTrackingStateCoroutine_d__92) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Feature((Meta.XR.Util.Feature)8)]
 // [Obsolete("The TrackedKeyboard feature has been removed as of v72. For real-time object tracking such as physical keyboards, we recommend using Trackables in MR Utility Kit.", true)]
@@ -1874,6 +1894,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard, ____CurrentKeyboardAngleFromUp_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard, ____TrackingState_k__BackingField) == 0x24, "Offset mismatch!");
@@ -1958,4 +1979,5 @@ static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboard, ___UseHeuristicRol
 
 static_assert(sizeof(::GlobalNamespace::OVRTrackedKeyboard) == 0x180, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

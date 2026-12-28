@@ -105,6 +105,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRGLTFAnimationNodeMorphTargetHandler, ____meshData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRGLTFAnimationNodeMorphTargetHandler, ___Weights) == 0x58, "Offset mismatch!");
@@ -115,4 +116,5 @@ static_assert(offsetof(::GlobalNamespace::OVRGLTFAnimationNodeMorphTargetHandler
 
 static_assert(sizeof(::GlobalNamespace::OVRGLTFAnimationNodeMorphTargetHandler) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

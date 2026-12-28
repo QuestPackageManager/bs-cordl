@@ -223,6 +223,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::GradientImage, ____color0) == 0x118, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::GradientImage, ____color1) == 0x128, "Offset mismatch!");
@@ -231,4 +232,5 @@ static_assert(offsetof(::HMUI::GradientImage, ____curvedCanvasSettingsHelper) ==
 
 static_assert(sizeof(::HMUI::GradientImage) == 0x140, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

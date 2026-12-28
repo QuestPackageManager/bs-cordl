@@ -185,6 +185,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::AnimatedSwitchView_ColorBlock, ___knobColor) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::AnimatedSwitchView_ColorBlock, ___knobColor0) == 0x20, "Offset mismatch!");
@@ -199,6 +200,7 @@ static_assert(offsetof(::HMUI::AnimatedSwitchView_ColorBlock, ___backgroundColor
 
 static_assert(sizeof(::HMUI::AnimatedSwitchView_ColorBlock) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [Flags]
 // Dependencies
@@ -271,10 +273,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::AnimatedSwitchView_AnimationState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::AnimatedSwitchView_AnimationState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies System.MulticastDelegate
 namespace HMUI {
@@ -317,8 +321,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::HMUI::AnimatedSwitchView_GetColorDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -420,8 +426,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::HMUI::AnimatedSwitchView___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [DisallowMultipleComponent]
 // [RequireComponent(typeof(HMUI.ToggleWithCallbacks))]
@@ -778,6 +786,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::AnimatedSwitchView, ____knobRectTransform) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::AnimatedSwitchView, ____backgroundImage) == 0x28, "Offset mismatch!");
@@ -824,4 +833,5 @@ static_assert(offsetof(::HMUI::AnimatedSwitchView, ____toggle) == 0xa0, "Offset 
 
 static_assert(sizeof(::HMUI::AnimatedSwitchView) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

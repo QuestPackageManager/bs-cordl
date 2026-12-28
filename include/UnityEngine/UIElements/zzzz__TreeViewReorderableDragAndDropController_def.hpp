@@ -147,6 +147,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TreeViewReorderableDragAndDropController_DropData, ___expandedIdsBeforeDrag) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TreeViewReorderableDragAndDropController_DropData, ___draggedIds) == 0x18, "Offset mismatch!");
@@ -159,6 +160,7 @@ static_assert(offsetof(::UnityEngine::UIElements::TreeViewReorderableDragAndDrop
 
 static_assert(sizeof(::UnityEngine::UIElements::TreeViewReorderableDragAndDropController_DropData) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.BaseReorderableDragAndDropController
 namespace UnityEngine::UIElements {
@@ -273,6 +275,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TreeViewReorderableDragAndDropController, ___m_DropData) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TreeViewReorderableDragAndDropController, ___m_TreeView) == 0x30, "Offset mismatch!");
@@ -283,4 +286,5 @@ static_assert(offsetof(::UnityEngine::UIElements::TreeViewReorderableDragAndDrop
 
 static_assert(sizeof(::UnityEngine::UIElements::TreeViewReorderableDragAndDropController) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

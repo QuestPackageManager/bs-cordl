@@ -97,12 +97,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GenericLogger_ScopedStopwatch, ____processName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GenericLogger_ScopedStopwatch, ____stopwatch) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::GenericLogger_ScopedStopwatch) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Extension]
 // Dependencies IVerboseLogger, System.Object, UnityEngine.MonoBehaviour
@@ -156,6 +158,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::GenericLogger) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

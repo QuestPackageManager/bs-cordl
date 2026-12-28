@@ -103,6 +103,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeSceneData, ___parentAsset) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeSceneData, ___obsoleteSceneBounds) == 0x18, "Offset mismatch!");
@@ -111,4 +112,5 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeSceneData, ___obsole
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeVolumeSceneData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

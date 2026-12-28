@@ -136,6 +136,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEditor::Analytics::LicensingInitAnalytic, ___licensingProtocolVersion) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEditor::Analytics::LicensingInitAnalytic, ___licensingClientVersion) == 0x38, "Offset mismatch!");
@@ -152,4 +153,5 @@ static_assert(offsetof(::UnityEditor::Analytics::LicensingInitAnalytic, ___corre
 
 static_assert(sizeof(::UnityEditor::Analytics::LicensingInitAnalytic) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEditor::Analytics

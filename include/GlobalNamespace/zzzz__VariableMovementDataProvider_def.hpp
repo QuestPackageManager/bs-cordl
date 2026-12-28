@@ -102,6 +102,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::VariableMovementDataProvider_InterpolationData, _fromValue) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::VariableMovementDataProvider_InterpolationData, _toValue) == 0x4, "Offset mismatch!");
@@ -114,6 +115,7 @@ static_assert(offsetof(::GlobalNamespace::VariableMovementDataProvider_Interpola
 
 static_assert(sizeof(::GlobalNamespace::VariableMovementDataProvider_InterpolationData) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapObjectSpawnMovementData::NoteJumpValueType, System.Object, UnityEngine.Vector3, VariableMovementDataProvider::InterpolationData
 namespace GlobalNamespace {
@@ -542,6 +544,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::VariableMovementDataProvider, ____wasUpdatedThisFrame_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::VariableMovementDataProvider, ____playerTransforms) == 0x18, "Offset mismatch!");
@@ -590,4 +593,5 @@ static_assert(offsetof(::GlobalNamespace::VariableMovementDataProvider, ____rela
 
 static_assert(sizeof(::GlobalNamespace::VariableMovementDataProvider) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

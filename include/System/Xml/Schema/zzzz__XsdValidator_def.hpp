@@ -430,6 +430,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XsdValidator, ___startIDConstraint) == 0x7c, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XsdValidator, ___validationStack) == 0x80, "Offset mismatch!");
@@ -466,4 +467,5 @@ static_assert(offsetof(::System::Xml::Schema::XsdValidator, ___XsdSchema) == 0xf
 
 static_assert(sizeof(::System::Xml::Schema::XsdValidator) == 0x100, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema

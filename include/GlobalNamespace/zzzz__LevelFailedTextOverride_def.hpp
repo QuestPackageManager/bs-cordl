@@ -130,12 +130,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelFailedTextOverride_LanguageOverride, ____language) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelFailedTextOverride_LanguageOverride, ____overrideText) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LevelFailedTextOverride_LanguageOverride) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies BGLib.Polyglot.LocalizationLanguage, System.Object
@@ -185,10 +187,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelFailedTextOverride___c__DisplayClass6_0, ___selectedLanguage) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LevelFailedTextOverride___c__DisplayClass6_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -257,6 +261,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelFailedTextOverride__Start_d__6, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelFailedTextOverride__Start_d__6, __t__builder) == 0x8, "Offset mismatch!");
@@ -273,6 +278,7 @@ static_assert(offsetof(::GlobalNamespace::LevelFailedTextOverride__Start_d__6, _
 
 static_assert(sizeof(::GlobalNamespace::LevelFailedTextOverride__Start_d__6) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapKey, LevelFailedTextOverride::LanguageOverride, UnityEngine.AddressableAssets.AssetReferenceT`1<TObject>, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -386,6 +392,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelFailedTextOverride, ____perLanguageOverrides) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelFailedTextOverride, ____beatmapLevelPacks) == 0x28, "Offset mismatch!");
@@ -398,4 +405,5 @@ static_assert(offsetof(::GlobalNamespace::LevelFailedTextOverride, ____beatmapKe
 
 static_assert(sizeof(::GlobalNamespace::LevelFailedTextOverride) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

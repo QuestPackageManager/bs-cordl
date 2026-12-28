@@ -134,6 +134,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::X509::X509CertificateParser, ___sData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::X509::X509CertificateParser, ___sDataObjectCount) == 0x18, "Offset mismatch!");
@@ -142,4 +143,5 @@ static_assert(offsetof(::Org::BouncyCastle::X509::X509CertificateParser, ___curr
 
 static_assert(sizeof(::Org::BouncyCastle::X509::X509CertificateParser) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::X509

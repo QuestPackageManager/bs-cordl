@@ -129,6 +129,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::SingleHistoryBase, ___m_Id) == 0x1c, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::SingleHistoryBase, ___m_Descriptor) == 0x20, "Offset mismatch!");
@@ -137,4 +138,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::SingleHistoryBase, _
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::SingleHistoryBase) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

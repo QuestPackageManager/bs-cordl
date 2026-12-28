@@ -109,6 +109,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TubeBloomPrePassLightCollisionEffectUpdater_EffectData, environmentLayerMask) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TubeBloomPrePassLightCollisionEffectUpdater_EffectData, showHit) == 0x4, "Offset mismatch!");
@@ -123,6 +124,7 @@ static_assert(offsetof(::GlobalNamespace::TubeBloomPrePassLightCollisionEffectUp
 
 static_assert(sizeof(::GlobalNamespace::TubeBloomPrePassLightCollisionEffectUpdater_EffectData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [BurstCompile]
 // Dependencies TubeBloomPrePassLightCollisionEffectUpdater::EffectData, Unity.Collections.NativeArray`1<T>
@@ -162,10 +164,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TubeBloomPrePassLightCollisionEffectUpdater_ExtractScaleJob, effectData) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::TubeBloomPrePassLightCollisionEffectUpdater_ExtractScaleJob) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [BurstCompile]
 // Dependencies TubeBloomPrePassLightCollisionEffectUpdater::EffectData, Unity.Collections.NativeArray`1<T>, UnityEngine.RaycastCommand
@@ -208,12 +212,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TubeBloomPrePassLightCollisionEffectUpdater_InitialiseRaycastsJob, effectData) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TubeBloomPrePassLightCollisionEffectUpdater_InitialiseRaycastsJob, raycastCommands) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::TubeBloomPrePassLightCollisionEffectUpdater_InitialiseRaycastsJob) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [BurstCompile]
 // Dependencies TubeBloomPrePassLightCollisionEffectUpdater::EffectData, Unity.Collections.NativeArray`1<T>, UnityEngine.RaycastHit
@@ -256,12 +262,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TubeBloomPrePassLightCollisionEffectUpdater_UpdateHitPointsJob, effectData) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TubeBloomPrePassLightCollisionEffectUpdater_UpdateHitPointsJob, raycastHits) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::TubeBloomPrePassLightCollisionEffectUpdater_UpdateHitPointsJob) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [DefaultExecutionOrder(11)]
 // Dependencies TubeBloomPrePassLightCollisionEffect, TubeBloomPrePassLightCollisionEffectUpdater::EffectData, Unity.Collections.NativeArray`1<T>, Unity.Jobs.JobHandle,
@@ -454,6 +462,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TubeBloomPrePassLightCollisionEffectUpdater, ____numEffects) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TubeBloomPrePassLightCollisionEffectUpdater, ____effects) == 0x28, "Offset mismatch!");
@@ -476,4 +485,5 @@ static_assert(offsetof(::GlobalNamespace::TubeBloomPrePassLightCollisionEffectUp
 
 static_assert(sizeof(::GlobalNamespace::TubeBloomPrePassLightCollisionEffectUpdater) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

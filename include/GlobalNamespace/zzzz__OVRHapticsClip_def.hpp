@@ -149,6 +149,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRHapticsClip, ____Count_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRHapticsClip, ____Capacity_k__BackingField) == 0x14, "Offset mismatch!");
@@ -157,4 +158,5 @@ static_assert(offsetof(::GlobalNamespace::OVRHapticsClip, ____Samples_k__Backing
 
 static_assert(sizeof(::GlobalNamespace::OVRHapticsClip) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

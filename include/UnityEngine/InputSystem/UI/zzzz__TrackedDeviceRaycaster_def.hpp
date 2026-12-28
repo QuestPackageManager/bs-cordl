@@ -148,6 +148,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::UI::TrackedDeviceRaycaster_RaycastHitData, _graphic_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::UI::TrackedDeviceRaycaster_RaycastHitData, _worldHitPosition_k__BackingField) == 0x8, "Offset mismatch!");
@@ -158,6 +159,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::UI::TrackedDeviceRaycaster_Ra
 
 static_assert(sizeof(::UnityEngine::InputSystem::UI::TrackedDeviceRaycaster_RaycastHitData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::UI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -209,8 +211,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::UI::TrackedDeviceRaycaster___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::UI
 // [AddComponentMenu("Event/Tracked Device Raycaster")]
 // [RequireComponent(typeof(UnityEngine.Canvas))]
@@ -432,6 +436,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::UI::TrackedDeviceRaycaster, ___m_RaycastResultsCache) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::UI::TrackedDeviceRaycaster, ___m_IgnoreReversedGraphics) == 0x30, "Offset mismatch!");
@@ -448,4 +453,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::UI::TrackedDeviceRaycaster, _
 
 static_assert(sizeof(::UnityEngine::InputSystem::UI::TrackedDeviceRaycaster) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::UI

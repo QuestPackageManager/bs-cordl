@@ -84,10 +84,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::InstancedMaterialLightWithId_MultiplyColorByAlphaType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::InstancedMaterialLightWithId_MultiplyColorByAlphaType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies InstancedMaterialLightWithId::MultiplyColorByAlphaType, LightWithIdMonoBehaviour, UnityEngine.Color
 namespace GlobalNamespace {
@@ -271,6 +273,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::InstancedMaterialLightWithId, ____materialPropertyBlockColorSetter) == 0x40, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::InstancedMaterialLightWithId, ____setColorOnly) == 0x48, "Offset mismatch!");
@@ -293,4 +296,5 @@ static_assert(offsetof(::GlobalNamespace::InstancedMaterialLightWithId, ____star
 
 static_assert(sizeof(::GlobalNamespace::InstancedMaterialLightWithId) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

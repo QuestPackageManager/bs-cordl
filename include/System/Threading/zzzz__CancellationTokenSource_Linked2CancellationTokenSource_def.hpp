@@ -75,10 +75,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CancellationTokenSource_Linked2CancellationTokenSource, ____reg1) == 0x40, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CancellationTokenSource_Linked2CancellationTokenSource, ____reg2) == 0x58, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::CancellationTokenSource_Linked2CancellationTokenSource) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

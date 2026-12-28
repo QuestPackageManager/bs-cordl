@@ -94,6 +94,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DirectionalLightWithIds, ____directionalLight) == 0x50, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DirectionalLightWithIds, ____setIntensityOnly) == 0x58, "Offset mismatch!");
@@ -102,4 +103,5 @@ static_assert(offsetof(::GlobalNamespace::DirectionalLightWithIds, ____defaultCo
 
 static_assert(sizeof(::GlobalNamespace::DirectionalLightWithIds) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

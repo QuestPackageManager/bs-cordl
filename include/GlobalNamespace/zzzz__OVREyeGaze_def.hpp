@@ -94,10 +94,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVREyeGaze_EyeId, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVREyeGaze_EyeId) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -153,10 +155,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVREyeGaze_EyeTrackingMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVREyeGaze_EyeTrackingMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [HelpURL("https://developer.oculus.com/documentation/unity/move-eye-tracking/")]
 // [Feature((Meta.XR.Util.Feature)2)]
@@ -390,6 +394,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVREyeGaze, ___Eye) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVREyeGaze, ____Confidence_k__BackingField) == 0x24, "Offset mismatch!");
@@ -414,4 +419,5 @@ static_assert(offsetof(::GlobalNamespace::OVREyeGaze, ____onPermissionGranted) =
 
 static_assert(sizeof(::GlobalNamespace::OVREyeGaze) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

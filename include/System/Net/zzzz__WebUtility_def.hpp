@@ -150,6 +150,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebUtility_UrlDecoder, ____bufferSize) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::WebUtility_UrlDecoder, ____numChars) == 0x14, "Offset mismatch!");
@@ -164,6 +165,7 @@ static_assert(offsetof(::System::Net::WebUtility_UrlDecoder, ____encoding) == 0x
 
 static_assert(sizeof(::System::Net::WebUtility_UrlDecoder) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Net.Configuration.UnicodeDecodingConformance, System.Net.Configuration.UnicodeEncodingConformance, System.Object
 namespace System::Net {
@@ -239,6 +241,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::WebUtility) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

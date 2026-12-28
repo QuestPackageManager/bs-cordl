@@ -138,12 +138,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Security::SslStream___c__DisplayClass21_0, ___callback) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Security::SslStream___c__DisplayClass21_0, _____4__this) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::Security::SslStream___c__DisplayClass21_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Security
 // Dependencies System.Net.Security.AuthenticatedStream
 namespace System::Net::Security {
@@ -406,6 +408,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Security::SslStream, ___provider) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Security::SslStream, ___settings) == 0x40, "Offset mismatch!");
@@ -420,4 +423,5 @@ static_assert(offsetof(::System::Net::Security::SslStream, ___explicitSettings) 
 
 static_assert(sizeof(::System::Net::Security::SslStream) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Security

@@ -83,8 +83,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::LufsMetering::LufsMeter___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LufsMetering
 // Dependencies System.Object, Unity.Collections.NativeArray`1<T>
 namespace LufsMetering {
@@ -166,10 +168,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::LufsMetering::LufsMeter, ____inputDataNative) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::LufsMetering::LufsMeter, ____outputDataNative) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::LufsMetering::LufsMeter) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LufsMetering

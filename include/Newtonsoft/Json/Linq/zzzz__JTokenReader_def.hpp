@@ -178,6 +178,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JTokenReader, ____root) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JTokenReader, ____initialPath) == 0x80, "Offset mismatch!");
@@ -188,4 +189,5 @@ static_assert(offsetof(::Newtonsoft::Json::Linq::JTokenReader, ____current) == 0
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JTokenReader) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq

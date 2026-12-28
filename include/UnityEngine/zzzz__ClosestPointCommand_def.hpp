@@ -161,6 +161,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ClosestPointCommand, _point_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ClosestPointCommand, _colliderInstanceID_k__BackingField) == 0xc, "Offset mismatch!");
@@ -173,4 +174,5 @@ static_assert(offsetof(::UnityEngine::ClosestPointCommand, _scale_k__BackingFiel
 
 static_assert(sizeof(::UnityEngine::ClosestPointCommand) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

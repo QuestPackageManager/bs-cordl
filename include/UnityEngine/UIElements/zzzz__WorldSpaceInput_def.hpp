@@ -107,6 +107,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::WorldSpaceInput_PickResult, collider) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::WorldSpaceInput_PickResult, document) == 0x8, "Offset mismatch!");
@@ -123,6 +124,7 @@ static_assert(offsetof(::UnityEngine::UIElements::WorldSpaceInput_PickResult, lo
 
 static_assert(sizeof(::UnityEngine::UIElements::WorldSpaceInput_PickResult) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object
 namespace UnityEngine::UIElements {
@@ -194,6 +196,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::WorldSpaceInput) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

@@ -129,6 +129,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Xml::SecurityParser, ___root) == 0x68, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Xml::SecurityParser, ___current) == 0x70, "Offset mismatch!");
@@ -137,4 +138,5 @@ static_assert(offsetof(::Mono::Xml::SecurityParser, ___stack) == 0x78, "Offset m
 
 static_assert(sizeof(::Mono::Xml::SecurityParser) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Xml

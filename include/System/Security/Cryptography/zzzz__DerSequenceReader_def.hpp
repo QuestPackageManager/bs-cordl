@@ -146,10 +146,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Cryptography::DerSequenceReader_DerTag, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Security::Cryptography::DerSequenceReader_DerTag) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Cryptography
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -221,8 +223,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Security::Cryptography::DerSequenceReader___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Cryptography
 // Dependencies System.Object
 namespace System::Security::Cryptography {
@@ -433,6 +437,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Cryptography::DerSequenceReader, ____data) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Cryptography::DerSequenceReader, ____end) == 0x18, "Offset mismatch!");
@@ -443,4 +448,5 @@ static_assert(offsetof(::System::Security::Cryptography::DerSequenceReader, ____
 
 static_assert(sizeof(::System::Security::Cryptography::DerSequenceReader) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Cryptography

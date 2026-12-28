@@ -138,6 +138,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LineLightManager, ____points) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LineLightManager, ____dirs) == 0x28, "Offset mismatch!");
@@ -148,4 +149,5 @@ static_assert(offsetof(::GlobalNamespace::LineLightManager, ____colors) == 0x38,
 
 static_assert(sizeof(::GlobalNamespace::LineLightManager) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

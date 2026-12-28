@@ -108,6 +108,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Bcpg::BcpgInputStream_PartialInputStream, ___m_in) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Bcpg::BcpgInputStream_PartialInputStream, ___partial) == 0x38, "Offset mismatch!");
@@ -116,6 +117,7 @@ static_assert(offsetof(::Org::BouncyCastle::Bcpg::BcpgInputStream_PartialInputSt
 
 static_assert(sizeof(::Org::BouncyCastle::Bcpg::BcpgInputStream_PartialInputStream) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Bcpg
 // Dependencies Org.BouncyCastle.Utilities.IO.BaseInputStream
 namespace Org::BouncyCastle::Bcpg {
@@ -214,6 +216,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Bcpg::BcpgInputStream, ___m_in) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Bcpg::BcpgInputStream, ___next) == 0x38, "Offset mismatch!");
@@ -222,4 +225,5 @@ static_assert(offsetof(::Org::BouncyCastle::Bcpg::BcpgInputStream, ___nextB) == 
 
 static_assert(sizeof(::Org::BouncyCastle::Bcpg::BcpgInputStream) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Bcpg

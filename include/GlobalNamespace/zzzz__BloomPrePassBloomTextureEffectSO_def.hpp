@@ -255,6 +255,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomPrePassBloomTextureEffectSO, ____radius) == 0x2c, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BloomPrePassBloomTextureEffectSO, ____intensity) == 0x30, "Offset mismatch!");
@@ -283,4 +284,5 @@ static_assert(offsetof(::GlobalNamespace::BloomPrePassBloomTextureEffectSO, ____
 
 static_assert(sizeof(::GlobalNamespace::BloomPrePassBloomTextureEffectSO) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

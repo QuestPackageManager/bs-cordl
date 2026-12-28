@@ -430,6 +430,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::Vertex, ___m_Position) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::Vertex, ___m_Color) == 0x1c, "Offset mismatch!");
@@ -450,4 +451,5 @@ static_assert(offsetof(::UnityEngine::ProBuilder::Vertex, ___m_Attributes) == 0x
 
 static_assert(sizeof(::UnityEngine::ProBuilder::Vertex) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder

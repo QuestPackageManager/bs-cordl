@@ -187,6 +187,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Multiplier::WNafPreCompInfo, ___m_promotionCountdown) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Multiplier::WNafPreCompInfo, ___m_confWidth) == 0x14, "Offset mismatch!");
@@ -201,4 +202,5 @@ static_assert(offsetof(::Org::BouncyCastle::Math::EC::Multiplier::WNafPreCompInf
 
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::Multiplier::WNafPreCompInfo) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC::Multiplier

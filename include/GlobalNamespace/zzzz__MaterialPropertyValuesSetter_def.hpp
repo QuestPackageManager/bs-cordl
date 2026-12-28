@@ -133,12 +133,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MaterialPropertyValuesSetter_PropertyValuePairBase, ____propertyName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MaterialPropertyValuesSetter_PropertyValuePairBase, ____propertyId_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MaterialPropertyValuesSetter_PropertyValuePairBase) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies MaterialPropertyValuesSetter::PropertyValuePairBase
 namespace GlobalNamespace {
@@ -184,10 +186,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MaterialPropertyValuesSetter_PropertyNameFloatValuePair, ___value) == 0x1c, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MaterialPropertyValuesSetter_PropertyNameFloatValuePair) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies MaterialPropertyValuesSetter::PropertyValuePairBase
 namespace GlobalNamespace {
@@ -233,10 +237,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MaterialPropertyValuesSetter_PropertyNameIntValuePair, ___value) == 0x1c, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MaterialPropertyValuesSetter_PropertyNameIntValuePair) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies MaterialPropertyValuesSetter::PropertyValuePairBase, UnityEngine.Vector4
 namespace GlobalNamespace {
@@ -282,10 +288,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MaterialPropertyValuesSetter_PropertyNameVectorValuePair, ___vector) == 0x1c, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MaterialPropertyValuesSetter_PropertyNameVectorValuePair) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies MaterialPropertyValuesSetter::PropertyValuePairBase, UnityEngine.Color
 namespace GlobalNamespace {
@@ -331,10 +339,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MaterialPropertyValuesSetter_PropertyNameColorValuePair, ___color) == 0x1c, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MaterialPropertyValuesSetter_PropertyNameColorValuePair) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies MaterialPropertyValuesSetter::PropertyNameColorValuePair, MaterialPropertyValuesSetter::PropertyNameFloatValuePair, MaterialPropertyValuesSetter::PropertyNameIntValuePair,
 // MaterialPropertyValuesSetter::PropertyNameVectorValuePair, UnityEngine.MonoBehaviour
@@ -458,6 +468,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MaterialPropertyValuesSetter, ____materialPropertyBlockController) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MaterialPropertyValuesSetter, ____floats) == 0x28, "Offset mismatch!");
@@ -470,4 +481,5 @@ static_assert(offsetof(::GlobalNamespace::MaterialPropertyValuesSetter, ____ints
 
 static_assert(sizeof(::GlobalNamespace::MaterialPropertyValuesSetter) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

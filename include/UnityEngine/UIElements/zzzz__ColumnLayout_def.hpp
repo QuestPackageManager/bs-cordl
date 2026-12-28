@@ -108,12 +108,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::ColumnLayout___c__DisplayClass54_0, ___totalColumnWidth) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::ColumnLayout___c__DisplayClass54_0, _____4__this) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::ColumnLayout___c__DisplayClass54_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -175,12 +177,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::ColumnLayout___c__DisplayClass55_0, ___totalColumnsWidth) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::ColumnLayout___c__DisplayClass55_0, _____4__this) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::ColumnLayout___c__DisplayClass55_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object
 namespace UnityEngine::UIElements {
@@ -644,6 +648,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::ColumnLayout, ___m_StretchableColumns) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::ColumnLayout, ___m_FixedColumns) == 0x18, "Offset mismatch!");
@@ -690,4 +695,5 @@ static_assert(offsetof(::UnityEngine::UIElements::ColumnLayout, ___layoutRequest
 
 static_assert(sizeof(::UnityEngine::UIElements::ColumnLayout) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

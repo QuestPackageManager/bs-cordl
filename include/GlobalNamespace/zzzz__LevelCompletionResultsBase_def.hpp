@@ -93,10 +93,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelCompletionResultsBase_LevelEndStateType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LevelCompletionResultsBase_LevelEndStateType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -152,10 +154,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelCompletionResultsBase_LevelEndAction, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LevelCompletionResultsBase_LevelEndAction) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies LevelCompletionResultsBase::LevelEndAction, LevelCompletionResultsBase::LevelEndStateType, LevelScore, RankModel::Rank, System.Object
 namespace GlobalNamespace {
@@ -384,6 +388,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelCompletionResultsBase, ___levelEndStateType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelCompletionResultsBase, ___levelEndAction) == 0x14, "Offset mismatch!");
@@ -416,4 +421,5 @@ static_assert(offsetof(::GlobalNamespace::LevelCompletionResultsBase, ___obstacl
 
 static_assert(sizeof(::GlobalNamespace::LevelCompletionResultsBase) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

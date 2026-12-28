@@ -80,10 +80,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Composites::ButtonWithTwoModifiers_ModifiersOrder, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Composites::ButtonWithTwoModifiers_ModifiersOrder) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Composites
 // [DesignTimeVisible(false)]
 // [DisplayStringFormat("{modifier1}+{modifier2}+{button}")]
@@ -200,6 +202,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Composites::ButtonWithTwoModifiers, ___modifier1) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Composites::ButtonWithTwoModifiers, ___modifier2) == 0x14, "Offset mismatch!");
@@ -212,4 +215,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::Composites::ButtonWithTwoModi
 
 static_assert(sizeof(::UnityEngine::InputSystem::Composites::ButtonWithTwoModifiers) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Composites

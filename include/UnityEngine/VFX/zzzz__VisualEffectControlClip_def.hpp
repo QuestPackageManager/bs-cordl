@@ -123,10 +123,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::VisualEffectControlClip_ReinitMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::VFX::VisualEffectControlClip_ReinitMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX
 // Dependencies
 namespace UnityEngine::VFX {
@@ -165,6 +167,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::VisualEffectControlClip_PrewarmClipSettings, enable) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::VFX::VisualEffectControlClip_PrewarmClipSettings, stepCount) == 0x4, "Offset mismatch!");
@@ -175,6 +178,7 @@ static_assert(offsetof(::UnityEngine::VFX::VisualEffectControlClip_PrewarmClipSe
 
 static_assert(sizeof(::UnityEngine::VFX::VisualEffectControlClip_PrewarmClipSettings) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX
 // Dependencies UnityEngine.Color, UnityEngine.VFX.VisualEffectPlayableSerializedEventNoColor
 namespace UnityEngine::VFX {
@@ -218,6 +222,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::VisualEffectControlClip_ClipEvent, editorColor) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::VFX::VisualEffectControlClip_ClipEvent, enter) == 0x10, "Offset mismatch!");
@@ -226,6 +231,7 @@ static_assert(offsetof(::UnityEngine::VFX::VisualEffectControlClip_ClipEvent, ex
 
 static_assert(sizeof(::UnityEngine::VFX::VisualEffectControlClip_ClipEvent) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX
 // Dependencies UnityEngine.Playables.PlayableAsset, UnityEngine.VFX.VisualEffectControlClip::PrewarmClipSettings, UnityEngine.VFX.VisualEffectControlClip::ReinitMode
 namespace UnityEngine::VFX {
@@ -405,6 +411,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::VisualEffectControlClip, ____clipStart_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::VFX::VisualEffectControlClip, ____clipEnd_k__BackingField) == 0x20, "Offset mismatch!");
@@ -423,4 +430,5 @@ static_assert(offsetof(::UnityEngine::VFX::VisualEffectControlClip, ___singleEve
 
 static_assert(sizeof(::UnityEngine::VFX::VisualEffectControlClip) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX

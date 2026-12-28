@@ -127,10 +127,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::UnityExtension::SceneShaderWarmup_LogLevel, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BGLib::UnityExtension::SceneShaderWarmup_LogLevel) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::UnityExtension
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -257,6 +259,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::UnityExtension::SceneShaderWarmup__WarmupShaders_d__8, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::UnityExtension::SceneShaderWarmup__WarmupShaders_d__8, _____2__current) == 0x18, "Offset mismatch!");
@@ -267,6 +270,7 @@ static_assert(offsetof(::BGLib::UnityExtension::SceneShaderWarmup__WarmupShaders
 
 static_assert(sizeof(::BGLib::UnityExtension::SceneShaderWarmup__WarmupShaders_d__8) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::UnityExtension
 // Dependencies System.Object, UnityEngine.Rendering.PassType
 namespace BGLib::UnityExtension {
@@ -354,6 +358,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BGLib::UnityExtension::SceneShaderWarmup) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::UnityExtension

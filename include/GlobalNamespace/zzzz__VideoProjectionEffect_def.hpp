@@ -148,10 +148,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::VideoProjectionEffect_InitData, ___beatmapLevel) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::VideoProjectionEffect_InitData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -201,10 +203,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::VideoProjectionBehavior_VideoProjectionEffect___c__DisplayClass8_0, ___eventValue) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::VideoProjectionBehavior_VideoProjectionEffect___c__DisplayClass8_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -260,6 +264,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::VideoProjectionBehavior_VideoProjectionEffect__LoadPreviewCoverAsset_d__9, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::VideoProjectionBehavior_VideoProjectionEffect__LoadPreviewCoverAsset_d__9, __t__builder) == 0x8, "Offset mismatch!");
@@ -270,6 +275,7 @@ static_assert(offsetof(::GlobalNamespace::VideoProjectionBehavior_VideoProjectio
 
 static_assert(sizeof(::GlobalNamespace::VideoProjectionBehavior_VideoProjectionEffect__LoadPreviewCoverAsset_d__9) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object, UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle`1<TObject>
 namespace GlobalNamespace {
@@ -395,6 +401,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::VideoProjectionEffect_VideoProjectionBehavior, ____coverLoaded) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::VideoProjectionEffect_VideoProjectionBehavior, ____eventValue) == 0x14, "Offset mismatch!");
@@ -409,6 +416,7 @@ static_assert(offsetof(::GlobalNamespace::VideoProjectionEffect_VideoProjectionB
 
 static_assert(sizeof(::GlobalNamespace::VideoProjectionEffect_VideoProjectionBehavior) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies VideoProjectionEffect::VideoProjectionBehavior
 namespace GlobalNamespace {
@@ -476,12 +484,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::VideoProjectionEffect_BeatmapEditorVideoProjectionBehavior, ____beatmapCallbacksController) == 0x48, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::VideoProjectionEffect_BeatmapEditorVideoProjectionBehavior, ____callbackWrapper) == 0x50, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::VideoProjectionEffect_BeatmapEditorVideoProjectionBehavior) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies VideoProjectionEffect::VideoProjectionBehavior
 namespace GlobalNamespace {
@@ -518,8 +528,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::VideoProjectionEffect_GameplayVideoProjectionBehavior) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BasicBeatmapEventType, EnvironmentContext, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -672,6 +684,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::VideoProjectionEffect, ____videoProjectionDataModel) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::VideoProjectionEffect, ____videoPlayer) == 0x28, "Offset mismatch!");
@@ -690,4 +703,5 @@ static_assert(offsetof(::GlobalNamespace::VideoProjectionEffect, ____behavior) =
 
 static_assert(sizeof(::GlobalNamespace::VideoProjectionEffect) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

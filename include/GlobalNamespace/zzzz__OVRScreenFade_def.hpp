@@ -193,6 +193,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRScreenFade__Fade_d__25, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRScreenFade__Fade_d__25, _____2__current) == 0x18, "Offset mismatch!");
@@ -207,6 +208,7 @@ static_assert(offsetof(::GlobalNamespace::OVRScreenFade__Fade_d__25, ____elapsed
 
 static_assert(sizeof(::GlobalNamespace::OVRScreenFade__Fade_d__25) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [HelpURL("https://developer.oculus.com/reference/unity/latest/class_o_v_r_screen_fade")]
 // Dependencies UnityEngine.Color, UnityEngine.MonoBehaviour
@@ -428,6 +430,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRScreenFade, ___fadeTime) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRScreenFade, ___fadeColor) == 0x24, "Offset mismatch!");
@@ -452,4 +455,5 @@ static_assert(offsetof(::GlobalNamespace::OVRScreenFade, ___isFading) == 0x60, "
 
 static_assert(sizeof(::GlobalNamespace::OVRScreenFade) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

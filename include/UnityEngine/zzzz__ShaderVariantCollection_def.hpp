@@ -70,6 +70,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ShaderVariantCollection_ShaderVariant, shader) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ShaderVariantCollection_ShaderVariant, passType) == 0x8, "Offset mismatch!");
@@ -78,6 +79,7 @@ static_assert(offsetof(::UnityEngine::ShaderVariantCollection_ShaderVariant, key
 
 static_assert(sizeof(::UnityEngine::ShaderVariantCollection_ShaderVariant) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies UnityEngine.Object
 namespace UnityEngine {
@@ -158,6 +160,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ShaderVariantCollection) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

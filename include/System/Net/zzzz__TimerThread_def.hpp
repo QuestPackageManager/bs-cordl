@@ -161,10 +161,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::TimerThread_Queue, ___m_DurationMilliseconds) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::TimerThread_Queue) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Object
 namespace System::Net {
@@ -249,12 +251,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::TimerThread_Timer, ___m_StartTimeMilliseconds) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::TimerThread_Timer, ___m_DurationMilliseconds) == 0x14, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::TimerThread_Timer) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.MulticastDelegate
 namespace System::Net {
@@ -291,8 +295,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::TimerThread_Callback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.IntPtr, System.Net.TimerThread::Queue
 namespace System::Net {
@@ -356,12 +362,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::TimerThread_TimerQueue, ___m_ThisHandle) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::TimerThread_TimerQueue, ___m_Timers) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::TimerThread_TimerQueue) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Net.TimerThread::Queue
 namespace System::Net {
@@ -398,8 +406,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::TimerThread_InfiniteTimerQueue) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies
 namespace System::Net {
@@ -459,10 +469,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::TimerNode_TimerThread_TimerState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::TimerNode_TimerThread_TimerState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Net.TimerThread::Timer, System.Net.TimerThread::TimerNode::TimerState
 namespace System::Net {
@@ -602,6 +614,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::TimerThread_TimerNode, ___m_TimerState) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::TimerThread_TimerNode, ___m_Callback) == 0x20, "Offset mismatch!");
@@ -616,6 +629,7 @@ static_assert(offsetof(::System::Net::TimerThread_TimerNode, ___prev) == 0x40, "
 
 static_assert(sizeof(::System::Net::TimerThread_TimerNode) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Net.TimerThread::Timer
 namespace System::Net {
@@ -669,10 +683,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::TimerThread_InfiniteTimer, ___cancelled) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::TimerThread_InfiniteTimer) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Object, System.Threading.WaitHandle
 namespace System::Net {
@@ -792,6 +808,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::TimerThread) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

@@ -125,12 +125,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DelayConsoleCommand___c__DisplayClass8_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DelayConsoleCommand___c__DisplayClass8_0, ___messages) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::DelayConsoleCommand___c__DisplayClass8_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -268,6 +270,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DelayConsoleCommand__CoroutineControlsCommandLifecycle_d__9, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DelayConsoleCommand__CoroutineControlsCommandLifecycle_d__9, _____2__current) == 0x18, "Offset mismatch!");
@@ -280,6 +283,7 @@ static_assert(offsetof(::GlobalNamespace::DelayConsoleCommand__CoroutineControls
 
 static_assert(sizeof(::GlobalNamespace::DelayConsoleCommand__CoroutineControlsCommandLifecycle_d__9) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [UsedImplicitly]
 // Dependencies ConsoleCommandBase
@@ -385,6 +389,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DelayConsoleCommand, ____coroutineStarter) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DelayConsoleCommand, ____terminalController) == 0x40, "Offset mismatch!");
@@ -395,4 +400,5 @@ static_assert(offsetof(::GlobalNamespace::DelayConsoleCommand, ____barrier) == 0
 
 static_assert(sizeof(::GlobalNamespace::DelayConsoleCommand) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

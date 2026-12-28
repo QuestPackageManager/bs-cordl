@@ -215,6 +215,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::Screen__TransitionCoroutine_d__5, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::Screen__TransitionCoroutine_d__5, _____2__current) == 0x18, "Offset mismatch!");
@@ -233,6 +234,7 @@ static_assert(offsetof(::HMUI::Screen__TransitionCoroutine_d__5, ____elapsedTime
 
 static_assert(sizeof(::HMUI::Screen__TransitionCoroutine_d__5) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [RequireComponent(typeof(UnityEngine.RectTransform))]
 // Dependencies HMUI.ScreenBase
@@ -308,10 +310,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::Screen, ____rootViewController) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::Screen, ____isBeingDestroyed) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::Screen) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

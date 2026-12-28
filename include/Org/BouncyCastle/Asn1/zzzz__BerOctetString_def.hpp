@@ -142,6 +142,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Asn1::BerOctetString_ChunkEnumerator, ___octets) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Asn1::BerOctetString_ChunkEnumerator, ___chunkSize) == 0x18, "Offset mismatch!");
@@ -152,6 +153,7 @@ static_assert(offsetof(::Org::BouncyCastle::Asn1::BerOctetString_ChunkEnumerator
 
 static_assert(sizeof(::Org::BouncyCastle::Asn1::BerOctetString_ChunkEnumerator) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Asn1
 // Dependencies Org.BouncyCastle.Asn1.Asn1OctetString, Org.BouncyCastle.Asn1.DerOctetString
 namespace Org::BouncyCastle::Asn1 {
@@ -270,10 +272,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Asn1::BerOctetString, ___chunkSize) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Asn1::BerOctetString, ___octs) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Asn1::BerOctetString) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Asn1

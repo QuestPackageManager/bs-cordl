@@ -155,6 +155,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PosesRecordingSaveData_PoseSaveData, ___posX) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PosesRecordingSaveData_PoseSaveData, ___posY) == 0x14, "Offset mismatch!");
@@ -171,6 +172,7 @@ static_assert(offsetof(::GlobalNamespace::PosesRecordingSaveData_PoseSaveData, _
 
 static_assert(sizeof(::GlobalNamespace::PosesRecordingSaveData_PoseSaveData) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies PosesRecordingSaveData::PoseSaveData, System.Object
 namespace GlobalNamespace {
@@ -228,12 +230,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PosesRecordingSaveData_TransformsSaveKeyframe, ___poses) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PosesRecordingSaveData_TransformsSaveKeyframe, ___time) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PosesRecordingSaveData_TransformsSaveKeyframe) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -327,6 +331,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PosesRecordingSaveData_ExternalCameraCalibrationSaveData, ___fieldOfVision) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PosesRecordingSaveData_ExternalCameraCalibrationSaveData, ___nearClip) == 0x14, "Offset mismatch!");
@@ -339,6 +344,7 @@ static_assert(offsetof(::GlobalNamespace::PosesRecordingSaveData_ExternalCameraC
 
 static_assert(sizeof(::GlobalNamespace::PosesRecordingSaveData_ExternalCameraCalibrationSaveData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies PosesRecordingSaveData::TransformsSaveKeyframe, System.Object
 namespace GlobalNamespace {
@@ -417,6 +423,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PosesRecordingSaveData, ___objectIds) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PosesRecordingSaveData, ___keyframes) == 0x18, "Offset mismatch!");
@@ -425,4 +432,5 @@ static_assert(offsetof(::GlobalNamespace::PosesRecordingSaveData, ___externalCam
 
 static_assert(sizeof(::GlobalNamespace::PosesRecordingSaveData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

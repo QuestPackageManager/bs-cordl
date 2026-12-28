@@ -549,6 +549,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::Interactions::HTCViveControllerProfile_ViveController, ____select_k__BackingField) == 0x1a8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::Interactions::HTCViveControllerProfile_ViveController, ____grip_k__BackingField) == 0x1b0, "Offset mismatch!");
@@ -587,6 +588,7 @@ static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::Interactions::HTCViv
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::Interactions::HTCViveControllerProfile_ViveController) == 0x238, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features::Interactions
 // Dependencies UnityEngine.XR.OpenXR.Features.OpenXRInteractionFeature
 namespace UnityEngine::XR::OpenXR::Features::Interactions {
@@ -676,6 +678,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::Interactions::HTCViveControllerProfile) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features::Interactions

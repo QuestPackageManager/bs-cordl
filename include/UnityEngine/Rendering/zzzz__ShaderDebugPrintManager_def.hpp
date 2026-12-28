@@ -86,8 +86,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::ShaderDebugPrintManager_Profiling) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -183,10 +185,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ShaderDebugPrintManager_DebugValueType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::ShaderDebugPrintManager_DebugValueType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -384,6 +388,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ShaderDebugPrintManager, ___m_OutputBuffers) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ShaderDebugPrintManager, ___m_ReadbackRequests) == 0x18, "Offset mismatch!");
@@ -400,4 +405,5 @@ static_assert(offsetof(::UnityEngine::Rendering::ShaderDebugPrintManager, ___m_O
 
 static_assert(sizeof(::UnityEngine::Rendering::ShaderDebugPrintManager) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

@@ -109,10 +109,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AudioManager_AudioFadeType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::AudioManager_AudioFadeType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies AudioManager::AudioFadeType, System.Object
@@ -286,6 +288,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AudioManager__FadeMainVolume_d__46, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AudioManager__FadeMainVolume_d__46, _____2__current) == 0x18, "Offset mismatch!");
@@ -304,6 +307,7 @@ static_assert(offsetof(::GlobalNamespace::AudioManager__FadeMainVolume_d__46, __
 
 static_assert(sizeof(::GlobalNamespace::AudioManager__FadeMainVolume_d__46) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -614,6 +618,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AudioManager, ____audioManagerConfig) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AudioManager, ____coroutineStarter) == 0x18, "Offset mismatch!");
@@ -644,4 +649,5 @@ static_assert(offsetof(::GlobalNamespace::AudioManager, ____sfxEnabled) == 0x58,
 
 static_assert(sizeof(::GlobalNamespace::AudioManager) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

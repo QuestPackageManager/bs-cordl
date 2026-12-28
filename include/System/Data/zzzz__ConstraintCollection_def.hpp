@@ -247,6 +247,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::ConstraintCollection, ____table) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::ConstraintCollection, ____list) == 0x18, "Offset mismatch!");
@@ -261,4 +262,5 @@ static_assert(offsetof(::System::Data::ConstraintCollection, ____fLoadForeignKey
 
 static_assert(sizeof(::System::Data::ConstraintCollection) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data

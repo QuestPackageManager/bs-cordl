@@ -109,6 +109,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GraphAPIClient_PostOptions, MaxRetries) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GraphAPIClient_PostOptions, MinWaitTimeForRetryMs) == 0x4, "Offset mismatch!");
@@ -117,6 +118,7 @@ static_assert(offsetof(::GlobalNamespace::GraphAPIClient_PostOptions, WithExpone
 
 static_assert(sizeof(::GlobalNamespace::GraphAPIClient_PostOptions) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies GraphAPIClient::PostOptions, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter,
@@ -399,6 +401,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GraphAPIClient, ____graphUrl) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GraphAPIClient, ____graphAccessToken) == 0x18, "Offset mismatch!");
@@ -409,4 +412,5 @@ static_assert(offsetof(::GlobalNamespace::GraphAPIClient, ____configureRequestHe
 
 static_assert(sizeof(::GlobalNamespace::GraphAPIClient) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

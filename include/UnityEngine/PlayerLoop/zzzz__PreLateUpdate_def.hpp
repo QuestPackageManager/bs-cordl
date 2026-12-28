@@ -158,8 +158,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::PreLateUpdate_Physics2DLateUpdate) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop
 // [RequiredByNativeCode]
 // Dependencies
@@ -187,8 +189,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::PreLateUpdate_PhysicsLateUpdate) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop
 // [RequiredByNativeCode]
 // Dependencies
@@ -216,8 +220,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::PreLateUpdate_AIUpdatePostScript) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop
 // [RequiredByNativeCode]
 // Dependencies
@@ -245,8 +251,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::PreLateUpdate_DirectorUpdateAnimationBegin) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop
 // [RequiredByNativeCode]
 // Dependencies
@@ -274,8 +282,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::PreLateUpdate_LegacyAnimationUpdate) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop
 // [RequiredByNativeCode]
 // Dependencies
@@ -303,8 +313,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::PreLateUpdate_DirectorUpdateAnimationEnd) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop
 // [RequiredByNativeCode]
 // Dependencies
@@ -332,8 +344,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::PreLateUpdate_DirectorDeferredEvaluate) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop
 // [RequiredByNativeCode]
 // Dependencies
@@ -361,8 +375,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::PreLateUpdate_AccessibilityUpdate) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop
 // [RequiredByNativeCode]
 // Dependencies
@@ -390,8 +406,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::PreLateUpdate_UIElementsUpdatePanels) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop
 // [RequiredByNativeCode]
 // Dependencies
@@ -419,8 +437,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::PreLateUpdate_UpdateNetworkManager) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop
 // [RequiredByNativeCode]
 // Dependencies
@@ -448,8 +468,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::PreLateUpdate_UpdateMasterServerInterface) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop
 // [RequiredByNativeCode]
 // Dependencies
@@ -477,8 +499,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::PreLateUpdate_EndGraphicsJobsAfterScriptUpdate) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop
 // [RequiredByNativeCode]
 // Dependencies
@@ -506,8 +530,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::PreLateUpdate_ParticleSystemBeginUpdateAll) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop
 // [RequiredByNativeCode]
 // Dependencies
@@ -535,8 +561,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::PreLateUpdate_ScriptRunBehaviourLateUpdate) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop
 // [RequiredByNativeCode]
 // Dependencies
@@ -564,8 +592,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::PreLateUpdate_ConstraintManagerUpdate) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop
 // [RequiredByNativeCode]
 // [MovedFrom("UnityEngine.Experimental.PlayerLoop")]
@@ -624,6 +654,8 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::PreLateUpdate) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop

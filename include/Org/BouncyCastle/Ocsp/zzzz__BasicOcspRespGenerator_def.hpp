@@ -181,6 +181,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Ocsp::BasicOcspRespGenerator_ResponseObject, ___certId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Ocsp::BasicOcspRespGenerator_ResponseObject, ___certStatus) == 0x18, "Offset mismatch!");
@@ -193,6 +194,7 @@ static_assert(offsetof(::Org::BouncyCastle::Ocsp::BasicOcspRespGenerator_Respons
 
 static_assert(sizeof(::Org::BouncyCastle::Ocsp::BasicOcspRespGenerator_ResponseObject) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Ocsp
 // Dependencies System.Object
 namespace Org::BouncyCastle::Ocsp {
@@ -309,6 +311,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Ocsp::BasicOcspRespGenerator, ___list) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Ocsp::BasicOcspRespGenerator, ___responseExtensions) == 0x18, "Offset mismatch!");
@@ -317,4 +320,5 @@ static_assert(offsetof(::Org::BouncyCastle::Ocsp::BasicOcspRespGenerator, ___res
 
 static_assert(sizeof(::Org::BouncyCastle::Ocsp::BasicOcspRespGenerator) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Ocsp

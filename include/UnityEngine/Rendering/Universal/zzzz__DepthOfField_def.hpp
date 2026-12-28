@@ -220,6 +220,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DepthOfField, ___mode) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DepthOfField, ___gaussianStart) == 0x40, "Offset mismatch!");
@@ -244,4 +245,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::DepthOfField, ___bla
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::DepthOfField) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

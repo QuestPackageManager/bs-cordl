@@ -121,6 +121,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::ClickDetector_ButtonClickStatus, ___m_Target) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::ClickDetector_ButtonClickStatus, ___m_PointerDownPosition) == 0x18, "Offset mismatch!");
@@ -131,6 +132,7 @@ static_assert(offsetof(::UnityEngine::UIElements::ClickDetector_ButtonClickStatu
 
 static_assert(sizeof(::UnityEngine::UIElements::ClickDetector_ButtonClickStatus) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object, UnityEngine.UIElements.PointerEventBase`1<T>
 namespace UnityEngine::UIElements {
@@ -214,8 +216,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::ClickDetector, ___m_ClickStatus) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::ClickDetector) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

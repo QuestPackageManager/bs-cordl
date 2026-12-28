@@ -237,6 +237,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatAvatarEditorFlowCoordinator, ____avatarTweenController) == 0xd0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatAvatarEditorFlowCoordinator, ____avatarContainerGameObject) == 0xd8, "Offset mismatch!");
@@ -257,4 +258,5 @@ static_assert(offsetof(::GlobalNamespace::BeatAvatarEditorFlowCoordinator, ____o
 
 static_assert(sizeof(::GlobalNamespace::BeatAvatarEditorFlowCoordinator) == 0x120, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

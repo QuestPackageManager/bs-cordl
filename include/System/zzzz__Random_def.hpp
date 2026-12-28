@@ -132,6 +132,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Random, ____inext) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Random, ____inextp) == 0x14, "Offset mismatch!");
@@ -140,4 +141,5 @@ static_assert(offsetof(::System::Random, ____seedArray) == 0x18, "Offset mismatc
 
 static_assert(sizeof(::System::Random) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

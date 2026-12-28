@@ -158,8 +158,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::GPUPrefixSum_ShaderDefs) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [GenerateHLSL((UnityEngine.Rendering.PackingRules)0, true, false, false, 1, false, false, false, -1,
 // ".\\Library\\PackageCache\\com.unity.render-pipelines.core@c3bbbae46ff1\\Runtime\\Utilities\\GPUPrefixSum\\GPUPrefixSum.Data.cs")] Dependencies
@@ -195,6 +197,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUPrefixSum_LevelOffsets, count) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GPUPrefixSum_LevelOffsets, offset) == 0x4, "Offset mismatch!");
@@ -203,6 +206,7 @@ static_assert(offsetof(::UnityEngine::Rendering::GPUPrefixSum_LevelOffsets, pare
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUPrefixSum_LevelOffsets) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.RenderGraphModule.BufferHandle
 namespace UnityEngine::Rendering {
@@ -282,6 +286,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUPrefixSum_RenderGraphResources, alignedElementCount) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GPUPrefixSum_RenderGraphResources, maxBufferCount) == 0x4, "Offset mismatch!");
@@ -300,6 +305,7 @@ static_assert(offsetof(::UnityEngine::Rendering::GPUPrefixSum_RenderGraphResourc
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUPrefixSum_RenderGraphResources) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -382,6 +388,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUPrefixSum_SupportResources, ownsResources) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GPUPrefixSum_SupportResources, alignedElementCount) == 0x4, "Offset mismatch!");
@@ -402,6 +409,7 @@ static_assert(offsetof(::UnityEngine::Rendering::GPUPrefixSum_SupportResources, 
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUPrefixSum_SupportResources) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.GPUPrefixSum::SupportResources
 namespace UnityEngine::Rendering {
@@ -440,6 +448,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUPrefixSum_DirectArgs, exclusive) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GPUPrefixSum_DirectArgs, inputCount) == 0x4, "Offset mismatch!");
@@ -450,6 +459,7 @@ static_assert(offsetof(::UnityEngine::Rendering::GPUPrefixSum_DirectArgs, suppor
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUPrefixSum_DirectArgs) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.GPUPrefixSum::SupportResources
 namespace UnityEngine::Rendering {
@@ -493,6 +503,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUPrefixSum_IndirectDirectArgs, exclusive) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GPUPrefixSum_IndirectDirectArgs, inputCountBufferByteOffset) == 0x4, "Offset mismatch!");
@@ -505,6 +516,7 @@ static_assert(offsetof(::UnityEngine::Rendering::GPUPrefixSum_IndirectDirectArgs
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUPrefixSum_IndirectDirectArgs) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -563,6 +575,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUPrefixSum_SystemResources, computeAsset) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GPUPrefixSum_SystemResources, kernelCalculateLevelDispatchArgsFromConst) == 0x8, "Offset mismatch!");
@@ -581,6 +594,7 @@ static_assert(offsetof(::UnityEngine::Rendering::GPUPrefixSum_SystemResources, k
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUPrefixSum_SystemResources) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -672,8 +686,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::GPUPrefixSum_ShaderIDs) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.GPUPrefixSum::SystemResources
 namespace UnityEngine::Rendering {
@@ -739,8 +755,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUPrefixSum, resources) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUPrefixSum) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

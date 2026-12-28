@@ -68,6 +68,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Spacing, left) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Spacing, top) == 0x4, "Offset mismatch!");
@@ -78,4 +79,5 @@ static_assert(offsetof(::UnityEngine::UIElements::Spacing, bottom) == 0xc, "Offs
 
 static_assert(sizeof(::UnityEngine::UIElements::Spacing) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

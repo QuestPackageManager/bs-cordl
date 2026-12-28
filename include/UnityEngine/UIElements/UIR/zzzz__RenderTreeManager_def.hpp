@@ -221,12 +221,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::RenderTreeManager_ElementInsertionData, element) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::RenderTreeManager_ElementInsertionData, canceled) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::RenderTreeManager_ElementInsertionData) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies
 namespace UnityEngine::UIElements::UIR {
@@ -278,10 +280,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::VisualChangesProcessor_RenderTreeManager_VisualsProcessingType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::VisualChangesProcessor_RenderTreeManager_VisualsProcessingType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies UnityEngine.UIElements.UIR.RenderTreeManager::VisualChangesProcessor::VisualsProcessingType
 namespace UnityEngine::UIElements::UIR {
@@ -319,6 +323,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::VisualChangesProcessor_RenderTreeManager_EntryProcessingInfo, renderData) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::VisualChangesProcessor_RenderTreeManager_EntryProcessingInfo, type) == 0x8, "Offset mismatch!");
@@ -327,6 +332,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::VisualChangesProcessor_Re
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::VisualChangesProcessor_RenderTreeManager_EntryProcessingInfo) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies System.Object, Unity.Profiling.ProfilerMarker
 namespace UnityEngine::UIElements::UIR {
@@ -518,6 +524,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::RenderTreeManager_VisualChangesProcessor, ___m_RenderTreeManager) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::RenderTreeManager_VisualChangesProcessor, ___m_MeshGenerationContext) == 0x18, "Offset mismatch!");
@@ -532,6 +539,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::RenderTreeManager_VisualC
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::RenderTreeManager_VisualChangesProcessor) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -623,8 +631,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::UIR::RenderTreeManager___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies System.Object, Unity.Profiling.ProfilerMarker, UnityEngine.UIElements.TextureSlotCount, UnityEngine.UIElements.UIR.ChainBuilderStats
 namespace UnityEngine::UIElements::UIR {
@@ -1464,6 +1474,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::RenderTreeManager, ___m_Compositor) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::RenderTreeManager, ___m_VisualChangesProcessor) == 0x18, "Offset mismatch!");
@@ -1538,4 +1549,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::RenderTreeManager, ____fo
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::RenderTreeManager) == 0x158, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

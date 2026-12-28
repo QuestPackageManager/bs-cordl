@@ -194,6 +194,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerConnectedPlayerBeatmapObjectManager_InitData, ___disappearingArrows) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerConnectedPlayerBeatmapObjectManager_InitData, ___ghostNotes) == 0x11, "Offset mismatch!");
@@ -206,6 +207,7 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerConnectedPlayerBeatmapObjec
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerConnectedPlayerBeatmapObjectManager_InitData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapObjectManager, System.Nullable`1<T>
 namespace GlobalNamespace {
@@ -421,6 +423,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerConnectedPlayerBeatmapObjectManager, ____firstBasicNoteTime) == 0x9c, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerConnectedPlayerBeatmapObjectManager, ____gameNotePoolContainer) == 0xa8, "Offset mismatch!");
@@ -441,4 +444,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerConnectedPlayerBeatmapObjec
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerConnectedPlayerBeatmapObjectManager) == 0xe8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

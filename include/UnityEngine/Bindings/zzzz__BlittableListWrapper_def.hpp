@@ -61,10 +61,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Bindings::BlittableListWrapper, arrayWrapper) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Bindings::BlittableListWrapper, listSize) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Bindings::BlittableListWrapper) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Bindings

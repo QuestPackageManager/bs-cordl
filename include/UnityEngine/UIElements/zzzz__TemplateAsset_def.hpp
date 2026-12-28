@@ -84,6 +84,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TemplateAsset_AttributeOverride, m_ElementName) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TemplateAsset_AttributeOverride, m_NamesPath) == 0x8, "Offset mismatch!");
@@ -94,6 +95,7 @@ static_assert(offsetof(::UnityEngine::UIElements::TemplateAsset_AttributeOverrid
 
 static_assert(sizeof(::UnityEngine::UIElements::TemplateAsset_AttributeOverride) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies
 namespace UnityEngine::UIElements {
@@ -131,6 +133,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TemplateAsset_UxmlSerializedDataOverride, m_ElementId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TemplateAsset_UxmlSerializedDataOverride, m_ElementIdsPath) == 0x8, "Offset mismatch!");
@@ -139,6 +142,7 @@ static_assert(offsetof(::UnityEngine::UIElements::TemplateAsset_UxmlSerializedDa
 
 static_assert(sizeof(::UnityEngine::UIElements::TemplateAsset_UxmlSerializedDataOverride) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule" })]
 // Dependencies UnityEngine.UIElements.VisualElementAsset
@@ -237,6 +241,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TemplateAsset, ___m_TemplateAlias) == 0x88, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TemplateAsset, ___m_AttributeOverrides) == 0x90, "Offset mismatch!");
@@ -245,4 +250,5 @@ static_assert(offsetof(::UnityEngine::UIElements::TemplateAsset, ___m_SlotUsages
 
 static_assert(sizeof(::UnityEngine::UIElements::TemplateAsset) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

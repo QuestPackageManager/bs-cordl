@@ -235,6 +235,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::VrsResources, ___conversionProfilingSampler) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::VrsResources, ___visualizationProfilingSampler) == 0x18, "Offset mismatch!");
@@ -259,4 +260,5 @@ static_assert(offsetof(::UnityEngine::Rendering::VrsResources, ___m_Visualizatio
 
 static_assert(sizeof(::UnityEngine::Rendering::VrsResources) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

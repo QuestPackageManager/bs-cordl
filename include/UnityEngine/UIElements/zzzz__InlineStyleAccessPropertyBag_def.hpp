@@ -1258,8 +1258,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_AlignContentProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.Align, UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleEnumProperty`1<TValue>
 namespace UnityEngine::UIElements {
@@ -1314,8 +1316,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_AlignItemsProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.Align, UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleEnumProperty`1<TValue>
 namespace UnityEngine::UIElements {
@@ -1370,8 +1374,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_AlignSelfProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleProperty`1<TStyleValue>, UnityEngine.UIElements.StyleRatio
 namespace UnityEngine::UIElements {
@@ -1405,8 +1411,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleRatioProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleRatioProperty
 namespace UnityEngine::UIElements {
@@ -1461,8 +1469,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_AspectRatioProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleProperty`1<TStyleValue>, UnityEngine.UIElements.StyleColor
 namespace UnityEngine::UIElements {
@@ -1496,8 +1506,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleColorProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleColorProperty
 namespace UnityEngine::UIElements {
@@ -1552,8 +1564,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BackgroundColorProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleProperty`1<TStyleValue>, UnityEngine.UIElements.StyleBackground
 namespace UnityEngine::UIElements {
@@ -1588,8 +1602,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleBackgroundProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleBackgroundProperty
 namespace UnityEngine::UIElements {
@@ -1644,8 +1660,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BackgroundImageProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleProperty`1<TStyleValue>, UnityEngine.UIElements.StyleBackgroundPosition
 namespace UnityEngine::UIElements {
@@ -1680,8 +1698,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleBackgroundPositionProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleBackgroundPositionProperty
 namespace UnityEngine::UIElements {
@@ -1736,8 +1756,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BackgroundPositionXProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleBackgroundPositionProperty
 namespace UnityEngine::UIElements {
@@ -1792,8 +1814,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BackgroundPositionYProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleProperty`1<TStyleValue>, UnityEngine.UIElements.StyleBackgroundRepeat
 namespace UnityEngine::UIElements {
@@ -1828,8 +1852,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleBackgroundRepeatProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleBackgroundRepeatProperty
 namespace UnityEngine::UIElements {
@@ -1884,8 +1910,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BackgroundRepeatProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleProperty`1<TStyleValue>, UnityEngine.UIElements.StyleBackgroundSize
 namespace UnityEngine::UIElements {
@@ -1920,8 +1948,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleBackgroundSizeProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleBackgroundSizeProperty
 namespace UnityEngine::UIElements {
@@ -1976,8 +2006,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BackgroundSizeProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleColorProperty
 namespace UnityEngine::UIElements {
@@ -2032,8 +2064,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderBottomColorProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleProperty`1<TStyleValue>, UnityEngine.UIElements.StyleLength
 namespace UnityEngine::UIElements {
@@ -2067,8 +2101,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleLengthProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -2123,8 +2159,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderBottomLeftRadiusProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -2179,8 +2217,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderBottomRightRadiusProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleProperty`1<TStyleValue>, UnityEngine.UIElements.StyleFloat
 namespace UnityEngine::UIElements {
@@ -2214,8 +2254,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleFloatProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleFloatProperty
 namespace UnityEngine::UIElements {
@@ -2270,8 +2312,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderBottomWidthProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleColorProperty
 namespace UnityEngine::UIElements {
@@ -2326,8 +2370,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderLeftColorProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleFloatProperty
 namespace UnityEngine::UIElements {
@@ -2382,8 +2428,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderLeftWidthProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleColorProperty
 namespace UnityEngine::UIElements {
@@ -2438,8 +2486,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderRightColorProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleFloatProperty
 namespace UnityEngine::UIElements {
@@ -2494,8 +2544,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderRightWidthProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleColorProperty
 namespace UnityEngine::UIElements {
@@ -2550,8 +2602,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderTopColorProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -2606,8 +2660,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderTopLeftRadiusProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -2662,8 +2718,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderTopRightRadiusProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleFloatProperty
 namespace UnityEngine::UIElements {
@@ -2718,8 +2776,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderTopWidthProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -2774,8 +2834,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BottomProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleColorProperty
 namespace UnityEngine::UIElements {
@@ -2830,8 +2892,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_ColorProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleProperty`1<TStyleValue>, UnityEngine.UIElements.StyleCursor
 namespace UnityEngine::UIElements {
@@ -2865,8 +2929,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleCursorProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleCursorProperty
 namespace UnityEngine::UIElements {
@@ -2921,8 +2987,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_CursorProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.DisplayStyle, UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleEnumProperty`1<TValue>
 namespace UnityEngine::UIElements {
@@ -2977,8 +3045,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_DisplayProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleProperty`1<TStyleValue>, UnityEngine.UIElements.StyleList`1<T>
 namespace UnityEngine::UIElements {
@@ -3069,8 +3139,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_FilterProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -3125,8 +3197,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_FlexBasisProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.FlexDirection, UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleEnumProperty`1<TValue>
 namespace UnityEngine::UIElements {
@@ -3182,8 +3256,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_FlexDirectionProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleFloatProperty
 namespace UnityEngine::UIElements {
@@ -3238,8 +3314,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_FlexGrowProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleFloatProperty
 namespace UnityEngine::UIElements {
@@ -3294,8 +3372,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_FlexShrinkProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleEnumProperty`1<TValue>, UnityEngine.UIElements.Wrap
 namespace UnityEngine::UIElements {
@@ -3350,8 +3430,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_FlexWrapProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -3406,8 +3488,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_FontSizeProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -3462,8 +3546,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_HeightProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleEnumProperty`1<TValue>, UnityEngine.UIElements.Justify
 namespace UnityEngine::UIElements {
@@ -3518,8 +3604,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_JustifyContentProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -3574,8 +3662,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_LeftProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -3630,8 +3720,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_LetterSpacingProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -3686,8 +3778,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_MarginBottomProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -3742,8 +3836,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_MarginLeftProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -3798,8 +3894,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_MarginRightProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -3854,8 +3952,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_MarginTopProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -3910,8 +4010,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_MaxHeightProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -3966,8 +4068,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_MaxWidthProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -4022,8 +4126,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_MinHeightProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -4078,8 +4184,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_MinWidthProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleFloatProperty
 namespace UnityEngine::UIElements {
@@ -4134,8 +4242,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_OpacityProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleEnumProperty`1<TValue>, UnityEngine.UIElements.Overflow
 namespace UnityEngine::UIElements {
@@ -4190,8 +4300,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_OverflowProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -4246,8 +4358,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_PaddingBottomProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -4302,8 +4416,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_PaddingLeftProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -4358,8 +4474,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_PaddingRightProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -4414,8 +4532,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_PaddingTopProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleEnumProperty`1<TValue>, UnityEngine.UIElements.Position
 namespace UnityEngine::UIElements {
@@ -4470,8 +4590,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_PositionProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -4526,8 +4648,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_RightProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleProperty`1<TStyleValue>, UnityEngine.UIElements.StyleRotate
 namespace UnityEngine::UIElements {
@@ -4561,8 +4685,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleRotateProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleRotateProperty
 namespace UnityEngine::UIElements {
@@ -4617,8 +4743,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_RotateProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleProperty`1<TStyleValue>, UnityEngine.UIElements.StyleScale
 namespace UnityEngine::UIElements {
@@ -4652,8 +4780,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleScaleProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleScaleProperty
 namespace UnityEngine::UIElements {
@@ -4708,8 +4838,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_ScaleProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleEnumProperty`1<TValue>, UnityEngine.UIElements.TextOverflow
 namespace UnityEngine::UIElements {
@@ -4764,8 +4896,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_TextOverflowProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleProperty`1<TStyleValue>, UnityEngine.UIElements.StyleTextShadow
 namespace UnityEngine::UIElements {
@@ -4800,8 +4934,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleTextShadowProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleTextShadowProperty
 namespace UnityEngine::UIElements {
@@ -4856,8 +4992,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_TextShadowProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -4912,8 +5050,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_TopProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleProperty`1<TStyleValue>, UnityEngine.UIElements.StyleTransformOrigin
 namespace UnityEngine::UIElements {
@@ -4948,8 +5088,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleTransformOriginProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleTransformOriginProperty
 namespace UnityEngine::UIElements {
@@ -5004,8 +5146,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_TransformOriginProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleListProperty`1<T>, UnityEngine.UIElements.TimeValue
 namespace UnityEngine::UIElements {
@@ -5060,8 +5204,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_TransitionDelayProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleListProperty`1<T>, UnityEngine.UIElements.TimeValue
 namespace UnityEngine::UIElements {
@@ -5117,8 +5263,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_TransitionDurationProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleListProperty`1<T>, UnityEngine.UIElements.StylePropertyName
 namespace UnityEngine::UIElements {
@@ -5174,8 +5322,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_TransitionPropertyProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.EasingFunction, UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleListProperty`1<T>
 namespace UnityEngine::UIElements {
@@ -5231,8 +5381,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_TransitionTimingFunctionProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleProperty`1<TStyleValue>, UnityEngine.UIElements.StyleTranslate
 namespace UnityEngine::UIElements {
@@ -5267,8 +5419,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleTranslateProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleTranslateProperty
 namespace UnityEngine::UIElements {
@@ -5323,8 +5477,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_TranslateProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleColorProperty
 namespace UnityEngine::UIElements {
@@ -5379,8 +5535,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityBackgroundImageTintColorProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.EditorTextRenderingMode, UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleEnumProperty`1<TValue>
 namespace UnityEngine::UIElements {
@@ -5436,8 +5594,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityEditorTextRenderingModeProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleProperty`1<TStyleValue>, UnityEngine.UIElements.StyleFont
 namespace UnityEngine::UIElements {
@@ -5471,8 +5631,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleFontProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleFontProperty
 namespace UnityEngine::UIElements {
@@ -5527,8 +5689,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityFontProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleProperty`1<TStyleValue>, UnityEngine.UIElements.StyleFontDefinition
 namespace UnityEngine::UIElements {
@@ -5563,8 +5727,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleFontDefinitionProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleFontDefinitionProperty
 namespace UnityEngine::UIElements {
@@ -5619,8 +5785,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityFontDefinitionProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.FontStyle, UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleEnumProperty`1<TValue>
 namespace UnityEngine::UIElements {
@@ -5675,8 +5843,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityFontStyleAndWeightProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleProperty`1<TStyleValue>, UnityEngine.UIElements.StyleMaterialDefinition
 namespace UnityEngine::UIElements {
@@ -5711,8 +5881,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleMaterialDefinitionProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleMaterialDefinitionProperty
 namespace UnityEngine::UIElements {
@@ -5767,8 +5939,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityMaterialProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleEnumProperty`1<TValue>, UnityEngine.UIElements.OverflowClipBox
 namespace UnityEngine::UIElements {
@@ -5824,8 +5998,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityOverflowClipBoxProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -5880,8 +6056,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityParagraphSpacingProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleProperty`1<TStyleValue>, UnityEngine.UIElements.StyleInt
 namespace UnityEngine::UIElements {
@@ -5915,8 +6093,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleIntProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleIntProperty
 namespace UnityEngine::UIElements {
@@ -5971,8 +6151,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnitySliceBottomProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleIntProperty
 namespace UnityEngine::UIElements {
@@ -6027,8 +6209,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnitySliceLeftProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleIntProperty
 namespace UnityEngine::UIElements {
@@ -6083,8 +6267,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnitySliceRightProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleFloatProperty
 namespace UnityEngine::UIElements {
@@ -6139,8 +6325,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnitySliceScaleProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleIntProperty
 namespace UnityEngine::UIElements {
@@ -6195,8 +6383,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnitySliceTopProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleEnumProperty`1<TValue>, UnityEngine.UIElements.SliceType
 namespace UnityEngine::UIElements {
@@ -6251,8 +6441,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnitySliceTypeProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.TextAnchor, UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleEnumProperty`1<TValue>
 namespace UnityEngine::UIElements {
@@ -6307,8 +6499,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityTextAlignProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleProperty`1<TStyleValue>, UnityEngine.UIElements.StyleTextAutoSize
 namespace UnityEngine::UIElements {
@@ -6343,8 +6537,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleTextAutoSizeProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleTextAutoSizeProperty
 namespace UnityEngine::UIElements {
@@ -6399,8 +6595,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityTextAutoSizeProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.TextGeneratorType, UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleEnumProperty`1<TValue>
 namespace UnityEngine::UIElements {
@@ -6455,8 +6653,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityTextGeneratorProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleColorProperty
 namespace UnityEngine::UIElements {
@@ -6511,8 +6711,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityTextOutlineColorProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleFloatProperty
 namespace UnityEngine::UIElements {
@@ -6567,8 +6769,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityTextOutlineWidthProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleEnumProperty`1<TValue>, UnityEngine.UIElements.TextOverflowPosition
 namespace UnityEngine::UIElements {
@@ -6624,8 +6828,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityTextOverflowPositionProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleEnumProperty`1<TValue>, UnityEngine.UIElements.Visibility
 namespace UnityEngine::UIElements {
@@ -6680,8 +6886,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_VisibilityProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleEnumProperty`1<TValue>, UnityEngine.UIElements.WhiteSpace
 namespace UnityEngine::UIElements {
@@ -6736,8 +6944,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_WhiteSpaceProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -6792,8 +7002,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_WidthProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.InlineStyleAccessPropertyBag::InlineStyleLengthProperty
 namespace UnityEngine::UIElements {
@@ -6848,8 +7060,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag_WordSpacingProperty) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies
 namespace UnityEngine::UIElements {
@@ -7194,10 +7408,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag, ___m_PropertiesList) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag, ___m_PropertiesHash) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccessPropertyBag) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

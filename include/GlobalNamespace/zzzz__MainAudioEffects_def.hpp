@@ -105,6 +105,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MainAudioEffects, ____audioLowPassFilter) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MainAudioEffects, ____smooth) == 0x28, "Offset mismatch!");
@@ -113,4 +114,5 @@ static_assert(offsetof(::GlobalNamespace::MainAudioEffects, ____targetFrequency)
 
 static_assert(sizeof(::GlobalNamespace::MainAudioEffects) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

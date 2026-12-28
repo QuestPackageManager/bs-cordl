@@ -200,12 +200,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::PlayerInput_ActionEvent, ___m_ActionId) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::PlayerInput_ActionEvent, ___m_ActionName) == 0x38, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::PlayerInput_ActionEvent) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.Events.UnityEvent`1<T0>
 namespace UnityEngine::InputSystem {
@@ -239,8 +241,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::PlayerInput_DeviceLostEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.Events.UnityEvent`1<T0>
 namespace UnityEngine::InputSystem {
@@ -274,8 +278,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::PlayerInput_DeviceRegainedEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.Events.UnityEvent`1<T0>
 namespace UnityEngine::InputSystem {
@@ -309,8 +315,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::PlayerInput_ControlsChangedEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // [AddComponentMenu("Input/Player Input")]
 // [DisallowMultipleComponent]
@@ -1134,6 +1142,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::PlayerInput, ___m_AllMapsHashCode) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::PlayerInput, ___m_Actions) == 0x28, "Offset mismatch!");
@@ -1198,4 +1207,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::PlayerInput, ___m_OnDeviceCha
 
 static_assert(sizeof(::UnityEngine::InputSystem::PlayerInput) == 0x220, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem

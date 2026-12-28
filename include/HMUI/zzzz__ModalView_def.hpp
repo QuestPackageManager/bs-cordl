@@ -113,12 +113,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ModalView___c__DisplayClass18_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ModalView___c__DisplayClass18_0, ___finishedCallback) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::ModalView___c__DisplayClass18_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -180,12 +182,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ModalView___c__DisplayClass22_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ModalView___c__DisplayClass22_0, ___prevAnimateParentCanvas) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::ModalView___c__DisplayClass22_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies HMUI.ModalViewBase
 namespace HMUI {
@@ -401,6 +405,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ModalView, ____presentPanelAnimations) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ModalView, ____dismissPanelAnimation) == 0x28, "Offset mismatch!");
@@ -425,4 +430,5 @@ static_assert(offsetof(::HMUI::ModalView, ____blockerGO) == 0x68, "Offset mismat
 
 static_assert(sizeof(::HMUI::ModalView) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

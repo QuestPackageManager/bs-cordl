@@ -155,6 +155,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapObjectSpawnController_InitData, ___beatsPerMinute) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapObjectSpawnController_InitData, ___noteLinesCount) == 0x14, "Offset mismatch!");
@@ -167,6 +168,7 @@ static_assert(offsetof(::GlobalNamespace::BeatmapObjectSpawnController_InitData,
 
 static_assert(sizeof(::GlobalNamespace::BeatmapObjectSpawnController_InitData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/BeatmapObjectSpawnController")]
 // Dependencies UnityEngine.MonoBehaviour
@@ -424,6 +426,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapObjectSpawnController, ____beatmapObjectSpawnMovementData) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapObjectSpawnController, ____beatmapCallbacksController) == 0x28, "Offset mismatch!");
@@ -452,4 +455,5 @@ static_assert(offsetof(::GlobalNamespace::BeatmapObjectSpawnController, ____slid
 
 static_assert(sizeof(::GlobalNamespace::BeatmapObjectSpawnController) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

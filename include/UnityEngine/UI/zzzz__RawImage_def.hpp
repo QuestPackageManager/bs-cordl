@@ -113,10 +113,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::RawImage, ___m_Texture) == 0xd8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::RawImage, ___m_UVRect) == 0xe0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UI::RawImage) == 0xf0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI

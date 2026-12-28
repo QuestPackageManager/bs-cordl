@@ -147,8 +147,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::SortColumnDescription_UxmlObjectFactory) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [Obsolete("UxmlObjectTraits<T> is deprecated and will be removed. Use UxmlElementAttribute instead.", false)]
 // Dependencies UnityEngine.UIElements.UxmlObjectTraits`1<T>
@@ -440,6 +442,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::SortColumnDescription, ___m_ColumnIndex) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::SortColumnDescription, ___m_ColumnName) == 0x18, "Offset mismatch!");
@@ -454,4 +457,5 @@ static_assert(offsetof(::UnityEngine::UIElements::SortColumnDescription, ___chan
 
 static_assert(sizeof(::UnityEngine::UIElements::SortColumnDescription) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

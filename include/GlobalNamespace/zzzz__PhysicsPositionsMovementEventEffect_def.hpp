@@ -319,6 +319,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PhysicsPositionsMovementEventEffect, ____event) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PhysicsPositionsMovementEventEffect, ____movementVector) == 0x24, "Offset mismatch!");
@@ -359,4 +360,5 @@ static_assert(offsetof(::GlobalNamespace::PhysicsPositionsMovementEventEffect, _
 
 static_assert(sizeof(::GlobalNamespace::PhysicsPositionsMovementEventEffect) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

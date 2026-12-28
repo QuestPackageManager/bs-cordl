@@ -110,6 +110,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Serialization::EnumMap_EnumMapMember, ____xmlName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Serialization::EnumMap_EnumMapMember, ____enumName) == 0x18, "Offset mismatch!");
@@ -118,6 +119,7 @@ static_assert(offsetof(::System::Xml::Serialization::EnumMap_EnumMapMember, ____
 
 static_assert(sizeof(::System::Xml::Serialization::EnumMap_EnumMapMember) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Serialization
 // Dependencies System.Xml.Serialization.EnumMap::EnumMapMember, System.Xml.Serialization.ObjectMap
 namespace System::Xml::Serialization {
@@ -239,6 +241,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Serialization::EnumMap, ____members) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Serialization::EnumMap, ____isFlags) == 0x18, "Offset mismatch!");
@@ -251,4 +254,5 @@ static_assert(offsetof(::System::Xml::Serialization::EnumMap, ____values) == 0x3
 
 static_assert(sizeof(::System::Xml::Serialization::EnumMap) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Serialization

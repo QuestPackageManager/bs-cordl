@@ -146,6 +146,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::SignalEmitter, ___m_Retroactive) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Timeline::SignalEmitter, ___m_EmitOnce) == 0x29, "Offset mismatch!");
@@ -154,4 +155,5 @@ static_assert(offsetof(::UnityEngine::Timeline::SignalEmitter, ___m_Asset) == 0x
 
 static_assert(sizeof(::UnityEngine::Timeline::SignalEmitter) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline

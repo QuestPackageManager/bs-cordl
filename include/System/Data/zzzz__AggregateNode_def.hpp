@@ -210,6 +210,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::AggregateNode, ____type) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::AggregateNode, ____aggregate) == 0x1c, "Offset mismatch!");
@@ -228,4 +229,5 @@ static_assert(offsetof(::System::Data::AggregateNode, ____relation) == 0x48, "Of
 
 static_assert(sizeof(::System::Data::AggregateNode) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data

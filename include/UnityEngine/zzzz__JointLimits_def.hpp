@@ -104,6 +104,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::JointLimits, m_Min) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::JointLimits, m_Max) == 0x4, "Offset mismatch!");
@@ -120,4 +121,5 @@ static_assert(offsetof(::UnityEngine::JointLimits, maxBounce) == 0x18, "Offset m
 
 static_assert(sizeof(::UnityEngine::JointLimits) == 0x1c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

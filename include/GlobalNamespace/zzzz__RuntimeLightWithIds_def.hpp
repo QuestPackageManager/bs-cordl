@@ -94,10 +94,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RuntimeLightWithIds_LightIntensitiesWithId, ____intensity) == 0x40, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::RuntimeLightWithIds_LightIntensitiesWithId) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ColorMixAndWeightingApproach, LightWithIds, RuntimeLightWithIds::LightIntensitiesWithId
 namespace GlobalNamespace {
@@ -217,6 +219,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RuntimeLightWithIds, ____lightIntensityData) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RuntimeLightWithIds, ____intensity) == 0x40, "Offset mismatch!");
@@ -229,4 +232,5 @@ static_assert(offsetof(::GlobalNamespace::RuntimeLightWithIds, ____mixType) == 0
 
 static_assert(sizeof(::GlobalNamespace::RuntimeLightWithIds) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

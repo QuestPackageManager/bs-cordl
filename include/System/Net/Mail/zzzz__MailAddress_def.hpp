@@ -144,6 +144,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Mail::MailAddress, ____displayNameEncoding) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Mail::MailAddress, ____displayName) == 0x18, "Offset mismatch!");
@@ -154,4 +155,5 @@ static_assert(offsetof(::System::Net::Mail::MailAddress, ____host) == 0x28, "Off
 
 static_assert(sizeof(::System::Net::Mail::MailAddress) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Mail

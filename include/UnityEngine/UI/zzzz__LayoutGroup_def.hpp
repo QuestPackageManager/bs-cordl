@@ -171,6 +171,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::LayoutGroup__DelayedSetDirty_d__57, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::LayoutGroup__DelayedSetDirty_d__57, _____2__current) == 0x18, "Offset mismatch!");
@@ -179,6 +180,7 @@ static_assert(offsetof(::UnityEngine::UI::LayoutGroup__DelayedSetDirty_d__57, __
 
 static_assert(sizeof(::UnityEngine::UI::LayoutGroup__DelayedSetDirty_d__57) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // [DisallowMultipleComponent]
 // [ExecuteAlways]
@@ -470,6 +472,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::LayoutGroup, ___m_Padding) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::LayoutGroup, ___m_ChildAlignment) == 0x28, "Offset mismatch!");
@@ -488,4 +491,5 @@ static_assert(offsetof(::UnityEngine::UI::LayoutGroup, ___m_RectChildren) == 0x5
 
 static_assert(sizeof(::UnityEngine::UI::LayoutGroup) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI

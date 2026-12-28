@@ -20,7 +20,7 @@ class CORDL_TYPE $BurstDirectCallInitializer : public ::System::Object {
 public:
   // Declarations
   /// [RuntimeInitializeOnLoadMethod((UnityEngine.RuntimeInitializeLoadType)2)]
-  /// @brief Method Initialize, addr 0x691e15c, size 0x294, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x6c95a50, size 0xf40, virtual false, abstract: false, final false
   static inline void Initialize();
 
 protected:
@@ -38,11 +38,13 @@ public:
   $BurstDirectCallInitializer($BurstDirectCallInitializer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16118 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18381 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::$BurstDirectCallInitializer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

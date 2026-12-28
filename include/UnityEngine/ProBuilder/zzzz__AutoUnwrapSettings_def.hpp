@@ -117,10 +117,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::AutoUnwrapSettings_Anchor, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ProBuilder::AutoUnwrapSettings_Anchor) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder
 // Dependencies
 namespace UnityEngine::ProBuilder {
@@ -176,10 +178,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::AutoUnwrapSettings_Fill, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ProBuilder::AutoUnwrapSettings_Fill) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder
 // Dependencies UnityEngine.ProBuilder.AutoUnwrapSettings::Anchor, UnityEngine.ProBuilder.AutoUnwrapSettings::Fill, UnityEngine.Vector2
 namespace UnityEngine::ProBuilder {
@@ -351,6 +355,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::AutoUnwrapSettings, m_UseWorldSpace) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::AutoUnwrapSettings, m_FlipU) == 0x1, "Offset mismatch!");
@@ -371,4 +376,5 @@ static_assert(offsetof(::UnityEngine::ProBuilder::AutoUnwrapSettings, m_Anchor) 
 
 static_assert(sizeof(::UnityEngine::ProBuilder::AutoUnwrapSettings) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder

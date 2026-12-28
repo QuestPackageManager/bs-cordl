@@ -134,6 +134,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::ConstraintStruct, ___constraint) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::ConstraintStruct, ___axisSelector) == 0x18, "Offset mismatch!");
@@ -148,4 +149,5 @@ static_assert(offsetof(::System::Xml::Schema::ConstraintStruct, ___tableDim) == 
 
 static_assert(sizeof(::System::Xml::Schema::ConstraintStruct) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema

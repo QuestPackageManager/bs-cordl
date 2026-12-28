@@ -81,8 +81,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::MirroredGameNoteController_Pool) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies MirroredNoteController`1<T>
 namespace GlobalNamespace {
@@ -207,6 +209,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MirroredGameNoteController, ____materialPropertyBlockController) == 0x50, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MirroredGameNoteController, ____colorManager) == 0x58, "Offset mismatch!");
@@ -215,4 +218,5 @@ static_assert(offsetof(::GlobalNamespace::MirroredGameNoteController, ___cubeNot
 
 static_assert(sizeof(::GlobalNamespace::MirroredGameNoteController) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

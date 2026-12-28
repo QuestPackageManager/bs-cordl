@@ -137,6 +137,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRGLTFAccessor_GLTFAccessor, Type) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRGLTFAccessor_GLTFAccessor, ComponentType) == 0x4, "Offset mismatch!");
@@ -155,6 +156,7 @@ static_assert(offsetof(::GlobalNamespace::OVRGLTFAccessor_GLTFAccessor, Max) == 
 
 static_assert(sizeof(::GlobalNamespace::OVRGLTFAccessor_GLTFAccessor) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -193,6 +195,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRGLTFAccessor_GLTFBufferView, BufferIndex) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRGLTFAccessor_GLTFBufferView, ByteOffset) == 0x4, "Offset mismatch!");
@@ -203,6 +206,7 @@ static_assert(offsetof(::GlobalNamespace::OVRGLTFAccessor_GLTFBufferView, ByteSt
 
 static_assert(sizeof(::GlobalNamespace::OVRGLTFAccessor_GLTFBufferView) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -230,10 +234,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRGLTFAccessor_GLTFBuffer, ByteLength) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRGLTFAccessor_GLTFBuffer) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRGLTFAccessor::GLTFAccessor, OVRGLTFAccessor::GLTFBuffer, OVRGLTFAccessor::GLTFBufferView, System.Object
 namespace GlobalNamespace {
@@ -491,6 +497,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRGLTFAccessor, ____accessors) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRGLTFAccessor, ____bufferViews) == 0x18, "Offset mismatch!");
@@ -517,4 +524,5 @@ static_assert(offsetof(::GlobalNamespace::OVRGLTFAccessor, ____requireStrideSeek
 
 static_assert(sizeof(::GlobalNamespace::OVRGLTFAccessor) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

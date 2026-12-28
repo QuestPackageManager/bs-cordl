@@ -102,8 +102,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::BoolMonitor_OVRControllerTest_BoolGenerator) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -229,6 +231,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRControllerTest_BoolMonitor, ___m_name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRControllerTest_BoolMonitor, ___m_generator) == 0x18, "Offset mismatch!");
@@ -245,6 +248,7 @@ static_assert(offsetof(::GlobalNamespace::OVRControllerTest_BoolMonitor, ___m_di
 
 static_assert(sizeof(::GlobalNamespace::OVRControllerTest_BoolMonitor) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -599,8 +603,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRControllerTest___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -694,6 +700,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRControllerTest, ___uiText) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRControllerTest, ___monitors) == 0x28, "Offset mismatch!");
@@ -702,4 +709,5 @@ static_assert(offsetof(::GlobalNamespace::OVRControllerTest, ___data) == 0x30, "
 
 static_assert(sizeof(::GlobalNamespace::OVRControllerTest) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

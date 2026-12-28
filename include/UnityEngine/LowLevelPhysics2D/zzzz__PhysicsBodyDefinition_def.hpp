@@ -135,6 +135,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsBodyDefinition, m_BodyType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsBodyDefinition, m_BodyConstraints) == 0x4, "Offset mismatch!");
@@ -171,4 +172,5 @@ static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsBodyDefinition, 
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::PhysicsBodyDefinition) == 0x44, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D

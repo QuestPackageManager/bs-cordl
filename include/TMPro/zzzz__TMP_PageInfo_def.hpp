@@ -54,6 +54,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_PageInfo, firstCharacterIndex) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_PageInfo, lastCharacterIndex) == 0x4, "Offset mismatch!");
@@ -66,4 +67,5 @@ static_assert(offsetof(::TMPro::TMP_PageInfo, descender) == 0x10, "Offset mismat
 
 static_assert(sizeof(::TMPro::TMP_PageInfo) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

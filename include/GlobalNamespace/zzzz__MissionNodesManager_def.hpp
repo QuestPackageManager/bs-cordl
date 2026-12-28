@@ -287,6 +287,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionNodesManager, ____rootMissionNode) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissionNodesManager, ____finalMissionNode) == 0x28, "Offset mismatch!");
@@ -307,4 +308,5 @@ static_assert(offsetof(::GlobalNamespace::MissionNodesManager, ____isInitialized
 
 static_assert(sizeof(::GlobalNamespace::MissionNodesManager) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

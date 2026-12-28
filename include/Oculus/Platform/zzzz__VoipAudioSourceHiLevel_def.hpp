@@ -94,12 +94,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Oculus::Platform::VoipAudioSourceHiLevel_FilterReadDelegate, ___parent) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Oculus::Platform::VoipAudioSourceHiLevel_FilterReadDelegate, ___scratchBuffer) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::Oculus::Platform::VoipAudioSourceHiLevel_FilterReadDelegate) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Platform
 // Dependencies UnityEngine.MonoBehaviour
 namespace Oculus::Platform {
@@ -223,6 +225,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Oculus::Platform::VoipAudioSourceHiLevel, ___initialPlaybackDelayMS) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Oculus::Platform::VoipAudioSourceHiLevel, ___audioSource) == 0x28, "Offset mismatch!");
@@ -233,4 +236,5 @@ static_assert(offsetof(::Oculus::Platform::VoipAudioSourceHiLevel, ___pcmSource)
 
 static_assert(sizeof(::Oculus::Platform::VoipAudioSourceHiLevel) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Platform

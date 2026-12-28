@@ -151,8 +151,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::Http::Headers::Parser_Token) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http::Headers
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -197,8 +199,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::Http::Headers::DateTime_Parser___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http::Headers
 // Dependencies System.Object
 namespace System::Net::Http::Headers {
@@ -239,8 +243,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::Http::Headers::Parser_DateTime) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http::Headers
 // Dependencies System.Object
 namespace System::Net::Http::Headers {
@@ -272,8 +278,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::Http::Headers::Parser_EmailAddress) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http::Headers
 // Dependencies System.Object
 namespace System::Net::Http::Headers {
@@ -305,8 +313,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::Http::Headers::Parser_Host) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http::Headers
 // Dependencies System.Object
 namespace System::Net::Http::Headers {
@@ -338,8 +348,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::Http::Headers::Parser_Int) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http::Headers
 // Dependencies System.Object
 namespace System::Net::Http::Headers {
@@ -371,8 +383,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::Http::Headers::Parser_Long) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http::Headers
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -417,8 +431,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::Http::Headers::MD5_Parser___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http::Headers
 // Dependencies System.Object
 namespace System::Net::Http::Headers {
@@ -459,8 +475,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::Http::Headers::Parser_MD5) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http::Headers
 // Dependencies System.Object
 namespace System::Net::Http::Headers {
@@ -492,8 +510,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::Http::Headers::Parser_TimeSpanSeconds) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http::Headers
 // Dependencies System.Object
 namespace System::Net::Http::Headers {
@@ -525,8 +545,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::Http::Headers::Parser_Uri) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http::Headers
 // Dependencies System.Object
 namespace System::Net::Http::Headers {
@@ -573,6 +595,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::Http::Headers::Parser) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http::Headers

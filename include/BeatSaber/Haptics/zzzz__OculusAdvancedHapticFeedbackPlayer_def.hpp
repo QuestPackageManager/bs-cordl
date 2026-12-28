@@ -123,6 +123,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Haptics::OculusAdvancedHapticFeedbackPlayer_HapticPlayerState, ___player) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Haptics::OculusAdvancedHapticFeedbackPlayer_HapticPlayerState, ___lastFrameTriggered) == 0x18, "Offset mismatch!");
@@ -131,6 +132,7 @@ static_assert(offsetof(::BeatSaber::Haptics::OculusAdvancedHapticFeedbackPlayer_
 
 static_assert(sizeof(::BeatSaber::Haptics::OculusAdvancedHapticFeedbackPlayer_HapticPlayerState) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Haptics
 // Dependencies System.Nullable`1<T>, System.Object
 namespace BeatSaber::Haptics {
@@ -284,6 +286,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Haptics::OculusAdvancedHapticFeedbackPlayer, ____vrPlatformHelper) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Haptics::OculusAdvancedHapticFeedbackPlayer, ____hapticPlayerStatesDictionary) == 0x18, "Offset mismatch!");
@@ -296,4 +299,5 @@ static_assert(offsetof(::BeatSaber::Haptics::OculusAdvancedHapticFeedbackPlayer,
 
 static_assert(sizeof(::BeatSaber::Haptics::OculusAdvancedHapticFeedbackPlayer) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Haptics

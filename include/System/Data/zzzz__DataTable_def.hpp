@@ -254,10 +254,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::DataTable_RowDiffIdUsageSection, _targetTable) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Data::DataTable_RowDiffIdUsageSection) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data
 // Dependencies
 namespace System::Data {
@@ -288,10 +290,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::DataTable_DSRowDiffIdUsageSection, _targetDS) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Data::DataTable_DSRowDiffIdUsageSection) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data
 // [DesignTimeVisible(false)]
 // [DefaultProperty("TableName")]
@@ -1952,6 +1956,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::DataTable, ____dataSet) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::DataTable, ____defaultView) == 0x28, "Offset mismatch!");
@@ -2098,4 +2103,5 @@ static_assert(offsetof(::System::Data::DataTable, ____objectID) == 0x220, "Offse
 
 static_assert(sizeof(::System::Data::DataTable) == 0x228, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data

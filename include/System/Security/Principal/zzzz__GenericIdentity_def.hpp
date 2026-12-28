@@ -109,10 +109,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Principal::GenericIdentity, ___m_name) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Principal::GenericIdentity, ___m_type) == 0x80, "Offset mismatch!");
 
 static_assert(sizeof(::System::Security::Principal::GenericIdentity) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Principal

@@ -184,6 +184,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::FileSystemInfo, ____fileStatus) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::FileSystemInfo, ___FullPath) == 0x90, "Offset mismatch!");
@@ -194,4 +195,5 @@ static_assert(offsetof(::System::IO::FileSystemInfo, ____name) == 0xa0, "Offset 
 
 static_assert(sizeof(::System::IO::FileSystemInfo) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO

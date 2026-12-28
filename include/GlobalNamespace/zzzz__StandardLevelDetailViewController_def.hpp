@@ -226,10 +226,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::StandardLevelDetailViewController_ContentType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::StandardLevelDetailViewController_ContentType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OpenProductStoreResult, System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>, System.Threading.CancellationToken
@@ -290,6 +292,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::StandardLevelDetailViewController___BuyPackButtonWasPressed_b__57_0_d, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::StandardLevelDetailViewController___BuyPackButtonWasPressed_b__57_0_d, __t__builder) == 0x8, "Offset mismatch!");
@@ -302,6 +305,7 @@ static_assert(offsetof(::GlobalNamespace::StandardLevelDetailViewController___Bu
 
 static_assert(sizeof(::GlobalNamespace::StandardLevelDetailViewController___BuyPackButtonWasPressed_b__57_0_d) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OpenProductStoreResult, System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>, System.Threading.CancellationToken
@@ -361,6 +365,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::StandardLevelDetailViewController___OpenLevelProductStore_b__59_0_d, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::StandardLevelDetailViewController___OpenLevelProductStore_b__59_0_d, __t__builder) == 0x8, "Offset mismatch!");
@@ -373,6 +378,7 @@ static_assert(offsetof(::GlobalNamespace::StandardLevelDetailViewController___Op
 
 static_assert(sizeof(::GlobalNamespace::StandardLevelDetailViewController___OpenLevelProductStore_b__59_0_d) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies IsPackBetterBuyThanLevelResult, System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -428,6 +434,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::StandardLevelDetailViewController___OpenLevelProductStoreOrShowBuyInfo_b__58_0_d, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::StandardLevelDetailViewController___OpenLevelProductStoreOrShowBuyInfo_b__58_0_d, __t__builder) == 0x8, "Offset mismatch!");
@@ -438,6 +445,7 @@ static_assert(offsetof(::GlobalNamespace::StandardLevelDetailViewController___Op
 
 static_assert(sizeof(::GlobalNamespace::StandardLevelDetailViewController___OpenLevelProductStoreOrShowBuyInfo_b__58_0_d) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies EntitlementStatus, System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>, System.Threading.CancellationToken
@@ -498,6 +506,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::StandardLevelDetailViewController___RefreshAvailabilityIfNeeded_b__60_0_d, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::StandardLevelDetailViewController___RefreshAvailabilityIfNeeded_b__60_0_d, __t__builder) == 0x8, "Offset mismatch!");
@@ -510,6 +519,7 @@ static_assert(offsetof(::GlobalNamespace::StandardLevelDetailViewController___Re
 
 static_assert(sizeof(::GlobalNamespace::StandardLevelDetailViewController___RefreshAvailabilityIfNeeded_b__60_0_d) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -583,6 +593,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::StandardLevelDetailViewController__ShowLoadingAndDoSomething_d__63, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::StandardLevelDetailViewController__ShowLoadingAndDoSomething_d__63, __t__builder) == 0x8, "Offset mismatch!");
@@ -601,6 +612,7 @@ static_assert(offsetof(::GlobalNamespace::StandardLevelDetailViewController__Sho
 
 static_assert(sizeof(::GlobalNamespace::StandardLevelDetailViewController__ShowLoadingAndDoSomething_d__63) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapDifficultyMask, EntitlementStatus, HMUI.ViewController
 namespace GlobalNamespace {
@@ -1176,6 +1188,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::StandardLevelDetailViewController, ____standardLevelDetailView) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::StandardLevelDetailViewController, ____standardLevelBuyView) == 0x80, "Offset mismatch!");
@@ -1232,4 +1245,5 @@ static_assert(offsetof(::GlobalNamespace::StandardLevelDetailViewController, ___
 
 static_assert(sizeof(::GlobalNamespace::StandardLevelDetailViewController) == 0x140, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

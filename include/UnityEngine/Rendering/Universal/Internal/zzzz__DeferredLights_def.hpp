@@ -443,8 +443,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::DeferredLights_ShaderConstants) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // Dependencies
 namespace UnityEngine::Rendering::Universal::Internal {
@@ -516,10 +518,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::DeferredLights_StencilDeferredPasses, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::DeferredLights_StencilDeferredPasses) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // Dependencies
 namespace UnityEngine::Rendering::Universal::Internal {
@@ -575,10 +579,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::DeferredLights_ClusterDeferredPasses, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::DeferredLights_ClusterDeferredPasses) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // Dependencies
 namespace UnityEngine::Rendering::Universal::Internal {
@@ -618,6 +624,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::DeferredLights_InitParams, stencilDeferredMaterial) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::DeferredLights_InitParams, clusterDeferredMaterial) == 0x8, "Offset mismatch!");
@@ -628,6 +635,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::DeferredLi
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::DeferredLights_InitParams) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // Dependencies System.Object, UnityEngine.Vector2Int
 namespace UnityEngine::Rendering::Universal::Internal {
@@ -709,6 +717,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::DeferredLights_SetupLightPassData, ___cameraData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::DeferredLights_SetupLightPassData, ___lightData) == 0x18, "Offset mismatch!");
@@ -719,6 +728,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::DeferredLi
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::DeferredLights_SetupLightPassData) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -776,8 +786,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::DeferredLights___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // Dependencies System.Object, Unity.Collections.NativeArray`1<T>, UnityEngine.Experimental.Rendering.GraphicsFormat, UnityEngine.Matrix4x4, UnityEngine.Rendering.RTHandle,
 // UnityEngine.Rendering.RenderGraphModule.TextureHandle, UnityEngine.Rendering.Universal.MixedLightingSetup, UnityEngine.Rendering.Universal.RenderingLayerUtils::MaskSize
@@ -1791,6 +1803,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::DeferredLights, ____RenderingLayerMaskSize_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::DeferredLights, ____UseDecalLayers_k__BackingField) == 0x14, "Offset mismatch!");
@@ -1865,4 +1878,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::DeferredLi
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::DeferredLights) == 0x108, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal

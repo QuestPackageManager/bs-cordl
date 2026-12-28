@@ -149,6 +149,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Asn1::Asn1Set_Asn1SetParserImpl, ___outer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Asn1::Asn1Set_Asn1SetParserImpl, ___max) == 0x18, "Offset mismatch!");
@@ -157,6 +158,7 @@ static_assert(offsetof(::Org::BouncyCastle::Asn1::Asn1Set_Asn1SetParserImpl, ___
 
 static_assert(sizeof(::Org::BouncyCastle::Asn1::Asn1Set_Asn1SetParserImpl) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Asn1
 // Dependencies System.Object
 namespace Org::BouncyCastle::Asn1 {
@@ -199,8 +201,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Org::BouncyCastle::Asn1::Asn1Set_DerComparer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Asn1
 // [DefaultMember("Item")]
 // Dependencies Org.BouncyCastle.Asn1.Asn1Encodable, Org.BouncyCastle.Asn1.Asn1Object
@@ -311,8 +315,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Asn1::Asn1Set, ___elements) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Asn1::Asn1Set) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Asn1

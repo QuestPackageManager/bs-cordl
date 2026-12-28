@@ -191,6 +191,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SaberSound, ____saberTop) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SaberSound, ____audioSource) == 0x28, "Offset mismatch!");
@@ -213,4 +214,5 @@ static_assert(offsetof(::GlobalNamespace::SaberSound, ____speed) == 0x5c, "Offse
 
 static_assert(sizeof(::GlobalNamespace::SaberSound) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

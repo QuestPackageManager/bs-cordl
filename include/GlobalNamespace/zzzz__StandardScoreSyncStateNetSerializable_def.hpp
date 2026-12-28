@@ -167,6 +167,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::StandardScoreSyncStateNetSerializable, ____state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::StandardScoreSyncStateNetSerializable, ____id_k__BackingField) == 0x24, "Offset mismatch!");
@@ -175,4 +176,5 @@ static_assert(offsetof(::GlobalNamespace::StandardScoreSyncStateNetSerializable,
 
 static_assert(sizeof(::GlobalNamespace::StandardScoreSyncStateNetSerializable) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

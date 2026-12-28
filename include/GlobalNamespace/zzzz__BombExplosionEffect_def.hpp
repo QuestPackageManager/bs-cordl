@@ -126,6 +126,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BombExplosionEffect, ____debrisPS) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BombExplosionEffect, ____explosionPS) == 0x28, "Offset mismatch!");
@@ -138,4 +139,5 @@ static_assert(offsetof(::GlobalNamespace::BombExplosionEffect, ____emitParams) =
 
 static_assert(sizeof(::GlobalNamespace::BombExplosionEffect) == 0xc8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

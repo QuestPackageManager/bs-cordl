@@ -180,10 +180,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ScrollView_ScrollType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::ScrollView_ScrollType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies
 namespace HMUI {
@@ -247,10 +249,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ScrollView_ScrollDirection, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::ScrollView_ScrollDirection) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies
 namespace HMUI {
@@ -302,10 +306,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ScrollView_ScrollViewDirection, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::ScrollView_ScrollViewDirection) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -367,8 +373,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::HMUI::ScrollView___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -418,10 +426,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ScrollView___c__DisplayClass66_0, ___threshold) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::ScrollView___c__DisplayClass66_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -471,10 +481,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ScrollView___c__DisplayClass67_0, ___threshold) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::ScrollView___c__DisplayClass67_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -524,10 +536,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ScrollView___c__DisplayClass72_0, ___threshold) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::ScrollView___c__DisplayClass72_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -577,10 +591,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ScrollView___c__DisplayClass72_1, ___threshold) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::ScrollView___c__DisplayClass72_1) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [RequireComponent(typeof(HMUI.EventSystemListener))]
 // Dependencies HMUI.ScrollView::ScrollDirection, HMUI.ScrollView::ScrollType, HMUI.ScrollView::ScrollViewDirection, UnityEngine.MonoBehaviour
@@ -1125,6 +1141,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ScrollView, ____viewport) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ScrollView, ____contentRectTransform) == 0x28, "Offset mismatch!");
@@ -1183,4 +1200,5 @@ static_assert(offsetof(::HMUI::ScrollView, ____joystickScrollStartTime) == 0xbc,
 
 static_assert(sizeof(::HMUI::ScrollView) == 0xc0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

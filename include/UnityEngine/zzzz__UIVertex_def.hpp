@@ -89,6 +89,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIVertex, position) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIVertex, normal) == 0xc, "Offset mismatch!");
@@ -107,4 +108,5 @@ static_assert(offsetof(::UnityEngine::UIVertex, uv3) == 0x5c, "Offset mismatch!"
 
 static_assert(sizeof(::UnityEngine::UIVertex) == 0x6c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

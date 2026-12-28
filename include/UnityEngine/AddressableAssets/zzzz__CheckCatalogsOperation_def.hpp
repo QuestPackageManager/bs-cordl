@@ -97,8 +97,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::AddressableAssets::CheckCatalogsOperation___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // Dependencies UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationBase`1<TObject>, UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle`1<TObject>
 namespace UnityEngine::AddressableAssets {
@@ -214,6 +216,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::CheckCatalogsOperation, ___m_Addressables) == 0x98, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::CheckCatalogsOperation, ___m_LocalHashes) == 0xa0, "Offset mismatch!");
@@ -224,4 +227,5 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::CheckCatalogsOperation,
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::CheckCatalogsOperation) == 0xc8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets

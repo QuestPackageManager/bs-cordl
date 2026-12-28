@@ -149,6 +149,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::QuoteInstruction_ExpressionQuoter, ____variables) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::QuoteInstruction_ExpressionQuoter, ____frame) == 0x18, "Offset mismatch!");
@@ -157,6 +158,7 @@ static_assert(offsetof(::System::Linq::Expressions::Interpreter::QuoteInstructio
 
 static_assert(sizeof(::System::Linq::Expressions::Interpreter::QuoteInstruction_ExpressionQuoter) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions::Interpreter
 // Dependencies System.Linq.Expressions.Interpreter.Instruction
 namespace System::Linq::Expressions::Interpreter {
@@ -237,10 +239,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::QuoteInstruction, ____operand) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::QuoteInstruction, ____hoistedVariables) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Linq::Expressions::Interpreter::QuoteInstruction) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions::Interpreter

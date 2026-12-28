@@ -83,10 +83,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::GenerateTestsForBurstCompatibilityAttribute_BurstCompatibleCompileTarget, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::GenerateTestsForBurstCompatibilityAttribute_BurstCompatibleCompileTarget) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [AttributeUsage((System.AttributeTargets)236, AllowMultiple = true)]
 // Dependencies System.Attribute, System.Type, Unity.Collections.GenerateTestsForBurstCompatibilityAttribute::BurstCompatibleCompileTarget
@@ -172,6 +174,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::GenerateTestsForBurstCompatibilityAttribute, ____GenericTypeArguments_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::GenerateTestsForBurstCompatibilityAttribute, ___RequiredUnityDefine) == 0x18, "Offset mismatch!");
@@ -180,4 +183,5 @@ static_assert(offsetof(::Unity::Collections::GenerateTestsForBurstCompatibilityA
 
 static_assert(sizeof(::Unity::Collections::GenerateTestsForBurstCompatibilityAttribute) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections

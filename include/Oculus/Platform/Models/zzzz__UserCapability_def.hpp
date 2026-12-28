@@ -96,6 +96,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Oculus::Platform::Models::UserCapability, ___Description) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Oculus::Platform::Models::UserCapability, ___IsEnabled) == 0x18, "Offset mismatch!");
@@ -106,4 +107,5 @@ static_assert(offsetof(::Oculus::Platform::Models::UserCapability, ___ReasonCode
 
 static_assert(sizeof(::Oculus::Platform::Models::UserCapability) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Platform::Models

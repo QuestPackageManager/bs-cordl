@@ -166,6 +166,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::PlayerNameTagSpawner__SpawnCoroutine_d__4, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::PlayerNameTagSpawner__SpawnCoroutine_d__4, _____2__current) == 0x18, "Offset mismatch!");
@@ -176,6 +177,7 @@ static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::PlayerNameTagSpawn
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::PlayerNameTagSpawner__SpawnCoroutine_d__4) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared
 // Dependencies UnityEngine.MonoBehaviour
 namespace Meta::XR::MultiplayerBlocks::Shared {
@@ -263,6 +265,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::PlayerNameTagSpawner, ___namePrefix) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::PlayerNameTagSpawner, ___namePostfix) == 0x28, "Offset mismatch!");
@@ -271,4 +274,5 @@ static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::PlayerNameTagSpawn
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::PlayerNameTagSpawner) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared

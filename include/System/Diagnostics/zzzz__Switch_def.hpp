@@ -218,6 +218,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Diagnostics::Switch, ___switchSettings) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Diagnostics::Switch, ___description) == 0x18, "Offset mismatch!");
@@ -238,4 +239,5 @@ static_assert(offsetof(::System::Diagnostics::Switch, ___m_intializedLock) == 0x
 
 static_assert(sizeof(::System::Diagnostics::Switch) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Diagnostics

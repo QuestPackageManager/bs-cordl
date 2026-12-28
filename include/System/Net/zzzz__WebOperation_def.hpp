@@ -133,6 +133,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebOperation__GetRequestStream_d__50, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::WebOperation__GetRequestStream_d__50, __t__builder) == 0x8, "Offset mismatch!");
@@ -143,6 +144,7 @@ static_assert(offsetof(::System::Net::WebOperation__GetRequestStream_d__50, __u_
 
 static_assert(sizeof(::System::Net::WebOperation__GetRequestStream_d__50) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -211,6 +213,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebOperation__Run_d__58, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::WebOperation__Run_d__58, __t__builder) == 0x8, "Offset mismatch!");
@@ -227,6 +230,7 @@ static_assert(offsetof(::System::Net::WebOperation__Run_d__58, __u__2) == 0x50, 
 
 static_assert(sizeof(::System::Net::WebOperation__Run_d__58) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Object
 namespace System::Net {
@@ -597,6 +601,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebOperation, ____Request_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::WebOperation, ____Connection_k__BackingField) == 0x18, "Offset mismatch!");
@@ -633,4 +638,5 @@ static_assert(offsetof(::System::Net::WebOperation, ___finished) == 0x8c, "Offse
 
 static_assert(sizeof(::System::Net::WebOperation) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

@@ -87,10 +87,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlDictionaryString_EmptyStringDictionary, ___empty) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlDictionaryString_EmptyStringDictionary) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Object
 namespace System::Xml {
@@ -208,6 +210,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlDictionaryString, ___dictionary) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlDictionaryString, ___value) == 0x18, "Offset mismatch!");
@@ -218,4 +221,5 @@ static_assert(offsetof(::System::Xml::XmlDictionaryString, ___buffer) == 0x28, "
 
 static_assert(sizeof(::System::Xml::XmlDictionaryString) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

@@ -108,6 +108,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::AttributeUsageAttribute, ____attributeTarget) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::AttributeUsageAttribute, ____allowMultiple) == 0x14, "Offset mismatch!");
@@ -116,4 +117,5 @@ static_assert(offsetof(::System::AttributeUsageAttribute, ____inherited) == 0x15
 
 static_assert(sizeof(::System::AttributeUsageAttribute) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

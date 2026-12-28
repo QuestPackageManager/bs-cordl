@@ -240,6 +240,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::InjectContext__get_AllObjectTypes_d__56, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::InjectContext__get_AllObjectTypes_d__56, _____2__current) == 0x18, "Offset mismatch!");
@@ -252,6 +253,7 @@ static_assert(offsetof(::Zenject::InjectContext__get_AllObjectTypes_d__56, _____
 
 static_assert(sizeof(::Zenject::InjectContext__get_AllObjectTypes_d__56) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -419,6 +421,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::InjectContext__get_ParentContexts_d__52, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::InjectContext__get_ParentContexts_d__52, _____2__current) == 0x18, "Offset mismatch!");
@@ -431,6 +434,7 @@ static_assert(offsetof(::Zenject::InjectContext__get_ParentContexts_d__52, _____
 
 static_assert(sizeof(::Zenject::InjectContext__get_ParentContexts_d__52) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -598,6 +602,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::InjectContext__get_ParentContextsAndSelf_d__54, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::InjectContext__get_ParentContextsAndSelf_d__54, _____2__current) == 0x18, "Offset mismatch!");
@@ -610,6 +615,7 @@ static_assert(offsetof(::Zenject::InjectContext__get_ParentContextsAndSelf_d__54
 
 static_assert(sizeof(::Zenject::InjectContext__get_ParentContextsAndSelf_d__54) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [NoReflectionBaking]
 // Dependencies System.Object, Zenject.BindingId, Zenject.InjectSources
@@ -920,6 +926,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::InjectContext, ____bindingId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::InjectContext, ____objectType) == 0x20, "Offset mismatch!");
@@ -942,4 +949,5 @@ static_assert(offsetof(::Zenject::InjectContext, ____container) == 0x58, "Offset
 
 static_assert(sizeof(::Zenject::InjectContext) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

@@ -282,10 +282,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager_NetworkMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LiteNetLibConnectionManager_NetworkMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -345,10 +347,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager_ConnectionState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LiteNetLibConnectionManager_ConnectionState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -485,6 +489,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager_LiteNetLibConnectionParamsBase, ___connectionRequestHandler) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager_LiteNetLibConnectionParamsBase, ___port) == 0x18, "Offset mismatch!");
@@ -503,6 +508,7 @@ static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager_LiteNetLib
 
 static_assert(sizeof(::GlobalNamespace::LiteNetLibConnectionManager_LiteNetLibConnectionParamsBase) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies LiteNetLibConnectionManager::LiteNetLibConnectionParamsBase
 namespace GlobalNamespace {
@@ -560,12 +566,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager_StartServerParams, ___userId) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager_StartServerParams, ___userName) == 0x38, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LiteNetLibConnectionManager_StartServerParams) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies LiteNetLibConnectionManager::LiteNetLibConnectionParamsBase
 namespace GlobalNamespace {
@@ -599,8 +607,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::LiteNetLibConnectionManager_StartClientParams) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies LiteNetLibConnectionManager::LiteNetLibConnectionParamsBase
 namespace GlobalNamespace {
@@ -706,6 +716,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager_ConnectToServerParams, ___userId) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager_ConnectToServerParams, ___userName) == 0x38, "Offset mismatch!");
@@ -720,6 +731,7 @@ static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager_ConnectToS
 
 static_assert(sizeof(::GlobalNamespace::LiteNetLibConnectionManager_ConnectToServerParams) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -842,6 +854,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager_NetPeerConnectionRequest, ____userId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager_NetPeerConnectionRequest, ____userName) == 0x18, "Offset mismatch!");
@@ -854,6 +867,7 @@ static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager_NetPeerCon
 
 static_assert(sizeof(::GlobalNamespace::LiteNetLibConnectionManager_NetPeerConnectionRequest) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -996,6 +1010,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager_NetPeerConnection, ____userId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager_NetPeerConnection, ____userName) == 0x18, "Offset mismatch!");
@@ -1008,6 +1023,7 @@ static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager_NetPeerCon
 
 static_assert(sizeof(::GlobalNamespace::LiteNetLibConnectionManager_NetPeerConnection) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1059,8 +1075,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::LiteNetLibConnectionManager___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter, System.Threading.CancellationToken
@@ -1119,6 +1137,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager__BackgroundDisconnectSentry_d__129, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager__BackgroundDisconnectSentry_d__129, __t__builder) == 0x8, "Offset mismatch!");
@@ -1131,6 +1150,7 @@ static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager__Backgroun
 
 static_assert(sizeof(::GlobalNamespace::LiteNetLibConnectionManager__BackgroundDisconnectSentry_d__129) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter, System.Threading.CancellationToken
@@ -1189,6 +1209,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager__BackgroundShutdownSentry_d__130, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager__BackgroundShutdownSentry_d__130, __t__builder) == 0x8, "Offset mismatch!");
@@ -1201,6 +1222,7 @@ static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager__Backgroun
 
 static_assert(sizeof(::GlobalNamespace::LiteNetLibConnectionManager__BackgroundShutdownSentry_d__130) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies IConnectionManager, LiteNetLibConnectionManager::ConnectionState, LiteNetLibConnectionManager::NetworkMode, System.Object
 namespace GlobalNamespace {
@@ -1967,6 +1989,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager, ____unconnectedPacketHeader) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager, ____netManager) == 0x18, "Offset mismatch!");
@@ -2027,4 +2050,5 @@ static_assert(offsetof(::GlobalNamespace::LiteNetLibConnectionManager, ___onStat
 
 static_assert(sizeof(::GlobalNamespace::LiteNetLibConnectionManager) == 0xe8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

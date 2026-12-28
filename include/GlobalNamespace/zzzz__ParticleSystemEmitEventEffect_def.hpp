@@ -216,6 +216,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ParticleSystemEmitEventEffect_ParticleSystemEmitBehavior, ____audioTimeSource) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ParticleSystemEmitEventEffect_ParticleSystemEmitBehavior, ____beatmapCallbacksController) == 0x18, "Offset mismatch!");
@@ -230,6 +231,7 @@ static_assert(offsetof(::GlobalNamespace::ParticleSystemEmitEventEffect_Particle
 
 static_assert(sizeof(::GlobalNamespace::ParticleSystemEmitEventEffect_ParticleSystemEmitBehavior) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ParticleSystemEmitEventEffect::ParticleSystemEmitBehavior
 namespace GlobalNamespace {
@@ -292,10 +294,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ParticleSystemEmitEventEffect_BeatmapEditorParticleSystemEmitBehavior, ____tickableManager) == 0x40, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ParticleSystemEmitEventEffect_BeatmapEditorParticleSystemEmitBehavior) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ParticleSystemEmitEventEffect::ParticleSystemEmitBehavior
 namespace GlobalNamespace {
@@ -372,12 +376,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ParticleSystemEmitEventEffect_GameplayParticleSystemEmitBehavior, ____pauseController) == 0x40, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ParticleSystemEmitEventEffect_GameplayParticleSystemEmitBehavior, ____songSpeedData) == 0x48, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ParticleSystemEmitEventEffect_GameplayParticleSystemEmitBehavior) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BasicBeatmapEventType, EnvironmentContext, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -503,6 +509,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ParticleSystemEmitEventEffect, ____beatmapEvent) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ParticleSystemEmitEventEffect, ____particleSystemParentTransform) == 0x28, "Offset mismatch!");
@@ -517,4 +524,5 @@ static_assert(offsetof(::GlobalNamespace::ParticleSystemEmitEventEffect, ____par
 
 static_assert(sizeof(::GlobalNamespace::ParticleSystemEmitEventEffect) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

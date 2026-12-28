@@ -68,8 +68,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Networking::DownloadHandlerTexture_BindingsMarshaller) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Networking
 // [NativeHeader("Modules/UnityWebRequestTexture/Public/DownloadHandlerTexture.h")]
 // Dependencies Unity.Collections.NativeArray`1<T>, UnityEngine.Networking.DownloadHandler
@@ -149,8 +151,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Networking::DownloadHandlerTexture, ___m_NativeData) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Networking::DownloadHandlerTexture) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Networking

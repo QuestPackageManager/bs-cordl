@@ -283,8 +283,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ProBuilder::MeshOperations::ElementSelection___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::MeshOperations
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -334,10 +336,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::MeshOperations::ElementSelection___c__DisplayClass25_0, ___face) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ProBuilder::MeshOperations::ElementSelection___c__DisplayClass25_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::MeshOperations
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -414,6 +418,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::MeshOperations::ElementSelection___c__DisplayClass27_0, ___common) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::MeshOperations::ElementSelection___c__DisplayClass27_0, _____9__1) == 0x18, "Offset mismatch!");
@@ -422,6 +427,7 @@ static_assert(offsetof(::UnityEngine::ProBuilder::MeshOperations::ElementSelecti
 
 static_assert(sizeof(::UnityEngine::ProBuilder::MeshOperations::ElementSelection___c__DisplayClass27_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::MeshOperations
 // [Extension]
 // Dependencies System.Object, UnityEngine.Vector3
@@ -566,6 +572,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ProBuilder::MeshOperations::ElementSelection) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::MeshOperations

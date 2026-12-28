@@ -104,10 +104,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Playables::FrameData_Flags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Playables::FrameData_Flags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Playables
 // Dependencies
 namespace UnityEngine::Playables {
@@ -159,10 +161,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Playables::FrameData_EvaluationType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Playables::FrameData_EvaluationType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Playables
 // Dependencies UnityEngine.Playables.FrameData::Flags, UnityEngine.Playables.PlayableOutput
 namespace UnityEngine::Playables {
@@ -267,6 +271,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Playables::FrameData, m_FrameID) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Playables::FrameData, m_DeltaTime) == 0x8, "Offset mismatch!");
@@ -287,4 +292,5 @@ static_assert(offsetof(::UnityEngine::Playables::FrameData, m_Output) == 0x30, "
 
 static_assert(sizeof(::UnityEngine::Playables::FrameData) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Playables

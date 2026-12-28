@@ -69,10 +69,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::GenericParameterDataContract_GenericParameterDataContractCriticalHelper, ___parameterPosition) == 0x48, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::Serialization::GenericParameterDataContract_GenericParameterDataContractCriticalHelper) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization
 // Dependencies System.Runtime.Serialization.DataContract
 namespace System::Runtime::Serialization {
@@ -126,8 +128,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::GenericParameterDataContract, ___helper) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::Serialization::GenericParameterDataContract) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization

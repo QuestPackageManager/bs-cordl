@@ -60,8 +60,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UI::CoroutineTween::FloatTween_FloatTweenCallback) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI::CoroutineTween
 // Dependencies
 namespace UnityEngine::UI::CoroutineTween {
@@ -158,6 +160,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::CoroutineTween::FloatTween, m_Target) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::CoroutineTween::FloatTween, m_StartValue) == 0x8, "Offset mismatch!");
@@ -170,4 +173,5 @@ static_assert(offsetof(::UnityEngine::UI::CoroutineTween::FloatTween, m_IgnoreTi
 
 static_assert(sizeof(::UnityEngine::UI::CoroutineTween::FloatTween) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI::CoroutineTween

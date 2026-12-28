@@ -115,6 +115,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::UpdateLODGroupTransformJob, lodGroupDataHash) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::UpdateLODGroupTransformJob, lodGroupIDs) == 0x10, "Offset mismatch!");
@@ -135,4 +136,5 @@ static_assert(offsetof(::UnityEngine::Rendering::UpdateLODGroupTransformJob, ato
 
 static_assert(sizeof(::UnityEngine::Rendering::UpdateLODGroupTransformJob) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

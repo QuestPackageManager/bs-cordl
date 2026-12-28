@@ -89,10 +89,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TerrainUtils::TerrainMap___c__DisplayClass3_0, ___groupID) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::TerrainUtils::TerrainMap___c__DisplayClass3_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TerrainUtils
 // Dependencies System.Object, UnityEngine.TerrainUtils.TerrainMapStatusCode, UnityEngine.Vector3
 namespace UnityEngine::TerrainUtils {
@@ -194,6 +196,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TerrainUtils::TerrainMap, ___m_patchSize) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TerrainUtils::TerrainMap, ___m_errorCode) == 0x1c, "Offset mismatch!");
@@ -202,4 +205,5 @@ static_assert(offsetof(::UnityEngine::TerrainUtils::TerrainMap, ___m_terrainTile
 
 static_assert(sizeof(::UnityEngine::TerrainUtils::TerrainMap) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TerrainUtils

@@ -135,6 +135,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::RegularExpressions::RegexMatchTimeoutException, ____Input_k__BackingField) == 0x90, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::RegularExpressions::RegexMatchTimeoutException, ____Pattern_k__BackingField) == 0x98, "Offset mismatch!");
@@ -143,4 +144,5 @@ static_assert(offsetof(::System::Text::RegularExpressions::RegexMatchTimeoutExce
 
 static_assert(sizeof(::System::Text::RegularExpressions::RegexMatchTimeoutException) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text::RegularExpressions

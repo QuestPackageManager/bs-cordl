@@ -96,10 +96,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Operators::GenericKey, ___algorithmIdentifier) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Operators::GenericKey, ___representation) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Operators::GenericKey) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Operators

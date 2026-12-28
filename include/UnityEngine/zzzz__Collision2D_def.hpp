@@ -152,6 +152,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Collision2D, ___m_Collider) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Collision2D, ___m_OtherCollider) == 0x14, "Offset mismatch!");
@@ -172,4 +173,5 @@ static_assert(offsetof(::UnityEngine::Collision2D, ___m_LegacyContacts) == 0x38,
 
 static_assert(sizeof(::UnityEngine::Collision2D) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

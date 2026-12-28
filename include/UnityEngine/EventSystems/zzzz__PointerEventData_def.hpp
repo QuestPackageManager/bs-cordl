@@ -114,10 +114,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::EventSystems::PointerEventData_InputButton, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::EventSystems::PointerEventData_InputButton) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::EventSystems
 // Dependencies
 namespace UnityEngine::EventSystems {
@@ -177,10 +179,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::EventSystems::PointerEventData_FramePressState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::EventSystems::PointerEventData_FramePressState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::EventSystems
 // Dependencies UnityEngine.EventSystems.BaseEventData, UnityEngine.EventSystems.PointerEventData::InputButton, UnityEngine.EventSystems.RaycastResult, UnityEngine.PenStatus, UnityEngine.Vector2,
 // UnityEngine.Vector3
@@ -1015,6 +1019,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::EventSystems::PointerEventData, ____pointerEnter_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::EventSystems::PointerEventData, ___m_PointerPress) == 0x28, "Offset mismatch!");
@@ -1085,4 +1090,5 @@ static_assert(offsetof(::UnityEngine::EventSystems::PointerEventData, ____reente
 
 static_assert(sizeof(::UnityEngine::EventSystems::PointerEventData) == 0x1c0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::EventSystems

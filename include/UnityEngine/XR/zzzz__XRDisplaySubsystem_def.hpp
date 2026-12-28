@@ -116,10 +116,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::XRDisplaySubsystem_LateLatchNode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::XRDisplaySubsystem_LateLatchNode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR
 // [Flags]
 // Dependencies
@@ -176,10 +178,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::XRDisplaySubsystem_TextureLayout, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::XRDisplaySubsystem_TextureLayout) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR
 // [NativeHeader("Modules/XR/Subsystems/Display/XRDisplaySubsystem.bindings.h")]
 // Dependencies UnityEngine.Matrix4x4, UnityEngine.Rect
@@ -234,6 +238,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::XRDisplaySubsystem_XRRenderParameter, view) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::XRDisplaySubsystem_XRRenderParameter, projection) == 0x40, "Offset mismatch!");
@@ -252,6 +257,7 @@ static_assert(offsetof(::UnityEngine::XR::XRDisplaySubsystem_XRRenderParameter, 
 
 static_assert(sizeof(::UnityEngine::XR::XRDisplaySubsystem_XRRenderParameter) == 0xe8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR
 // [NativeHeader("Modules/XR/Subsystems/Display/XRDisplaySubsystem.bindings.h")]
 // [NativeHeader("Runtime/Graphics/CommandBuffer/RenderingCommandBuffer.h")]
@@ -343,6 +349,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::XRDisplaySubsystem_XRRenderPass, displaySubsystemInstance) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::XRDisplaySubsystem_XRRenderPass, renderPassIndex) == 0x8, "Offset mismatch!");
@@ -371,6 +378,7 @@ static_assert(offsetof(::UnityEngine::XR::XRDisplaySubsystem_XRRenderPass, fovea
 
 static_assert(sizeof(::UnityEngine::XR::XRDisplaySubsystem_XRRenderPass) == 0xe8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR
 // [NativeHeader("Runtime/Graphics/RenderTexture.h")]
 // [NativeHeader("Modules/XR/Subsystems/Display/XRDisplaySubsystem.bindings.h")]
@@ -426,6 +434,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::XRDisplaySubsystem_XRBlitParams, srcTex) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::XRDisplaySubsystem_XRBlitParams, srcTexArraySlice) == 0x8, "Offset mismatch!");
@@ -444,6 +453,7 @@ static_assert(offsetof(::UnityEngine::XR::XRDisplaySubsystem_XRBlitParams, srcHd
 
 static_assert(sizeof(::UnityEngine::XR::XRDisplaySubsystem_XRBlitParams) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR
 // [NativeHeader("Modules/XR/Subsystems/Display/XRDisplaySubsystem.bindings.h")]
 // Dependencies System.IntPtr
@@ -488,6 +498,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::XRDisplaySubsystem_XRMirrorViewBlitDesc, displaySubsystemInstance) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::XRDisplaySubsystem_XRMirrorViewBlitDesc, nativeBlitAvailable) == 0x8, "Offset mismatch!");
@@ -498,6 +509,7 @@ static_assert(offsetof(::UnityEngine::XR::XRDisplaySubsystem_XRMirrorViewBlitDes
 
 static_assert(sizeof(::UnityEngine::XR::XRDisplaySubsystem_XRMirrorViewBlitDesc) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR
 // Dependencies System.Object
 namespace UnityEngine::XR {
@@ -529,6 +541,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::XRDisplaySubsystem_BindingsMarshaller) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR

@@ -125,12 +125,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionLevelDetailViewController___c__DisplayClass15_0, ___missionObjectives) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissionLevelDetailViewController___c__DisplayClass15_0, ___modifierParamsList) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MissionLevelDetailViewController___c__DisplayClass15_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies HMUI.ViewController
 namespace GlobalNamespace {
@@ -302,6 +304,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionLevelDetailViewController, ____gameplayModifiersModel) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissionLevelDetailViewController, ____playButton) == 0x80, "Offset mismatch!");
@@ -320,4 +323,5 @@ static_assert(offsetof(::GlobalNamespace::MissionLevelDetailViewController, ____
 
 static_assert(sizeof(::GlobalNamespace::MissionLevelDetailViewController) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

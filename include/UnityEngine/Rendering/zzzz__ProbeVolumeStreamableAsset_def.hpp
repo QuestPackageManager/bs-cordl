@@ -64,12 +64,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeStreamableAsset_StreamableCellDesc, offset) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeStreamableAsset_StreamableCellDesc, elementCount) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeVolumeStreamableAsset_StreamableCellDesc) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [MovedFrom(false, "UnityEngine.Rendering", "Unity.RenderPipelines.Core.Runtime", "ProbeVolumeBakingSet.StreamableAsset")]
 // Dependencies System.Object, Unity.IO.LowLevel.Unsafe.FileHandle
@@ -255,6 +257,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeStreamableAsset, ___m_AssetGUID) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeStreamableAsset, ___m_StreamableAssetPath) == 0x18, "Offset mismatch!");
@@ -271,4 +274,5 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeStreamableAsset, ___
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeVolumeStreamableAsset) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

@@ -336,6 +336,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CustomNetworkConfig, ____maxPartySize_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CustomNetworkConfig, ____discoveryPort_k__BackingField) == 0x14, "Offset mismatch!");
@@ -366,4 +367,5 @@ static_assert(offsetof(::GlobalNamespace::CustomNetworkConfig, ____localServerPo
 
 static_assert(sizeof(::GlobalNamespace::CustomNetworkConfig) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

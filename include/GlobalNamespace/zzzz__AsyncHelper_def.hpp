@@ -96,6 +96,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AsyncHelper__AnyTaskTrueNonAlloc_d__2, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AsyncHelper__AnyTaskTrueNonAlloc_d__2, __t__builder) == 0x8, "Offset mismatch!");
@@ -106,6 +107,7 @@ static_assert(offsetof(::GlobalNamespace::AsyncHelper__AnyTaskTrueNonAlloc_d__2,
 
 static_assert(sizeof(::GlobalNamespace::AsyncHelper__AnyTaskTrueNonAlloc_d__2) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -148,6 +150,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::AsyncHelper) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

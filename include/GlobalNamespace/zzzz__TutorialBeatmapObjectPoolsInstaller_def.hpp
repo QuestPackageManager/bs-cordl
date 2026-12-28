@@ -95,6 +95,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TutorialBeatmapObjectPoolsInstaller, ____basicNotePrefab) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TutorialBeatmapObjectPoolsInstaller, ____bombNotePrefab) == 0x30, "Offset mismatch!");
@@ -103,4 +104,5 @@ static_assert(offsetof(::GlobalNamespace::TutorialBeatmapObjectPoolsInstaller, _
 
 static_assert(sizeof(::GlobalNamespace::TutorialBeatmapObjectPoolsInstaller) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

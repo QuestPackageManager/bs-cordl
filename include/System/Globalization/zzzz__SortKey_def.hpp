@@ -142,6 +142,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::SortKey, ___source) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Globalization::SortKey, ___key) == 0x18, "Offset mismatch!");
@@ -152,4 +153,5 @@ static_assert(offsetof(::System::Globalization::SortKey, ___lcid) == 0x24, "Offs
 
 static_assert(sizeof(::System::Globalization::SortKey) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization

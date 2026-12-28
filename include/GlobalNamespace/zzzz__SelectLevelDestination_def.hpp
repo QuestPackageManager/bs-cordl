@@ -108,6 +108,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SelectLevelDestination, ___beatmapLevelPack) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SelectLevelDestination, ___beatmapLevel) == 0x18, "Offset mismatch!");
@@ -118,4 +119,5 @@ static_assert(offsetof(::GlobalNamespace::SelectLevelDestination, ___beatmapChar
 
 static_assert(sizeof(::GlobalNamespace::SelectLevelDestination) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

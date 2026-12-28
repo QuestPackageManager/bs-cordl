@@ -238,8 +238,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::HID::HIDLayoutBuilder_HID___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::HID
 // Dependencies
 namespace UnityEngine::InputSystem::HID {
@@ -299,10 +301,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::HID::HID_HIDReportType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::HID::HID_HIDReportType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::HID
 // [Flags]
 // Dependencies
@@ -383,10 +387,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::HID::HID_HIDElementFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::HID::HID_HIDElementFlags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::HID
 // Dependencies
 namespace UnityEngine::InputSystem::HID {
@@ -530,10 +536,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::HID::HID_UsagePage, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::HID::HID_UsagePage) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::HID
 // Dependencies System.Nullable`1<T>, UnityEngine.InputSystem.HID.HID::HIDElementFlags, UnityEngine.InputSystem.HID.HID::HIDReportType, UnityEngine.InputSystem.HID.HID::UsagePage
 namespace UnityEngine::InputSystem::HID {
@@ -705,6 +713,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::HID::HID_HIDElementDescriptor, usage) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::HID::HID_HIDElementDescriptor, usagePage) == 0x4, "Offset mismatch!");
@@ -739,6 +748,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::HID::HID_HIDElementDescriptor
 
 static_assert(sizeof(::UnityEngine::InputSystem::HID::HID_HIDElementDescriptor) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::HID
 // Dependencies
 namespace UnityEngine::InputSystem::HID {
@@ -810,10 +820,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::HID::HID_HIDCollectionType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::HID::HID_HIDCollectionType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::HID
 // Dependencies UnityEngine.InputSystem.HID.HID::HIDCollectionType, UnityEngine.InputSystem.HID.HID::UsagePage
 namespace UnityEngine::InputSystem::HID {
@@ -860,6 +872,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::HID::HID_HIDCollectionDescriptor, type) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::HID::HID_HIDCollectionDescriptor, usage) == 0x4, "Offset mismatch!");
@@ -874,6 +887,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::HID::HID_HIDCollectionDescrip
 
 static_assert(sizeof(::UnityEngine::InputSystem::HID::HID_HIDCollectionDescriptor) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::HID
 // Dependencies UnityEngine.InputSystem.HID.HID::HIDCollectionDescriptor, UnityEngine.InputSystem.HID.HID::HIDElementDescriptor, UnityEngine.InputSystem.HID.HID::UsagePage
 namespace UnityEngine::InputSystem::HID {
@@ -938,6 +952,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::HID::HID_HIDDeviceDescriptor, vendorId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::HID::HID_HIDDeviceDescriptor, productId) == 0x4, "Offset mismatch!");
@@ -958,6 +973,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::HID::HID_HIDDeviceDescriptor,
 
 static_assert(sizeof(::UnityEngine::InputSystem::HID::HID_HIDDeviceDescriptor) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::HID
 // Dependencies System.Object, UnityEngine.InputSystem.HID.HID::HIDDeviceDescriptor
 namespace UnityEngine::InputSystem::HID {
@@ -1044,6 +1060,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::HID::HID_HIDLayoutBuilder, ___displayName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::HID::HID_HIDLayoutBuilder, ___hidDescriptor) == 0x18, "Offset mismatch!");
@@ -1054,6 +1071,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::HID::HID_HIDLayoutBuilder, __
 
 static_assert(sizeof(::UnityEngine::InputSystem::HID::HID_HIDLayoutBuilder) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::HID
 // Dependencies UnityEngine.InputSystem.HID.HID::HIDReportType, UnityEngine.InputSystem.HID.HID::UsagePage
 namespace UnityEngine::InputSystem::HID {
@@ -1142,6 +1160,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::HID::HID_HIDDeviceDescriptorBuilder, usagePage) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::HID::HID_HIDDeviceDescriptorBuilder, usage) == 0x4, "Offset mismatch!");
@@ -1164,6 +1183,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::HID::HID_HIDDeviceDescriptorB
 
 static_assert(sizeof(::UnityEngine::InputSystem::HID::HID_HIDDeviceDescriptorBuilder) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::HID
 // Dependencies
 namespace UnityEngine::InputSystem::HID {
@@ -1491,10 +1511,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::HID::HID_GenericDesktop, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::HID::HID_GenericDesktop) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::HID
 // Dependencies
 namespace UnityEngine::InputSystem::HID {
@@ -1746,10 +1768,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::HID::HID_Simulation, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::HID::HID_Simulation) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::HID
 // Dependencies
 namespace UnityEngine::InputSystem::HID {
@@ -1809,10 +1833,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::HID::HID_Button, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::HID::HID_Button) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::HID
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1862,10 +1888,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::HID::HID___c__DisplayClass13_0, ___layout) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::HID::HID___c__DisplayClass13_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::HID
 // Dependencies Unity.Profiling.ProfilerMarker, UnityEngine.InputSystem.HID.HID::HIDDeviceDescriptor, UnityEngine.InputSystem.InputDevice
 namespace UnityEngine::InputSystem::HID {
@@ -1990,10 +2018,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::HID::HID, ___m_HaveParsedHIDDescriptor) == 0x188, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::HID::HID, ___m_HIDDescriptor) == 0x190, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::HID::HID) == 0x1c0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::HID

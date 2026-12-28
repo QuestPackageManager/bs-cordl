@@ -114,12 +114,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Main::GraphQL::Models::FeatureFlagsEnabledModel_XocBeatGamesFeaturesEnabledForViewerModel, ____Feature_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Main::GraphQL::Models::FeatureFlagsEnabledModel_XocBeatGamesFeaturesEnabledForViewerModel, ____Enabled_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Main::GraphQL::Models::FeatureFlagsEnabledModel_XocBeatGamesFeaturesEnabledForViewerModel) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Main::GraphQL::Models
 // [Preserve]
 // Dependencies OculusStudios.GraphQL.Client.GraphQLModel
@@ -189,8 +191,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Main::GraphQL::Models::FeatureFlagsEnabledModel, ____XocBeatGamesFeaturesEnabledForViewer_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Main::GraphQL::Models::FeatureFlagsEnabledModel) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Main::GraphQL::Models

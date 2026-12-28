@@ -134,12 +134,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::AvatarTweenController___c__DisplayClass54_0, ___partTransform) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::AvatarTweenController___c__DisplayClass54_0, ___originalScale) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::AvatarTweenController___c__DisplayClass54_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::BeatAvatarAdapter::AvatarEditor
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -265,6 +267,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::AvatarTweenController__AppearAnimation_d__55, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::AvatarTweenController__AppearAnimation_d__55, _____2__current) == 0x18, "Offset mismatch!");
@@ -275,6 +278,7 @@ static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::AvatarTween
 
 static_assert(sizeof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::AvatarTweenController__AppearAnimation_d__55) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::BeatAvatarAdapter::AvatarEditor
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -388,6 +392,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::AvatarTweenController__DisappearAnimation_d__60, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::AvatarTweenController__DisappearAnimation_d__60, _____2__current) == 0x18, "Offset mismatch!");
@@ -396,6 +401,7 @@ static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::AvatarTween
 
 static_assert(sizeof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::AvatarTweenController__DisappearAnimation_d__60) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::BeatAvatarAdapter::AvatarEditor
 // Dependencies EaseType, UnityEngine.MonoBehaviour, UnityEngine.Vector3
 namespace BeatSaber::BeatAvatarAdapter::AvatarEditor {
@@ -1081,6 +1087,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::AvatarTweenController, ____avatarTransform) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::AvatarTweenController, ____headParent) == 0x28, "Offset mismatch!");
@@ -1167,4 +1174,5 @@ static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::AvatarTween
 
 static_assert(sizeof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::AvatarTweenController) == 0x150, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::BeatAvatarAdapter::AvatarEditor

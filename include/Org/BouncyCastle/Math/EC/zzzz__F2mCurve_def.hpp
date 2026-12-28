@@ -126,6 +126,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::F2mCurve_DefaultF2mLookupTable, ___m_outer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::F2mCurve_DefaultF2mLookupTable, ___m_table) == 0x18, "Offset mismatch!");
@@ -134,6 +135,7 @@ static_assert(offsetof(::Org::BouncyCastle::Math::EC::F2mCurve_DefaultF2mLookupT
 
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::F2mCurve_DefaultF2mLookupTable) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC
 // Dependencies Org.BouncyCastle.Math.EC.AbstractF2mCurve
 namespace Org::BouncyCastle::Math::EC {
@@ -318,6 +320,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::F2mCurve, ___m) == 0x58, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::F2mCurve, ___k1) == 0x5c, "Offset mismatch!");
@@ -330,4 +333,5 @@ static_assert(offsetof(::Org::BouncyCastle::Math::EC::F2mCurve, ___m_infinity) =
 
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::F2mCurve) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC

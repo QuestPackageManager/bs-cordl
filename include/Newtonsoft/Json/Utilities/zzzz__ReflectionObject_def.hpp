@@ -111,10 +111,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Utilities::ReflectionObject___c__DisplayClass11_0, ___ctor) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Utilities::ReflectionObject___c__DisplayClass11_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Utilities
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -165,10 +167,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Utilities::ReflectionObject___c__DisplayClass11_1, ___call) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Utilities::ReflectionObject___c__DisplayClass11_1) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Utilities
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -219,10 +223,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Utilities::ReflectionObject___c__DisplayClass11_2, ___call) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Utilities::ReflectionObject___c__DisplayClass11_2) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Utilities
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -323,10 +329,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Utilities::ReflectionObject, ____Creator_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Utilities::ReflectionObject, ____Members_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Utilities::ReflectionObject) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Utilities

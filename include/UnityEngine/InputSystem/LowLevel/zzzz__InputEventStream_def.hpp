@@ -131,6 +131,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputEventStream, m_NativeBuffer) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputEventStream, m_CurrentNativeEventReadPtr) == 0x20, "Offset mismatch!");
@@ -155,4 +156,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputEventStream, m
 
 static_assert(sizeof(::UnityEngine::InputSystem::LowLevel::InputEventStream) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::LowLevel

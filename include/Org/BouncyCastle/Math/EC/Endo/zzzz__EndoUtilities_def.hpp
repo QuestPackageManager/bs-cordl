@@ -113,12 +113,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Endo::EndoUtilities_MapPointCallback, ___m_endomorphism) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Endo::EndoUtilities_MapPointCallback, ___m_point) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::Endo::EndoUtilities_MapPointCallback) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC::Endo
 // Dependencies System.Object
 namespace Org::BouncyCastle::Math::EC::Endo {
@@ -170,6 +172,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::Endo::EndoUtilities) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC::Endo

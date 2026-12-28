@@ -296,6 +296,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DebugHandler_DebugFinalValidationPassData, ___isFinalPass) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DebugHandler_DebugFinalValidationPassData, ___resolveFinalTarget) == 0x11, "Offset mismatch!");
@@ -320,6 +321,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::DebugHandler_DebugFi
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::DebugHandler_DebugFinalValidationPassData) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object
 namespace UnityEngine::Rendering::Universal {
@@ -402,6 +404,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DebugHandler_DebugSetupPassData, ___isActiveForCamera) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DebugHandler_DebugSetupPassData, ___materialSettings) == 0x18, "Offset mismatch!");
@@ -412,6 +415,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::DebugHandler_DebugSe
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::DebugHandler_DebugSetupPassData) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -484,8 +488,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::DebugHandler___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Vector4
 namespace UnityEngine::Rendering::Universal {
@@ -1174,6 +1180,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DebugHandler, ___s_DebugSetupPassData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DebugHandler, ___s_DebugFinalValidationPassData) == 0x18, "Offset mismatch!");
@@ -1208,4 +1215,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::DebugHandler, ___m_D
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::DebugHandler) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

@@ -111,6 +111,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::CircleTouchable, ____minRadius) == 0xa8, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::CircleTouchable, ____maxRadius) == 0xac, "Offset mismatch!");
@@ -119,4 +120,5 @@ static_assert(offsetof(::HMUI::CircleTouchable, ____containerRect) == 0xb0, "Off
 
 static_assert(sizeof(::HMUI::CircleTouchable) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

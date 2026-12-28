@@ -94,10 +94,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::KeyboardBinder_KeyBindingType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::KeyboardBinder_KeyBindingType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies System.Object
 namespace HMUI {
@@ -214,6 +216,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::KeyboardBinder, ____enabled_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::KeyboardBinder, ____newBindings) == 0x18, "Offset mismatch!");
@@ -222,4 +225,5 @@ static_assert(offsetof(::HMUI::KeyboardBinder, ____bindings) == 0x20, "Offset mi
 
 static_assert(sizeof(::HMUI::KeyboardBinder) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

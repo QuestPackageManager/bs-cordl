@@ -140,6 +140,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::UIKeyboardKey, ____keyCode) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::UIKeyboardKey, ____text) == 0x28, "Offset mismatch!");
@@ -152,4 +153,5 @@ static_assert(offsetof(::HMUI::UIKeyboardKey, ____dontSetText) == 0x39, "Offset 
 
 static_assert(sizeof(::HMUI::UIKeyboardKey) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

@@ -129,6 +129,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::ServicePointManager_SPKey, ___uri) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::ServicePointManager_SPKey, ___proxy) == 0x18, "Offset mismatch!");
@@ -137,6 +138,7 @@ static_assert(offsetof(::System::Net::ServicePointManager_SPKey, ___use_connect)
 
 static_assert(sizeof(::System::Net::ServicePointManager_SPKey) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Net.SecurityProtocolType, System.Object
 namespace System::Net {
@@ -306,6 +308,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::ServicePointManager) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

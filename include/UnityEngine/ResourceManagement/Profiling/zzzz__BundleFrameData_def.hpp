@@ -63,6 +63,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::Profiling::BundleFrameData, BundleCode) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::Profiling::BundleFrameData, ReferenceCount) == 0x4, "Offset mismatch!");
@@ -77,4 +78,5 @@ static_assert(offsetof(::UnityEngine::ResourceManagement::Profiling::BundleFrame
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::Profiling::BundleFrameData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::Profiling

@@ -69,10 +69,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Bcpg::Attr::ImageAttrib_Format, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Bcpg::Attr::ImageAttrib_Format) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Bcpg::Attr
 // Dependencies Org.BouncyCastle.Bcpg.UserAttributeSubpacket
 namespace Org::BouncyCastle::Bcpg::Attr {
@@ -189,6 +191,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Bcpg::Attr::ImageAttrib, ___hdrLength) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Bcpg::Attr::ImageAttrib, ____version) == 0x24, "Offset mismatch!");
@@ -199,4 +202,5 @@ static_assert(offsetof(::Org::BouncyCastle::Bcpg::Attr::ImageAttrib, ___imageDat
 
 static_assert(sizeof(::Org::BouncyCastle::Bcpg::Attr::ImageAttrib) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Bcpg::Attr

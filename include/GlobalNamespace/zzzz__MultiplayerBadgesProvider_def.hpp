@@ -98,8 +98,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::MultiplayerBadgesProvider___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapKey, System.Object
 namespace GlobalNamespace {
@@ -190,6 +192,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerBadgesProvider, ____playerDataModel) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerBadgesProvider, ____beatmapKey) == 0x18, "Offset mismatch!");
@@ -198,4 +201,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerBadgesProvider, ____multipl
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerBadgesProvider) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

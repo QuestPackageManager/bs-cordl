@@ -154,6 +154,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_TextElement_Legacy, ___id) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_TextElement_Legacy, ___x) == 0x14, "Offset mismatch!");
@@ -174,4 +175,5 @@ static_assert(offsetof(::TMPro::TMP_TextElement_Legacy, ___scale) == 0x30, "Offs
 
 static_assert(sizeof(::TMPro::TMP_TextElement_Legacy) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

@@ -111,10 +111,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::Toggle_ToggleTransition, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UI::Toggle_ToggleTransition) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies UnityEngine.Events.UnityEvent`1<T0>
 namespace UnityEngine::UI {
@@ -148,8 +150,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UI::Toggle_ToggleEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // [AddComponentMenu("UI (Canvas)/Toggle", 30)]
 // [RequireComponent(typeof(UnityEngine.RectTransform))]
@@ -340,6 +344,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::Toggle, ___toggleTransition) == 0x100, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::Toggle, ___graphic) == 0x108, "Offset mismatch!");
@@ -352,4 +357,5 @@ static_assert(offsetof(::UnityEngine::UI::Toggle, ___m_IsOn) == 0x120, "Offset m
 
 static_assert(sizeof(::UnityEngine::UI::Toggle) == 0x128, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI

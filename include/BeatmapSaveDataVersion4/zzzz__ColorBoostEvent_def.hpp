@@ -39,8 +39,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapSaveDataVersion4::ColorBoostEvent, b) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BeatmapSaveDataVersion4::ColorBoostEvent) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapSaveDataVersion4

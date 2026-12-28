@@ -79,6 +79,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::SequenceNode_SequenceConstructPosContext, this_) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::SequenceNode_SequenceConstructPosContext, firstpos) == 0x8, "Offset mismatch!");
@@ -91,6 +92,7 @@ static_assert(offsetof(::System::Xml::Schema::SequenceNode_SequenceConstructPosC
 
 static_assert(sizeof(::System::Xml::Schema::SequenceNode_SequenceConstructPosContext) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.Xml.Schema.InteriorNode
 namespace System::Xml::Schema {
@@ -137,6 +139,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Xml::Schema::SequenceNode) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema

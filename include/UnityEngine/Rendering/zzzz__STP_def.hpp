@@ -249,6 +249,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::STP_PerViewConfig, currentProj) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::STP_PerViewConfig, lastProj) == 0x40, "Offset mismatch!");
@@ -263,6 +264,7 @@ static_assert(offsetof(::UnityEngine::Rendering::STP_PerViewConfig, lastLastView
 
 static_assert(sizeof(::UnityEngine::Rendering::STP_PerViewConfig) == 0x180, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.RenderGraphModule.TextureHandle, UnityEngine.Rendering.STP::PerViewConfig, UnityEngine.Vector2Int
 namespace UnityEngine::Rendering {
@@ -381,6 +383,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::STP_Config, noiseTexture) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::STP_Config, inputColor) == 0x8, "Offset mismatch!");
@@ -431,6 +434,7 @@ static_assert(offsetof(::UnityEngine::Rendering::STP_Config, perViewConfigs) == 
 
 static_assert(sizeof(::UnityEngine::Rendering::STP_Config) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -494,10 +498,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::STP_HistoryTextureType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::STP_HistoryTextureType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Vector2Int
 namespace UnityEngine::Rendering {
@@ -536,6 +542,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::STP_HistoryUpdateInfo, preUpscaleSize) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::STP_HistoryUpdateInfo, postUpscaleSize) == 0x8, "Offset mismatch!");
@@ -546,6 +553,7 @@ static_assert(offsetof(::UnityEngine::Rendering::STP_HistoryUpdateInfo, useTexAr
 
 static_assert(sizeof(::UnityEngine::Rendering::STP_HistoryUpdateInfo) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.Hash128, UnityEngine.Rendering.RTHandle
 namespace UnityEngine::Rendering {
@@ -621,12 +629,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::STP_HistoryContext, ___m_textures) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::STP_HistoryContext, ___m_hash) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::STP_HistoryContext) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [GenerateHLSL((UnityEngine.Rendering.PackingRules)0, true, false, false, 1, false, false, false, -1, ".\\Library\\PackageCache\\com.unity.render-pipelines.core@c3bbbae46ff1\\Runtime\\STP\\STP.cs")]
 // Dependencies
@@ -675,10 +685,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::STP_StpSetupPerViewConstants, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::STP_StpSetupPerViewConstants) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // [UnsafeValueType]
@@ -713,10 +725,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::StpConstantBufferData_STP___StpSetupPerViewConstants_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::StpConstantBufferData_STP___StpSetupPerViewConstants_e__FixedBuffer) == 0x100, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [GenerateHLSL((UnityEngine.Rendering.PackingRules)0, true, false, false, 1, false, false, false, -1, ".\\Library\\PackageCache\\com.unity.render-pipelines.core@c3bbbae46ff1\\Runtime\\STP\\STP.cs",
 // needAccessors = false, generateCBuffer = true)] Dependencies UnityEngine.Rendering.STP::StpConstantBufferData::<_StpSetupPerViewConstants>e__FixedBuffer, UnityEngine.Vector4
@@ -798,6 +812,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::STP_StpConstantBufferData, _StpCommonConstant) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::STP_StpConstantBufferData, _StpSetupConstants0) == 0x10, "Offset mismatch!");
@@ -826,6 +841,7 @@ static_assert(offsetof(::UnityEngine::Rendering::STP_StpConstantBufferData, _Stp
 
 static_assert(sizeof(::UnityEngine::Rendering::STP_StpConstantBufferData) == 0x1c0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -987,8 +1003,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::STP_ShaderResources) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -1045,8 +1063,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::STP_ShaderKeywords) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [SupportedOnRenderPipeline(new[] {  })]
 // [CategoryInfo(Name = "R: STP", Order = 1000)]
@@ -1167,6 +1187,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::STP_RuntimeResources, ___m_setupCS) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::STP_RuntimeResources, ___m_preTaaCS) == 0x18, "Offset mismatch!");
@@ -1175,6 +1196,7 @@ static_assert(offsetof(::UnityEngine::Rendering::STP_RuntimeResources, ___m_taaC
 
 static_assert(sizeof(::UnityEngine::Rendering::STP_RuntimeResources) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -1230,10 +1252,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::STP_ProfileId, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::STP_ProfileId) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.TextureHandle, UnityEngine.Rendering.STP::StpConstantBufferData, UnityEngine.Vector2Int
 namespace UnityEngine::Rendering {
@@ -1496,6 +1520,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::STP_SetupData, ___cs) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::STP_SetupData, ___kernelIndex) == 0x18, "Offset mismatch!");
@@ -1536,6 +1561,7 @@ static_assert(offsetof(::UnityEngine::Rendering::STP_SetupData, ___priorConverge
 
 static_assert(sizeof(::UnityEngine::Rendering::STP_SetupData) == 0x2c8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.TextureHandle, UnityEngine.Vector2Int
 namespace UnityEngine::Rendering {
@@ -1690,6 +1716,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::STP_PreTaaData, ___cs) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::STP_PreTaaData, ___kernelIndex) == 0x18, "Offset mismatch!");
@@ -1712,6 +1739,7 @@ static_assert(offsetof(::UnityEngine::Rendering::STP_PreTaaData, ___convergence)
 
 static_assert(sizeof(::UnityEngine::Rendering::STP_PreTaaData) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.TextureHandle, UnityEngine.Vector2Int
 namespace UnityEngine::Rendering {
@@ -1901,6 +1929,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::STP_TaaData, ___cs) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::STP_TaaData, ___kernelIndex) == 0x18, "Offset mismatch!");
@@ -1929,6 +1958,7 @@ static_assert(offsetof(::UnityEngine::Rendering::STP_TaaData, ___output) == 0xa8
 
 static_assert(sizeof(::UnityEngine::Rendering::STP_TaaData) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -2012,8 +2042,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::STP___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.GUIContent, UnityEngine.Rendering.STP::PerViewConfig
 namespace UnityEngine::Rendering {
@@ -2157,6 +2189,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::STP) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

@@ -222,6 +222,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::RenderObjectsPass_PassData, ___cameraSettings) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::RenderObjectsPass_PassData, ___renderPassEvent) == 0x18, "Offset mismatch!");
@@ -238,6 +239,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::RenderObjectsPass_Pa
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::RenderObjectsPass_PassData) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -294,8 +296,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::RenderObjectsPass___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [MovedFrom(true, "UnityEngine.Experimental.Rendering.Universal", null, null)]
 // Dependencies UnityEngine.Rendering.FilteringSettings, UnityEngine.Rendering.RenderStateBlock, UnityEngine.Rendering.Universal.RenderQueueType, UnityEngine.Rendering.Universal.ScriptableRenderPass
@@ -550,6 +554,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::RenderObjectsPass, ___renderQueueType) == 0x5c, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::RenderObjectsPass, ___m_FilteringSettings) == 0x60, "Offset mismatch!");
@@ -572,4 +577,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::RenderObjectsPass, _
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::RenderObjectsPass) == 0x128, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

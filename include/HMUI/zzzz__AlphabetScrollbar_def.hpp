@@ -198,6 +198,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::AlphabetScrollbar__PointerMoveInsideCoroutine_d__18, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::AlphabetScrollbar__PointerMoveInsideCoroutine_d__18, _____2__current) == 0x18, "Offset mismatch!");
@@ -208,6 +209,7 @@ static_assert(offsetof(::HMUI::AlphabetScrollbar__PointerMoveInsideCoroutine_d__
 
 static_assert(sizeof(::HMUI::AlphabetScrollbar__PointerMoveInsideCoroutine_d__18) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [RequireComponent(typeof(UnityEngine.RectTransform))]
 // Dependencies HMUI.Interactable, TMPro.TextMeshProUGUI, UnityEngine.Color
@@ -437,6 +439,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::AlphabetScrollbar, ____tableView) == 0x40, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::AlphabetScrollbar, ____characterHeight) == 0x48, "Offset mismatch!");
@@ -459,4 +462,5 @@ static_assert(offsetof(::HMUI::AlphabetScrollbar, ____pointerIsDown) == 0x8c, "O
 
 static_assert(sizeof(::HMUI::AlphabetScrollbar) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

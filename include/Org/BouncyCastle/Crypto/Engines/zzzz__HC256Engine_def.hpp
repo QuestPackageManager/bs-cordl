@@ -184,6 +184,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Engines::HC256Engine, ___p) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Engines::HC256Engine, ___q) == 0x18, "Offset mismatch!");
@@ -202,4 +203,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Engines::HC256Engine, ___idx
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Engines::HC256Engine) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Engines

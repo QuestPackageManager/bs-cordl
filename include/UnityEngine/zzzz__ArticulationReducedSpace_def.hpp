@@ -55,10 +55,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ArticulationReducedSpace__x_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ArticulationReducedSpace__x_e__FixedBuffer) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [NativeHeader("Modules/Physics/ArticulationBody.h")]
 // [DefaultMember("Item")]
@@ -112,10 +114,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ArticulationReducedSpace, x) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ArticulationReducedSpace, dofCount) == 0xc, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ArticulationReducedSpace) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

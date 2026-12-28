@@ -92,10 +92,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SliderData_Type, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::SliderData_Type) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapObjectData, ColorType, NoteCutDirection, NoteLineLayer, SliderData::Type, SliderMidAnchorMode
 namespace GlobalNamespace {
@@ -739,6 +741,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SliderData, ____colorType_k__BackingField) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SliderData, ____sliderType_k__BackingField) == 0x34, "Offset mismatch!");
@@ -787,4 +790,5 @@ static_assert(offsetof(::GlobalNamespace::SliderData, ____squishAmount_k__Backin
 
 static_assert(sizeof(::GlobalNamespace::SliderData) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

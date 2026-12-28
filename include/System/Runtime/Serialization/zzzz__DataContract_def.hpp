@@ -481,6 +481,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::DataContract, ___name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Serialization::DataContract, ___ns) == 0x18, "Offset mismatch!");
@@ -489,6 +490,7 @@ static_assert(offsetof(::System::Runtime::Serialization::DataContract, ___helper
 
 static_assert(sizeof(::System::Runtime::Serialization::DataContract) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization
 // Dependencies System.Object, System.Runtime.Serialization.DataContract
 namespace System::Runtime::Serialization {
@@ -893,6 +895,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::DataContract_DataContractCriticalHelper, ___underlyingType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Serialization::DataContract_DataContractCriticalHelper, ___originalUnderlyingType) == 0x18, "Offset mismatch!");
@@ -911,4 +914,5 @@ static_assert(offsetof(::System::Runtime::Serialization::DataContract_DataContra
 
 static_assert(sizeof(::System::Runtime::Serialization::DataContract_DataContractCriticalHelper) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization

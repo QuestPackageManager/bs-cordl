@@ -306,6 +306,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Diagnostics::DiagnosticTraceBase, ___thisLock) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Diagnostics::DiagnosticTraceBase, ___tracingEnabled) == 0x18, "Offset mismatch!");
@@ -326,4 +327,5 @@ static_assert(offsetof(::System::Runtime::Diagnostics::DiagnosticTraceBase, ____
 
 static_assert(sizeof(::System::Runtime::Diagnostics::DiagnosticTraceBase) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Diagnostics

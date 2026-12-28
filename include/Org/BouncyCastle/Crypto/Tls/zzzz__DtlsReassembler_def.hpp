@@ -97,12 +97,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::DtlsReassembler_Range, ___mStart) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::DtlsReassembler_Range, ___mEnd) == 0x14, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Tls::DtlsReassembler_Range) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Tls
 // Dependencies System.Object
 namespace Org::BouncyCastle::Crypto::Tls {
@@ -188,6 +190,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::DtlsReassembler, ___mMsgType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::DtlsReassembler, ___mBody) == 0x18, "Offset mismatch!");
@@ -196,4 +199,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::DtlsReassembler, ___mMi
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Tls::DtlsReassembler) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Tls

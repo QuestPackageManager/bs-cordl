@@ -104,10 +104,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Exception_ExceptionMessageKind, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Exception_ExceptionMessageKind) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // [ComVisible(true)]
 // Dependencies System.Diagnostics.StackTrace, System.IntPtr, System.Object
@@ -445,6 +447,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Exception, ____className) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Exception, ____message) == 0x18, "Offset mismatch!");
@@ -479,4 +482,5 @@ static_assert(offsetof(::System::Exception, ___caught_in_unmanaged) == 0x88, "Of
 
 static_assert(sizeof(::System::Exception) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

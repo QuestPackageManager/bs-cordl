@@ -194,12 +194,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::BuiltinTypesSerializer_BinaryStorageBuffer_ObjectToStringRemap, stringId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::BuiltinTypesSerializer_BinaryStorageBuffer_ObjectToStringRemap, separator) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::Util::BuiltinTypesSerializer_BinaryStorageBuffer_ObjectToStringRemap) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::Util
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -249,10 +251,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::BuiltinTypesSerializer_BinaryStorageBuffer___c__DisplayClass4_0, ___s) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::Util::BuiltinTypesSerializer_BinaryStorageBuffer___c__DisplayClass4_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::Util
 // Dependencies System.Object
 namespace UnityEngine::ResourceManagement::Util {
@@ -345,8 +349,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_BuiltinTypesSerializer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::Util
 // Dependencies
 namespace UnityEngine::ResourceManagement::Util {
@@ -378,12 +384,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::TypeSerializer_BinaryStorageBuffer_Data, assemblyId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::TypeSerializer_BinaryStorageBuffer_Data, classId) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::Util::TypeSerializer_BinaryStorageBuffer_Data) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::Util
 // Dependencies System.Object
 namespace UnityEngine::ResourceManagement::Util {
@@ -443,8 +451,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_TypeSerializer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::Util
 // Dependencies
 namespace UnityEngine::ResourceManagement::Util {
@@ -476,12 +486,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_DynamicString, stringId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_DynamicString, nextId) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_DynamicString) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::Util
 // Dependencies
 namespace UnityEngine::ResourceManagement::Util {
@@ -513,12 +525,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_ObjectTypeData, typeId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_ObjectTypeData, objectId) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_ObjectTypeData) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::Util
 // Dependencies
 namespace UnityEngine::ResourceManagement::Util {
@@ -655,6 +669,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::Reader_BinaryStorageBuffer_StringCreationState, ___id) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::Reader_BinaryStorageBuffer_StringCreationState, ___sep) == 0x14, "Offset mismatch!");
@@ -665,6 +680,7 @@ static_assert(offsetof(::UnityEngine::ResourceManagement::Util::Reader_BinarySto
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::Util::Reader_BinaryStorageBuffer_StringCreationState) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::Util
 // Dependencies System.Object, UnityEngine.ResourceManagement.Util.LRUCache`2<TKey, TValue>
 namespace UnityEngine::ResourceManagement::Util {
@@ -866,6 +882,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_Reader, ___m_Buffer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_Reader, ___m_Adapters) == 0x18, "Offset mismatch!");
@@ -878,6 +895,7 @@ static_assert(offsetof(::UnityEngine::ResourceManagement::Util::BinaryStorageBuf
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_Reader) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::Util
 // Dependencies System.Object
 namespace UnityEngine::ResourceManagement::Util {
@@ -935,12 +953,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::Writer_BinaryStorageBuffer_Chunk, ___position) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::Writer_BinaryStorageBuffer_Chunk, ___data) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::Util::Writer_BinaryStorageBuffer_Chunk) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::Util
 // Dependencies
 namespace UnityEngine::ResourceManagement::Util {
@@ -975,6 +995,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::Writer_BinaryStorageBuffer_StringParts, str) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::Writer_BinaryStorageBuffer_StringParts, dataSize) == 0x8, "Offset mismatch!");
@@ -983,6 +1004,7 @@ static_assert(offsetof(::UnityEngine::ResourceManagement::Util::Writer_BinarySto
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::Util::Writer_BinaryStorageBuffer_StringParts) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::Util
 // Dependencies System.Object
 namespace UnityEngine::ResourceManagement::Util {
@@ -1180,6 +1202,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_Writer, ___totalBytes) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_Writer, ___defaulChunkSize) == 0x14, "Offset mismatch!");
@@ -1192,6 +1215,7 @@ static_assert(offsetof(::UnityEngine::ResourceManagement::Util::BinaryStorageBuf
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_Writer) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::Util
 // Dependencies System.Object
 namespace UnityEngine::ResourceManagement::Util {
@@ -1263,6 +1287,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::Util

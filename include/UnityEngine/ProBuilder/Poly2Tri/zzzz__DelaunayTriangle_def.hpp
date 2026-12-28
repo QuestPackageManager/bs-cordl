@@ -244,6 +244,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle, ___Points) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle, ___Neighbors) == 0x28, "Offset mismatch!");
@@ -256,4 +257,5 @@ static_assert(offsetof(::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle, __
 
 static_assert(sizeof(::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::Poly2Tri

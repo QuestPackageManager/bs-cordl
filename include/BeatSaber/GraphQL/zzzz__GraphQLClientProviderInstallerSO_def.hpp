@@ -88,6 +88,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::GraphQL::GraphQLClientProviderInstallerSO, ____autoInitialize) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::GraphQL::GraphQLClientProviderInstallerSO, ____endpoint) == 0x28, "Offset mismatch!");
@@ -96,4 +97,5 @@ static_assert(offsetof(::BeatSaber::GraphQL::GraphQLClientProviderInstallerSO, _
 
 static_assert(sizeof(::BeatSaber::GraphQL::GraphQLClientProviderInstallerSO) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::GraphQL

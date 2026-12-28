@@ -186,6 +186,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FireworkItemController_FireworkItemParticleSystem, ____particleSystem) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FireworkItemController_FireworkItemParticleSystem, ____isSubemitter) == 0x18, "Offset mismatch!");
@@ -200,6 +201,7 @@ static_assert(offsetof(::GlobalNamespace::FireworkItemController_FireworkItemPar
 
 static_assert(sizeof(::GlobalNamespace::FireworkItemController_FireworkItemParticleSystem) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies Zenject.MonoMemoryPool`1<TValue>
 namespace GlobalNamespace {
@@ -233,8 +235,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::FireworkItemController_Pool) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -384,6 +388,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FireworkItemController__FireCoroutine_d__29, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FireworkItemController__FireCoroutine_d__29, _____2__current) == 0x18, "Offset mismatch!");
@@ -398,6 +403,7 @@ static_assert(offsetof(::GlobalNamespace::FireworkItemController__FireCoroutine_
 
 static_assert(sizeof(::GlobalNamespace::FireworkItemController__FireCoroutine_d__29) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/FireworkItemController")]
 // Dependencies FireworkItemController::FireworkItemParticleSystem, TubeBloomPrePassLight, UnityEngine.AudioClip, UnityEngine.Color, UnityEngine.MonoBehaviour
@@ -720,6 +726,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FireworkItemController, ____particleSystems) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FireworkItemController, ____lights) == 0x28, "Offset mismatch!");
@@ -758,4 +765,5 @@ static_assert(offsetof(::GlobalNamespace::FireworkItemController, ___didFinishEv
 
 static_assert(sizeof(::GlobalNamespace::FireworkItemController) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

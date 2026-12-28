@@ -160,6 +160,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRApiVersion, ___m_major) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRApiVersion, ___m_minor) == 0x12, "Offset mismatch!");
@@ -168,4 +169,5 @@ static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRApiVersion, ___m_patch) 
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::OpenXRApiVersion) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR

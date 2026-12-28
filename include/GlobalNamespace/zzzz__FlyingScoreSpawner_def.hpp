@@ -117,10 +117,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FlyingScoreSpawner_SpawnPosition, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::FlyingScoreSpawner_SpawnPosition) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies FlyingScoreSpawner::SpawnPosition, System.Object
 namespace GlobalNamespace {
@@ -166,10 +168,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FlyingScoreSpawner_InitData, ___spawnPosition) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::FlyingScoreSpawner_InitData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.Color
@@ -307,6 +311,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FlyingScoreSpawner__SpawnFlyingScoreNextFrameCoroutine_d__5, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FlyingScoreSpawner__SpawnFlyingScoreNextFrameCoroutine_d__5, _____2__current) == 0x18, "Offset mismatch!");
@@ -319,6 +324,7 @@ static_assert(offsetof(::GlobalNamespace::FlyingScoreSpawner__SpawnFlyingScoreNe
 
 static_assert(sizeof(::GlobalNamespace::FlyingScoreSpawner__SpawnFlyingScoreNextFrameCoroutine_d__5) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/FlyingScoreSpawner")]
 // Dependencies UnityEngine.MonoBehaviour
@@ -404,10 +410,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FlyingScoreSpawner, ____flyingScoreEffectPool) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FlyingScoreSpawner, ____initData) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::FlyingScoreSpawner) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

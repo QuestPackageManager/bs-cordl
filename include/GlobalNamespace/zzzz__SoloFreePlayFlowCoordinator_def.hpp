@@ -124,12 +124,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0, ___resultsViewController) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies SinglePlayerLevelSelectionFlowCoordinator
 namespace GlobalNamespace {
@@ -307,6 +309,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SoloFreePlayFlowCoordinator, ____defaultLightsPreset) == 0x110, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SoloFreePlayFlowCoordinator, ____resultsClearedLightsPreset) == 0x118, "Offset mismatch!");
@@ -323,4 +326,5 @@ static_assert(offsetof(::GlobalNamespace::SoloFreePlayFlowCoordinator, ____platf
 
 static_assert(sizeof(::GlobalNamespace::SoloFreePlayFlowCoordinator) == 0x148, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

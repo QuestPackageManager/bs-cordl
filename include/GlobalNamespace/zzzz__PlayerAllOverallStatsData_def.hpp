@@ -338,6 +338,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData, ____goodCutsCount_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData, ____badCutsCount_k__BackingField) == 0x14, "Offset mismatch!");
@@ -362,6 +363,7 @@ static_assert(offsetof(::GlobalNamespace::PlayerAllOverallStatsData_PlayerOveral
 
 static_assert(sizeof(::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -578,6 +580,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerAllOverallStatsData, ____campaignOverallStatsData_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerAllOverallStatsData, ____soloFreePlayOverallStatsData_k__BackingField) == 0x18, "Offset mismatch!");
@@ -594,4 +597,5 @@ static_assert(offsetof(::GlobalNamespace::PlayerAllOverallStatsData, ___didUpdat
 
 static_assert(sizeof(::GlobalNamespace::PlayerAllOverallStatsData) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

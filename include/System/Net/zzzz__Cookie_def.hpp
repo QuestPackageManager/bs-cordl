@@ -501,6 +501,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Cookie, ___m_comment) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Cookie, ___m_commentUri) == 0x18, "Offset mismatch!");
@@ -545,4 +546,5 @@ static_assert(offsetof(::System::Net::Cookie, ___IsQuotedDomain) == 0x99, "Offse
 
 static_assert(sizeof(::System::Net::Cookie) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

@@ -204,6 +204,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Oculus::Platform::Models::Challenge, ___CreationType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Oculus::Platform::Models::Challenge, ___Description) == 0x18, "Offset mismatch!");
@@ -230,4 +231,5 @@ static_assert(offsetof(::Oculus::Platform::Models::Challenge, ___Visibility) == 
 
 static_assert(sizeof(::Oculus::Platform::Models::Challenge) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Platform::Models

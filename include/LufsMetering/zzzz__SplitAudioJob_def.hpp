@@ -76,6 +76,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::LufsMetering::SplitAudioJob, channelData) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::LufsMetering::SplitAudioJob, interleavedData) == 0x10, "Offset mismatch!");
@@ -86,4 +87,5 @@ static_assert(offsetof(::LufsMetering::SplitAudioJob, channel) == 0x24, "Offset 
 
 static_assert(sizeof(::LufsMetering::SplitAudioJob) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LufsMetering

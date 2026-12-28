@@ -287,12 +287,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::ControlContext, m_Header) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Audio::ControlContext, m_Handle) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Audio::ControlContext) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio
 // Dependencies UnityEngine.Audio.ControlContext
 namespace UnityEngine::Audio {
@@ -349,10 +351,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::ControlContext_Manual, m_Context) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Audio::ControlContext_Manual) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio
 // [Obsolete("ControlContext.ProcessorUpdateSetting has been deprecated. Use ProcessorInstance.UpdateSetting instead. (UnityUpgradable) -> ProcessorInstance/UpdateSetting", true)]
 // Dependencies
@@ -380,8 +384,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Audio::ControlContext_ProcessorUpdateSetting) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio
 // [Obsolete("ControlContext.ProcessorCreationParameters has been deprecated. Use ProcessorInstance.CreationParameters instead. (UnityUpgradable) -> ProcessorInstance/CreationParameters", true)]
 // Dependencies
@@ -409,6 +415,8 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Audio::ControlContext_ProcessorCreationParameters) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio

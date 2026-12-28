@@ -158,6 +158,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::Tasks::TaskExceptionHolder, ___m_task) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Threading::Tasks::TaskExceptionHolder, ___m_faultExceptions) == 0x18, "Offset mismatch!");
@@ -168,4 +169,5 @@ static_assert(offsetof(::System::Threading::Tasks::TaskExceptionHolder, ___m_isH
 
 static_assert(sizeof(::System::Threading::Tasks::TaskExceptionHolder) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading::Tasks

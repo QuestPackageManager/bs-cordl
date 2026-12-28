@@ -100,6 +100,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Asn1::ConstructedOctetStream, ____parser) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Asn1::ConstructedOctetStream, ____first) == 0x38, "Offset mismatch!");
@@ -108,4 +109,5 @@ static_assert(offsetof(::Org::BouncyCastle::Asn1::ConstructedOctetStream, ____cu
 
 static_assert(sizeof(::Org::BouncyCastle::Asn1::ConstructedOctetStream) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Asn1

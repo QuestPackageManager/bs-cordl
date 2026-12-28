@@ -125,12 +125,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::XmlToDatasetMap_XmlNodeIdentety, ___LocalName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::XmlToDatasetMap_XmlNodeIdentety, ___NamespaceURI) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Data::XmlToDatasetMap_XmlNodeIdentety) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data
 // [DefaultMember("Item")]
 // Dependencies System.Collections.Hashtable
@@ -197,10 +199,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::XmlToDatasetMap_XmlNodeIdHashtable, ____id) == 0x50, "Offset mismatch!");
 
 static_assert(sizeof(::System::Data::XmlToDatasetMap_XmlNodeIdHashtable) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data
 // Dependencies System.Object
 namespace System::Data {
@@ -258,12 +262,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::XmlToDatasetMap_TableSchemaInfo, ___TableSchema) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::XmlToDatasetMap_TableSchemaInfo, ___ColumnsSchemaMap) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Data::XmlToDatasetMap_TableSchemaInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data
 // Dependencies System.Object
 namespace System::Data {
@@ -387,10 +393,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::XmlToDatasetMap, ____tableSchemaMap) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::XmlToDatasetMap, ____lastTableSchemaInfo) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Data::XmlToDatasetMap) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data

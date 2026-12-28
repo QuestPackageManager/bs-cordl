@@ -119,6 +119,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::SecureString, ___length) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::SecureString, ___disposed) == 0x14, "Offset mismatch!");
@@ -127,4 +128,5 @@ static_assert(offsetof(::System::Security::SecureString, ___data) == 0x18, "Offs
 
 static_assert(sizeof(::System::Security::SecureString) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security

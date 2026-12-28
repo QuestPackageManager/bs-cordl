@@ -110,8 +110,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::TMPro::TMP_SpriteAsset___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // [HelpURL("https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/TextMeshPro/Sprites.html")]
 // [ExcludeFromPreset]
@@ -360,6 +362,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_SpriteAsset, ___m_NameLookup) == 0x98, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_SpriteAsset, ___m_GlyphIndexLookup) == 0xa0, "Offset mismatch!");
@@ -382,4 +385,5 @@ static_assert(offsetof(::TMPro::TMP_SpriteAsset, ___m_IsSpriteAssetLookupTablesD
 
 static_assert(sizeof(::TMPro::TMP_SpriteAsset) == 0xe8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

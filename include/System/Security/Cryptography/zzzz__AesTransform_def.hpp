@@ -174,6 +174,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Cryptography::AesTransform, ___expandedKey) == 0x58, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Cryptography::AesTransform, ___Nk) == 0x60, "Offset mismatch!");
@@ -182,4 +183,5 @@ static_assert(offsetof(::System::Security::Cryptography::AesTransform, ___Nr) ==
 
 static_assert(sizeof(::System::Security::Cryptography::AesTransform) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Cryptography

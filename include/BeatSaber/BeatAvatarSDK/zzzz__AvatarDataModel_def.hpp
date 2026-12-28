@@ -126,6 +126,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::BeatAvatarSDK::AvatarDataModel__DeleteAsyncInternal_d__36, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::BeatAvatarSDK::AvatarDataModel__DeleteAsyncInternal_d__36, __t__builder) == 0x8, "Offset mismatch!");
@@ -136,6 +137,7 @@ static_assert(offsetof(::BeatSaber::BeatAvatarSDK::AvatarDataModel__DeleteAsyncI
 
 static_assert(sizeof(::BeatSaber::BeatAvatarSDK::AvatarDataModel__DeleteAsyncInternal_d__36) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::BeatAvatarSDK
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -191,6 +193,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::BeatAvatarSDK::AvatarDataModel__LoadInternalAsync_d__32, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::BeatAvatarSDK::AvatarDataModel__LoadInternalAsync_d__32, __t__builder) == 0x8, "Offset mismatch!");
@@ -201,6 +204,7 @@ static_assert(offsetof(::BeatSaber::BeatAvatarSDK::AvatarDataModel__LoadInternal
 
 static_assert(sizeof(::BeatSaber::BeatAvatarSDK::AvatarDataModel__LoadInternalAsync_d__32) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::BeatAvatarSDK
 // [CompilerGenerated]
 // Dependencies BeatSaber.BeatAvatarSDK.AvatarOrigin, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter
@@ -259,6 +263,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::BeatAvatarSDK::AvatarDataModel__SaveInternalAsync_d__30, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::BeatAvatarSDK::AvatarDataModel__SaveInternalAsync_d__30, __t__builder) == 0x8, "Offset mismatch!");
@@ -271,6 +276,7 @@ static_assert(offsetof(::BeatSaber::BeatAvatarSDK::AvatarDataModel__SaveInternal
 
 static_assert(sizeof(::BeatSaber::BeatAvatarSDK::AvatarDataModel__SaveInternalAsync_d__30) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::BeatAvatarSDK
 // Dependencies BeatSaber.BeatAvatarSDK.AvatarOrigin, System.Object
 namespace BeatSaber::BeatAvatarSDK {
@@ -528,6 +534,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::BeatAvatarSDK::AvatarDataModel, ___didChangeAvatarDataEvent) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::BeatAvatarSDK::AvatarDataModel, ___didSaveAvatarDataEvent) == 0x18, "Offset mismatch!");
@@ -548,4 +555,5 @@ static_assert(offsetof(::BeatSaber::BeatAvatarSDK::AvatarDataModel, ____isBeingE
 
 static_assert(sizeof(::BeatSaber::BeatAvatarSDK::AvatarDataModel) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::BeatAvatarSDK

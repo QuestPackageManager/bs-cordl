@@ -85,6 +85,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::CompilerServices::AsyncValueTaskMethodBuilder, _methodBuilder) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::CompilerServices::AsyncValueTaskMethodBuilder, _haveResult) == 0x18, "Offset mismatch!");
@@ -93,4 +94,5 @@ static_assert(offsetof(::System::Runtime::CompilerServices::AsyncValueTaskMethod
 
 static_assert(sizeof(::System::Runtime::CompilerServices::AsyncValueTaskMethodBuilder) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::CompilerServices

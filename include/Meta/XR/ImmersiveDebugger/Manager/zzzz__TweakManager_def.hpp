@@ -125,8 +125,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Manager::TweakManager___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::Manager
 // Dependencies System.Object
 namespace Meta::XR::ImmersiveDebugger::Manager {
@@ -233,6 +235,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::TweakManager, ___TweaksDict) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::TweakManager, ____uiPanel) == 0x18, "Offset mismatch!");
@@ -241,4 +244,5 @@ static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::TweakManager, ___
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Manager::TweakManager) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::Manager

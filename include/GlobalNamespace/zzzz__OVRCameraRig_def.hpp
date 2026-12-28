@@ -797,6 +797,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRCameraRig, ____trackingSpace_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRCameraRig, ____leftEyeAnchor_k__BackingField) == 0x28, "Offset mismatch!");
@@ -879,4 +880,5 @@ static_assert(offsetof(::GlobalNamespace::OVRCameraRig, ____previousTrackingSpac
 
 static_assert(sizeof(::GlobalNamespace::OVRCameraRig) == 0x180, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

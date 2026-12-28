@@ -242,6 +242,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AudioLatencyViewController, ____setupCanvasGroup) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AudioLatencyViewController, ____volumeSettingsList) == 0x80, "Offset mismatch!");
@@ -266,4 +267,5 @@ static_assert(offsetof(::GlobalNamespace::AudioLatencyViewController, ____toggle
 
 static_assert(sizeof(::GlobalNamespace::AudioLatencyViewController) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

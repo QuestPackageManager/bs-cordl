@@ -87,6 +87,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::Poly2Tri::PointOnEdgeException, ___A) == 0x90, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::Poly2Tri::PointOnEdgeException, ___B) == 0x98, "Offset mismatch!");
@@ -95,4 +96,5 @@ static_assert(offsetof(::UnityEngine::ProBuilder::Poly2Tri::PointOnEdgeException
 
 static_assert(sizeof(::UnityEngine::ProBuilder::Poly2Tri::PointOnEdgeException) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::Poly2Tri

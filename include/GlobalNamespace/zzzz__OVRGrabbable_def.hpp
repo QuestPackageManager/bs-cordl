@@ -223,6 +223,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRGrabbable, ___m_allowOffhandGrab) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRGrabbable, ___m_snapPosition) == 0x21, "Offset mismatch!");
@@ -241,4 +242,5 @@ static_assert(offsetof(::GlobalNamespace::OVRGrabbable, ___m_grabbedBy) == 0x48,
 
 static_assert(sizeof(::GlobalNamespace::OVRGrabbable) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

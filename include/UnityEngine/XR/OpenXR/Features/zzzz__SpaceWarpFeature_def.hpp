@@ -114,8 +114,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::Features::SpaceWarpFeature, ___m_UseRightHandedNDC) == 0x69, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::Features::SpaceWarpFeature) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR::Features

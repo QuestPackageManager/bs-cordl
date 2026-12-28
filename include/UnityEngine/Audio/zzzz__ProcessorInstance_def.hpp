@@ -204,10 +204,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::ProcessorInstance_UpdateSetting, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Audio::ProcessorInstance_UpdateSetting) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio
 // Dependencies UnityEngine.Audio.ProcessorInstance::UpdateSetting
 namespace UnityEngine::Audio {
@@ -279,12 +281,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::ProcessorInstance_CreationParameters, _controlUpdateSetting_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Audio::ProcessorInstance_CreationParameters, _realtimeUpdateSetting_k__BackingField) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Audio::ProcessorInstance_CreationParameters) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio
 // [Obsolete("IProcessor has been deprecated. Use IRealtime instead. (UnityUpgradable) -> ProcessorInstance/IRealtime", true)]
 // Dependencies
@@ -347,10 +351,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::ProcessorInstance_MessageStatus, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Audio::ProcessorInstance_MessageStatus) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio
 // [EditorBrowsable((System.ComponentModel.EditorBrowsableState)1)]
 // Dependencies
@@ -436,10 +442,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::ProcessorInstance_InitializationFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Audio::ProcessorInstance_InitializationFlags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio
 // Dependencies UnityEngine.Audio.RealtimeAccess
 namespace UnityEngine::Audio {
@@ -482,10 +490,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::ProcessorInstance_UpdatedDataContext, Access) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Audio::ProcessorInstance_UpdatedDataContext) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio
 // Dependencies
 namespace UnityEngine::Audio {
@@ -587,12 +597,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::ProcessorInstance_Pipe, Head) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Audio::ProcessorInstance_Pipe, DualThreadHandle) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Audio::ProcessorInstance_Pipe) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio
 // [IsByRefLike]
 // [Obsolete("Types with embedded references are not supported in this version of your compiler.", true)]
@@ -639,6 +651,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::ProcessorInstance_Message, TypeHash) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Audio::ProcessorInstance_Message, Data) == 0x8, "Offset mismatch!");
@@ -647,6 +660,7 @@ static_assert(offsetof(::UnityEngine::Audio::ProcessorInstance_Message, ManagedH
 
 static_assert(sizeof(::UnityEngine::Audio::ProcessorInstance_Message) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio
 // Dependencies
 namespace UnityEngine::Audio {
@@ -698,10 +712,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::ProcessorInstance_Response, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Audio::ProcessorInstance_Response) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio
 // [IsByRefLike]
 // [Obsolete("Types with embedded references are not supported in this version of your compiler.", true)]
@@ -759,6 +775,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::AvailableData_ProcessorInstance_Element, TypeHash) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Audio::AvailableData_ProcessorInstance_Element, m_Data) == 0x8, "Offset mismatch!");
@@ -773,6 +790,7 @@ static_assert(offsetof(::UnityEngine::Audio::AvailableData_ProcessorInstance_Ele
 
 static_assert(sizeof(::UnityEngine::Audio::AvailableData_ProcessorInstance_Element) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio
 // [IsByRefLike]
 // [Obsolete("Types with embedded references are not supported in this version of your compiler.", true)]
@@ -822,12 +840,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::ProcessorInstance_AvailableData, m_CurrentElement) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Audio::ProcessorInstance_AvailableData, m_MoveNextCalled) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Audio::ProcessorInstance_AvailableData) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio
 // [IsReadOnly]
 // Dependencies Unity.Audio.Handle
@@ -910,10 +930,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::ProcessorInstance, Handle) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Audio::ProcessorInstance, Header) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Audio::ProcessorInstance) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio

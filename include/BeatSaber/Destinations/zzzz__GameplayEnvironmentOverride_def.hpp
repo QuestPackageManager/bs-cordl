@@ -98,6 +98,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Destinations::GameplayEnvironmentOverride, ___environment) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Destinations::GameplayEnvironmentOverride, ___colorScheme) == 0x18, "Offset mismatch!");
@@ -106,4 +107,5 @@ static_assert(offsetof(::BeatSaber::Destinations::GameplayEnvironmentOverride, _
 
 static_assert(sizeof(::BeatSaber::Destinations::GameplayEnvironmentOverride) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Destinations

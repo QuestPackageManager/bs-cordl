@@ -123,12 +123,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputBindingCompositeContext_PartBinding, _part_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputBindingCompositeContext_PartBinding, _control_k__BackingField) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputBindingCompositeContext_PartBinding) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies
 namespace UnityEngine::InputSystem {
@@ -245,12 +247,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputBindingCompositeContext, m_State) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputBindingCompositeContext, m_BindingIndex) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputBindingCompositeContext) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.InputSystem.InputActionState::BindingState, UnityEngine.InputSystem.InputBindingCompositeContext,
@@ -476,6 +480,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputBindingCompositeContext__get_controls_d__2, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputBindingCompositeContext__get_controls_d__2, _____2__current) == 0x18, "Offset mismatch!");
@@ -498,4 +503,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputBindingCompositeContext_
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputBindingCompositeContext__get_controls_d__2) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem

@@ -95,12 +95,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::SecurityElement_SecurityAttribute, ____name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::SecurityElement_SecurityAttribute, ____value) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Security::SecurityElement_SecurityAttribute) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security
 // [ComVisible(true)]
 // Dependencies System.Object
@@ -284,6 +286,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::SecurityElement, ___text) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::SecurityElement, ___tag) == 0x18, "Offset mismatch!");
@@ -294,4 +297,5 @@ static_assert(offsetof(::System::Security::SecurityElement, ___children) == 0x28
 
 static_assert(sizeof(::System::Security::SecurityElement) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security

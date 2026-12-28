@@ -34,7 +34,7 @@ public:
 
   constexpr void __cordl_internal_set_Flag(uint8_t value);
 
-  /// @brief Method .ctor, addr 0x61edc24, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35a4d40, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(uint8_t _cordl_fixed_empty_name_whitespace);
 
 protected:
@@ -52,7 +52,7 @@ public:
   NullableContextAttribute(NullableContextAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23638 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21265 };
 
   /// @brief Field Flag, offset: 0x10, size: 0x1, def value: None
   uint8_t ___Flag;
@@ -60,8 +60,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::CompilerServices::NullableContextAttribute, ___Flag) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::CompilerServices::NullableContextAttribute) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::CompilerServices

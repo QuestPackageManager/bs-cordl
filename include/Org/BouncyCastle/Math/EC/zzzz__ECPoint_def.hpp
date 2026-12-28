@@ -125,6 +125,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::ECPoint_ValidityCallback, ___m_outer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::ECPoint_ValidityCallback, ___m_decompressed) == 0x18, "Offset mismatch!");
@@ -133,6 +134,7 @@ static_assert(offsetof(::Org::BouncyCastle::Math::EC::ECPoint_ValidityCallback, 
 
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::ECPoint_ValidityCallback) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC
 // Dependencies Org.BouncyCastle.Math.EC.ECFieldElement, System.Object
 namespace Org::BouncyCastle::Math::EC {
@@ -421,6 +423,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::ECPoint, ___m_curve) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::ECPoint, ___m_x) == 0x18, "Offset mismatch!");
@@ -435,4 +438,5 @@ static_assert(offsetof(::Org::BouncyCastle::Math::EC::ECPoint, ___m_preCompTable
 
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::ECPoint) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC

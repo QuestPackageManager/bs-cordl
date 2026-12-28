@@ -141,6 +141,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::SelectableCellStaticAnimations, ____selectableCell) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::SelectableCellStaticAnimations, ____normalAnimationClip) == 0x28, "Offset mismatch!");
@@ -153,4 +154,5 @@ static_assert(offsetof(::HMUI::SelectableCellStaticAnimations, ____selectedAndHi
 
 static_assert(sizeof(::HMUI::SelectableCellStaticAnimations) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

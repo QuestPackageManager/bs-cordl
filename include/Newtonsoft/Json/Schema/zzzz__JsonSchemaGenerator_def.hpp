@@ -136,12 +136,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Schema::JsonSchemaGenerator_TypeSchema, ____Type_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Schema::JsonSchemaGenerator_TypeSchema, ____Schema_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Schema::JsonSchemaGenerator_TypeSchema) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Schema
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -191,10 +193,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Schema::JsonSchemaGenerator___c__DisplayClass23_0, ___type) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Schema::JsonSchemaGenerator___c__DisplayClass23_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Schema
 // [Obsolete("JSON Schema validation has been moved to its own package. See https://www.newtonsoft.com/jsonschema for more details.")]
 // Dependencies Newtonsoft.Json.Schema.UndefinedSchemaIdHandling, System.Object
@@ -367,6 +371,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Schema::JsonSchemaGenerator, ____UndefinedSchemaIdHandling_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Schema::JsonSchemaGenerator, ____contractResolver) == 0x18, "Offset mismatch!");
@@ -379,4 +384,5 @@ static_assert(offsetof(::Newtonsoft::Json::Schema::JsonSchemaGenerator, ____curr
 
 static_assert(sizeof(::Newtonsoft::Json::Schema::JsonSchemaGenerator) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Schema

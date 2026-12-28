@@ -160,8 +160,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::RunSongConsoleCommand___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies BeatmapDifficulty, EntitlementStatus, GameplayModifiers::SongSpeed, PlaymodeOptions, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>,
@@ -252,6 +254,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RunSongConsoleCommand__ExecuteAsync_d__29, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RunSongConsoleCommand__ExecuteAsync_d__29, __t__builder) == 0x8, "Offset mismatch!");
@@ -278,6 +281,7 @@ static_assert(offsetof(::GlobalNamespace::RunSongConsoleCommand__ExecuteAsync_d_
 
 static_assert(sizeof(::GlobalNamespace::RunSongConsoleCommand__ExecuteAsync_d__29) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -391,6 +395,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RunSongConsoleCommand__WaitUntilSongQueueEmptyCoroutine_d__32, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RunSongConsoleCommand__WaitUntilSongQueueEmptyCoroutine_d__32, _____2__current) == 0x18, "Offset mismatch!");
@@ -399,6 +404,7 @@ static_assert(offsetof(::GlobalNamespace::RunSongConsoleCommand__WaitUntilSongQu
 
 static_assert(sizeof(::GlobalNamespace::RunSongConsoleCommand__WaitUntilSongQueueEmptyCoroutine_d__32) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [UsedImplicitly]
 // Dependencies ConsoleCommandBase
@@ -749,6 +755,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RunSongConsoleCommand, ____songRunningHelper) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RunSongConsoleCommand, ____beatmapLevelsModel) == 0x40, "Offset mismatch!");
@@ -795,4 +802,5 @@ static_assert(offsetof(::GlobalNamespace::RunSongConsoleCommand, ____barrier) ==
 
 static_assert(sizeof(::GlobalNamespace::RunSongConsoleCommand) == 0xe8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

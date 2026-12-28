@@ -353,6 +353,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::Formatters::Binary::WriteObjectInfo, ___objectInfoId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Serialization::Formatters::Binary::WriteObjectInfo, ___obj) == 0x18, "Offset mismatch!");
@@ -389,4 +390,5 @@ static_assert(offsetof(::System::Runtime::Serialization::Formatters::Binary::Wri
 
 static_assert(sizeof(::System::Runtime::Serialization::Formatters::Binary::WriteObjectInfo) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization::Formatters::Binary

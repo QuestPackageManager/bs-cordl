@@ -259,6 +259,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CenterStageScreenController, ____defaultMenuLightsPreset) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CenterStageScreenController, ____lobbyLightsPreset) == 0x28, "Offset mismatch!");
@@ -283,4 +284,5 @@ static_assert(offsetof(::GlobalNamespace::CenterStageScreenController, ____count
 
 static_assert(sizeof(::GlobalNamespace::CenterStageScreenController) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

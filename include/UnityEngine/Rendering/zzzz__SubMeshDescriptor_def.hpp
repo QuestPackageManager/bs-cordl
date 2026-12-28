@@ -168,6 +168,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::SubMeshDescriptor, _bounds_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::SubMeshDescriptor, _topology_k__BackingField) == 0x18, "Offset mismatch!");
@@ -184,4 +185,5 @@ static_assert(offsetof(::UnityEngine::Rendering::SubMeshDescriptor, _vertexCount
 
 static_assert(sizeof(::UnityEngine::Rendering::SubMeshDescriptor) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

@@ -183,6 +183,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Cryptography::HashAlgorithm, ____disposed) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Cryptography::HashAlgorithm, ___HashSizeValue) == 0x14, "Offset mismatch!");
@@ -193,4 +194,5 @@ static_assert(offsetof(::System::Security::Cryptography::HashAlgorithm, ___State
 
 static_assert(sizeof(::System::Security::Cryptography::HashAlgorithm) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Cryptography

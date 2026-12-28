@@ -161,10 +161,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeBakingSet_Version, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeVolumeBakingSet_Version) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -271,6 +273,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeBakingSet_PerScenarioDataInfo, ___sceneHash) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeBakingSet_PerScenarioDataInfo, ___cellDataAsset) == 0x18, "Offset mismatch!");
@@ -283,6 +286,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeBakingSet_PerScenari
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeVolumeBakingSet_PerScenarioDataInfo) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -317,12 +321,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeBakingSet_CellCounts, bricksCount) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeBakingSet_CellCounts, chunksCount) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeVolumeBakingSet_CellCounts) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -354,12 +360,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeBakingSet_SerializedPerSceneCellList, sceneGUID) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeBakingSet_SerializedPerSceneCellList, cellList) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeVolumeBakingSet_SerializedPerSceneCellList) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.RenderingLayerMask
 namespace UnityEngine::Rendering {
@@ -391,12 +399,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeBakingSet_ProbeLayerMask, mask) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeBakingSet_ProbeLayerMask, name) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeVolumeBakingSet_ProbeLayerMask) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies Unity.Collections.NativeArray`1<T>, Unity.IO.LowLevel.Unsafe.ReadCommand, Unity.IO.LowLevel.Unsafe.ReadCommandArray, Unity.Mathematics.uint4, UnityEngine.Bounds, UnityEngine.LayerMask,
 // UnityEngine.Rendering.ProbeVolumeBakingProcessSettings, UnityEngine.Rendering.ProbeVolumeBakingSet::ProbeLayerMask, UnityEngine.Rendering.ProbeVolumeBakingSet::Version,
@@ -1524,6 +1534,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeBakingSet, ___singleSceneMode) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeBakingSet, ___dialogNoProbeVolumeInSetShown) == 0x19, "Offset mismatch!");
@@ -1662,4 +1673,5 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeBakingSet, ___m_UseS
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeVolumeBakingSet) == 0x1f0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

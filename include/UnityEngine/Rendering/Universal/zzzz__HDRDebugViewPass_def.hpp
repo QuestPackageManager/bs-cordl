@@ -147,10 +147,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::HDRDebugViewPass_HDRDebugPassId, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::HDRDebugViewPass_HDRDebugPassId) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.TextureHandle, UnityEngine.Vector4
 namespace UnityEngine::Rendering::Universal {
@@ -244,6 +246,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::HDRDebugViewPass_PassDataCIExy, ___material) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::HDRDebugViewPass_PassDataCIExy, ___luminanceParameters) == 0x18, "Offset mismatch!");
@@ -256,6 +259,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::HDRDebugViewPass_Pas
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::HDRDebugViewPass_PassDataCIExy) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.TextureHandle, UnityEngine.Rendering.Universal.HDRDebugMode, UnityEngine.Vector4
 namespace UnityEngine::Rendering::Universal {
@@ -373,6 +377,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::HDRDebugViewPass_PassDataDebugView, ___material) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::HDRDebugViewPass_PassDataDebugView, ___hdrDebugMode) == 0x18, "Offset mismatch!");
@@ -389,6 +394,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::HDRDebugViewPass_Pas
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::HDRDebugViewPass_PassDataDebugView) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object
 namespace UnityEngine::Rendering::Universal {
@@ -457,8 +463,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::HDRDebugViewPass_ShaderConstants) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -530,8 +538,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::HDRDebugViewPass___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies UnityEngine.Rendering.Universal.ScriptableRenderPass
 namespace UnityEngine::Rendering::Universal {
@@ -626,10 +636,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::HDRDebugViewPass, ___m_PassthroughRT) == 0x60, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::HDRDebugViewPass, ___m_material) == 0x68, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::HDRDebugViewPass) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

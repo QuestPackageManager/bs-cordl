@@ -111,6 +111,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionSelectionNavigationController___c__DisplayClass11_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissionSelectionNavigationController___c__DisplayClass11_0, ___finishedCallback) == 0x18, "Offset mismatch!");
@@ -119,6 +120,7 @@ static_assert(offsetof(::GlobalNamespace::MissionSelectionNavigationController__
 
 static_assert(sizeof(::GlobalNamespace::MissionSelectionNavigationController___c__DisplayClass11_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies HMUI.NavigationController
 namespace GlobalNamespace {
@@ -226,6 +228,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionSelectionNavigationController, ____missionSelectionMapViewController) == 0xa0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissionSelectionNavigationController, ____missionLevelDetailViewController) == 0xa8, "Offset mismatch!");
@@ -234,4 +237,5 @@ static_assert(offsetof(::GlobalNamespace::MissionSelectionNavigationController, 
 
 static_assert(sizeof(::GlobalNamespace::MissionSelectionNavigationController) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

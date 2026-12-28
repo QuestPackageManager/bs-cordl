@@ -127,10 +127,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Utilities::Collections::LinkedDictionaryEnumerator, ___parent) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Utilities::Collections::LinkedDictionaryEnumerator, ___pos) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Utilities::Collections::LinkedDictionaryEnumerator) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Utilities::Collections

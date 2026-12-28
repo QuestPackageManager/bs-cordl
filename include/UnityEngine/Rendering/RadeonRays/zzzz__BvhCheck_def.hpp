@@ -197,6 +197,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::BvhCheck_VertexBuffers, ___vertices) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::BvhCheck_VertexBuffers, ___indices) == 0x18, "Offset mismatch!");
@@ -215,6 +216,7 @@ static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::BvhCheck_VertexBuff
 
 static_assert(sizeof(::UnityEngine::Rendering::RadeonRays::BvhCheck_VertexBuffers) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::RadeonRays
 // Dependencies System.Object
 namespace UnityEngine::Rendering::RadeonRays {
@@ -284,6 +286,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::BvhCheck_VertexBuffersCPU, ___vertices) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::BvhCheck_VertexBuffersCPU, ___indices) == 0x18, "Offset mismatch!");
@@ -292,6 +295,7 @@ static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::BvhCheck_VertexBuff
 
 static_assert(sizeof(::UnityEngine::Rendering::RadeonRays::BvhCheck_VertexBuffersCPU) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::RadeonRays
 // Dependencies Unity.Mathematics.float3
 namespace UnityEngine::Rendering::RadeonRays {
@@ -326,6 +330,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::BvhCheck_Triangle, v0) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::BvhCheck_Triangle, v1) == 0xc, "Offset mismatch!");
@@ -334,6 +339,7 @@ static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::BvhCheck_Triangle, 
 
 static_assert(sizeof(::UnityEngine::Rendering::RadeonRays::BvhCheck_Triangle) == 0x24, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::RadeonRays
 // Dependencies System.Object
 namespace UnityEngine::Rendering::RadeonRays {
@@ -430,6 +436,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::RadeonRays::BvhCheck) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::RadeonRays

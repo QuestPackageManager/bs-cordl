@@ -93,6 +93,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionNodeGizmos, ____missionNode) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissionNodeGizmos, ____gameplayModifiersModel) == 0x28, "Offset mismatch!");
@@ -101,4 +102,5 @@ static_assert(offsetof(::GlobalNamespace::MissionNodeGizmos, ____missionProgress
 
 static_assert(sizeof(::GlobalNamespace::MissionNodeGizmos) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

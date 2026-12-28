@@ -244,6 +244,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RunScreenshotLevelData_ScreenshotLevelStarter_Settings, framerate) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RunScreenshotLevelData_ScreenshotLevelStarter_Settings, screenshotPeriod) == 0x4, "Offset mismatch!");
@@ -252,6 +253,7 @@ static_assert(offsetof(::GlobalNamespace::RunScreenshotLevelData_ScreenshotLevel
 
 static_assert(sizeof(::GlobalNamespace::RunScreenshotLevelData_ScreenshotLevelStarter_Settings) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -292,6 +294,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RunScreenshotLevelData_ScreenshotLevelStarter_SerializedBeatmapKey, levelId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RunScreenshotLevelData_ScreenshotLevelStarter_SerializedBeatmapKey, characteristic) == 0x8, "Offset mismatch!");
@@ -300,6 +303,7 @@ static_assert(offsetof(::GlobalNamespace::RunScreenshotLevelData_ScreenshotLevel
 
 static_assert(sizeof(::GlobalNamespace::RunScreenshotLevelData_ScreenshotLevelStarter_SerializedBeatmapKey) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ScreenshotLevelStarter::RunScreenshotLevelData::SerializedBeatmapKey, ScreenshotLevelStarter::RunScreenshotLevelData::Settings
 namespace GlobalNamespace {
@@ -345,6 +349,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RunScreenshotLevelData_ScreenshotLevelStarter_Command, beatmapKey) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RunScreenshotLevelData_ScreenshotLevelStarter_Command, screenshotTimes) == 0x18, "Offset mismatch!");
@@ -357,6 +362,7 @@ static_assert(offsetof(::GlobalNamespace::RunScreenshotLevelData_ScreenshotLevel
 
 static_assert(sizeof(::GlobalNamespace::RunScreenshotLevelData_ScreenshotLevelStarter_Command) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatSaber.Settings.Settings, ScreenshotLevelStarter::RunScreenshotLevelData::Command
 namespace GlobalNamespace {
@@ -398,6 +404,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RunScreenshotLevelData_ScreenshotLevelStarter_FolderMetadata, command) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RunScreenshotLevelData_ScreenshotLevelStarter_FolderMetadata, gameSettings) == 0x38, "Offset mismatch!");
@@ -408,6 +415,7 @@ static_assert(offsetof(::GlobalNamespace::RunScreenshotLevelData_ScreenshotLevel
 
 static_assert(sizeof(::GlobalNamespace::RunScreenshotLevelData_ScreenshotLevelStarter_FolderMetadata) == 0x138, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -449,6 +457,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RunScreenshotLevelData_ScreenshotLevelStarter_DeviceMetadata, deviceUID) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RunScreenshotLevelData_ScreenshotLevelStarter_DeviceMetadata, deviceName) == 0x8, "Offset mismatch!");
@@ -461,6 +470,7 @@ static_assert(offsetof(::GlobalNamespace::RunScreenshotLevelData_ScreenshotLevel
 
 static_assert(sizeof(::GlobalNamespace::RunScreenshotLevelData_ScreenshotLevelStarter_DeviceMetadata) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -488,10 +498,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RunScreenshotLevelData_ScreenshotLevelStarter_BuildSpecificMetadata, gameVersion) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::RunScreenshotLevelData_ScreenshotLevelStarter_BuildSpecificMetadata) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ScreenshotLevelStarter::RunScreenshotLevelData::Command, ScreenshotLevelStarter::RunScreenshotLevelData::Settings
 namespace GlobalNamespace {
@@ -536,12 +548,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ScreenshotLevelStarter_RunScreenshotLevelData, globalScreenshotSettings) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ScreenshotLevelStarter_RunScreenshotLevelData, screenshotLevels) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ScreenshotLevelStarter_RunScreenshotLevelData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies ScreenshotLevelStarter::RunScreenshotLevelData::Command, System.Object
@@ -661,6 +675,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ScreenshotLevelStarter___c__DisplayClass53_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ScreenshotLevelStarter___c__DisplayClass53_0, ___audioTimeSyncController) == 0x18, "Offset mismatch!");
@@ -675,6 +690,7 @@ static_assert(offsetof(::GlobalNamespace::ScreenshotLevelStarter___c__DisplayCla
 
 static_assert(sizeof(::GlobalNamespace::ScreenshotLevelStarter___c__DisplayClass53_0) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -724,10 +740,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ScreenshotLevelStarter___c__DisplayClass53_1, ___versionTask) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ScreenshotLevelStarter___c__DisplayClass53_1) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -844,6 +862,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ScreenshotLevelStarter__PopWhenTransitionSettles_d__49, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ScreenshotLevelStarter__PopWhenTransitionSettles_d__49, _____2__current) == 0x18, "Offset mismatch!");
@@ -852,6 +871,7 @@ static_assert(offsetof(::GlobalNamespace::ScreenshotLevelStarter__PopWhenTransit
 
 static_assert(sizeof(::GlobalNamespace::ScreenshotLevelStarter__PopWhenTransitionSettles_d__49) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies BeatmapKey, ScreenshotLevelStarter::RunScreenshotLevelData::Command, System.Object
@@ -1101,6 +1121,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ScreenshotLevelStarter__RunScreenshotLevel_d__53, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ScreenshotLevelStarter__RunScreenshotLevel_d__53, _____2__current) == 0x18, "Offset mismatch!");
@@ -1131,6 +1152,7 @@ static_assert(offsetof(::GlobalNamespace::ScreenshotLevelStarter__RunScreenshotL
 
 static_assert(sizeof(::GlobalNamespace::ScreenshotLevelStarter__RunScreenshotLevel_d__53) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1244,6 +1266,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ScreenshotLevelStarter__RunScreenshotLevelQueue_d__52, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ScreenshotLevelStarter__RunScreenshotLevelQueue_d__52, _____2__current) == 0x18, "Offset mismatch!");
@@ -1252,6 +1275,7 @@ static_assert(offsetof(::GlobalNamespace::ScreenshotLevelStarter__RunScreenshotL
 
 static_assert(sizeof(::GlobalNamespace::ScreenshotLevelStarter__RunScreenshotLevelQueue_d__52) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -1643,6 +1667,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ScreenshotLevelStarter, ____gameScenesManager) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ScreenshotLevelStarter, ____menuTransitionsHelper) == 0x18, "Offset mismatch!");
@@ -1677,4 +1702,5 @@ static_assert(offsetof(::GlobalNamespace::ScreenshotLevelStarter, ____screenshot
 
 static_assert(sizeof(::GlobalNamespace::ScreenshotLevelStarter) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

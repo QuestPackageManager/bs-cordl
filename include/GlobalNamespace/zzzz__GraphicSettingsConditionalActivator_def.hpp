@@ -86,10 +86,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GraphicSettingsConditionalActivator_ActivatorType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::GraphicSettingsConditionalActivator_ActivatorType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Obsolete]
 // Dependencies GraphicSettingsConditionalActivator::ActivatorType, UnityEngine.MonoBehaviour
@@ -184,6 +186,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GraphicSettingsConditionalActivator, ____activatorType) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GraphicSettingsConditionalActivator, ____activateOnFalse) == 0x24, "Offset mismatch!");
@@ -194,4 +197,5 @@ static_assert(offsetof(::GlobalNamespace::GraphicSettingsConditionalActivator, _
 
 static_assert(sizeof(::GlobalNamespace::GraphicSettingsConditionalActivator) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

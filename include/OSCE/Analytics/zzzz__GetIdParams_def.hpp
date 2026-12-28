@@ -38,8 +38,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OSCE::Analytics::GetIdParams, replace_rid) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::OSCE::Analytics::GetIdParams) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OSCE::Analytics

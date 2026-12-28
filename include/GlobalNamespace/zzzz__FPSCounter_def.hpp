@@ -180,6 +180,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FPSCounter, ____currentFPS_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FPSCounter, ____lowestFPS_k__BackingField) == 0x24, "Offset mismatch!");
@@ -196,4 +197,5 @@ static_assert(offsetof(::GlobalNamespace::FPSCounter, ____minDeltaTime) == 0x38,
 
 static_assert(sizeof(::GlobalNamespace::FPSCounter) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

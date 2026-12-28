@@ -243,6 +243,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::GameObjectCreationParameters, ____Name_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::GameObjectCreationParameters, ____GroupName_k__BackingField) == 0x18, "Offset mismatch!");
@@ -257,4 +258,5 @@ static_assert(offsetof(::Zenject::GameObjectCreationParameters, ____Rotation_k__
 
 static_assert(sizeof(::Zenject::GameObjectCreationParameters) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

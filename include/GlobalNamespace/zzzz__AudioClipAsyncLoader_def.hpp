@@ -141,8 +141,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::AudioClipAsyncLoader_LoadMethodDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -194,8 +196,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::AudioClipAsyncLoader___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -245,10 +249,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AudioClipAsyncLoader___c__DisplayClass13_0, ___audioClip) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::AudioClipAsyncLoader___c__DisplayClass13_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -310,12 +316,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AudioClipAsyncLoader___c__DisplayClass14_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AudioClipAsyncLoader___c__DisplayClass14_0, ___audioClipFilePath) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::AudioClipAsyncLoader___c__DisplayClass14_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -378,6 +386,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AudioClipAsyncLoader__Unload_d__18, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AudioClipAsyncLoader__Unload_d__18, __t__builder) == 0x8, "Offset mismatch!");
@@ -392,6 +401,7 @@ static_assert(offsetof(::GlobalNamespace::AudioClipAsyncLoader__Unload_d__18, __
 
 static_assert(sizeof(::GlobalNamespace::AudioClipAsyncLoader__Unload_d__18) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -518,10 +528,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AudioClipAsyncLoader, ____cache) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AudioClipAsyncLoader, ____mediaAsyncLoader) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::AudioClipAsyncLoader) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

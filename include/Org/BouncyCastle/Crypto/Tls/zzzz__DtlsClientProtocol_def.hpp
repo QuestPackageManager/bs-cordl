@@ -326,6 +326,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::DtlsClientProtocol_ClientHandshakeState, ___client) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::DtlsClientProtocol_ClientHandshakeState, ___clientContext) == 0x18, "Offset mismatch!");
@@ -364,6 +365,7 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::DtlsClientProtocol_Clie
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Tls::DtlsClientProtocol_ClientHandshakeState) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Tls
 // Dependencies Org.BouncyCastle.Crypto.Tls.DtlsProtocol
 namespace Org::BouncyCastle::Crypto::Tls {
@@ -453,6 +455,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Tls::DtlsClientProtocol) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Tls

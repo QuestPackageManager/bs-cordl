@@ -165,6 +165,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::ElementUnderPointer, ___m_PendingTopElementUnderPointer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::ElementUnderPointer, ___m_TopElementUnderPointer) == 0x18, "Offset mismatch!");
@@ -179,4 +180,5 @@ static_assert(offsetof(::UnityEngine::UIElements::ElementUnderPointer, ___m_IsPi
 
 static_assert(sizeof(::UnityEngine::UIElements::ElementUnderPointer) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

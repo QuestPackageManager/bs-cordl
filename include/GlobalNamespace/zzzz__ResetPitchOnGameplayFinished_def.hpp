@@ -91,10 +91,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ResetPitchOnGameplayFinished, ____gameplayLevelSceneTransitionEvents) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ResetPitchOnGameplayFinished, ____audioManager) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ResetPitchOnGameplayFinished) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

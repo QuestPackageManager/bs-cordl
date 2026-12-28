@@ -96,10 +96,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutComputedData__Border_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::Layout::LayoutComputedData__Border_e__FixedBuffer) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Layout
 // [CompilerGenerated]
 // [UnsafeValueType]
@@ -134,10 +136,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutComputedData__Dimensions_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::Layout::LayoutComputedData__Dimensions_e__FixedBuffer) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Layout
 // [UnsafeValueType]
 // [CompilerGenerated]
@@ -172,10 +176,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutComputedData__Margin_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::Layout::LayoutComputedData__Margin_e__FixedBuffer) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Layout
 // [UnsafeValueType]
 // [CompilerGenerated]
@@ -210,10 +216,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutComputedData__MeasuredDimensions_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::Layout::LayoutComputedData__MeasuredDimensions_e__FixedBuffer) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Layout
 // [UnsafeValueType]
 // [CompilerGenerated]
@@ -248,10 +256,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutComputedData__Padding_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::Layout::LayoutComputedData__Padding_e__FixedBuffer) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Layout
 // [UnsafeValueType]
 // [CompilerGenerated]
@@ -286,10 +296,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutComputedData__Position_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::Layout::LayoutComputedData__Position_e__FixedBuffer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Layout
 // Dependencies UnityEngine.UIElements.Layout.LayoutComputedData::<Border>e__FixedBuffer, UnityEngine.UIElements.Layout.LayoutComputedData::<Dimensions>e__FixedBuffer,
 // UnityEngine.UIElements.Layout.LayoutComputedData::<Margin>e__FixedBuffer, UnityEngine.UIElements.Layout.LayoutComputedData::<MeasuredDimensions>e__FixedBuffer,
@@ -407,6 +419,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutComputedData, Position) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutComputedData, Dimensions) == 0x10, "Offset mismatch!");
@@ -435,4 +448,5 @@ static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutComputedData, Me
 
 static_assert(sizeof(::UnityEngine::UIElements::Layout::LayoutComputedData) == 0x84, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Layout

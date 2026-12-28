@@ -53,10 +53,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::EditAvatarHistorySnapshot, avatarEditPart) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::EditAvatarHistorySnapshot, avatarData) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::BeatAvatarAdapter::AvatarEditor::EditAvatarHistorySnapshot) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::BeatAvatarAdapter::AvatarEditor

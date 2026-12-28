@@ -120,8 +120,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapEditor3D::BeatmapEditorStandardLevelScenesTransitionSetupData, ___didFinishEvent) == 0x38, "Offset mismatch!");
 
 static_assert(sizeof(::BeatmapEditor3D::BeatmapEditorStandardLevelScenesTransitionSetupData) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapEditor3D

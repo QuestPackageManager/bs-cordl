@@ -110,6 +110,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsNativeMethods_FastWriteTransformsJob, TransformWriteTweens) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsNativeMethods_FastWriteTransformsJob, TransformPlane) == 0x10, "Offset mismatch!");
@@ -118,6 +119,7 @@ static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsNativeMethods_Fa
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::PhysicsNativeMethods_FastWriteTransformsJob) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D
 // Dependencies Unity.Collections.NativeArray`1<T>, UnityEngine.LowLevelPhysics2D.PhysicsBody::TransformWriteTween, UnityEngine.LowLevelPhysics2D.PhysicsWorld::TransformPlane
 namespace UnityEngine::LowLevelPhysics2D {
@@ -165,6 +167,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsNativeMethods_Slow3DWriteTransformsJob, TransformWriteTweens) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsNativeMethods_Slow3DWriteTransformsJob, TransformPlane) == 0x10, "Offset mismatch!");
@@ -173,6 +176,7 @@ static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsNativeMethods_Sl
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::PhysicsNativeMethods_Slow3DWriteTransformsJob) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D
 // Dependencies Unity.Collections.NativeArray`1<T>, UnityEngine.LowLevelPhysics2D.PhysicsBody::TransformWriteTween, UnityEngine.LowLevelPhysics2D.PhysicsWorld::TransformPlane,
 // UnityEngine.LowLevelPhysics2D.PhysicsWorld::TransformWriteMode
@@ -232,6 +236,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsNativeMethods_WriteTransformTweensJob, TransformWriteTweens) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsNativeMethods_WriteTransformTweensJob, TransformWriteMode) == 0x10, "Offset mismatch!");
@@ -244,6 +249,7 @@ static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsNativeMethods_Wr
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::PhysicsNativeMethods_WriteTransformTweensJob) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D
 // [RequiredByNativeCode(GenerateProxy = true)]
 // [IsReadOnly]
@@ -303,6 +309,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::PhysicsNativeMethods) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D

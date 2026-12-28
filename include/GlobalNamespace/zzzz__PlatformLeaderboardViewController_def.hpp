@@ -160,6 +160,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__31, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__31, __t__builder) == 0x8, "Offset mismatch!");
@@ -174,6 +175,7 @@ static_assert(offsetof(::GlobalNamespace::PlatformLeaderboardViewController__Ref
 
 static_assert(sizeof(::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__31) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -311,6 +313,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33, _____2__current) == 0x18, "Offset mismatch!");
@@ -323,6 +326,7 @@ static_assert(offsetof(::GlobalNamespace::PlatformLeaderboardViewController__Ref
 
 static_assert(sizeof(::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapKey, LeaderboardViewController, PlatformLeaderboardsModel::ScoresScope
 namespace GlobalNamespace {
@@ -625,6 +629,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlatformLeaderboardViewController, ____leaderboardTableView) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlatformLeaderboardViewController, ____scopeSegmentedControl) == 0x80, "Offset mismatch!");
@@ -659,4 +664,5 @@ static_assert(offsetof(::GlobalNamespace::PlatformLeaderboardViewController, ___
 
 static_assert(sizeof(::GlobalNamespace::PlatformLeaderboardViewController) == 0x100, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

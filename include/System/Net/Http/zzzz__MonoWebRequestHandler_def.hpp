@@ -191,8 +191,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::Http::MonoWebRequestHandler___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -293,6 +295,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Http::MonoWebRequestHandler__SendAsync_d__99, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Http::MonoWebRequestHandler__SendAsync_d__99, __t__builder) == 0x8, "Offset mismatch!");
@@ -323,6 +326,7 @@ static_assert(offsetof(::System::Net::Http::MonoWebRequestHandler__SendAsync_d__
 
 static_assert(sizeof(::System::Net::Http::MonoWebRequestHandler__SendAsync_d__99) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http
 // Dependencies System.Net.DecompressionMethods, System.Net.Security.AuthenticationLevel, System.Nullable`1<T>, System.Object, System.Security.Principal.TokenImpersonationLevel, System.TimeSpan
 namespace System::Net::Http {
@@ -732,6 +736,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Http::MonoWebRequestHandler, ___allowAutoRedirect) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Http::MonoWebRequestHandler, ___automaticDecompression) == 0x14, "Offset mismatch!");
@@ -782,4 +787,5 @@ static_assert(offsetof(::System::Net::Http::MonoWebRequestHandler, ___disposed) 
 
 static_assert(sizeof(::System::Net::Http::MonoWebRequestHandler) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http

@@ -100,6 +100,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::TilingJob___c__DisplayClass20_0, light) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::TilingJob___c__DisplayClass20_0, lightPositionVS) == 0x80, "Offset mismatch!");
@@ -112,6 +113,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::TilingJob___c__Displ
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::TilingJob___c__DisplayClass20_0) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [CompilerGenerated]
 // Dependencies Unity.Mathematics.float3, UnityEngine.Rendering.VisibleLight
@@ -152,6 +154,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::TilingJob___c__DisplayClass21_0, light) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::TilingJob___c__DisplayClass21_0, lightPosVS) == 0x80, "Offset mismatch!");
@@ -162,6 +165,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::TilingJob___c__Displ
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::TilingJob___c__DisplayClass21_0) == 0x9c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [BurstCompile(FloatMode = (Unity.Burst.FloatMode)0, DisableSafetyChecks = true, OptimizeFor = (Unity.Burst.OptimizeFor)1)]
 // Dependencies Unity.Collections.NativeArray`1<T>, Unity.Mathematics.float2, Unity.Mathematics.float3, Unity.Mathematics.float4, Unity.Mathematics.float4x4, Unity.Mathematics.int2,
@@ -377,6 +381,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::TilingJob, lights) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::TilingJob, reflectionProbes) == 0x10, "Offset mismatch!");
@@ -417,4 +422,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::TilingJob, m_CenterO
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::TilingJob) == 0x128, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

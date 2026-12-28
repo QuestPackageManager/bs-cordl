@@ -379,10 +379,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::RichTextTagParser_TagType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::TextCore::RichTextTagParser_TagType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore
 // [NullableContext(0)]
 // Dependencies
@@ -459,10 +461,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::RichTextTagParser_ValueID, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::TextCore::RichTextTagParser_ValueID) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore
 // [NullableContext(0)]
 // Dependencies
@@ -535,10 +539,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::RichTextTagParser_TagValueType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::TextCore::RichTextTagParser_TagValueType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore
 // [NullableContext(0)]
 // Dependencies
@@ -599,10 +605,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::RichTextTagParser_TagUnitType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::TextCore::RichTextTagParser_TagUnitType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore
 // [Nullable(0)]
 // Dependencies System.Object, UnityEngine.TextCore.RichTextTagParser::TagType, UnityEngine.TextCore.RichTextTagParser::TagUnitType, UnityEngine.TextCore.RichTextTagParser::TagValueType
@@ -723,6 +731,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::RichTextTagParser_TagTypeInfo, ___TagType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::RichTextTagParser_TagTypeInfo, ___name) == 0x18, "Offset mismatch!");
@@ -733,6 +742,7 @@ static_assert(offsetof(::UnityEngine::TextCore::RichTextTagParser_TagTypeInfo, _
 
 static_assert(sizeof(::UnityEngine::TextCore::RichTextTagParser_TagTypeInfo) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore
 // [Nullable(0)]
 // [NullableContext(2)]
@@ -981,6 +991,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::RichTextTagParser_TagValue, ___type) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::RichTextTagParser_TagValue, ___unit) == 0x14, "Offset mismatch!");
@@ -1001,6 +1012,7 @@ static_assert(offsetof(::UnityEngine::TextCore::RichTextTagParser_TagValue, ___m
 
 static_assert(sizeof(::UnityEngine::TextCore::RichTextTagParser_TagValue) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore
 // [NullableContext(2)]
 // [Nullable(0)]
@@ -1065,6 +1077,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::RichTextTagParser_Tag, tagType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::RichTextTagParser_Tag, isClosing) == 0x4, "Offset mismatch!");
@@ -1087,6 +1100,7 @@ static_assert(offsetof(::UnityEngine::TextCore::RichTextTagParser_Tag, nestingLe
 
 static_assert(sizeof(::UnityEngine::TextCore::RichTextTagParser_Tag) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore
 // [NullableContext(0)]
 // Dependencies
@@ -1123,6 +1137,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::RichTextTagParser_Segment, tags) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::RichTextTagParser_Segment, start) == 0x8, "Offset mismatch!");
@@ -1131,6 +1146,7 @@ static_assert(offsetof(::UnityEngine::TextCore::RichTextTagParser_Segment, end) 
 
 static_assert(sizeof(::UnityEngine::TextCore::RichTextTagParser_Segment) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore
 // [Nullable(0)]
 // Dependencies System.Object
@@ -1224,12 +1240,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::RichTextTagParser_ParseError, ___position) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::RichTextTagParser_ParseError, ___message) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::TextCore::RichTextTagParser_ParseError) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore
 // [Nullable(0)]
 // [VisibleToOtherModules(new[] { "UnityEngine.UIElementsModule" })]
@@ -1472,6 +1490,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::TextCore::RichTextTagParser) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore

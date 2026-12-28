@@ -141,6 +141,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::TypeLoadException, ___ClassName) == 0x90, "Offset mismatch!");
 
 static_assert(offsetof(::System::TypeLoadException, ___AssemblyName) == 0x98, "Offset mismatch!");
@@ -151,4 +152,5 @@ static_assert(offsetof(::System::TypeLoadException, ___ResourceId) == 0xa8, "Off
 
 static_assert(sizeof(::System::TypeLoadException) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

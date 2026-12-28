@@ -297,6 +297,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::DrawObjectsPass_PassData, ___albedoHdl) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::DrawObjectsPass_PassData, ___depthHdl) == 0x20, "Offset mismatch!");
@@ -325,6 +326,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::DrawObject
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::DrawObjectsPass_PassData) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -381,8 +383,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::DrawObjectsPass___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // Dependencies UnityEngine.Rendering.FilteringSettings, UnityEngine.Rendering.RenderStateBlock, UnityEngine.Rendering.Universal.ScriptableRenderPass
 namespace UnityEngine::Rendering::Universal::Internal {
@@ -560,6 +564,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::DrawObjectsPass, ___m_IsActiveTargetBackBuffer) == 0x5c, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::DrawObjectsPass, ___m_FilteringSettings) == 0x60, "Offset mismatch!");
@@ -574,4 +579,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::DrawObject
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::DrawObjectsPass) == 0x100, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal

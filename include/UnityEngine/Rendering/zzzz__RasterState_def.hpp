@@ -97,6 +97,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RasterState, m_CullingMode) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RasterState, m_OffsetUnits) == 0x4, "Offset mismatch!");
@@ -113,4 +114,5 @@ static_assert(offsetof(::UnityEngine::Rendering::RasterState, m_Padding2) == 0xf
 
 static_assert(sizeof(::UnityEngine::Rendering::RasterState) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

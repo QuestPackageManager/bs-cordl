@@ -70,10 +70,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::MemoryLabel, pointer) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::MemoryLabel, allocator) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::MemoryLabel) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections

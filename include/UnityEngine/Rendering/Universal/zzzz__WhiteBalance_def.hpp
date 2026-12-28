@@ -91,10 +91,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::WhiteBalance, ___temperature) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::WhiteBalance, ___tint) == 0x40, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::WhiteBalance) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

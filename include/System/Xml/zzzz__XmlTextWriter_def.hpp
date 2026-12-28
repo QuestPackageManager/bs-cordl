@@ -152,10 +152,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlTextWriter_NamespaceState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlTextWriter_NamespaceState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Xml.XmlSpace, System.Xml.XmlTextWriter::NamespaceState
 namespace System::Xml {
@@ -215,6 +217,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlTextWriter_TagInfo, name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlTextWriter_TagInfo, prefix) == 0x8, "Offset mismatch!");
@@ -235,6 +238,7 @@ static_assert(offsetof(::System::Xml::XmlTextWriter_TagInfo, mixed) == 0x30, "Of
 
 static_assert(sizeof(::System::Xml::XmlTextWriter_TagInfo) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies
 namespace System::Xml {
@@ -275,6 +279,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlTextWriter_Namespace, prefix) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlTextWriter_Namespace, ns) == 0x8, "Offset mismatch!");
@@ -285,6 +290,7 @@ static_assert(offsetof(::System::Xml::XmlTextWriter_Namespace, prevNsIndex) == 0
 
 static_assert(sizeof(::System::Xml::XmlTextWriter_Namespace) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies
 namespace System::Xml {
@@ -344,10 +350,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlTextWriter_SpecialAttr, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlTextWriter_SpecialAttr) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies
 namespace System::Xml {
@@ -431,10 +439,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlTextWriter_State, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlTextWriter_State) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies
 namespace System::Xml {
@@ -534,10 +544,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlTextWriter_Token, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlTextWriter_Token) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // [EditorBrowsable((System.ComponentModel.EditorBrowsableState)1)]
 // Dependencies System.Xml.Formatting, System.Xml.XmlCharType, System.Xml.XmlTextWriter::Namespace, System.Xml.XmlTextWriter::SpecialAttr, System.Xml.XmlTextWriter::State,
@@ -1095,6 +1107,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlTextWriter, ___textWriter) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlTextWriter, ___xmlEncoder) == 0x20, "Offset mismatch!");
@@ -1145,4 +1158,5 @@ static_assert(offsetof(::System::Xml::XmlTextWriter, ___xmlCharType) == 0xa8, "O
 
 static_assert(sizeof(::System::Xml::XmlTextWriter) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

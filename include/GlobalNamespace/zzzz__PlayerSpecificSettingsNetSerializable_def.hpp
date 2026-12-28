@@ -166,6 +166,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerSpecificSettingsNetSerializable, ___userId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerSpecificSettingsNetSerializable, ___userName) == 0x18, "Offset mismatch!");
@@ -182,4 +183,5 @@ static_assert(offsetof(::GlobalNamespace::PlayerSpecificSettingsNetSerializable,
 
 static_assert(sizeof(::GlobalNamespace::PlayerSpecificSettingsNetSerializable) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

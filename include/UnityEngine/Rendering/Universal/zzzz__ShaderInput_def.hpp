@@ -63,12 +63,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ShaderInput_ShadowData, worldToShadowMatrix) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ShaderInput_ShadowData, shadowParams) == 0x40, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::ShaderInput_ShadowData) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [GenerateHLSL((UnityEngine.Rendering.PackingRules)0, false, false, false, 1, false, false, false, -1,
 // ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@8a9b4021522a\\ShaderLibrary\\ShaderTypes.cs")] Dependencies UnityEngine.Vector4
@@ -116,6 +118,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ShaderInput_LightData, position) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ShaderInput_LightData, color) == 0x10, "Offset mismatch!");
@@ -130,6 +133,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::ShaderInput_LightDat
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::ShaderInput_LightData) == 0x54, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object
 namespace UnityEngine::Rendering::Universal {
@@ -162,6 +166,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::ShaderInput) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

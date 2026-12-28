@@ -86,8 +86,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Org::BouncyCastle::Tsp::TimeStampResponseGenerator_FailInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Tsp
 // Dependencies Org.BouncyCastle.Asn1.Cmp.PkiStatus, System.Object
 namespace Org::BouncyCastle::Tsp {
@@ -239,6 +241,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Tsp::TimeStampResponseGenerator, ___status) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Tsp::TimeStampResponseGenerator, ___statusStrings) == 0x18, "Offset mismatch!");
@@ -255,4 +258,5 @@ static_assert(offsetof(::Org::BouncyCastle::Tsp::TimeStampResponseGenerator, ___
 
 static_assert(sizeof(::Org::BouncyCastle::Tsp::TimeStampResponseGenerator) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Tsp

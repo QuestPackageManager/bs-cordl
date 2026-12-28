@@ -287,6 +287,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Digests::Blake2bDigest, ___digestLength) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Digests::Blake2bDigest, ___keyLength) == 0x14, "Offset mismatch!");
@@ -313,4 +314,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Digests::Blake2bDigest, ___f
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Digests::Blake2bDigest) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Digests

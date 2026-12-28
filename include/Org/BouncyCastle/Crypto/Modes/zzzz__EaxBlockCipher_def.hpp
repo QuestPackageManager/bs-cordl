@@ -96,10 +96,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Modes::EaxBlockCipher_Tag, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Modes::EaxBlockCipher_Tag) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Modes
 // Dependencies System.Object
 namespace Org::BouncyCastle::Crypto::Modes {
@@ -347,6 +349,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Modes::EaxBlockCipher, ___cipher) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Modes::EaxBlockCipher, ___forEncryption) == 0x18, "Offset mismatch!");
@@ -373,4 +376,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Modes::EaxBlockCipher, ___in
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Modes::EaxBlockCipher) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Modes

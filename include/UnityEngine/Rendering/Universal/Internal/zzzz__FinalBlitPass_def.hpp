@@ -146,8 +146,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::FinalBlitPass_BlitPassNames) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // Dependencies
 namespace UnityEngine::Rendering::Universal::Internal {
@@ -203,10 +205,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::FinalBlitPass_BlitType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::FinalBlitPass_BlitType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // Dependencies
 namespace UnityEngine::Rendering::Universal::Internal {
@@ -241,6 +245,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::FinalBlitPass_BlitMaterialData, material) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::FinalBlitPass_BlitMaterialData, nearestSamplerPass) == 0x8, "Offset mismatch!");
@@ -249,6 +254,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::FinalBlitP
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::FinalBlitPass_BlitMaterialData) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.TextureHandle, UnityEngine.Rendering.Universal.Internal.FinalBlitPass::BlitMaterialData, UnityEngine.Vector4
 namespace UnityEngine::Rendering::Universal::Internal {
@@ -391,6 +397,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::FinalBlitPass_PassData, ___source) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::FinalBlitPass_PassData, ___destination) == 0x20, "Offset mismatch!");
@@ -411,6 +418,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::FinalBlitP
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::FinalBlitPass_PassData) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -467,8 +475,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::FinalBlitPass___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // Dependencies UnityEngine.Rendering.Universal.Internal.FinalBlitPass::BlitMaterialData, UnityEngine.Rendering.Universal.ScriptableRenderPass
 namespace UnityEngine::Rendering::Universal::Internal {
@@ -571,8 +581,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::FinalBlitPass, ___m_BlitMaterialData) == 0x60, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::FinalBlitPass) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal

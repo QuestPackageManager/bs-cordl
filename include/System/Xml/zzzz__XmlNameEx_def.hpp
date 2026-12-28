@@ -170,6 +170,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlNameEx, ___flags) == 0x48, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlNameEx, ___memberType) == 0x50, "Offset mismatch!");
@@ -180,4 +181,5 @@ static_assert(offsetof(::System::Xml::XmlNameEx, ___decl) == 0x60, "Offset misma
 
 static_assert(sizeof(::System::Xml::XmlNameEx) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

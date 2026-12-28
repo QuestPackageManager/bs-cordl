@@ -122,6 +122,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Security::ASN1, ___m_nTag) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Security::ASN1, ___m_aValue) == 0x18, "Offset mismatch!");
@@ -130,4 +131,5 @@ static_assert(offsetof(::Mono::Security::ASN1, ___elist) == 0x20, "Offset mismat
 
 static_assert(sizeof(::Mono::Security::ASN1) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security

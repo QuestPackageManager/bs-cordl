@@ -91,6 +91,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Jobs::LowLevel::Unsafe::JobsUtility_JobScheduleParameters, Dependency) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Jobs::LowLevel::Unsafe::JobsUtility_JobScheduleParameters, ScheduleMode) == 0x10, "Offset mismatch!");
@@ -101,6 +102,7 @@ static_assert(offsetof(::Unity::Jobs::LowLevel::Unsafe::JobsUtility_JobScheduleP
 
 static_assert(sizeof(::Unity::Jobs::LowLevel::Unsafe::JobsUtility_JobScheduleParameters) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Jobs::LowLevel::Unsafe
 // Dependencies System.MulticastDelegate
 namespace Unity::Jobs::LowLevel::Unsafe {
@@ -137,8 +139,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Jobs::LowLevel::Unsafe::JobsUtility_PanicFunction_) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Jobs::LowLevel::Unsafe
 // [NativeType(Header = "Runtime/Jobs/ScriptBindings/JobsBindings.h")]
 // [NativeHeader("Runtime/Jobs/JobSystem.h")]
@@ -268,6 +272,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Jobs::LowLevel::Unsafe::JobsUtility) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Jobs::LowLevel::Unsafe

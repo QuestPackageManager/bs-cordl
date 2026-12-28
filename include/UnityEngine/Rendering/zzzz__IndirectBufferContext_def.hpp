@@ -87,10 +87,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::IndirectBufferContext_BufferState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::IndirectBufferContext_BufferState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies Unity.Jobs.JobHandle, UnityEngine.Rendering.IndirectBufferContext::BufferState
 namespace UnityEngine::Rendering {
@@ -138,6 +140,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::IndirectBufferContext, cullingJobHandle) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::IndirectBufferContext, bufferState) == 0x10, "Offset mismatch!");
@@ -148,4 +151,5 @@ static_assert(offsetof(::UnityEngine::Rendering::IndirectBufferContext, subviewM
 
 static_assert(sizeof(::UnityEngine::Rendering::IndirectBufferContext) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

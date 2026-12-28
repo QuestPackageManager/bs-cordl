@@ -73,10 +73,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ObstacleExecutionRating_Rating, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ObstacleExecutionRating_Rating) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapObjectExecutionRating, ObstacleExecutionRating::Rating
 namespace GlobalNamespace {
@@ -132,8 +134,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ObstacleExecutionRating, ____rating_k__BackingField) == 0x14, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ObstacleExecutionRating) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -303,6 +303,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::UnmanagedMemoryStream, ____buffer) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::UnmanagedMemoryStream, ____mem) == 0x30, "Offset mismatch!");
@@ -323,4 +324,5 @@ static_assert(offsetof(::System::IO::UnmanagedMemoryStream, ____lastReadTask) ==
 
 static_assert(sizeof(::System::IO::UnmanagedMemoryStream) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO

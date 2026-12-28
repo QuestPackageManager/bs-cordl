@@ -208,6 +208,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::SceneDecoratorContext, ____lateInstallers) == 0x48, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::SceneDecoratorContext, ____lateInstallerPrefabs) == 0x50, "Offset mismatch!");
@@ -222,4 +223,5 @@ static_assert(offsetof(::Zenject::SceneDecoratorContext, ____injectableMonoBehav
 
 static_assert(sizeof(::Zenject::SceneDecoratorContext) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

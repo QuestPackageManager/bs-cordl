@@ -117,6 +117,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SecureRandomProvider_SecureRandomState, ____random) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SecureRandomProvider_SecureRandomState, ____randomBuffer0) == 0x18, "Offset mismatch!");
@@ -127,6 +128,7 @@ static_assert(offsetof(::GlobalNamespace::SecureRandomProvider_SecureRandomState
 
 static_assert(sizeof(::GlobalNamespace::SecureRandomProvider_SecureRandomState) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -176,6 +178,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::SecureRandomProvider) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

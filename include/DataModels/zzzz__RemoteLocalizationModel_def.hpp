@@ -123,6 +123,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::DataModels::RemoteLocalizationModel__LoadAdditionalLocalizationAsync_d__6, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::DataModels::RemoteLocalizationModel__LoadAdditionalLocalizationAsync_d__6, __t__builder) == 0x8, "Offset mismatch!");
@@ -139,6 +140,7 @@ static_assert(offsetof(::DataModels::RemoteLocalizationModel__LoadAdditionalLoca
 
 static_assert(sizeof(::DataModels::RemoteLocalizationModel__LoadAdditionalLocalizationAsync_d__6) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace DataModels
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -230,6 +232,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::DataModels::RemoteLocalizationModel, ____localizationModel) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::DataModels::RemoteLocalizationModel, ____metaRemoteAssetsManager) == 0x18, "Offset mismatch!");
@@ -238,4 +241,5 @@ static_assert(offsetof(::DataModels::RemoteLocalizationModel, ____loadingTask) =
 
 static_assert(sizeof(::DataModels::RemoteLocalizationModel) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace DataModels

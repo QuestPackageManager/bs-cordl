@@ -108,10 +108,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIToolkitInteroperabilityBridge_EventHandlerTypes, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::UIToolkitInteroperabilityBridge_EventHandlerTypes) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -173,12 +175,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIToolkitInteroperabilityBridge___c__DisplayClass37_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIToolkitInteroperabilityBridge___c__DisplayClass37_0, ___panel) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::UIToolkitInteroperabilityBridge___c__DisplayClass37_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object, UnityEngine.LayerMask, UnityEngine.UIElements.PanelInputConfiguration::Settings, UnityEngine.UIElements.UIToolkitInteroperabilityBridge::EventHandlerTypes
 namespace UnityEngine::UIElements {
@@ -556,6 +560,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIToolkitInteroperabilityBridge, ___m_EventSystem) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIToolkitInteroperabilityBridge, ___m_OverrideUIToolkitEvents) == 0x18, "Offset mismatch!");
@@ -596,4 +601,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIToolkitInteroperabilityBridg
 
 static_assert(sizeof(::UnityEngine::UIElements::UIToolkitInteroperabilityBridge) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

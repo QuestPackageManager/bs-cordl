@@ -113,6 +113,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::VRUIControls::VRGraphicRaycaster_VRGraphicRaycastResult, graphic) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::VRUIControls::VRGraphicRaycaster_VRGraphicRaycastResult, distance) == 0x8, "Offset mismatch!");
@@ -123,6 +124,7 @@ static_assert(offsetof(::VRUIControls::VRGraphicRaycaster_VRGraphicRaycastResult
 
 static_assert(sizeof(::VRUIControls::VRGraphicRaycaster_VRGraphicRaycastResult) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace VRUIControls
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -174,8 +176,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::VRUIControls::VRGraphicRaycaster___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace VRUIControls
 // [RequireComponent(typeof(UnityEngine.Canvas))]
 // Dependencies UnityEngine.EventSystems.BaseRaycaster, UnityEngine.LayerMask
@@ -302,6 +306,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::VRUIControls::VRGraphicRaycaster, ____blockingMask) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::VRUIControls::VRGraphicRaycaster, ____physicsRaycaster) == 0x30, "Offset mismatch!");
@@ -314,4 +319,5 @@ static_assert(offsetof(::VRUIControls::VRGraphicRaycaster, ____curvedCanvasSetti
 
 static_assert(sizeof(::VRUIControls::VRGraphicRaycaster) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace VRUIControls

@@ -499,6 +499,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AchievementsEvaluationHandler, ____clearedLevel100Achievement) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AchievementsEvaluationHandler, ____totalScore100MillionAchievement) == 0x28, "Offset mismatch!");
@@ -557,4 +558,5 @@ static_assert(offsetof(::GlobalNamespace::AchievementsEvaluationHandler, ____mis
 
 static_assert(sizeof(::GlobalNamespace::AchievementsEvaluationHandler) == 0x100, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

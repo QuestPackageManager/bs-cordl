@@ -74,6 +74,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVR::OpenVR::VREvent_Keyboard_t, cNewInput0) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OVR::OpenVR::VREvent_Keyboard_t, cNewInput1) == 0x1, "Offset mismatch!");
@@ -94,4 +95,5 @@ static_assert(offsetof(::OVR::OpenVR::VREvent_Keyboard_t, uUserValue) == 0x8, "O
 
 static_assert(sizeof(::OVR::OpenVR::VREvent_Keyboard_t) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR

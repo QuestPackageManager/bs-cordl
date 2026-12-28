@@ -97,12 +97,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRScenePlane_GetBoundaryLengthJob, Space) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRScenePlane_GetBoundaryLengthJob, Length) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRScenePlane_GetBoundaryLengthJob) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRSpace, Unity.Collections.NativeArray`1<T>, UnityEngine.Vector2
 namespace GlobalNamespace {
@@ -154,6 +156,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRScenePlane_GetBoundaryJob, Space) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRScenePlane_GetBoundaryJob, Boundary) == 0x8, "Offset mismatch!");
@@ -162,6 +165,7 @@ static_assert(offsetof(::GlobalNamespace::OVRScenePlane_GetBoundaryJob, Previous
 
 static_assert(sizeof(::GlobalNamespace::OVRScenePlane_GetBoundaryJob) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [DisallowMultipleComponent]
 // [RequireComponent(typeof(OVRSceneAnchor))]
@@ -447,6 +451,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRScenePlane, ____Width_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRScenePlane, ____Height_k__BackingField) == 0x24, "Offset mismatch!");
@@ -473,4 +478,5 @@ static_assert(offsetof(::GlobalNamespace::OVRScenePlane, ____boundary) == 0x90, 
 
 static_assert(sizeof(::GlobalNamespace::OVRScenePlane) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

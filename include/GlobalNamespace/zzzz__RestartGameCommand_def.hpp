@@ -118,12 +118,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RestartGameCommand___c__DisplayClass7_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RestartGameCommand___c__DisplayClass7_0, ___messages) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::RestartGameCommand___c__DisplayClass7_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -177,6 +179,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RestartGameCommand__GameRestarted_d__8, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RestartGameCommand__GameRestarted_d__8, __t__builder) == 0x8, "Offset mismatch!");
@@ -187,6 +190,7 @@ static_assert(offsetof(::GlobalNamespace::RestartGameCommand__GameRestarted_d__8
 
 static_assert(sizeof(::GlobalNamespace::RestartGameCommand__GameRestarted_d__8) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [UsedImplicitly]
 // Dependencies ConsoleCommandBase
@@ -280,6 +284,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RestartGameCommand, ____menuTransitionsHelper) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RestartGameCommand, ____terminalController) == 0x40, "Offset mismatch!");
@@ -288,4 +293,5 @@ static_assert(offsetof(::GlobalNamespace::RestartGameCommand, ____barrier) == 0x
 
 static_assert(sizeof(::GlobalNamespace::RestartGameCommand) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

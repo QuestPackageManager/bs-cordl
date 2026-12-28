@@ -71,8 +71,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::FlyingTextEffect_Pool) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies FlyingObjectEffect, UnityEngine.Color
 namespace GlobalNamespace {
@@ -152,6 +154,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FlyingTextEffect, ____text) == 0x88, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FlyingTextEffect, ____fadeAnimationCurve) == 0x90, "Offset mismatch!");
@@ -160,4 +163,5 @@ static_assert(offsetof(::GlobalNamespace::FlyingTextEffect, ____color) == 0x98, 
 
 static_assert(sizeof(::GlobalNamespace::FlyingTextEffect) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

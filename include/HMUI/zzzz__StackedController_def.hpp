@@ -85,10 +85,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::StackedController___c__DisplayClass5_0, ___numberOfViewControllersToPop) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::StackedController___c__DisplayClass5_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies HMUI.ContainerViewController
 namespace HMUI {
@@ -148,6 +150,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::HMUI::StackedController) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

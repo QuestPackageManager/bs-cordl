@@ -114,10 +114,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Modes::ChaCha20Poly1305_State, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Modes::ChaCha20Poly1305_State) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Modes
 // Dependencies Org.BouncyCastle.Crypto.Modes.ChaCha20Poly1305::State, System.Object
 namespace Org::BouncyCastle::Crypto::Modes {
@@ -383,6 +385,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Modes::ChaCha20Poly1305, ___mChacha20) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Modes::ChaCha20Poly1305, ___mPoly1305) == 0x18, "Offset mismatch!");
@@ -407,4 +410,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Modes::ChaCha20Poly1305, ___
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Modes::ChaCha20Poly1305) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Modes

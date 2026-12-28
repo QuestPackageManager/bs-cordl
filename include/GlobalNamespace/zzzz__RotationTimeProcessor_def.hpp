@@ -84,6 +84,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RotationTimeProcessor_RotationChangeData, beat) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RotationTimeProcessor_RotationChangeData, rotation) == 0x4, "Offset mismatch!");
@@ -92,6 +93,7 @@ static_assert(offsetof(::GlobalNamespace::RotationTimeProcessor_RotationChangeDa
 
 static_assert(sizeof(::GlobalNamespace::RotationTimeProcessor_RotationChangeData) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -143,8 +145,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::RotationTimeProcessor___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -231,10 +235,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RotationTimeProcessor, ____rotationChangeDataList) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RotationTimeProcessor, ___currentBpmChangesDataIdx) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::RotationTimeProcessor) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

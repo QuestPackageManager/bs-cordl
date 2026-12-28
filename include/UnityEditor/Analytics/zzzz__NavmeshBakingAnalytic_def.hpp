@@ -99,6 +99,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEditor::Analytics::NavmeshBakingAnalytic, ___new_nav_api) == 0x2c, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEditor::Analytics::NavmeshBakingAnalytic, ___bake_at_runtime) == 0x2d, "Offset mismatch!");
@@ -109,4 +110,5 @@ static_assert(offsetof(::UnityEditor::Analytics::NavmeshBakingAnalytic, ___offme
 
 static_assert(sizeof(::UnityEditor::Analytics::NavmeshBakingAnalytic) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEditor::Analytics

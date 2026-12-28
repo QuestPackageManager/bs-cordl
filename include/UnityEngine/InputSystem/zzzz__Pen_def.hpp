@@ -300,6 +300,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Pen, ____tip_k__BackingField) == 0x1b8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Pen, ____eraser_k__BackingField) == 0x1c0, "Offset mismatch!");
@@ -320,4 +321,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::Pen, ____twist_k__BackingFiel
 
 static_assert(sizeof(::UnityEngine::InputSystem::Pen) == 0x200, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem

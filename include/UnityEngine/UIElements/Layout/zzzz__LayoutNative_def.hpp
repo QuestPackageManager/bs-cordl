@@ -109,10 +109,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutNative_LayoutLogEventType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::Layout::LayoutNative_LayoutLogEventType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Layout
 // Dependencies System.Object, UnityEngine.UIElements.Layout.LayoutNative::LayoutLogEventType, UnityEngine.UIElements.Layout.LayoutNode
 namespace UnityEngine::UIElements::Layout {
@@ -182,6 +184,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutNative_LayoutLogData, ___node) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutNative_LayoutLogData, ___eventType) == 0x50, "Offset mismatch!");
@@ -190,6 +193,7 @@ static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutNative_LayoutLog
 
 static_assert(sizeof(::UnityEngine::UIElements::Layout::LayoutNative_LayoutLogData) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Layout
 // [NativeHeader("Modules/UIElements/Core/Layout/Native/LayoutNative.h")]
 // Dependencies System.Object
@@ -238,6 +242,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::Layout::LayoutNative) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Layout

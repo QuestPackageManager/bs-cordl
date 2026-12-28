@@ -122,12 +122,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::GuiRenderableManager_RenderableInfo, ___Renderable) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::GuiRenderableManager_RenderableInfo, ___Priority) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::GuiRenderableManager_RenderableInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -196,8 +198,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Zenject::GuiRenderableManager___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -254,10 +258,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::GuiRenderableManager___c__DisplayClass1_0, ___renderable) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::GuiRenderableManager___c__DisplayClass1_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // Dependencies System.Object
 namespace Zenject {
@@ -323,8 +329,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::GuiRenderableManager, ____renderables) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::GuiRenderableManager) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

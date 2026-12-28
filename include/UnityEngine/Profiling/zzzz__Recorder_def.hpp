@@ -124,10 +124,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Profiling::Recorder, ___m_RecorderCPU) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Profiling::Recorder, ___m_RecorderGPU) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Profiling::Recorder) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Profiling

@@ -124,6 +124,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRMeshJobs_TransformToUnitySpaceJob, Vertices) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRMeshJobs_TransformToUnitySpaceJob, Normals) == 0x10, "Offset mismatch!");
@@ -144,6 +145,7 @@ static_assert(offsetof(::GlobalNamespace::OVRMeshJobs_TransformToUnitySpaceJob, 
 
 static_assert(sizeof(::GlobalNamespace::OVRMeshJobs_TransformToUnitySpaceJob) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies Unity.Collections.NativeArray`1<T>
 namespace GlobalNamespace {
@@ -188,6 +190,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRMeshJobs_TransformTrianglesJob, Triangles) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRMeshJobs_TransformTrianglesJob, MeshIndices) == 0x10, "Offset mismatch!");
@@ -196,6 +199,7 @@ static_assert(offsetof(::GlobalNamespace::OVRMeshJobs_TransformTrianglesJob, Num
 
 static_assert(sizeof(::GlobalNamespace::OVRMeshJobs_TransformTrianglesJob) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Runtime.InteropServices.GCHandle, Unity.Collections.NativeArray`1<T>
 namespace GlobalNamespace {
@@ -280,6 +284,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRMeshJobs) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

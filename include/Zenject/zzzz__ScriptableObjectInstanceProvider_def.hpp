@@ -148,6 +148,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::ScriptableObjectInstanceProvider___c__DisplayClass13_0, ___buffer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::ScriptableObjectInstanceProvider___c__DisplayClass13_0, _____4__this) == 0x18, "Offset mismatch!");
@@ -158,6 +159,7 @@ static_assert(offsetof(::Zenject::ScriptableObjectInstanceProvider___c__DisplayC
 
 static_assert(sizeof(::Zenject::ScriptableObjectInstanceProvider___c__DisplayClass13_0) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [NoReflectionBaking]
 // Dependencies System.Object
@@ -306,6 +308,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::ScriptableObjectInstanceProvider, ____container) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::ScriptableObjectInstanceProvider, ____resourceType) == 0x18, "Offset mismatch!");
@@ -322,4 +325,5 @@ static_assert(offsetof(::Zenject::ScriptableObjectInstanceProvider, ____resource
 
 static_assert(sizeof(::Zenject::ScriptableObjectInstanceProvider) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

@@ -172,6 +172,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RayTracingMeshInstanceConfig, mesh) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RayTracingMeshInstanceConfig, subMeshIndex) == 0x8, "Offset mismatch!");
@@ -210,4 +211,5 @@ static_assert(offsetof(::UnityEngine::Rendering::RayTracingMeshInstanceConfig, m
 
 static_assert(sizeof(::UnityEngine::Rendering::RayTracingMeshInstanceConfig) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

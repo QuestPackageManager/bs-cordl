@@ -178,6 +178,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MusicPackPromoBanner, ____promoBannerGo) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MusicPackPromoBanner, ____loadingIndicator) == 0x28, "Offset mismatch!");
@@ -194,4 +195,5 @@ static_assert(offsetof(::GlobalNamespace::MusicPackPromoBanner, ____text) == 0x5
 
 static_assert(sizeof(::GlobalNamespace::MusicPackPromoBanner) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

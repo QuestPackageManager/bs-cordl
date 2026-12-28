@@ -57,12 +57,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::DataError_ColumnError, _column) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::DataError_ColumnError, _error) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::System::Data::DataError_ColumnError) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data
 // Dependencies System.Data.DataError::ColumnError, System.Object
 namespace System::Data {
@@ -173,6 +175,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::DataError, ____rowError) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::DataError, ____count) == 0x18, "Offset mismatch!");
@@ -181,4 +184,5 @@ static_assert(offsetof(::System::Data::DataError, ____errorList) == 0x20, "Offse
 
 static_assert(sizeof(::System::Data::DataError) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data

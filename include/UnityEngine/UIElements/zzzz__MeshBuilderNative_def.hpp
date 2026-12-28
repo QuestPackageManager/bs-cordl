@@ -98,12 +98,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::MeshBuilderNative_NativeColorPage, isValid) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::MeshBuilderNative_NativeColorPage, pageAndID) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::MeshBuilderNative_NativeColorPage) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.Color, UnityEngine.Rect, UnityEngine.UIElements.MeshBuilderNative::NativeColorPage, UnityEngine.Vector2
 namespace UnityEngine::UIElements {
@@ -194,6 +196,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::MeshBuilderNative_NativeBorderParams, rect) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::MeshBuilderNative_NativeBorderParams, leftColor) == 0x10, "Offset mismatch!");
@@ -230,6 +233,7 @@ static_assert(offsetof(::UnityEngine::UIElements::MeshBuilderNative_NativeBorder
 
 static_assert(sizeof(::UnityEngine::UIElements::MeshBuilderNative_NativeBorderParams) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.IntPtr, UnityEngine.Color, UnityEngine.Rect, UnityEngine.ScaleMode, UnityEngine.UIElements.MeshBuilderNative::NativeColorPage, UnityEngine.Vector2, UnityEngine.Vector4
 namespace UnityEngine::UIElements {
@@ -375,6 +379,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams, rect) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams, subRect) == 0x10, "Offset mismatch!");
@@ -441,6 +446,7 @@ static_assert(offsetof(::UnityEngine::UIElements::MeshBuilderNative_NativeRectPa
 
 static_assert(sizeof(::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams) == 0x118, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [NativeHeader("Modules/UIElements/Core/Native/Renderer/UIRMeshBuilder.bindings.h")]
 // Dependencies System.Object
@@ -524,6 +530,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::MeshBuilderNative) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

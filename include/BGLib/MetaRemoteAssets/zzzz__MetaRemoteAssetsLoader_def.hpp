@@ -116,8 +116,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BGLib::MetaRemoteAssets::MetaRemoteAssetsLoader___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::MetaRemoteAssets
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -185,6 +187,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::MetaRemoteAssets::MetaRemoteAssetsLoader__LoadInternalAsync_d__4, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::MetaRemoteAssets::MetaRemoteAssetsLoader__LoadInternalAsync_d__4, __t__builder) == 0x8, "Offset mismatch!");
@@ -201,6 +204,7 @@ static_assert(offsetof(::BGLib::MetaRemoteAssets::MetaRemoteAssetsLoader__LoadIn
 
 static_assert(sizeof(::BGLib::MetaRemoteAssets::MetaRemoteAssetsLoader__LoadInternalAsync_d__4) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::MetaRemoteAssets
 // Dependencies BGLib.AppFlow.Initialization.AsyncLoader
 namespace BGLib::MetaRemoteAssets {
@@ -280,10 +284,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::MetaRemoteAssets::MetaRemoteAssetsLoader, ____networkConfig) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::MetaRemoteAssets::MetaRemoteAssetsLoader, ____metaApiUserAgentProvider) == 0x38, "Offset mismatch!");
 
 static_assert(sizeof(::BGLib::MetaRemoteAssets::MetaRemoteAssetsLoader) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::MetaRemoteAssets

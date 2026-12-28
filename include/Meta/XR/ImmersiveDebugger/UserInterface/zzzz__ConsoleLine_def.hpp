@@ -230,6 +230,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::ConsoleLine, ____label) == 0x80, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::ConsoleLine, ____flex) == 0x88, "Offset mismatch!");
@@ -250,4 +251,5 @@ static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::ConsoleLine
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::UserInterface::ConsoleLine) == 0xc8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::UserInterface

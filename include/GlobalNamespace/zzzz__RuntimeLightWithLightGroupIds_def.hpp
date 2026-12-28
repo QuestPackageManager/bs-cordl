@@ -86,10 +86,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RuntimeLightWithLightGroupIds_LightIntensitiesWithId, ____intensity) == 0x40, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::RuntimeLightWithLightGroupIds_LightIntensitiesWithId) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies LightGroup, LightWithIds, RuntimeLightWithLightGroupIds::LightIntensitiesWithId
 namespace GlobalNamespace {
@@ -207,6 +209,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::RuntimeLightWithLightGroupIds, ____lightGroupList) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::RuntimeLightWithLightGroupIds, ____intensity) == 0x40, "Offset mismatch!");
@@ -219,4 +222,5 @@ static_assert(offsetof(::GlobalNamespace::RuntimeLightWithLightGroupIds, ____lig
 
 static_assert(sizeof(::GlobalNamespace::RuntimeLightWithLightGroupIds) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

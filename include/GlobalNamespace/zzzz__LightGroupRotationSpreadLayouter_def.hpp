@@ -73,10 +73,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightGroupRotationSpreadLayouter, ____rotationStep) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightGroupRotationSpreadLayouter, ____startFromCenter) == 0x34, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LightGroupRotationSpreadLayouter) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

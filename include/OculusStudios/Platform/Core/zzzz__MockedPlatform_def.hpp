@@ -201,6 +201,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::Platform::Core::MockedPlatform, ____entitlements) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::Platform::Core::MockedPlatform, ____user) == 0x18, "Offset mismatch!");
@@ -209,4 +210,5 @@ static_assert(offsetof(::OculusStudios::Platform::Core::MockedPlatform, ___desti
 
 static_assert(sizeof(::OculusStudios::Platform::Core::MockedPlatform) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::Platform::Core

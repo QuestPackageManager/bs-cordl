@@ -109,8 +109,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Newtonsoft::Json::Serialization::JsonSerializerInternalBase_ReferenceEqualsEqualityComparer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Serialization
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -233,6 +235,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Serialization::JsonSerializerInternalBase, ____currentErrorContext) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Serialization::JsonSerializerInternalBase, ____mappings) == 0x18, "Offset mismatch!");
@@ -245,4 +248,5 @@ static_assert(offsetof(::Newtonsoft::Json::Serialization::JsonSerializerInternal
 
 static_assert(sizeof(::Newtonsoft::Json::Serialization::JsonSerializerInternalBase) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Serialization

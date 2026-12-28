@@ -164,6 +164,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PracticeViewController__LoadSong_d__32, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PracticeViewController__LoadSong_d__32, __t__builder) == 0x8, "Offset mismatch!");
@@ -180,6 +181,7 @@ static_assert(offsetof(::GlobalNamespace::PracticeViewController__LoadSong_d__32
 
 static_assert(sizeof(::GlobalNamespace::PracticeViewController__LoadSong_d__32) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapKey, HMUI.ViewController, UnityEngine.Color
 namespace GlobalNamespace {
@@ -572,6 +574,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PracticeViewController, ____levelBar) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PracticeViewController, ____songStartSlider) == 0x80, "Offset mismatch!");
@@ -622,4 +625,5 @@ static_assert(offsetof(::GlobalNamespace::PracticeViewController, ____audioClip)
 
 static_assert(sizeof(::GlobalNamespace::PracticeViewController) == 0x150, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

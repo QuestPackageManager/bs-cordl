@@ -174,6 +174,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore__InitSpatialAnchor_d__16, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore__InitSpatialAnchor_d__16, __t__builder) == 0x8, "Offset mismatch!");
@@ -186,6 +187,7 @@ static_assert(offsetof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore__Init
 
 static_assert(sizeof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore__InitSpatialAnchor_d__16) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::BuildingBlocks
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter, UnityEngine.Quaternion, UnityEngine.Vector3
@@ -252,6 +254,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore__InstantiateSpatialAnchor_d__15, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore__InstantiateSpatialAnchor_d__15, __t__builder) == 0x8, "Offset mismatch!");
@@ -268,6 +271,7 @@ static_assert(offsetof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore__Inst
 
 static_assert(sizeof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore__InstantiateSpatialAnchor_d__15) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::BuildingBlocks
 // [CompilerGenerated]
 // Dependencies OVRObjectPool::ListScope`1<T>, OVRResult`2<TValue, TStatus>, OVRSpatialAnchor::OperationResult, OVRSpatialAnchor::UnboundAnchor, OVRTask`1::Awaiter<TResult>,
@@ -343,6 +347,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore__LoadAndInstantiateAnchors_d__17, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore__LoadAndInstantiateAnchors_d__17, __t__builder) == 0x8, "Offset mismatch!");
@@ -359,6 +364,7 @@ static_assert(offsetof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore__Load
 
 static_assert(sizeof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore__LoadAndInstantiateAnchors_d__17) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::BuildingBlocks
 // [CompilerGenerated]
 // Dependencies OVRObjectPool::ListScope`1<T>, OVRResult`2<TValue, TStatus>, OVRSpatialAnchor::OperationResult, OVRSpatialAnchor::UnboundAnchor, OVRTask`1::Awaiter<TResult>, System.Guid,
@@ -432,6 +438,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore__LoadAndInstantiateAnchorsFromGroup_d__18, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore__LoadAndInstantiateAnchorsFromGroup_d__18, __t__builder) == 0x8, "Offset mismatch!");
@@ -448,6 +455,7 @@ static_assert(offsetof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore__Load
 
 static_assert(sizeof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore__LoadAndInstantiateAnchorsFromGroup_d__18) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::BuildingBlocks
 // [CompilerGenerated]
 // Dependencies OVRObjectPool::ListScope`1<T>, OVRResult`2<TValue, TStatus>, OVRSpatialAnchor::OperationResult, OVRSpatialAnchor::UnboundAnchor, OVRTask`1::Awaiter<TResult>,
@@ -536,6 +544,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore__LoadSharedSpatialAnchorsRoutine_d__19, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore__LoadSharedSpatialAnchorsRoutine_d__19, __t__builder) == 0x8, "Offset mismatch!");
@@ -560,6 +569,7 @@ static_assert(offsetof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore__Load
 
 static_assert(sizeof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore__LoadSharedSpatialAnchorsRoutine_d__19) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::BuildingBlocks
 // Dependencies Meta.XR.BuildingBlocks.SpatialAnchorCoreBuildingBlock
 namespace Meta::XR::BuildingBlocks {
@@ -772,6 +782,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore, ____onSpatialAnchorsShareCompleted) == 0x48, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore, ____onSpatialAnchorsShareToGroupCompleted) == 0x50, "Offset mismatch!");
@@ -784,4 +795,5 @@ static_assert(offsetof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore, ____
 
 static_assert(sizeof(::Meta::XR::BuildingBlocks::SharedSpatialAnchorCore) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::BuildingBlocks

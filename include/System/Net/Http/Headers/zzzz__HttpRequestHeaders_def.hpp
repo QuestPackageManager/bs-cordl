@@ -111,8 +111,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::Http::Headers::HttpRequestHeaders___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http::Headers
 // Dependencies System.Net.Http.Headers.HttpHeaders, System.Nullable`1<T>
 namespace System::Net::Http::Headers {
@@ -203,8 +205,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Http::Headers::HttpRequestHeaders, ___expectContinue) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::Http::Headers::HttpRequestHeaders) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http::Headers

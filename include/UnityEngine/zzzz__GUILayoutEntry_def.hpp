@@ -243,6 +243,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::GUILayoutEntry, ___minWidth) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::GUILayoutEntry, ___maxWidth) == 0x14, "Offset mismatch!");
@@ -263,4 +264,5 @@ static_assert(offsetof(::UnityEngine::GUILayoutEntry, ___m_Style) == 0x40, "Offs
 
 static_assert(sizeof(::UnityEngine::GUILayoutEntry) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

@@ -88,10 +88,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ScriptableCullingParameters__m_CullingPlanes_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::ScriptableCullingParameters__m_CullingPlanes_e__FixedBuffer) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [UnsafeValueType]
 // [CompilerGenerated]
@@ -126,10 +128,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ScriptableCullingParameters__m_LayerFarCullDistances_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::ScriptableCullingParameters__m_LayerFarCullDistances_e__FixedBuffer) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [UsedByNativeCode]
 // Dependencies UnityEngine.Matrix4x4, UnityEngine.Rendering.CameraProperties, UnityEngine.Rendering.CullingOptions, UnityEngine.Rendering.LODParameters,
@@ -369,6 +373,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ScriptableCullingParameters, m_LODParameters) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ScriptableCullingParameters, m_CullingPlanes) == 0x1c, "Offset mismatch!");
@@ -417,4 +422,5 @@ static_assert(offsetof(::UnityEngine::Rendering::ScriptableCullingParameters, m_
 
 static_assert(sizeof(::UnityEngine::Rendering::ScriptableCullingParameters) == 0x638, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

@@ -60,6 +60,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::RenderInstancedDataLayout, _size_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::RenderInstancedDataLayout, _offsetObjectToWorld_k__BackingField) == 0x4, "Offset mismatch!");
@@ -70,4 +71,5 @@ static_assert(offsetof(::UnityEngine::RenderInstancedDataLayout, _offsetRenderin
 
 static_assert(sizeof(::UnityEngine::RenderInstancedDataLayout) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

@@ -57,6 +57,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BezierCurve, p0) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BezierCurve, p1) == 0xc, "Offset mismatch!");
@@ -67,4 +68,5 @@ static_assert(offsetof(::GlobalNamespace::BezierCurve, p3) == 0x24, "Offset mism
 
 static_assert(sizeof(::GlobalNamespace::BezierCurve) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

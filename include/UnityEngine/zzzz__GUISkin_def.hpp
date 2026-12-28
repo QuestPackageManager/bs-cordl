@@ -80,8 +80,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::GUISkin_SkinChangedDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [AssetFileNameExtension("guiskin", new[] {  })]
 // [ExecuteInEditMode]
@@ -721,6 +723,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::GUISkin, ___m_Font) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::GUISkin, ___m_box) == 0x20, "Offset mismatch!");
@@ -777,4 +780,5 @@ static_assert(offsetof(::UnityEngine::GUISkin, ___m_Styles) == 0xe8, "Offset mis
 
 static_assert(sizeof(::UnityEngine::GUISkin) == 0xf0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

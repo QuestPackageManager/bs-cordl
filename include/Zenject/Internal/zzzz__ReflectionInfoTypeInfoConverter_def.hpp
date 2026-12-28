@@ -211,8 +211,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Zenject::Internal::ReflectionInfoTypeInfoConverter___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject::Internal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -269,10 +271,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::Internal::ReflectionInfoTypeInfoConverter___c__DisplayClass0_0, ___methodInfo) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::Internal::ReflectionInfoTypeInfoConverter___c__DisplayClass0_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject::Internal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -329,10 +333,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::Internal::ReflectionInfoTypeInfoConverter___c__DisplayClass4_0, ___type) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::Internal::ReflectionInfoTypeInfoConverter___c__DisplayClass4_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject::Internal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -405,12 +411,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::Internal::ReflectionInfoTypeInfoConverter___c__DisplayClass8_0, ___propertyName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::Internal::ReflectionInfoTypeInfoConverter___c__DisplayClass8_0, ___writeableFields) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::Internal::ReflectionInfoTypeInfoConverter___c__DisplayClass8_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject::Internal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -479,12 +487,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::Internal::ReflectionInfoTypeInfoConverter___c__DisplayClass8_1, ___injectable) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::Internal::ReflectionInfoTypeInfoConverter___c__DisplayClass8_1, ___value) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::Internal::ReflectionInfoTypeInfoConverter___c__DisplayClass8_1) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject::Internal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -556,12 +566,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::Internal::ReflectionInfoTypeInfoConverter___c__DisplayClass9_0, ___fieldInfo) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::Internal::ReflectionInfoTypeInfoConverter___c__DisplayClass9_0, ___propInfo) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::Internal::ReflectionInfoTypeInfoConverter___c__DisplayClass9_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject::Internal
 // Dependencies System.Object
 namespace Zenject::Internal {
@@ -635,6 +647,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Zenject::Internal::ReflectionInfoTypeInfoConverter) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject::Internal

@@ -96,12 +96,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerHeightDetector_InitData, ___headPosToPlayerHeightOffset) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerHeightDetector_InitData, ___startPlayerHeight) == 0x14, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PlayerHeightDetector_InitData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/PlayerHeightDetector")]
 // Dependencies UnityEngine.MonoBehaviour
@@ -290,6 +292,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerHeightDetector, ____playerTransforms) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerHeightDetector, ____beatmapCallbacksController) == 0x28, "Offset mismatch!");
@@ -312,4 +315,5 @@ static_assert(offsetof(::GlobalNamespace::PlayerHeightDetector, ____lastReported
 
 static_assert(sizeof(::GlobalNamespace::PlayerHeightDetector) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

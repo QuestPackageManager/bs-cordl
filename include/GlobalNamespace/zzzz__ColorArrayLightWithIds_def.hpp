@@ -109,12 +109,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ColorArrayLightWithIds_ColorArrayLightWithId, ____index) == 0x40, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ColorArrayLightWithIds_ColorArrayLightWithId, ___didSetColorEvent) == 0x48, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ColorArrayLightWithIds_ColorArrayLightWithId) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ColorArrayLightWithIds::ColorArrayLightWithId, LightWithIds, MaterialPropertyBlockController, UnityEngine.Vector4
 namespace GlobalNamespace {
@@ -284,6 +286,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ColorArrayLightWithIds, ____colorArrayLightWithIds) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ColorArrayLightWithIds, ____materialController) == 0x40, "Offset mismatch!");
@@ -302,4 +305,5 @@ static_assert(offsetof(::GlobalNamespace::ColorArrayLightWithIds, ____colorsArra
 
 static_assert(sizeof(::GlobalNamespace::ColorArrayLightWithIds) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

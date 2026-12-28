@@ -134,6 +134,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputEventBuffer_Enumerator, m_Buffer) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputEventBuffer_Enumerator, m_EventCount) == 0x8, "Offset mismatch!");
@@ -144,6 +145,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputEventBuffer_En
 
 static_assert(sizeof(::UnityEngine::InputSystem::LowLevel::InputEventBuffer_Enumerator) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::LowLevel
 // Dependencies Unity.Collections.NativeArray`1<T>
 namespace UnityEngine::InputSystem::LowLevel {
@@ -274,6 +276,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputEventBuffer, m_Buffer) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputEventBuffer, m_SizeInBytes) == 0x10, "Offset mismatch!");
@@ -284,4 +287,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::LowLevel::InputEventBuffer, m
 
 static_assert(sizeof(::UnityEngine::InputSystem::LowLevel::InputEventBuffer) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::LowLevel

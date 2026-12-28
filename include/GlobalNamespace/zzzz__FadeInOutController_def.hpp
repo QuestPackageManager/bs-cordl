@@ -240,6 +240,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FadeInOutController__Fade_d__21, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FadeInOutController__Fade_d__21, _____2__current) == 0x18, "Offset mismatch!");
@@ -262,6 +263,7 @@ static_assert(offsetof(::GlobalNamespace::FadeInOutController__Fade_d__21, ____e
 
 static_assert(sizeof(::GlobalNamespace::FadeInOutController__Fade_d__21) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -435,6 +437,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FadeInOutController, ____easeValue) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FadeInOutController, ____fadeInCurve) == 0x28, "Offset mismatch!");
@@ -451,4 +454,5 @@ static_assert(offsetof(::GlobalNamespace::FadeInOutController, ____inTransition_
 
 static_assert(sizeof(::GlobalNamespace::FadeInOutController) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -157,6 +157,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSpectatorModeDomeTest__TimerCoroutine_d__20, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSpectatorModeDomeTest__TimerCoroutine_d__20, _____2__current) == 0x18, "Offset mismatch!");
@@ -165,6 +166,7 @@ static_assert(offsetof(::GlobalNamespace::OVRSpectatorModeDomeTest__TimerCorouti
 
 static_assert(sizeof(::GlobalNamespace::OVRSpectatorModeDomeTest__TimerCoroutine_d__20) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::Fovf, OVRPlugin::Media::PlatformCameraMode, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -372,6 +374,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSpectatorModeDomeTest, ___inited) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSpectatorModeDomeTest, ___defaultExternalCamera) == 0x28, "Offset mismatch!");
@@ -396,4 +399,5 @@ static_assert(offsetof(::GlobalNamespace::OVRSpectatorModeDomeTest, ___polar) ==
 
 static_assert(sizeof(::GlobalNamespace::OVRSpectatorModeDomeTest) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

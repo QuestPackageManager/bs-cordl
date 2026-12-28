@@ -128,6 +128,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Reflection::CustomAttributeData_LazyCAttrData, ___assembly) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Reflection::CustomAttributeData_LazyCAttrData, ___data) == 0x18, "Offset mismatch!");
@@ -136,6 +137,7 @@ static_assert(offsetof(::System::Reflection::CustomAttributeData_LazyCAttrData, 
 
 static_assert(sizeof(::System::Reflection::CustomAttributeData_LazyCAttrData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Reflection
 // [ComVisible(true)]
 // Dependencies System.Object
@@ -296,6 +298,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Reflection::CustomAttributeData, ___ctorInfo) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Reflection::CustomAttributeData, ___ctorArgs) == 0x18, "Offset mismatch!");
@@ -306,4 +309,5 @@ static_assert(offsetof(::System::Reflection::CustomAttributeData, ___lazyData) =
 
 static_assert(sizeof(::System::Reflection::CustomAttributeData) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Reflection

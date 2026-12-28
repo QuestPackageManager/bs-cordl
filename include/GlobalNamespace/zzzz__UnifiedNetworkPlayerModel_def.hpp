@@ -154,10 +154,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::UnifiedNetworkPlayerModel_ActiveNetworkPlayerModelType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::UnifiedNetworkPlayerModel_ActiveNetworkPlayerModelType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapLevelSelectionMask, GameplayServerConfiguration, System.Object
 namespace GlobalNamespace {
@@ -246,6 +248,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::UnifiedNetworkPlayerModel_JoinMatchmakingPartyConfig, ___selectionMask) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::UnifiedNetworkPlayerModel_JoinMatchmakingPartyConfig, ___configuration) == 0x38, "Offset mismatch!");
@@ -256,6 +259,7 @@ static_assert(offsetof(::GlobalNamespace::UnifiedNetworkPlayerModel_JoinMatchmak
 
 static_assert(sizeof(::GlobalNamespace::UnifiedNetworkPlayerModel_JoinMatchmakingPartyConfig) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapLevelSelectionMask, GameplayServerConfiguration, System.Object
 namespace GlobalNamespace {
@@ -320,12 +324,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::UnifiedNetworkPlayerModel_StartClientPartyConfig, ___selectionMask) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::UnifiedNetworkPlayerModel_StartClientPartyConfig, ___configuration) == 0x38, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::UnifiedNetworkPlayerModel_StartClientPartyConfig) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -486,6 +492,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::UnifiedNetworkPlayerModel__get_otherPlayers_d__61, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::UnifiedNetworkPlayerModel__get_otherPlayers_d__61, _____2__current) == 0x18, "Offset mismatch!");
@@ -498,6 +505,7 @@ static_assert(offsetof(::GlobalNamespace::UnifiedNetworkPlayerModel__get_otherPl
 
 static_assert(sizeof(::GlobalNamespace::UnifiedNetworkPlayerModel__get_otherPlayers_d__61) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies INetworkPlayerModel, System.Object, UnifiedNetworkPlayerModel::ActiveNetworkPlayerModelType
 namespace GlobalNamespace {
@@ -897,6 +905,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::UnifiedNetworkPlayerModel, ____gameLiftNetworkPlayerModel) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::UnifiedNetworkPlayerModel, ____localServerNetworkPlayerModel) == 0x18, "Offset mismatch!");
@@ -921,4 +930,5 @@ static_assert(offsetof(::GlobalNamespace::UnifiedNetworkPlayerModel, ____localSe
 
 static_assert(sizeof(::GlobalNamespace::UnifiedNetworkPlayerModel) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

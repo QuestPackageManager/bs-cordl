@@ -224,6 +224,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__AgreeToEulaAsync_d__36, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__AgreeToEulaAsync_d__36, __t__builder) == 0x8, "Offset mismatch!");
@@ -234,6 +235,7 @@ static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__AgreeToE
 
 static_assert(sizeof(::GlobalNamespace::HealthWarningFlowCoordinator__AgreeToEulaAsync_d__36) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -289,6 +291,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__AgreeToPrivacyPolicyAsync_d__35, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__AgreeToPrivacyPolicyAsync_d__35, __t__builder) == 0x8, "Offset mismatch!");
@@ -299,6 +302,7 @@ static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__AgreeToP
 
 static_assert(sizeof(::GlobalNamespace::HealthWarningFlowCoordinator__AgreeToPrivacyPolicyAsync_d__35) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -353,6 +357,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__RunAsync_d__31, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__RunAsync_d__31, __t__builder) == 0x8, "Offset mismatch!");
@@ -363,6 +368,7 @@ static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__RunAsync
 
 static_assert(sizeof(::GlobalNamespace::HealthWarningFlowCoordinator__RunAsync_d__31) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies BGLib.Polyglot.LocalizationLanguage, System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -422,6 +428,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__SelectLanguageAsync_d__32, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__SelectLanguageAsync_d__32, __t__builder) == 0x8, "Offset mismatch!");
@@ -434,6 +441,7 @@ static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__SelectLa
 
 static_assert(sizeof(::GlobalNamespace::HealthWarningFlowCoordinator__SelectLanguageAsync_d__32) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies Region, System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -494,6 +502,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__SelectRegionAsync_d__34, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__SelectRegionAsync_d__34, __t__builder) == 0x8, "Offset mismatch!");
@@ -506,6 +515,7 @@ static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__SelectRe
 
 static_assert(sizeof(::GlobalNamespace::HealthWarningFlowCoordinator__SelectRegionAsync_d__34) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies PlayerSensitivityFlag, System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -569,6 +579,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__ShowExplicitContentWarningAsync_d__38, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__ShowExplicitContentWarningAsync_d__38, __t__builder) == 0x8, "Offset mismatch!");
@@ -583,6 +594,7 @@ static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__ShowExpl
 
 static_assert(sizeof(::GlobalNamespace::HealthWarningFlowCoordinator__ShowExplicitContentWarningAsync_d__38) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -638,6 +650,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__ShowHealthWarningAsync_d__37, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__ShowHealthWarningAsync_d__37, __t__builder) == 0x8, "Offset mismatch!");
@@ -648,6 +661,7 @@ static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__ShowHeal
 
 static_assert(sizeof(::GlobalNamespace::HealthWarningFlowCoordinator__ShowHealthWarningAsync_d__37) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -703,6 +717,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__ShowSelectLanguageViewControllerAsync_d__33, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__ShowSelectLanguageViewControllerAsync_d__33, __t__builder) == 0x8, "Offset mismatch!");
@@ -713,6 +728,7 @@ static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__ShowSele
 
 static_assert(sizeof(::GlobalNamespace::HealthWarningFlowCoordinator__ShowSelectLanguageViewControllerAsync_d__33) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OculusStudios.Platform.Core.UserAgeCategory, PlayerSensitivityFlag, System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter,
@@ -787,6 +803,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__UpdateUacAsync_d__39, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__UpdateUacAsync_d__39, __t__builder) == 0x8, "Offset mismatch!");
@@ -805,6 +822,7 @@ static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator__UpdateUa
 
 static_assert(sizeof(::GlobalNamespace::HealthWarningFlowCoordinator__UpdateUacAsync_d__39) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BGLib.Polyglot.LocalizationLanguage, HMUI.FlowCoordinator, Region
 namespace GlobalNamespace {
@@ -1200,6 +1218,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator, ____selectLanguageViewController) == 0xa8, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator, ____selectRegionViewController) == 0xb0, "Offset mismatch!");
@@ -1242,4 +1261,5 @@ static_assert(offsetof(::GlobalNamespace::HealthWarningFlowCoordinator, ____filt
 
 static_assert(sizeof(::GlobalNamespace::HealthWarningFlowCoordinator) == 0x140, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

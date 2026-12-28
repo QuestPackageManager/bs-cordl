@@ -113,10 +113,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::ContextAwareResult_StateFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::ContextAwareResult_StateFlags) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -168,8 +170,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::ContextAwareResult___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Net.ContextAwareResult::StateFlags, System.Net.LazyAsyncResult
 namespace System::Net {
@@ -281,6 +285,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::ContextAwareResult, ____context) == 0x40, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::ContextAwareResult, ____lock) == 0x48, "Offset mismatch!");
@@ -289,4 +294,5 @@ static_assert(offsetof(::System::Net::ContextAwareResult, ____flags) == 0x50, "O
 
 static_assert(sizeof(::System::Net::ContextAwareResult) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

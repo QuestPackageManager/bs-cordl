@@ -99,6 +99,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::HSVColor, ___h) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::HSVColor, ___s) == 0x14, "Offset mismatch!");
@@ -107,4 +108,5 @@ static_assert(offsetof(::UnityEngine::ProBuilder::HSVColor, ___v) == 0x18, "Offs
 
 static_assert(sizeof(::UnityEngine::ProBuilder::HSVColor) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder

@@ -79,6 +79,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RangeKey, layer) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RangeKey, renderingLayerMask) == 0x4, "Offset mismatch!");
@@ -95,4 +96,5 @@ static_assert(offsetof(::UnityEngine::Rendering::RangeKey, supportsIndirect) == 
 
 static_assert(sizeof(::UnityEngine::Rendering::RangeKey) == 0x1c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

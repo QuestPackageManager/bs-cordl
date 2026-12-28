@@ -182,10 +182,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel_LeaderboardType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LocalLeaderboardsModel_LeaderboardType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -267,6 +269,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel_ScoreData, ____score) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel_ScoreData, ____playerName) == 0x18, "Offset mismatch!");
@@ -277,6 +280,7 @@ static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel_ScoreData, ____
 
 static_assert(sizeof(::GlobalNamespace::LocalLeaderboardsModel_ScoreData) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -334,12 +338,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel_LeaderboardData, ____leaderboardId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel_LeaderboardData, ____scores) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LocalLeaderboardsModel_LeaderboardData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -386,10 +392,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel_SavedLeaderboardsData, ____leaderboardsData) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LocalLeaderboardsModel_SavedLeaderboardsData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -461,8 +469,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::LocalLeaderboardsModel___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -521,6 +531,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel__ClearAllLeaderboardsAsync_d__38, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel__ClearAllLeaderboardsAsync_d__38, __t__builder) == 0x8, "Offset mismatch!");
@@ -533,6 +544,7 @@ static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel__ClearAllLeader
 
 static_assert(sizeof(::GlobalNamespace::LocalLeaderboardsModel__ClearAllLeaderboardsAsync_d__38) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -589,6 +601,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel__LoadAsync_d__39, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel__LoadAsync_d__39, __t__builder) == 0x8, "Offset mismatch!");
@@ -599,6 +612,7 @@ static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel__LoadAsync_d__3
 
 static_assert(sizeof(::GlobalNamespace::LocalLeaderboardsModel__LoadAsync_d__39) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -661,6 +675,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel__LoadLeaderboardsDataAsync_d__16, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel__LoadLeaderboardsDataAsync_d__16, __t__builder) == 0x8, "Offset mismatch!");
@@ -673,6 +688,7 @@ static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel__LoadLeaderboar
 
 static_assert(sizeof(::GlobalNamespace::LocalLeaderboardsModel__LoadLeaderboardsDataAsync_d__16) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -726,6 +742,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel__SaveAsync_d__23, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel__SaveAsync_d__23, __t__builder) == 0x8, "Offset mismatch!");
@@ -736,6 +753,7 @@ static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel__SaveAsync_d__2
 
 static_assert(sizeof(::GlobalNamespace::LocalLeaderboardsModel__SaveAsync_d__23) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -799,6 +817,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel__SaveLeaderboardsData_d__19, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel__SaveLeaderboardsData_d__19, __t__builder) == 0x8, "Offset mismatch!");
@@ -813,6 +832,7 @@ static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel__SaveLeaderboar
 
 static_assert(sizeof(::GlobalNamespace::LocalLeaderboardsModel__SaveLeaderboardsData_d__19) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -1059,6 +1079,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel, ___newScoreWasAddedToLeaderboardEvent) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel, ____fileStorage) == 0x18, "Offset mismatch!");
@@ -1075,4 +1096,5 @@ static_assert(offsetof(::GlobalNamespace::LocalLeaderboardsModel, ____dailyLeade
 
 static_assert(sizeof(::GlobalNamespace::LocalLeaderboardsModel) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -166,12 +166,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::RegularExpressions::GroupCollection_Enumerator, ____collection) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::RegularExpressions::GroupCollection_Enumerator, ____index) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Text::RegularExpressions::GroupCollection_Enumerator) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text::RegularExpressions
 // [DefaultMember("Item")]
 // [DebuggerDisplay("Count = {Count}")]
@@ -416,6 +418,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::RegularExpressions::GroupCollection, ____match) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::RegularExpressions::GroupCollection, ____captureMap) == 0x18, "Offset mismatch!");
@@ -424,4 +427,5 @@ static_assert(offsetof(::System::Text::RegularExpressions::GroupCollection, ____
 
 static_assert(sizeof(::System::Text::RegularExpressions::GroupCollection) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text::RegularExpressions

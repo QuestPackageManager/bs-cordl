@@ -208,6 +208,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_CharacterInfo, elementType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_CharacterInfo, character) == 0x4, "Offset mismatch!");
@@ -292,4 +293,5 @@ static_assert(offsetof(::TMPro::TMP_CharacterInfo, isVisible) == 0x170, "Offset 
 
 static_assert(sizeof(::TMPro::TMP_CharacterInfo) == 0x178, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

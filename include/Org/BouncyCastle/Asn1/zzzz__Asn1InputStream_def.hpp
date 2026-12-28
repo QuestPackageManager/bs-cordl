@@ -136,10 +136,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Asn1::Asn1InputStream, ___limit) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Asn1::Asn1InputStream, ___tmpBuffers) == 0x38, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Asn1::Asn1InputStream) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Asn1

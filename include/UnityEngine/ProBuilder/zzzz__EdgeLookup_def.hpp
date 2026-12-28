@@ -90,10 +90,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::EdgeLookup___c__DisplayClass16_0, ___lookup) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ProBuilder::EdgeLookup___c__DisplayClass16_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder
 // Dependencies UnityEngine.ProBuilder.Edge
 namespace UnityEngine::ProBuilder {
@@ -181,10 +183,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::EdgeLookup, m_Local) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::EdgeLookup, m_Common) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ProBuilder::EdgeLookup) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder

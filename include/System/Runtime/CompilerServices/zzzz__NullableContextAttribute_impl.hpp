@@ -8,7 +8,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::CompilerServices::NullableContextAttribute::*)(uint8_t)>(
     &::System::Runtime::CompilerServices::NullableContextAttribute::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x61edc24;
+  constexpr static std::size_t addrs = 0x35a4d40;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

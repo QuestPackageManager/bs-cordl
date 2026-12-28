@@ -155,12 +155,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::InspectorPanel___c__DisplayClass40_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::InspectorPanel___c__DisplayClass40_0, ___button) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::UserInterface::InspectorPanel___c__DisplayClass40_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::UserInterface
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -225,12 +227,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::InspectorPanel___c__DisplayClass42_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::InspectorPanel___c__DisplayClass42_0, ___button) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::UserInterface::InspectorPanel___c__DisplayClass42_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::UserInterface
 // Dependencies Meta.XR.ImmersiveDebugger.UserInterface.DebugPanel, UnityEngine.Vector3
 namespace Meta::XR::ImmersiveDebugger::UserInterface {
@@ -648,6 +652,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::InspectorPanel, ____scrollView) == 0xe0, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::InspectorPanel, ____categoryScrollView) == 0xe8, "Offset mismatch!");
@@ -690,4 +695,5 @@ static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::InspectorPa
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::UserInterface::InspectorPanel) == 0x180, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::UserInterface

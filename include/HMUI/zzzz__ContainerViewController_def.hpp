@@ -129,8 +129,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::HMUI::ContainerViewController___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies HMUI.ViewController, System.Object
@@ -329,6 +331,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ContainerViewController__AddViewControllerCoroutine_d__16, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ContainerViewController__AddViewControllerCoroutine_d__16, _____2__current) == 0x18, "Offset mismatch!");
@@ -351,6 +354,7 @@ static_assert(offsetof(::HMUI::ContainerViewController__AddViewControllerCorouti
 
 static_assert(sizeof(::HMUI::ContainerViewController__AddViewControllerCoroutine_d__16) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies HMUI.ViewController, System.Object
@@ -566,6 +570,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ContainerViewController__RemoveViewControllersCoroutine_d__18, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ContainerViewController__RemoveViewControllersCoroutine_d__18, _____2__current) == 0x18, "Offset mismatch!");
@@ -590,6 +595,7 @@ static_assert(offsetof(::HMUI::ContainerViewController__RemoveViewControllersCor
 
 static_assert(sizeof(::HMUI::ContainerViewController__RemoveViewControllersCoroutine_d__18) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies HMUI.ViewController
 namespace HMUI {
@@ -717,10 +723,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ContainerViewController, ____controllersContainer) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ContainerViewController, ____viewControllers) == 0x80, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::ContainerViewController) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

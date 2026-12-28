@@ -255,6 +255,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::UI::ExtendedPointerEventData, ____control_k__BackingField) == 0x1c0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::UI::ExtendedPointerEventData, ____device_k__BackingField) == 0x1c8, "Offset mismatch!");
@@ -271,4 +272,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::UI::ExtendedPointerEventData,
 
 static_assert(sizeof(::UnityEngine::InputSystem::UI::ExtendedPointerEventData) == 0x1f8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::UI

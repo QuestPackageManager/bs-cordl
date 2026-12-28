@@ -127,12 +127,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::MonoCustomAttrs_AttributeInfo, ____usage) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::MonoCustomAttrs_AttributeInfo, ____inheritanceLevel) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::MonoCustomAttrs_AttributeInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies System.Object
 namespace System {
@@ -246,6 +248,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::MonoCustomAttrs) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

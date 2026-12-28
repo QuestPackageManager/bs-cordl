@@ -95,10 +95,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::XInput::XInputController_DeviceType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::XInput::XInputController_DeviceType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::XInput
 // Dependencies
 namespace UnityEngine::InputSystem::XInput {
@@ -186,10 +188,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::XInput::XInputController_DeviceSubType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::XInput::XInputController_DeviceSubType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::XInput
 // [Flags]
 // Dependencies
@@ -254,10 +258,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::XInput::XInputController_DeviceFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::XInput::XInputController_DeviceFlags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::XInput
 // Dependencies UnityEngine.InputSystem.XInput.XInputController::DeviceFlags, UnityEngine.InputSystem.XInput.XInputController::DeviceSubType,
 // UnityEngine.InputSystem.XInput.XInputController::DeviceType
@@ -295,6 +301,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::XInput::XInputController_Capabilities, type) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::XInput::XInputController_Capabilities, subType) == 0x4, "Offset mismatch!");
@@ -303,6 +310,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::XInput::XInputController_Capa
 
 static_assert(sizeof(::UnityEngine::InputSystem::XInput::XInputController_Capabilities) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::XInput
 // [InputControlLayout(displayName = "Xbox Controller")]
 // Dependencies UnityEngine.InputSystem.Gamepad, UnityEngine.InputSystem.XInput.XInputController::DeviceFlags, UnityEngine.InputSystem.XInput.XInputController::DeviceSubType
@@ -453,6 +461,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::XInput::XInputController, ____menu_k__BackingField) == 0x208, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::XInput::XInputController, ____view_k__BackingField) == 0x210, "Offset mismatch!");
@@ -465,4 +474,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::XInput::XInputController, ___
 
 static_assert(sizeof(::UnityEngine::InputSystem::XInput::XInputController) == 0x228, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::XInput

@@ -63,10 +63,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::LODGroupData__fadeTransitionWidth_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::LODGroupData__fadeTransitionWidth_e__FixedBuffer) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // [UnsafeValueType]
@@ -101,10 +103,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::LODGroupData__screenRelativeTransitionHeights_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::LODGroupData__screenRelativeTransitionHeights_e__FixedBuffer) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.LODGroupData::<fadeTransitionWidth>e__FixedBuffer, UnityEngine.Rendering.LODGroupData::<screenRelativeTransitionHeights>e__FixedBuffer
 namespace UnityEngine::Rendering {
@@ -157,6 +161,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::LODGroupData, valid) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::LODGroupData, lodCount) == 0x4, "Offset mismatch!");
@@ -169,4 +174,5 @@ static_assert(offsetof(::UnityEngine::Rendering::LODGroupData, fadeTransitionWid
 
 static_assert(sizeof(::UnityEngine::Rendering::LODGroupData) == 0x4c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

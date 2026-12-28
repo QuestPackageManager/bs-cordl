@@ -101,6 +101,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::LowLevel::MarkToBaseAdjustmentRecord, m_BaseGlyphID) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::LowLevel::MarkToBaseAdjustmentRecord, m_BaseGlyphAnchorPoint) == 0x4, "Offset mismatch!");
@@ -111,4 +112,5 @@ static_assert(offsetof(::UnityEngine::TextCore::LowLevel::MarkToBaseAdjustmentRe
 
 static_assert(sizeof(::UnityEngine::TextCore::LowLevel::MarkToBaseAdjustmentRecord) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::LowLevel

@@ -81,8 +81,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Hierarchy::HierarchyFlattened_BindingsMarshaller) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Hierarchy
 // Dependencies Unity.Hierarchy.HierarchyFlattenedNode, Unity.Hierarchy.ReadOnlyNativeVector`1<T>
 namespace Unity::Hierarchy {
@@ -134,6 +136,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Hierarchy::HierarchyFlattened_Enumerator, m_HierarchyFlattened) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Hierarchy::HierarchyFlattened_Enumerator, m_FlattenedNodes) == 0x8, "Offset mismatch!");
@@ -144,6 +147,7 @@ static_assert(offsetof(::Unity::Hierarchy::HierarchyFlattened_Enumerator, m_Inde
 
 static_assert(sizeof(::Unity::Hierarchy::HierarchyFlattened_Enumerator) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Hierarchy
 // [NativeHeader("Modules/HierarchyCore/HierarchyFlattenedBindings.h")]
 // [NativeHeader("Modules/HierarchyCore/Public/HierarchyFlattened.h")]
@@ -342,6 +346,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Hierarchy::HierarchyFlattened, ___m_Ptr) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Hierarchy::HierarchyFlattened, ___m_Hierarchy) == 0x18, "Offset mismatch!");
@@ -354,4 +359,5 @@ static_assert(offsetof(::Unity::Hierarchy::HierarchyFlattened, ___m_IsOwner) == 
 
 static_assert(sizeof(::Unity::Hierarchy::HierarchyFlattened) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Hierarchy

@@ -56,10 +56,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::OcclusionCullingDebugShaderVariables___OccluderMipBounds_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::OcclusionCullingDebugShaderVariables___OccluderMipBounds_e__FixedBuffer) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [GenerateHLSL((UnityEngine.Rendering.PackingRules)0, true, false, false, 1, false, false, false, -1,
 // ".\\Library\\PackageCache\\com.unity.render-pipelines.core@c3bbbae46ff1\\Runtime\\GPUDriven\\OcclusionCullingDebugShaderVariables.cs", needAccessors = false, generateCBuffer = true)] Dependencies
@@ -114,6 +116,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::OcclusionCullingDebugShaderVariables, _DepthSizeInOccluderPixels) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::OcclusionCullingDebugShaderVariables, _OccluderMipBounds) == 0x10, "Offset mismatch!");
@@ -128,4 +131,5 @@ static_assert(offsetof(::UnityEngine::Rendering::OcclusionCullingDebugShaderVari
 
 static_assert(sizeof(::UnityEngine::Rendering::OcclusionCullingDebugShaderVariables) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

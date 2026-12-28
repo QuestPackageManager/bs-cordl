@@ -101,12 +101,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BlocksBlade_Element, ___idx) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BlocksBlade_Element, ___velocity) == 0x14, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BlocksBlade_Element) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/BlocksBlade")]
 // Dependencies UnityEngine.Color, UnityEngine.Matrix4x4, UnityEngine.MonoBehaviour, UnityEngine.Vector4
@@ -420,6 +422,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BlocksBlade, ____elementMesh) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BlocksBlade, ____material) == 0x28, "Offset mismatch!");
@@ -458,4 +461,5 @@ static_assert(offsetof(::GlobalNamespace::BlocksBlade, ____layer) == 0x90, "Offs
 
 static_assert(sizeof(::GlobalNamespace::BlocksBlade) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

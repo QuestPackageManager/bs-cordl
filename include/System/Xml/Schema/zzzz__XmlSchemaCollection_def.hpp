@@ -269,6 +269,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XmlSchemaCollection, ___collection) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XmlSchemaCollection, ___nameTable) == 0x18, "Offset mismatch!");
@@ -287,4 +288,5 @@ static_assert(offsetof(::System::Xml::Schema::XmlSchemaCollection, ___xmlResolve
 
 static_assert(sizeof(::System::Xml::Schema::XmlSchemaCollection) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema

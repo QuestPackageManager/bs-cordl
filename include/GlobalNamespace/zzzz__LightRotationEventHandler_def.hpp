@@ -175,6 +175,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightRotationEventHandler_InitData, ___xMirrored) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightRotationEventHandler_InitData, ___yMirrored) == 0x11, "Offset mismatch!");
@@ -191,6 +192,7 @@ static_assert(offsetof(::GlobalNamespace::LightRotationEventHandler_InitData, __
 
 static_assert(sizeof(::GlobalNamespace::LightRotationEventHandler_InitData) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies CompositeTransformMode, System.Object
 namespace GlobalNamespace {
@@ -373,6 +375,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightRotationEventHandler, ____tweeningManager) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightRotationEventHandler, ____transformMask) == 0x18, "Offset mismatch!");
@@ -395,4 +398,5 @@ static_assert(offsetof(::GlobalNamespace::LightRotationEventHandler, ____transfo
 
 static_assert(sizeof(::GlobalNamespace::LightRotationEventHandler) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

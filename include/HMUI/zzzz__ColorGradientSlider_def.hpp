@@ -215,6 +215,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ColorGradientSlider, ____textPrefix) == 0x148, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ColorGradientSlider, ____color0) == 0x150, "Offset mismatch!");
@@ -231,4 +232,5 @@ static_assert(offsetof(::HMUI::ColorGradientSlider, ___colorDidChangeEvent) == 0
 
 static_assert(sizeof(::HMUI::ColorGradientSlider) == 0x1a0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

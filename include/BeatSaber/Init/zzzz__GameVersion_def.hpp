@@ -161,10 +161,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Init::GameVersion_PreReleasePrefix, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Init::GameVersion_PreReleasePrefix) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Init
 // [Nullable(0)]
 // [IsReadOnly]
@@ -259,6 +261,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Init::GameVersion_Content, major) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Init::GameVersion_Content, minor) == 0x4, "Offset mismatch!");
@@ -267,6 +270,7 @@ static_assert(offsetof(::BeatSaber::Init::GameVersion_Content, patch) == 0x8, "O
 
 static_assert(sizeof(::BeatSaber::Init::GameVersion_Content) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Init
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -312,8 +316,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatSaber::Init::PreReleaseLabel_GameVersion___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Init
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -365,10 +371,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Init::PreReleaseLabel_GameVersion___c__DisplayClass10_0, ___preReleasePrefixGroup) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Init::PreReleaseLabel_GameVersion___c__DisplayClass10_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Init
 // [CompilerGenerated]
 // Dependencies BeatSaber.Init.GameVersion::PreReleasePrefix, System.Object
@@ -419,10 +427,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Init::PreReleaseLabel_GameVersion___c__DisplayClass11_0, ___currentPreReleasePrefix) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Init::PreReleaseLabel_GameVersion___c__DisplayClass11_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Init
 // [Nullable(0)]
 // [IsReadOnly]
@@ -534,12 +544,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Init::GameVersion_PreReleaseLabel, prefix) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Init::GameVersion_PreReleaseLabel, label) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Init::GameVersion_PreReleaseLabel) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Init
 // [Nullable(0)]
 // [IsReadOnly]
@@ -657,6 +669,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Init::GameVersion_BuildInfo, buildId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Init::GameVersion_BuildInfo, platform) == 0x8, "Offset mismatch!");
@@ -667,6 +680,7 @@ static_assert(offsetof(::BeatSaber::Init::GameVersion_BuildInfo, platformIdIntVa
 
 static_assert(sizeof(::BeatSaber::Init::GameVersion_BuildInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Init
 // [NullableContext(0)]
 // [IsReadOnly]
@@ -747,12 +761,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Init::GameVersion_Metadata, preReleaseLabel) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Init::GameVersion_Metadata, buildInfo) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Init::GameVersion_Metadata) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Init
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -867,10 +883,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Init::GameVersion, ___content) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Init::GameVersion, ___metadata) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Init::GameVersion) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Init

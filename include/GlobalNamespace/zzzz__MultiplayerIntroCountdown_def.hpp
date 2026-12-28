@@ -151,12 +151,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerIntroCountdown___c__DisplayClass28_0, ___textController) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerIntroCountdown___c__DisplayClass28_0, _____4__this) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerIntroCountdown___c__DisplayClass28_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -318,6 +320,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerIntroCountdown__CountdownRoutine_d__26, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerIntroCountdown__CountdownRoutine_d__26, _____2__current) == 0x18, "Offset mismatch!");
@@ -334,6 +337,7 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerIntroCountdown__CountdownRo
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerIntroCountdown__CountdownRoutine_d__26) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -495,6 +499,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerIntroCountdown__PhaseRoutine_d__28, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerIntroCountdown__PhaseRoutine_d__28, _____2__current) == 0x18, "Offset mismatch!");
@@ -511,6 +516,7 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerIntroCountdown__PhaseRoutin
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerIntroCountdown__PhaseRoutine_d__28) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -648,6 +654,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerIntroCountdown__PlayDelayed_d__27, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerIntroCountdown__PlayDelayed_d__27, _____2__current) == 0x18, "Offset mismatch!");
@@ -660,6 +667,7 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerIntroCountdown__PlayDelayed
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerIntroCountdown__PlayDelayed_d__27) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/MultiplayerIntroCountdown")]
 // Dependencies UnityEngine.MonoBehaviour, UnityEngine.Vector3
@@ -974,6 +982,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerIntroCountdown, ____textAppearDuration) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerIntroCountdown, ____textDisappearDuration) == 0x24, "Offset mismatch!");
@@ -1012,4 +1021,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerIntroCountdown, ____alpha) 
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerIntroCountdown) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

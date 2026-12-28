@@ -100,8 +100,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OculusStudios::Platform::Core::Product___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::Platform::Core
 // Dependencies OculusStudios.Platform.Core.InstallStatus, System.Object
 namespace OculusStudios::Platform::Core {
@@ -226,6 +228,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::Platform::Core::Product, ____selfOwned) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::Platform::Core::Product, ___dlcInstallStatus) == 0x14, "Offset mismatch!");
@@ -238,4 +241,5 @@ static_assert(offsetof(::OculusStudios::Platform::Core::Product, ____definition)
 
 static_assert(sizeof(::OculusStudios::Platform::Core::Product) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::Platform::Core

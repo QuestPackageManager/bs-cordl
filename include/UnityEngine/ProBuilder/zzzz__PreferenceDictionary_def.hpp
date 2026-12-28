@@ -388,6 +388,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::PreferenceDictionary, ___m_Bool) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::PreferenceDictionary, ___m_Int) == 0x20, "Offset mismatch!");
@@ -426,4 +427,5 @@ static_assert(offsetof(::UnityEngine::ProBuilder::PreferenceDictionary, ___m_Mat
 
 static_assert(sizeof(::UnityEngine::ProBuilder::PreferenceDictionary) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder

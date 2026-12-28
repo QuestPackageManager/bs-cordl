@@ -84,10 +84,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugActionState_DebugActionKeyType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugActionState_DebugActionKeyType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.Rendering.DebugActionState::DebugActionKeyType
 namespace UnityEngine::Rendering {
@@ -229,6 +231,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::DebugActionState, ___m_Type) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::DebugActionState, ___inputAction) == 0x18, "Offset mismatch!");
@@ -243,4 +246,5 @@ static_assert(offsetof(::UnityEngine::Rendering::DebugActionState, ____actionSta
 
 static_assert(sizeof(::UnityEngine::Rendering::DebugActionState) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

@@ -108,10 +108,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::MeshOperations::Triangulation___c__DisplayClass7_0, ___index) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ProBuilder::MeshOperations::Triangulation___c__DisplayClass7_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::MeshOperations
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -176,12 +178,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::MeshOperations::Triangulation___c__DisplayClass8_0, ___index) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::MeshOperations::Triangulation___c__DisplayClass8_0, _____9__1) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ProBuilder::MeshOperations::Triangulation___c__DisplayClass8_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::MeshOperations
 // Dependencies System.Object
 namespace UnityEngine::ProBuilder::MeshOperations {
@@ -246,6 +250,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ProBuilder::MeshOperations::Triangulation) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::MeshOperations

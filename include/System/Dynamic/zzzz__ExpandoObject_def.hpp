@@ -201,8 +201,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Dynamic::ExpandoObject_KeyCollectionDebugView) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Dynamic
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -340,6 +342,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Dynamic::KeyCollection_ExpandoObject__GetEnumerator_d__15, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Dynamic::KeyCollection_ExpandoObject__GetEnumerator_d__15, _____2__current) == 0x18, "Offset mismatch!");
@@ -352,6 +355,7 @@ static_assert(offsetof(::System::Dynamic::KeyCollection_ExpandoObject__GetEnumer
 
 static_assert(sizeof(::System::Dynamic::KeyCollection_ExpandoObject__GetEnumerator_d__15) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Dynamic
 // [DebuggerDisplay("Count = {Count}")]
 // [DebuggerTypeProxy(typeof(System.Dynamic.ExpandoObject::KeyCollectionDebugView))]
@@ -490,6 +494,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Dynamic::ExpandoObject_KeyCollection, ____expando) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Dynamic::ExpandoObject_KeyCollection, ____expandoVersion) == 0x18, "Offset mismatch!");
@@ -500,6 +505,7 @@ static_assert(offsetof(::System::Dynamic::ExpandoObject_KeyCollection, ____expan
 
 static_assert(sizeof(::System::Dynamic::ExpandoObject_KeyCollection) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Dynamic
 // Dependencies System.Object
 namespace System::Dynamic {
@@ -528,8 +534,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Dynamic::ExpandoObject_ValueCollectionDebugView) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Dynamic
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -667,6 +675,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Dynamic::ValueCollection_ExpandoObject__GetEnumerator_d__15, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Dynamic::ValueCollection_ExpandoObject__GetEnumerator_d__15, _____2__current) == 0x18, "Offset mismatch!");
@@ -679,6 +688,7 @@ static_assert(offsetof(::System::Dynamic::ValueCollection_ExpandoObject__GetEnum
 
 static_assert(sizeof(::System::Dynamic::ValueCollection_ExpandoObject__GetEnumerator_d__15) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Dynamic
 // [DebuggerTypeProxy(typeof(System.Dynamic.ExpandoObject::ValueCollectionDebugView))]
 // [DebuggerDisplay("Count = {Count}")]
@@ -817,6 +827,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Dynamic::ExpandoObject_ValueCollection, ____expando) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Dynamic::ExpandoObject_ValueCollection, ____expandoVersion) == 0x18, "Offset mismatch!");
@@ -827,6 +838,7 @@ static_assert(offsetof(::System::Dynamic::ExpandoObject_ValueCollection, ____exp
 
 static_assert(sizeof(::System::Dynamic::ExpandoObject_ValueCollection) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Dynamic
 // [CompilerGenerated]
 // Dependencies System.Dynamic.DynamicMetaObject, System.Object
@@ -888,12 +900,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Dynamic::MetaExpando_ExpandoObject___c__DisplayClass3_0, ___binder) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Dynamic::MetaExpando_ExpandoObject___c__DisplayClass3_0, ___args) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Dynamic::MetaExpando_ExpandoObject___c__DisplayClass3_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Dynamic
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1075,6 +1089,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Dynamic::MetaExpando_ExpandoObject__GetDynamicMemberNames_d__6, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Dynamic::MetaExpando_ExpandoObject__GetDynamicMemberNames_d__6, _____2__current) == 0x18, "Offset mismatch!");
@@ -1091,6 +1106,7 @@ static_assert(offsetof(::System::Dynamic::MetaExpando_ExpandoObject__GetDynamicM
 
 static_assert(sizeof(::System::Dynamic::MetaExpando_ExpandoObject__GetDynamicMemberNames_d__6) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Dynamic
 // Dependencies System.Dynamic.DynamicMetaObject
 namespace System::Dynamic {
@@ -1168,8 +1184,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Dynamic::ExpandoObject_MetaExpando) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Dynamic
 // [DefaultMember("Item")]
 // Dependencies System.Object
@@ -1276,6 +1294,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Dynamic::ExpandoObject_ExpandoData, ___Class) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Dynamic::ExpandoObject_ExpandoData, ____dataArray) == 0x18, "Offset mismatch!");
@@ -1284,6 +1303,7 @@ static_assert(offsetof(::System::Dynamic::ExpandoObject_ExpandoData, ____version
 
 static_assert(sizeof(::System::Dynamic::ExpandoObject_ExpandoData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Dynamic
 // [CompilerGenerated]
 // Dependencies System.Collections.Generic.KeyValuePair`2<TKey, TValue>, System.Object
@@ -1439,6 +1459,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Dynamic::ExpandoObject__GetExpandoEnumerator_d__51, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Dynamic::ExpandoObject__GetExpandoEnumerator_d__51, _____2__current) == 0x18, "Offset mismatch!");
@@ -1453,6 +1474,7 @@ static_assert(offsetof(::System::Dynamic::ExpandoObject__GetExpandoEnumerator_d_
 
 static_assert(sizeof(::System::Dynamic::ExpandoObject__GetExpandoEnumerator_d__51) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Dynamic
 // Dependencies System.Object
 namespace System::Dynamic {
@@ -1747,6 +1769,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Dynamic::ExpandoObject, ___LockObject) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Dynamic::ExpandoObject, ____data) == 0x18, "Offset mismatch!");
@@ -1757,4 +1780,5 @@ static_assert(offsetof(::System::Dynamic::ExpandoObject, ____propertyChanged) ==
 
 static_assert(sizeof(::System::Dynamic::ExpandoObject) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Dynamic

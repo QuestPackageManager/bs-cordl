@@ -105,10 +105,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerLevelCompletionResults_MultiplayerPlayerLevelEndState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerLevelCompletionResults_MultiplayerPlayerLevelEndState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -184,10 +186,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerLevelCompletionResults_MultiplayerPlayerLevelEndReason, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerLevelCompletionResults_MultiplayerPlayerLevelEndReason) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies MultiplayerLevelCompletionResults::MultiplayerPlayerLevelEndReason, MultiplayerLevelCompletionResults::MultiplayerPlayerLevelEndState, System.Object
 namespace GlobalNamespace {
@@ -334,6 +338,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerLevelCompletionResults, ____playerLevelEndState) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerLevelCompletionResults, ____playerLevelEndReason) == 0x14, "Offset mismatch!");
@@ -342,4 +347,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerLevelCompletionResults, ___
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerLevelCompletionResults) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

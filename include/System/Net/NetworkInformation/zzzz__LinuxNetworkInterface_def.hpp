@@ -106,6 +106,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::NetworkInformation::LinuxNetworkInterface, ___iface_path) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::NetworkInformation::LinuxNetworkInterface, ___iface_operstate_path) == 0x40, "Offset mismatch!");
@@ -114,4 +115,5 @@ static_assert(offsetof(::System::Net::NetworkInformation::LinuxNetworkInterface,
 
 static_assert(sizeof(::System::Net::NetworkInformation::LinuxNetworkInterface) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::NetworkInformation

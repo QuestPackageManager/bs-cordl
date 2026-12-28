@@ -79,6 +79,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Xsl::Runtime::StringConcat, s1) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Xsl::Runtime::StringConcat, s2) == 0x8, "Offset mismatch!");
@@ -95,4 +96,5 @@ static_assert(offsetof(::System::Xml::Xsl::Runtime::StringConcat, idxStr) == 0x3
 
 static_assert(sizeof(::System::Xml::Xsl::Runtime::StringConcat) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Xsl::Runtime

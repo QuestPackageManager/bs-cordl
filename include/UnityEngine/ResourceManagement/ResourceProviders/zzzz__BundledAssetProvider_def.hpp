@@ -193,6 +193,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::BundledAssetProvider_InternalOp, ___m_AssetBundle) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::BundledAssetProvider_InternalOp, ___m_PreloadRequest) == 0x18, "Offset mismatch!");
@@ -207,6 +208,7 @@ static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::Bun
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::ResourceProviders::BundledAssetProvider_InternalOp) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::ResourceProviders
 // [DisplayName("Assets from Bundles Provider")]
 // Dependencies UnityEngine.ResourceManagement.ResourceProviders.ResourceProviderBase
@@ -246,6 +248,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ResourceManagement::ResourceProviders::BundledAssetProvider) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::ResourceProviders

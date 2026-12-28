@@ -169,6 +169,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerLocalPlayerScoreDiffTextManager, ____scoreDiffText) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerLocalPlayerScoreDiffTextManager, ____multiplayerController) == 0x28, "Offset mismatch!");
@@ -185,4 +186,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerLocalPlayerScoreDiffTextMan
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerLocalPlayerScoreDiffTextManager) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

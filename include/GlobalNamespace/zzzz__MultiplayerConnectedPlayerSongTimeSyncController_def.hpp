@@ -103,6 +103,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerConnectedPlayerSongTimeSyncController_InitData, ___startSongTime) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerConnectedPlayerSongTimeSyncController_InitData, ___songTimeOffset) == 0x14, "Offset mismatch!");
@@ -111,6 +112,7 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerConnectedPlayerSongTimeSync
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerConnectedPlayerSongTimeSyncController_InitData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/MultiplayerConnectedPlayerSongTimeSyncController")]
 // Dependencies UnityEngine.MonoBehaviour
@@ -379,6 +381,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerConnectedPlayerSongTimeSyncController, ____audioSyncLerpSpeed) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerConnectedPlayerSongTimeSyncController, ____forcedSyncDeltaTime) == 0x24, "Offset mismatch!");
@@ -407,4 +410,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerConnectedPlayerSongTimeSync
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerConnectedPlayerSongTimeSyncController) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

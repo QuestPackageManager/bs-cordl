@@ -217,6 +217,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TextMeshProUGUI__DelayedGraphicRebuild_d__18, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TextMeshProUGUI__DelayedGraphicRebuild_d__18, _____2__current) == 0x18, "Offset mismatch!");
@@ -225,6 +226,7 @@ static_assert(offsetof(::TMPro::TextMeshProUGUI__DelayedGraphicRebuild_d__18, __
 
 static_assert(sizeof(::TMPro::TextMeshProUGUI__DelayedGraphicRebuild_d__18) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -338,6 +340,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TextMeshProUGUI__DelayedMaterialRebuild_d__19, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TextMeshProUGUI__DelayedMaterialRebuild_d__19, _____2__current) == 0x18, "Offset mismatch!");
@@ -346,6 +349,7 @@ static_assert(offsetof(::TMPro::TextMeshProUGUI__DelayedMaterialRebuild_d__19, _
 
 static_assert(sizeof(::TMPro::TextMeshProUGUI__DelayedMaterialRebuild_d__19) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro
 // [DisallowMultipleComponent]
 // [RequireComponent(typeof(UnityEngine.RectTransform))]
@@ -1041,6 +1045,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TextMeshProUGUI, ___m_isRebuildingLayout) == 0x6e8, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TextMeshProUGUI, ___m_DelayedGraphicRebuild) == 0x6f0, "Offset mismatch!");
@@ -1087,4 +1092,5 @@ static_assert(offsetof(::TMPro::TextMeshProUGUI, ___materialIndexPairs) == 0x7c0
 
 static_assert(sizeof(::TMPro::TextMeshProUGUI) == 0x7c8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

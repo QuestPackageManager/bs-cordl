@@ -105,6 +105,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SelectAvatarSystemCell__Load_d__14, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SelectAvatarSystemCell__Load_d__14, __t__builder) == 0x8, "Offset mismatch!");
@@ -117,6 +118,7 @@ static_assert(offsetof(::GlobalNamespace::SelectAvatarSystemCell__Load_d__14, __
 
 static_assert(sizeof(::GlobalNamespace::SelectAvatarSystemCell__Load_d__14) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -176,6 +178,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SelectAvatarSystemCell__ReloadIsCreated_d__17, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SelectAvatarSystemCell__ReloadIsCreated_d__17, __t__builder) == 0x8, "Offset mismatch!");
@@ -188,6 +191,7 @@ static_assert(offsetof(::GlobalNamespace::SelectAvatarSystemCell__ReloadIsCreate
 
 static_assert(sizeof(::GlobalNamespace::SelectAvatarSystemCell__ReloadIsCreated_d__17) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies HMUI.TableCell
 namespace GlobalNamespace {
@@ -386,6 +390,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SelectAvatarSystemCell, ____avatarSystemCollection) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SelectAvatarSystemCell, ___didSetAvatarSystemPreferredEvent) == 0x80, "Offset mismatch!");
@@ -404,4 +409,5 @@ static_assert(offsetof(::GlobalNamespace::SelectAvatarSystemCell, ____activateVi
 
 static_assert(sizeof(::GlobalNamespace::SelectAvatarSystemCell) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -172,10 +172,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::MatchResult_InputControlScheme_Result, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::MatchResult_InputControlScheme_Result) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // [Flags]
 // Dependencies
@@ -232,10 +234,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::DeviceRequirement_InputControlScheme_Flags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::DeviceRequirement_InputControlScheme_Flags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.InputControlScheme::DeviceRequirement::Flags
 namespace UnityEngine::InputSystem {
@@ -327,12 +331,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputControlScheme_DeviceRequirement, m_ControlPath) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputControlScheme_DeviceRequirement, m_Flags) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputControlScheme_DeviceRequirement) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.InputControlList`1<TControl>, UnityEngine.InputSystem.InputControlScheme::DeviceRequirement
 namespace UnityEngine::InputSystem {
@@ -394,6 +400,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::MatchResult_InputControlScheme_Match, m_RequirementIndex) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::MatchResult_InputControlScheme_Match, m_Requirements) == 0x8, "Offset mismatch!");
@@ -402,6 +409,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::MatchResult_InputControlSchem
 
 static_assert(sizeof(::UnityEngine::InputSystem::MatchResult_InputControlScheme_Match) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.InputControlList`1<TControl>, UnityEngine.InputSystem.InputControlScheme::DeviceRequirement
 namespace UnityEngine::InputSystem {
@@ -476,6 +484,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::MatchResult_InputControlScheme_Enumerator, m_Index) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::MatchResult_InputControlScheme_Enumerator, m_Requirements) == 0x8, "Offset mismatch!");
@@ -484,6 +493,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::MatchResult_InputControlSchem
 
 static_assert(sizeof(::UnityEngine::InputSystem::MatchResult_InputControlScheme_Enumerator) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // [DefaultMember("Item")]
 // Dependencies UnityEngine.InputSystem.InputControlList`1<TControl>, UnityEngine.InputSystem.InputControlScheme::DeviceRequirement, UnityEngine.InputSystem.InputControlScheme::MatchResult::Result
@@ -595,6 +605,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputControlScheme_MatchResult, m_Result) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputControlScheme_MatchResult, m_Score) == 0x4, "Offset mismatch!");
@@ -607,6 +618,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputControlScheme_MatchResul
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputControlScheme_MatchResult) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies
 namespace UnityEngine::InputSystem {
@@ -647,6 +659,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::SchemeJson_InputControlScheme_DeviceJson, devicePath) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::SchemeJson_InputControlScheme_DeviceJson, isOptional) == 0x8, "Offset mismatch!");
@@ -655,6 +668,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::SchemeJson_InputControlScheme
 
 static_assert(sizeof(::UnityEngine::InputSystem::SchemeJson_InputControlScheme_DeviceJson) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.InputControlScheme::SchemeJson::DeviceJson
 namespace UnityEngine::InputSystem {
@@ -703,6 +717,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputControlScheme_SchemeJson, name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputControlScheme_SchemeJson, bindingGroup) == 0x8, "Offset mismatch!");
@@ -711,6 +726,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputControlScheme_SchemeJson
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputControlScheme_SchemeJson) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies System.Collections.Generic.IReadOnlyList`1<T>, UnityEngine.InputSystem.InputControlScheme::DeviceRequirement
 namespace UnityEngine::InputSystem {
@@ -827,6 +843,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputControlScheme, m_Name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputControlScheme, m_BindingGroup) == 0x8, "Offset mismatch!");
@@ -835,4 +852,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputControlScheme, m_DeviceR
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputControlScheme) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem

@@ -269,6 +269,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Collections::SortedList_SortedListEnumerator, ____sortedList) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Collections::SortedList_SortedListEnumerator, ____key) == 0x18, "Offset mismatch!");
@@ -289,6 +290,7 @@ static_assert(offsetof(::System::Collections::SortedList_SortedListEnumerator, _
 
 static_assert(sizeof(::System::Collections::SortedList_SortedListEnumerator) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections
 // [TypeForwardedFrom("mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089")]
 // [DefaultMember("Item")]
@@ -414,10 +416,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Collections::SortedList_KeyList, ___sortedList) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Collections::SortedList_KeyList) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections
 // [DefaultMember("Item")]
 // [TypeForwardedFrom("mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089")]
@@ -543,10 +547,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Collections::SortedList_ValueList, ___sortedList) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Collections::SortedList_ValueList) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections
 // Dependencies System.Object
 namespace System::Collections {
@@ -575,8 +581,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Collections::SortedList_SortedListDebugView) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections
 // [DebuggerTypeProxy(typeof(System.Collections.SortedList::SortedListDebugView))]
 // [DebuggerDisplay("Count = {Count}")]
@@ -864,6 +872,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Collections::SortedList, ___keys) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Collections::SortedList, ___values) == 0x18, "Offset mismatch!");
@@ -882,4 +891,5 @@ static_assert(offsetof(::System::Collections::SortedList, ____syncRoot) == 0x40,
 
 static_assert(sizeof(::System::Collections::SortedList) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections

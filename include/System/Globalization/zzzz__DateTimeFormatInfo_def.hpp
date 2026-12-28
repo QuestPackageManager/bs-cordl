@@ -140,6 +140,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::DateTimeFormatInfo_TokenHashValue, ___tokenString) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Globalization::DateTimeFormatInfo_TokenHashValue, ___tokenType) == 0x18, "Offset mismatch!");
@@ -148,6 +149,7 @@ static_assert(offsetof(::System::Globalization::DateTimeFormatInfo_TokenHashValu
 
 static_assert(sizeof(::System::Globalization::DateTimeFormatInfo_TokenHashValue) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization
 // Dependencies System.Globalization.CalendarId, System.Globalization.DateTimeFormatFlags, System.Globalization.DateTimeFormatInfo::TokenHashValue, System.Globalization.DateTimeStyles, System.Object
 namespace System::Globalization {
@@ -1236,6 +1238,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::DateTimeFormatInfo, ____cultureData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Globalization::DateTimeFormatInfo, ____name) == 0x18, "Offset mismatch!");
@@ -1326,4 +1329,5 @@ static_assert(offsetof(::System::Globalization::DateTimeFormatInfo, ____dtfiToke
 
 static_assert(sizeof(::System::Globalization::DateTimeFormatInfo) == 0x160, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization

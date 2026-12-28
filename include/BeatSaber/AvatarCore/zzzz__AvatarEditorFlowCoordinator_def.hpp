@@ -92,10 +92,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::AvatarCore::AvatarEditorFlowCoordinator_FinishAction, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::AvatarCore::AvatarEditorFlowCoordinator_FinishAction) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::AvatarCore
 // Dependencies
 namespace BeatSaber::AvatarCore {
@@ -147,10 +149,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::AvatarCore::AvatarEditorFlowCoordinator_EditMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::AvatarCore::AvatarEditorFlowCoordinator_EditMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::AvatarCore
 // Dependencies HMUI.FlowCoordinator
 namespace BeatSaber::AvatarCore {
@@ -301,6 +305,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::AvatarCore::AvatarEditorFlowCoordinator, ___didFinishEvent) == 0xa8, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::AvatarCore::AvatarEditorFlowCoordinator, ___didSetupEvent) == 0xb0, "Offset mismatch!");
@@ -313,4 +318,5 @@ static_assert(offsetof(::BeatSaber::AvatarCore::AvatarEditorFlowCoordinator, ___
 
 static_assert(sizeof(::BeatSaber::AvatarCore::AvatarEditorFlowCoordinator) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::AvatarCore

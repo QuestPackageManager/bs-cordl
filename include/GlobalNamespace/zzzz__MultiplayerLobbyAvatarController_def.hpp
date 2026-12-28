@@ -110,8 +110,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::MultiplayerLobbyAvatarController_Factory) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -225,6 +227,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerLobbyAvatarController__DespawnAnimationCoroutine_d__12, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerLobbyAvatarController__DespawnAnimationCoroutine_d__12, _____2__current) == 0x18, "Offset mismatch!");
@@ -233,6 +236,7 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerLobbyAvatarController__Desp
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerLobbyAvatarController__DespawnAnimationCoroutine_d__12) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -346,6 +350,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerLobbyAvatarController__ShowDespawnAnimationAndDestroy_d__10, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerLobbyAvatarController__ShowDespawnAnimationAndDestroy_d__10, _____2__current) == 0x18, "Offset mismatch!");
@@ -354,6 +359,7 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerLobbyAvatarController__Show
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerLobbyAvatarController__ShowDespawnAnimationAndDestroy_d__10) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -467,6 +473,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerLobbyAvatarController__SpawnAnimationCoroutine_d__8, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerLobbyAvatarController__SpawnAnimationCoroutine_d__8, _____2__current) == 0x18, "Offset mismatch!");
@@ -475,6 +482,7 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerLobbyAvatarController__Spaw
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerLobbyAvatarController__SpawnAnimationCoroutine_d__8) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.GameObject, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -615,6 +623,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerLobbyAvatarController, ____spawnEffect) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerLobbyAvatarController, ____despawnVFXController) == 0x28, "Offset mismatch!");
@@ -629,4 +638,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerLobbyAvatarController, ____
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerLobbyAvatarController) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

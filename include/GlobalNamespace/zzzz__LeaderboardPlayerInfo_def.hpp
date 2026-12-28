@@ -195,6 +195,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LeaderboardPlayerInfo, ___serverKey) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LeaderboardPlayerInfo, ____playerId_k__BackingField) == 0x18, "Offset mismatch!");
@@ -211,4 +212,5 @@ static_assert(offsetof(::GlobalNamespace::LeaderboardPlayerInfo, ____succeeded_k
 
 static_assert(sizeof(::GlobalNamespace::LeaderboardPlayerInfo) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

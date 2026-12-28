@@ -201,6 +201,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::ResponseStream, ___response) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::ResponseStream, ___ignore_errors) == 0x30, "Offset mismatch!");
@@ -213,4 +214,5 @@ static_assert(offsetof(::System::Net::ResponseStream, ___stream) == 0x38, "Offse
 
 static_assert(sizeof(::System::Net::ResponseStream) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

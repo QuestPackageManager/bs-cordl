@@ -126,12 +126,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::UnityExtension::UnityWebRequestExtensions___c__DisplayClass1_0, ___webRequestOperation) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::UnityExtension::UnityWebRequestExtensions___c__DisplayClass1_0, ___tcs) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::BGLib::UnityExtension::UnityWebRequestExtensions___c__DisplayClass1_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::UnityExtension
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>, System.Runtime.CompilerServices.ValueTaskAwaiter,
@@ -214,6 +216,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::UnityExtension::UnityWebRequestExtensions__SendWebRequestAsync_d__0, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::UnityExtension::UnityWebRequestExtensions__SendWebRequestAsync_d__0, __t__builder) == 0x8, "Offset mismatch!");
@@ -236,6 +239,7 @@ static_assert(offsetof(::BGLib::UnityExtension::UnityWebRequestExtensions__SendW
 
 static_assert(sizeof(::BGLib::UnityExtension::UnityWebRequestExtensions__SendWebRequestAsync_d__0) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::UnityExtension
 // [Extension]
 // Dependencies System.Object
@@ -280,6 +284,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BGLib::UnityExtension::UnityWebRequestExtensions) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::UnityExtension

@@ -92,12 +92,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SimpleDialogPromptViewController___c__DisplayClass5_0, ___buttonNum) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SimpleDialogPromptViewController___c__DisplayClass5_0, _____4__this) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::SimpleDialogPromptViewController___c__DisplayClass5_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies HMUI.ViewController, TMPro.TextMeshProUGUI, UnityEngine.UI.Button
 namespace GlobalNamespace {
@@ -212,6 +214,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SimpleDialogPromptViewController, ____titleText) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SimpleDialogPromptViewController, ____messageText) == 0x80, "Offset mismatch!");
@@ -224,4 +227,5 @@ static_assert(offsetof(::GlobalNamespace::SimpleDialogPromptViewController, ____
 
 static_assert(sizeof(::GlobalNamespace::SimpleDialogPromptViewController) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

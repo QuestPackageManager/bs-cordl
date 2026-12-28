@@ -110,12 +110,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::XDRSchema_NameType, ___name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::XDRSchema_NameType, ___type) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Data::XDRSchema_NameType) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data
 // Dependencies System.Data.XDRSchema::NameType, System.Data.XMLSchema
 namespace System::Data {
@@ -262,6 +264,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::XDRSchema, ____schemaName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::XDRSchema, ____schemaUri) == 0x18, "Offset mismatch!");
@@ -272,4 +275,5 @@ static_assert(offsetof(::System::Data::XDRSchema, ____ds) == 0x28, "Offset misma
 
 static_assert(sizeof(::System::Data::XDRSchema) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data

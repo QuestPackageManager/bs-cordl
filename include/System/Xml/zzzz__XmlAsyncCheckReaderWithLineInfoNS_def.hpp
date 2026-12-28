@@ -85,8 +85,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlAsyncCheckReaderWithLineInfoNS, ___readerAsIXmlNamespaceResolver) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlAsyncCheckReaderWithLineInfoNS) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

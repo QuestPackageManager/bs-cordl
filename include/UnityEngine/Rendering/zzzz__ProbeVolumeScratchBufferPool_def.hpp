@@ -129,12 +129,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeScratchBufferPool_ScratchBufferPool, ___chunkCount) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeScratchBufferPool_ScratchBufferPool, ___pool) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeVolumeScratchBufferPool_ScratchBufferPool) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -196,8 +198,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::ProbeVolumeScratchBufferPool___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -444,6 +448,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeScratchBufferPool, ____chunkSize_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeScratchBufferPool, ____maxChunkCount_k__BackingField) == 0x14, "Offset mismatch!");
@@ -472,4 +477,5 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumeScratchBufferPool, _
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeVolumeScratchBufferPool) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

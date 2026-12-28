@@ -260,12 +260,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JToken_LineInfoAnnotation, ___LineNumber) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JToken_LineInfoAnnotation, ___LinePosition) == 0x14, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JToken_LineInfoAnnotation) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -426,6 +428,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JToken__AfterSelf_d__49, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JToken__AfterSelf_d__49, _____2__current) == 0x18, "Offset mismatch!");
@@ -438,6 +441,7 @@ static_assert(offsetof(::Newtonsoft::Json::Linq::JToken__AfterSelf_d__49, ____o_
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JToken__AfterSelf_d__49) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -808,6 +812,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JToken__Annotations_d__186, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JToken__Annotations_d__186, _____2__current) == 0x18, "Offset mismatch!");
@@ -826,6 +831,7 @@ static_assert(offsetof(::Newtonsoft::Json::Linq::JToken__Annotations_d__186, ___
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JToken__Annotations_d__186) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -986,6 +992,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JToken__BeforeSelf_d__50, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JToken__BeforeSelf_d__50, _____2__current) == 0x18, "Offset mismatch!");
@@ -998,6 +1005,7 @@ static_assert(offsetof(::Newtonsoft::Json::Linq::JToken__BeforeSelf_d__50, ____o
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JToken__BeforeSelf_d__50) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1182,6 +1190,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JToken__GetAncestors_d__48, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JToken__GetAncestors_d__48, _____2__current) == 0x18, "Offset mismatch!");
@@ -1198,6 +1207,7 @@ static_assert(offsetof(::Newtonsoft::Json::Linq::JToken__GetAncestors_d__48, ___
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JToken__GetAncestors_d__48) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>,
@@ -1290,6 +1300,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JToken__ReadFromAsync_d__3, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JToken__ReadFromAsync_d__3, __t__builder) == 0x8, "Offset mismatch!");
@@ -1312,6 +1323,7 @@ static_assert(offsetof(::Newtonsoft::Json::Linq::JToken__ReadFromAsync_d__3, __u
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JToken__ReadFromAsync_d__3) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -2111,6 +2123,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JToken, ____parent) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JToken, ____previous) == 0x18, "Offset mismatch!");
@@ -2121,4 +2134,5 @@ static_assert(offsetof(::Newtonsoft::Json::Linq::JToken, ____annotations) == 0x2
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JToken) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq

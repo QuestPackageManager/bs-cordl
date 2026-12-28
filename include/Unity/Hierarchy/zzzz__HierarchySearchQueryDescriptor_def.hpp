@@ -95,8 +95,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Hierarchy::HierarchySearchQueryDescriptor___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Hierarchy
 // [NativeHeader("Modules/HierarchyCore/Public/HierarchySearch.h")]
 // [NativeAsStruct]
@@ -306,6 +308,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Hierarchy::HierarchySearchQueryDescriptor, ___m_Query) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Hierarchy::HierarchySearchQueryDescriptor, ____SystemFilters_k__BackingField) == 0x18, "Offset mismatch!");
@@ -320,4 +323,5 @@ static_assert(offsetof(::Unity::Hierarchy::HierarchySearchQueryDescriptor, ____I
 
 static_assert(sizeof(::Unity::Hierarchy::HierarchySearchQueryDescriptor) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Hierarchy

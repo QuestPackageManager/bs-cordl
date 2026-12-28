@@ -67,12 +67,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapObjectAvoidanceYOffsetEvaluator_BufferData, songTime) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapObjectAvoidanceYOffsetEvaluator_BufferData, yOffset) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BeatmapObjectAvoidanceYOffsetEvaluator_BufferData) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapObjectAvoidanceYOffsetEvaluator::BufferData, System.Object
 namespace GlobalNamespace {
@@ -183,6 +185,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapObjectAvoidanceYOffsetEvaluator, ____currentYJumpOffsetBufferEndIndex) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapObjectAvoidanceYOffsetEvaluator, ____jumpDurationToDesiredZPosition) == 0x14, "Offset mismatch!");
@@ -195,4 +198,5 @@ static_assert(offsetof(::GlobalNamespace::BeatmapObjectAvoidanceYOffsetEvaluator
 
 static_assert(sizeof(::GlobalNamespace::BeatmapObjectAvoidanceYOffsetEvaluator) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

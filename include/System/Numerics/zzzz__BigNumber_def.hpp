@@ -84,6 +84,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Numerics::BigNumber_BigNumberBuffer, digits) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Numerics::BigNumber_BigNumberBuffer, precision) == 0x8, "Offset mismatch!");
@@ -94,6 +95,7 @@ static_assert(offsetof(::System::Numerics::BigNumber_BigNumberBuffer, sign) == 0
 
 static_assert(sizeof(::System::Numerics::BigNumber_BigNumberBuffer) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Numerics
 // Dependencies System.Object
 namespace System::Numerics {
@@ -157,6 +159,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Numerics::BigNumber) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Numerics

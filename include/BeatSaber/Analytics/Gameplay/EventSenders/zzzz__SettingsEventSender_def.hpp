@@ -112,8 +112,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Analytics::Gameplay::EventSenders::SettingsEventSender, ____eventsBuilderFactory) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::Analytics::Gameplay::EventSenders::SettingsEventSender) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Analytics::Gameplay::EventSenders

@@ -129,6 +129,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Asn1::Crmf::PopoSigningKeyInput, ___sender) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Asn1::Crmf::PopoSigningKeyInput, ___publicKeyMac) == 0x18, "Offset mismatch!");
@@ -137,4 +138,5 @@ static_assert(offsetof(::Org::BouncyCastle::Asn1::Crmf::PopoSigningKeyInput, ___
 
 static_assert(sizeof(::Org::BouncyCastle::Asn1::Crmf::PopoSigningKeyInput) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Asn1::Crmf

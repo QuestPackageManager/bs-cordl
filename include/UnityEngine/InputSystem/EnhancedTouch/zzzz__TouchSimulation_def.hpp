@@ -277,6 +277,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::EnhancedTouch::TouchSimulation, ____simulatedTouchscreen_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::EnhancedTouch::TouchSimulation, ___m_NumPointers) == 0x28, "Offset mismatch!");
@@ -299,4 +300,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::EnhancedTouch::TouchSimulatio
 
 static_assert(sizeof(::UnityEngine::InputSystem::EnhancedTouch::TouchSimulation) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::EnhancedTouch

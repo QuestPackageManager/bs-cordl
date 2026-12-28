@@ -147,10 +147,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::InvalidKeyException_Format, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::InvalidKeyException_Format) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets
 // Dependencies System.Exception, System.Nullable`1<T>, UnityEngine.AddressableAssets.Addressables::MergeMode
 namespace UnityEngine::AddressableAssets {
@@ -383,6 +385,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::InvalidKeyException, ____Key_k__BackingField) == 0x90, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::InvalidKeyException, ____Type_k__BackingField) == 0x98, "Offset mismatch!");
@@ -393,4 +396,5 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::InvalidKeyException, __
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::InvalidKeyException) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets

@@ -108,6 +108,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Oculus::Platform::Models::AssetFileDownloadUpdate, ___AssetFileId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Oculus::Platform::Models::AssetFileDownloadUpdate, ___AssetId) == 0x18, "Offset mismatch!");
@@ -120,4 +121,5 @@ static_assert(offsetof(::Oculus::Platform::Models::AssetFileDownloadUpdate, ___C
 
 static_assert(sizeof(::Oculus::Platform::Models::AssetFileDownloadUpdate) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Platform::Models

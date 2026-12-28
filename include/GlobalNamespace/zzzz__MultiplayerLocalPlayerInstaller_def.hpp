@@ -94,6 +94,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerLocalPlayerInstaller, ____levelSceneSetupData) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerLocalPlayerInstaller, ____multiplayerSessionManager) == 0x30, "Offset mismatch!");
@@ -102,4 +103,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerLocalPlayerInstaller, ____s
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerLocalPlayerInstaller) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

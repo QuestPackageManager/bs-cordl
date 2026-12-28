@@ -61,12 +61,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::EntryPreProcessor_AllocSize, vertexCount) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::EntryPreProcessor_AllocSize, indexCount) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::EntryPreProcessor_AllocSize) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies System.Object, UnityEngine.UIElements.UIR.EntryPreProcessor::AllocSize
 namespace UnityEngine::UIElements::UIR {
@@ -238,6 +240,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::EntryPreProcessor, ___m_ChildrenIndex) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::EntryPreProcessor, ___m_Allocs) == 0x18, "Offset mismatch!");
@@ -256,4 +259,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::EntryPreProcessor, ___m_I
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::EntryPreProcessor) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

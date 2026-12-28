@@ -133,10 +133,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::Tasks::TaskFactory_CompleteOnInvokePromise, ____tasks) == 0x58, "Offset mismatch!");
 
 static_assert(sizeof(::System::Threading::Tasks::TaskFactory_CompleteOnInvokePromise) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading::Tasks
 // Dependencies System.Object, System.Threading.CancellationToken, System.Threading.Tasks.TaskContinuationOptions, System.Threading.Tasks.TaskCreationOptions
 namespace System::Threading::Tasks {
@@ -294,6 +296,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::Tasks::TaskFactory, ___m_defaultCancellationToken) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Threading::Tasks::TaskFactory, ___m_defaultScheduler) == 0x18, "Offset mismatch!");
@@ -304,4 +307,5 @@ static_assert(offsetof(::System::Threading::Tasks::TaskFactory, ___m_defaultCont
 
 static_assert(sizeof(::System::Threading::Tasks::TaskFactory) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading::Tasks

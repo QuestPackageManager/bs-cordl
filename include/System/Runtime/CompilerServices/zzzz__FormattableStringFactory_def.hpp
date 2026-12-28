@@ -108,12 +108,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::CompilerServices::FormattableStringFactory_ConcreteFormattableString, ____format) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::CompilerServices::FormattableStringFactory_ConcreteFormattableString, ____arguments) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::CompilerServices::FormattableStringFactory_ConcreteFormattableString) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::CompilerServices
 // Dependencies System.Object
 namespace System::Runtime::CompilerServices {
@@ -147,6 +149,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Runtime::CompilerServices::FormattableStringFactory) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::CompilerServices

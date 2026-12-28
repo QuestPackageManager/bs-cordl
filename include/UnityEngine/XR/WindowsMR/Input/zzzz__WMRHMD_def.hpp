@@ -78,8 +78,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::WindowsMR::Input::WMRHMD, ____userPresence_k__BackingField) == 0x1d8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::WindowsMR::Input::WMRHMD) == 0x1e0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::WindowsMR::Input

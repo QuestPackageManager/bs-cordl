@@ -143,6 +143,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::DtlsReliableHandshake_Message, ___mMessageSeq) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::DtlsReliableHandshake_Message, ___mMsgType) == 0x14, "Offset mismatch!");
@@ -151,6 +152,7 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::DtlsReliableHandshake_M
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Tls::DtlsReliableHandshake_Message) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Tls
 // Dependencies System.IO.MemoryStream
 namespace Org::BouncyCastle::Crypto::Tls {
@@ -187,8 +189,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Tls::DtlsReliableHandshake_RecordLayerBuffer) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Tls
 // Dependencies System.Object
 namespace Org::BouncyCastle::Crypto::Tls {
@@ -243,10 +247,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::DtlsReliableHandshake_Retransmit, ___mOuter) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Tls::DtlsReliableHandshake_Retransmit) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Tls
 // Dependencies System.Object
 namespace Org::BouncyCastle::Crypto::Tls {
@@ -478,6 +484,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::DtlsReliableHandshake, ___mRecordLayer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::DtlsReliableHandshake, ___mHandshakeTimeout) == 0x18, "Offset mismatch!");
@@ -500,4 +507,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::DtlsReliableHandshake, 
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Tls::DtlsReliableHandshake) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Tls

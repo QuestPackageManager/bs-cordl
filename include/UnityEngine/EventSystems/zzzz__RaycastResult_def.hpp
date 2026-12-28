@@ -131,6 +131,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::EventSystems::RaycastResult, m_GameObject) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::EventSystems::RaycastResult, _cordl_module) == 0x8, "Offset mismatch!");
@@ -165,4 +166,5 @@ static_assert(offsetof(::UnityEngine::EventSystems::RaycastResult, element) == 0
 
 static_assert(sizeof(::UnityEngine::EventSystems::RaycastResult) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::EventSystems

@@ -177,6 +177,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::Management::XRManagerSettings__InitializeLoader_d__24, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::Management::XRManagerSettings__InitializeLoader_d__24, _____2__current) == 0x18, "Offset mismatch!");
@@ -187,6 +188,7 @@ static_assert(offsetof(::UnityEngine::XR::Management::XRManagerSettings__Initial
 
 static_assert(sizeof(::UnityEngine::XR::Management::XRManagerSettings__InitializeLoader_d__24) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::Management
 // Dependencies UnityEngine.ScriptableObject, UnityEngine.XR.Management.XRLoader
 namespace UnityEngine::XR::Management {
@@ -424,6 +426,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::Management::XRManagerSettings, ___m_InitializationComplete) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::Management::XRManagerSettings, ___m_RequiresSettingsUpdate) == 0x19, "Offset mismatch!");
@@ -440,4 +443,5 @@ static_assert(offsetof(::UnityEngine::XR::Management::XRManagerSettings, ____act
 
 static_assert(sizeof(::UnityEngine::XR::Management::XRManagerSettings) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::Management

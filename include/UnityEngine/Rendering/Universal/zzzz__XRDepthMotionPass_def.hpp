@@ -151,6 +151,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::XRDepthMotionPass_PassData, ___objMotionRendererList) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::XRDepthMotionPass_PassData, ___previousViewProjectionStereo) == 0x20, "Offset mismatch!");
@@ -161,6 +162,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::XRDepthMotionPass_Pa
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::XRDepthMotionPass_PassData) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -222,12 +224,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::XRDepthMotionPass___c__DisplayClass22_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::XRDepthMotionPass___c__DisplayClass22_0, ___passData) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::XRDepthMotionPass___c__DisplayClass22_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies UnityEngine.Matrix4x4, UnityEngine.Rendering.RenderGraphModule.TextureHandle, UnityEngine.Rendering.ShaderTagId, UnityEngine.Rendering.Universal.ScriptableRenderPass
 namespace UnityEngine::Rendering::Universal {
@@ -446,6 +450,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::XRDepthMotionPass, ___m_XRMotionVectorColor) == 0x60, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::XRDepthMotionPass, ___xrMotionVectorColor) == 0x68, "Offset mismatch!");
@@ -470,4 +475,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::XRDepthMotionPass, _
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::XRDepthMotionPass) == 0xc8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

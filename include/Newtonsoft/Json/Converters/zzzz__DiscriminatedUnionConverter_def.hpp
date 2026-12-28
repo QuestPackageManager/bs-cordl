@@ -138,12 +138,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Converters::DiscriminatedUnionConverter_Union, ___TagReader) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Converters::DiscriminatedUnionConverter_Union, ___Cases) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Converters::DiscriminatedUnionConverter_Union) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Converters
 // [Nullable(0)]
 // Dependencies System.Object, System.Reflection.PropertyInfo
@@ -241,6 +243,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Converters::DiscriminatedUnionConverter_UnionCase, ___Tag) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Converters::DiscriminatedUnionConverter_UnionCase, ___Name) == 0x18, "Offset mismatch!");
@@ -253,6 +256,7 @@ static_assert(offsetof(::Newtonsoft::Json::Converters::DiscriminatedUnionConvert
 
 static_assert(sizeof(::Newtonsoft::Json::Converters::DiscriminatedUnionConverter_UnionCase) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Converters
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -303,10 +307,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Converters::DiscriminatedUnionConverter___c__DisplayClass8_0, ___tag) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Converters::DiscriminatedUnionConverter___c__DisplayClass8_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Converters
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -371,12 +377,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Converters::DiscriminatedUnionConverter___c__DisplayClass9_0, ___caseName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Converters::DiscriminatedUnionConverter___c__DisplayClass9_0, _____9__0) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Converters::DiscriminatedUnionConverter___c__DisplayClass9_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Converters
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -458,6 +466,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Newtonsoft::Json::Converters::DiscriminatedUnionConverter) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Converters

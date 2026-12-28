@@ -158,6 +158,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::HierarchyItemButton, ____item) == 0x90, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::HierarchyItemButton, ____counter) == 0x98, "Offset mismatch!");
@@ -170,4 +171,5 @@ static_assert(offsetof(::Meta::XR::ImmersiveDebugger::UserInterface::HierarchyIt
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::UserInterface::HierarchyItemButton) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::UserInterface

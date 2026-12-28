@@ -78,6 +78,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::VRUIControls::PhysicsRaycasterWithCache_CachedRaycast, wasHit) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::VRUIControls::PhysicsRaycasterWithCache_CachedRaycast, ray) == 0x4, "Offset mismatch!");
@@ -90,6 +91,7 @@ static_assert(offsetof(::VRUIControls::PhysicsRaycasterWithCache_CachedRaycast, 
 
 static_assert(sizeof(::VRUIControls::PhysicsRaycasterWithCache_CachedRaycast) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace VRUIControls
 // Dependencies System.Object
 namespace VRUIControls {
@@ -153,10 +155,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::VRUIControls::PhysicsRaycasterWithCache, ____cachedRaycasts) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::VRUIControls::PhysicsRaycasterWithCache, ____lastFrameCount) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::VRUIControls::PhysicsRaycasterWithCache) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace VRUIControls

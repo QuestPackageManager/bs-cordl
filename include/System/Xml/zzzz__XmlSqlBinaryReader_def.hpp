@@ -225,10 +225,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlSqlBinaryReader_ScanState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlSqlBinaryReader_ScanState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies
 namespace System::Xml {
@@ -296,6 +298,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlSqlBinaryReader_QName, prefix) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlSqlBinaryReader_QName, localname) == 0x8, "Offset mismatch!");
@@ -304,6 +307,7 @@ static_assert(offsetof(::System::Xml::XmlSqlBinaryReader_QName, namespaceUri) ==
 
 static_assert(sizeof(::System::Xml::XmlSqlBinaryReader_QName) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Xml.XmlSpace, System.Xml.XmlSqlBinaryReader::QName
 namespace System::Xml {
@@ -352,6 +356,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlSqlBinaryReader_ElemInfo, name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlSqlBinaryReader_ElemInfo, xmlLang) == 0x18, "Offset mismatch!");
@@ -364,6 +369,7 @@ static_assert(offsetof(::System::Xml::XmlSqlBinaryReader_ElemInfo, nsdecls) == 0
 
 static_assert(sizeof(::System::Xml::XmlSqlBinaryReader_ElemInfo) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Xml.XmlSqlBinaryReader::QName
 namespace System::Xml {
@@ -426,6 +432,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlSqlBinaryReader_AttrInfo, name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlSqlBinaryReader_AttrInfo, val) == 0x18, "Offset mismatch!");
@@ -438,6 +445,7 @@ static_assert(offsetof(::System::Xml::XmlSqlBinaryReader_AttrInfo, prevHash) == 
 
 static_assert(sizeof(::System::Xml::XmlSqlBinaryReader_AttrInfo) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Object
 namespace System::Xml {
@@ -545,6 +553,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlSqlBinaryReader_NamespaceDecl, ___prefix) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlSqlBinaryReader_NamespaceDecl, ___uri) == 0x18, "Offset mismatch!");
@@ -559,6 +568,7 @@ static_assert(offsetof(::System::Xml::XmlSqlBinaryReader_NamespaceDecl, ___impli
 
 static_assert(sizeof(::System::Xml::XmlSqlBinaryReader_NamespaceDecl) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Xml.XmlSqlBinaryReader::QName
 namespace System::Xml {
@@ -600,6 +610,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlSqlBinaryReader_SymbolTables, symtable) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlSqlBinaryReader_SymbolTables, symCount) == 0x8, "Offset mismatch!");
@@ -610,6 +621,7 @@ static_assert(offsetof(::System::Xml::XmlSqlBinaryReader_SymbolTables, qnameCoun
 
 static_assert(sizeof(::System::Xml::XmlSqlBinaryReader_SymbolTables) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Object, System.Xml.XmlSqlBinaryReader::SymbolTables
 namespace System::Xml {
@@ -680,6 +692,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlSqlBinaryReader_NestedBinXml, ___symbolTables) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlSqlBinaryReader_NestedBinXml, ___docState) == 0x30, "Offset mismatch!");
@@ -688,6 +701,7 @@ static_assert(offsetof(::System::Xml::XmlSqlBinaryReader_NestedBinXml, ___next) 
 
 static_assert(sizeof(::System::Xml::XmlSqlBinaryReader_NestedBinXml) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Type, System.Xml.BinXmlToken, System.Xml.DtdProcessing, System.Xml.ReadState, System.Xml.XmlCharType, System.Xml.XmlNodeType, System.Xml.XmlReader,
 // System.Xml.XmlSqlBinaryReader::AttrInfo, System.Xml.XmlSqlBinaryReader::ElemInfo, System.Xml.XmlSqlBinaryReader::QName, System.Xml.XmlSqlBinaryReader::ScanState,
@@ -1808,6 +1822,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlSqlBinaryReader, ___inStrm) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlSqlBinaryReader, ___data) == 0x18, "Offset mismatch!");
@@ -1908,4 +1923,5 @@ static_assert(offsetof(::System::Xml::XmlSqlBinaryReader, ___version) == 0x160, 
 
 static_assert(sizeof(::System::Xml::XmlSqlBinaryReader) == 0x168, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

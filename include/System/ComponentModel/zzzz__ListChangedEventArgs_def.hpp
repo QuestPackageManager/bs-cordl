@@ -140,6 +140,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::ListChangedEventArgs, ____ListChangedType_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::ComponentModel::ListChangedEventArgs, ____NewIndex_k__BackingField) == 0x14, "Offset mismatch!");
@@ -150,4 +151,5 @@ static_assert(offsetof(::System::ComponentModel::ListChangedEventArgs, ____Prope
 
 static_assert(sizeof(::System::ComponentModel::ListChangedEventArgs) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel

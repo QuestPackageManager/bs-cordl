@@ -132,6 +132,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::SHUpdatePacket, shr0) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::SHUpdatePacket, shr1) == 0x4, "Offset mismatch!");
@@ -188,4 +189,5 @@ static_assert(offsetof(::UnityEngine::Rendering::SHUpdatePacket, shb8) == 0x68, 
 
 static_assert(sizeof(::UnityEngine::Rendering::SHUpdatePacket) == 0x6c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

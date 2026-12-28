@@ -72,8 +72,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Ice::FloorLightTile_Pool) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Ice
 // Dependencies UnityEngine.MonoBehaviour
 namespace Ice {
@@ -202,6 +204,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Ice::FloorLightTile, ____colorSetter) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Ice::FloorLightTile, ____tubeBloomPrePassLight) == 0x28, "Offset mismatch!");
@@ -216,4 +219,5 @@ static_assert(offsetof(::Ice::FloorLightTile, ____fadeOutTween) == 0x48, "Offset
 
 static_assert(sizeof(::Ice::FloorLightTile) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Ice

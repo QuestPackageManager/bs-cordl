@@ -76,10 +76,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::IncrementStripIndexOnStart_InputProperties, ___StripMaxCount) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::VFX::IncrementStripIndexOnStart_InputProperties) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX
 // Dependencies UnityEngine.VFX.VFXSpawnerCallbacks
 namespace UnityEngine::VFX {
@@ -150,8 +152,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::IncrementStripIndexOnStart, ___m_Index) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::VFX::IncrementStripIndexOnStart) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX

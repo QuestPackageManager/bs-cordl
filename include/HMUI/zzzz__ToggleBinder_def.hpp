@@ -98,12 +98,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ToggleBinder___c__DisplayClass7_0, ___enabled) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ToggleBinder___c__DisplayClass7_0, ___action) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::ToggleBinder___c__DisplayClass7_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies System.Object
 namespace HMUI {
@@ -191,10 +193,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ToggleBinder, ____bindings) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ToggleBinder, ____enabled) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::ToggleBinder) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

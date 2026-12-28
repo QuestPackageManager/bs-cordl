@@ -72,6 +72,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapEventTweenRecorder_EventTweens, color) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapEventTweenRecorder_EventTweens, rotation) == 0x4, "Offset mismatch!");
@@ -82,6 +83,7 @@ static_assert(offsetof(::GlobalNamespace::BeatmapEventTweenRecorder_EventTweens,
 
 static_assert(sizeof(::GlobalNamespace::BeatmapEventTweenRecorder_EventTweens) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapEventTweenRecorder::EventTweens, System.Object
 namespace GlobalNamespace {
@@ -187,6 +189,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapEventTweenRecorder, ____samples) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapEventTweenRecorder, ____activeTweens) == 0x18, "Offset mismatch!");
@@ -197,4 +200,5 @@ static_assert(offsetof(::GlobalNamespace::BeatmapEventTweenRecorder, ____onBeatm
 
 static_assert(sizeof(::GlobalNamespace::BeatmapEventTweenRecorder) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -195,6 +195,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::StencilMaterial_MatEntry, ___baseMat) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::StencilMaterial_MatEntry, ___customMat) == 0x18, "Offset mismatch!");
@@ -217,6 +218,7 @@ static_assert(offsetof(::UnityEngine::UI::StencilMaterial_MatEntry, ___colorMask
 
 static_assert(sizeof(::UnityEngine::UI::StencilMaterial_MatEntry) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies System.Object
 namespace UnityEngine::UI {
@@ -277,6 +279,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UI::StencilMaterial) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI

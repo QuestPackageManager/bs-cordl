@@ -293,6 +293,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::XmlFormatReaderInterpreter, ___is_get_only_collection) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Serialization::XmlFormatReaderInterpreter, ___classContract) == 0x18, "Offset mismatch!");
@@ -317,4 +318,5 @@ static_assert(offsetof(::System::Runtime::Serialization::XmlFormatReaderInterpre
 
 static_assert(sizeof(::System::Runtime::Serialization::XmlFormatReaderInterpreter) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization

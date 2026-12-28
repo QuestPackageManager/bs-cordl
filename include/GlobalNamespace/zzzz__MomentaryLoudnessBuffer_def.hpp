@@ -96,6 +96,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MomentaryLoudnessBuffer, ___nextDataIndex) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MomentaryLoudnessBuffer, ____buffer) == 0x18, "Offset mismatch!");
@@ -104,4 +105,5 @@ static_assert(offsetof(::GlobalNamespace::MomentaryLoudnessBuffer, ____readingIn
 
 static_assert(sizeof(::GlobalNamespace::MomentaryLoudnessBuffer) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

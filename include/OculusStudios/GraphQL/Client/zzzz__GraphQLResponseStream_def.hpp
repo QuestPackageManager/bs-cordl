@@ -89,8 +89,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OculusStudios::GraphQL::Client::GraphQLResponseStream___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::GraphQL::Client
 // Dependencies System.Object
 namespace OculusStudios::GraphQL::Client {
@@ -251,6 +253,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::GraphQL::Client::GraphQLResponseStream, ___OnCancelled) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::GraphQL::Client::GraphQLResponseStream, ___OnConnectionClosed) == 0x18, "Offset mismatch!");
@@ -263,4 +266,5 @@ static_assert(offsetof(::OculusStudios::GraphQL::Client::GraphQLResponseStream, 
 
 static_assert(sizeof(::OculusStudios::GraphQL::Client::GraphQLResponseStream) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::GraphQL::Client

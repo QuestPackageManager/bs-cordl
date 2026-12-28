@@ -98,6 +98,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::HlbvhTopLevelBuilder_ScratchBufferLayout, Aabb) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::HlbvhTopLevelBuilder_ScratchBufferLayout, MortonCodes) == 0x4, "Offset mismatch!");
@@ -116,6 +117,7 @@ static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::HlbvhTopLevelBuilde
 
 static_assert(sizeof(::UnityEngine::Rendering::RadeonRays::HlbvhTopLevelBuilder_ScratchBufferLayout) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::RadeonRays
 // Dependencies System.Object
 namespace UnityEngine::Rendering::RadeonRays {
@@ -252,6 +254,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::HlbvhTopLevelBuilder, ___shaderBuildHlbvh) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::HlbvhTopLevelBuilder, ___kernelInit) == 0x18, "Offset mismatch!");
@@ -266,4 +269,5 @@ static_assert(offsetof(::UnityEngine::Rendering::RadeonRays::HlbvhTopLevelBuilde
 
 static_assert(sizeof(::UnityEngine::Rendering::RadeonRays::HlbvhTopLevelBuilder) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::RadeonRays

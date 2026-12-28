@@ -297,6 +297,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::SceneProvider_SceneOp, ___m_ActivateOnLoad) == 0xa0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::SceneProvider_SceneOp, ___m_Inst) == 0xa8, "Offset mismatch!");
@@ -317,6 +318,7 @@ static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::Sce
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::ResourceProviders::SceneProvider_SceneOp) == 0xf8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::ResourceProviders
 // Dependencies UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationBase`1<TObject>, UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle`1<TObject>,
 // UnityEngine.ResourceManagement.ResourceProviders.SceneInstance, UnityEngine.SceneManagement.UnloadSceneOptions
@@ -410,6 +412,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::SceneProvider_UnloadSceneOp, ___m_Instance) == 0xa0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::SceneProvider_UnloadSceneOp, ___m_sceneLoadHandle) == 0xb0, "Offset mismatch!");
@@ -418,6 +421,7 @@ static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::Sce
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::ResourceProviders::SceneProvider_UnloadSceneOp) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::ResourceProviders
 // Dependencies System.Object
 namespace UnityEngine::ResourceManagement::ResourceProviders {
@@ -495,6 +499,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ResourceManagement::ResourceProviders::SceneProvider) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::ResourceProviders

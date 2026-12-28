@@ -82,10 +82,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Security::X509::SafeBag, ____bagOID) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Security::X509::SafeBag, ____asn1) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Security::X509::SafeBag) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security::X509

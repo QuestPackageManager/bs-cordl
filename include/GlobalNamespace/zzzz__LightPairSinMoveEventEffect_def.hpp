@@ -162,6 +162,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightPairSinMoveEventEffect_MovementData, ___enabled) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightPairSinMoveEventEffect_MovementData, ___speed) == 0x14, "Offset mismatch!");
@@ -178,6 +179,7 @@ static_assert(offsetof(::GlobalNamespace::LightPairSinMoveEventEffect_MovementDa
 
 static_assert(sizeof(::GlobalNamespace::LightPairSinMoveEventEffect_MovementData) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/LightPairSinMoveEventEffect")]
 // Dependencies BasicBeatmapEventType, UnityEngine.MonoBehaviour, UnityEngine.Vector3
@@ -467,6 +469,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightPairSinMoveEventEffect, ____eventL) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightPairSinMoveEventEffect, ____eventR) == 0x24, "Offset mismatch!");
@@ -505,4 +508,5 @@ static_assert(offsetof(::GlobalNamespace::LightPairSinMoveEventEffect, ____beatm
 
 static_assert(sizeof(::GlobalNamespace::LightPairSinMoveEventEffect) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

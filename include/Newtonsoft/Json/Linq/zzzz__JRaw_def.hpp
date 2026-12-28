@@ -121,6 +121,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JRaw__CreateAsync_d__0, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JRaw__CreateAsync_d__0, __t__builder) == 0x8, "Offset mismatch!");
@@ -137,6 +138,7 @@ static_assert(offsetof(::Newtonsoft::Json::Linq::JRaw__CreateAsync_d__0, __u__1)
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JRaw__CreateAsync_d__0) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -196,6 +198,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Newtonsoft::Json::Linq::JRaw) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq

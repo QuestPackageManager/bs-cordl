@@ -119,6 +119,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Destinations::SimpleMissionObjective, ____type) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Destinations::SimpleMissionObjective, ____referenceValueComparisonType) == 0x14, "Offset mismatch!");
@@ -127,4 +128,5 @@ static_assert(offsetof(::BeatSaber::Destinations::SimpleMissionObjective, ____re
 
 static_assert(sizeof(::BeatSaber::Destinations::SimpleMissionObjective) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Destinations

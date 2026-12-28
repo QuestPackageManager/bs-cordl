@@ -88,6 +88,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEditor::Analytics::StallMarkerAnalytic, ___Name) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEditor::Analytics::StallMarkerAnalytic, ___HasProgressMarkup) == 0x38, "Offset mismatch!");
@@ -96,4 +97,5 @@ static_assert(offsetof(::UnityEditor::Analytics::StallMarkerAnalytic, ___Duratio
 
 static_assert(sizeof(::UnityEditor::Analytics::StallMarkerAnalytic) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEditor::Analytics

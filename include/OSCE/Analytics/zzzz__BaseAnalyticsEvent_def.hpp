@@ -145,6 +145,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OSCE::Analytics::BaseAnalyticsEvent, ___client_time) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::OSCE::Analytics::BaseAnalyticsEvent, ____logger_k__BackingField) == 0x18, "Offset mismatch!");
@@ -153,4 +154,5 @@ static_assert(offsetof(::OSCE::Analytics::BaseAnalyticsEvent, ____CreatedByPool_
 
 static_assert(sizeof(::OSCE::Analytics::BaseAnalyticsEvent) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OSCE::Analytics

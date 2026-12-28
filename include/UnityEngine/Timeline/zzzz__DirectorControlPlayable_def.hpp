@@ -91,10 +91,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::DirectorControlPlayable_PauseAction, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Timeline::DirectorControlPlayable_PauseAction) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // Dependencies UnityEngine.Playables.PlayableBehaviour, UnityEngine.Timeline.DirectorControlPlayable::PauseAction
 namespace UnityEngine::Timeline {
@@ -215,6 +217,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::DirectorControlPlayable, ___director) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Timeline::DirectorControlPlayable, ___pauseAction) == 0x18, "Offset mismatch!");
@@ -225,4 +228,5 @@ static_assert(offsetof(::UnityEngine::Timeline::DirectorControlPlayable, ___m_As
 
 static_assert(sizeof(::UnityEngine::Timeline::DirectorControlPlayable) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline

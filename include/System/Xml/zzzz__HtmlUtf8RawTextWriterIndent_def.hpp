@@ -124,6 +124,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::HtmlUtf8RawTextWriterIndent, ___indentLevel) == 0xbc, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::HtmlUtf8RawTextWriterIndent, ___endBlockPos) == 0xc0, "Offset mismatch!");
@@ -134,4 +135,5 @@ static_assert(offsetof(::System::Xml::HtmlUtf8RawTextWriterIndent, ___newLineOnA
 
 static_assert(sizeof(::System::Xml::HtmlUtf8RawTextWriterIndent) == 0xd8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

@@ -149,10 +149,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PointerDeviceState_LocationFlag, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::PointerDeviceState_LocationFlag) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.PointerDeviceState::LocationFlag, UnityEngine.Vector3
 namespace UnityEngine::UIElements {
@@ -231,6 +233,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PointerDeviceState_PointerLocation, _Position_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::PointerDeviceState_PointerLocation, _Panel_k__BackingField) == 0x10, "Offset mismatch!");
@@ -239,6 +242,7 @@ static_assert(offsetof(::UnityEngine::UIElements::PointerDeviceState_PointerLoca
 
 static_assert(sizeof(::UnityEngine::UIElements::PointerDeviceState_PointerLocation) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies
 namespace UnityEngine::UIElements {
@@ -278,6 +282,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::RuntimePointerState_PointerDeviceState_RaycastHit, distance) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::RuntimePointerState_PointerDeviceState_RaycastHit, collider) == 0x8, "Offset mismatch!");
@@ -288,6 +293,7 @@ static_assert(offsetof(::UnityEngine::UIElements::RuntimePointerState_PointerDev
 
 static_assert(sizeof(::UnityEngine::UIElements::RuntimePointerState_PointerDeviceState_RaycastHit) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object, UnityEngine.UIElements.PointerDeviceState::RuntimePointerState::RaycastHit
 namespace UnityEngine::UIElements {
@@ -350,12 +356,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PointerDeviceState_RuntimePointerState, ___hit) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::PointerDeviceState_RuntimePointerState, ___updateFrameCount) == 0x30, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::PointerDeviceState_RuntimePointerState) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Nullable`1<T>, UnityEngine.UIElements.PointerDeviceState::RuntimePointerState, UnityEngine.Vector2
 namespace UnityEngine::UIElements {
@@ -416,12 +424,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PointerDeviceState_ScreenPointerState, ___mousePosition) == 0x34, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::PointerDeviceState_ScreenPointerState, ___targetDisplay) == 0x3c, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::PointerDeviceState_ScreenPointerState) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.Quaternion, UnityEngine.UIElements.PointerDeviceState::RuntimePointerState, UnityEngine.Vector3
 namespace UnityEngine::UIElements {
@@ -499,6 +509,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PointerDeviceState_TrackedPointerState, ___worldPosition) == 0x34, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::PointerDeviceState_TrackedPointerState, ___worldOrientation) == 0x40, "Offset mismatch!");
@@ -507,6 +518,7 @@ static_assert(offsetof(::UnityEngine::UIElements::PointerDeviceState_TrackedPoin
 
 static_assert(sizeof(::UnityEngine::UIElements::PointerDeviceState_TrackedPointerState) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object, UnityEngine.Camera, UnityEngine.UIElements.PointerDeviceState::PointerLocation, UnityEngine.UIElements.PointerDeviceState::RuntimePointerState,
 // UnityEngine.UIElements.RuntimePanel, UnityEngine.UIElements.UIDocument
@@ -653,6 +665,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::PointerDeviceState) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

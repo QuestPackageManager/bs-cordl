@@ -343,6 +343,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XdrBuilder_DeclBaseInfo, ____Name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XdrBuilder_DeclBaseInfo, ____Prefix) == 0x18, "Offset mismatch!");
@@ -369,6 +370,7 @@ static_assert(offsetof(::System::Xml::Schema::XdrBuilder_DeclBaseInfo, ____Next)
 
 static_assert(sizeof(::System::Xml::Schema::XdrBuilder_DeclBaseInfo) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.Object
 namespace System::Xml::Schema {
@@ -468,6 +470,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XdrBuilder_GroupContent, ____MinVal) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XdrBuilder_GroupContent, ____MaxVal) == 0x14, "Offset mismatch!");
@@ -480,6 +483,7 @@ static_assert(offsetof(::System::Xml::Schema::XdrBuilder_GroupContent, ____Order
 
 static_assert(sizeof(::System::Xml::Schema::XdrBuilder_GroupContent) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.Object
 namespace System::Xml::Schema {
@@ -681,6 +685,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XdrBuilder_ElementContent, ____ElementDecl) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XdrBuilder_ElementContent, ____ContentAttr) == 0x18, "Offset mismatch!");
@@ -711,6 +716,7 @@ static_assert(offsetof(::System::Xml::Schema::XdrBuilder_ElementContent, ____Att
 
 static_assert(sizeof(::System::Xml::Schema::XdrBuilder_ElementContent) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.Object
 namespace System::Xml::Schema {
@@ -888,6 +894,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XdrBuilder_AttributeContent, ____AttDef) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XdrBuilder_AttributeContent, ____Name) == 0x18, "Offset mismatch!");
@@ -914,6 +921,7 @@ static_assert(offsetof(::System::Xml::Schema::XdrBuilder_AttributeContent, ____D
 
 static_assert(sizeof(::System::Xml::Schema::XdrBuilder_AttributeContent) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.MulticastDelegate
 namespace System::Xml::Schema {
@@ -950,8 +958,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Xml::Schema::XdrBuilder_XdrBuildFunction) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.MulticastDelegate
 namespace System::Xml::Schema {
@@ -988,8 +998,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Xml::Schema::XdrBuilder_XdrInitFunction) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.MulticastDelegate
 namespace System::Xml::Schema {
@@ -1026,8 +1038,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Xml::Schema::XdrBuilder_XdrBeginChildFunction) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.MulticastDelegate
 namespace System::Xml::Schema {
@@ -1064,8 +1078,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Xml::Schema::XdrBuilder_XdrEndChildFunction) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.Object, System.Xml.Schema.SchemaNames::Token
 namespace System::Xml::Schema {
@@ -1154,6 +1170,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XdrBuilder_XdrAttributeEntry, ____Attribute) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XdrBuilder_XdrAttributeEntry, ____SchemaFlags) == 0x14, "Offset mismatch!");
@@ -1164,6 +1181,7 @@ static_assert(offsetof(::System::Xml::Schema::XdrBuilder_XdrAttributeEntry, ____
 
 static_assert(sizeof(::System::Xml::Schema::XdrBuilder_XdrAttributeEntry) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.Object, System.Xml.Schema.SchemaNames::Token, System.Xml.Schema.XdrBuilder::XdrAttributeEntry
 namespace System::Xml::Schema {
@@ -1286,6 +1304,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XdrBuilder_XdrEntry, ____Name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XdrBuilder_XdrEntry, ____NextStates) == 0x18, "Offset mismatch!");
@@ -1302,6 +1321,7 @@ static_assert(offsetof(::System::Xml::Schema::XdrBuilder_XdrEntry, ____AllowText
 
 static_assert(sizeof(::System::Xml::Schema::XdrBuilder_XdrEntry) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.Xml.Schema.SchemaBuilder, System.Xml.Schema.XdrBuilder::XdrAttributeEntry, System.Xml.Schema.XdrBuilder::XdrEntry
 namespace System::Xml::Schema {
@@ -1992,6 +2012,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XdrBuilder, ____SchemaInfo) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XdrBuilder, ____TargetNamespace) == 0x18, "Offset mismatch!");
@@ -2040,4 +2061,5 @@ static_assert(offsetof(::System::Xml::Schema::XdrBuilder, ___xmlResolver) == 0xc
 
 static_assert(sizeof(::System::Xml::Schema::XdrBuilder) == 0xc8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema

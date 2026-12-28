@@ -117,12 +117,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::InjectTypeInfo_InjectMemberInfo, ___Setter) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::InjectTypeInfo_InjectMemberInfo, ___Info) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::InjectTypeInfo_InjectMemberInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [NoReflectionBaking]
 // Dependencies System.Object, Zenject.InjectableInfo
@@ -181,12 +183,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::InjectTypeInfo_InjectConstructorInfo, ___Factory) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::InjectTypeInfo_InjectConstructorInfo, ___Parameters) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::InjectTypeInfo_InjectConstructorInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [NoReflectionBaking]
 // Dependencies System.Object, Zenject.InjectableInfo
@@ -257,6 +261,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::InjectTypeInfo_InjectMethodInfo, ___Name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::InjectTypeInfo_InjectMethodInfo, ___Action) == 0x18, "Offset mismatch!");
@@ -265,6 +270,7 @@ static_assert(offsetof(::Zenject::InjectTypeInfo_InjectMethodInfo, ___Parameters
 
 static_assert(sizeof(::Zenject::InjectTypeInfo_InjectMethodInfo) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [NoReflectionBaking]
 // Dependencies System.Object, Zenject.InjectTypeInfo::InjectMemberInfo, Zenject.InjectTypeInfo::InjectMethodInfo
@@ -410,6 +416,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::InjectTypeInfo, ___Type) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::InjectTypeInfo, ___InjectMethods) == 0x18, "Offset mismatch!");
@@ -422,4 +429,5 @@ static_assert(offsetof(::Zenject::InjectTypeInfo, ____BaseTypeInfo_k__BackingFie
 
 static_assert(sizeof(::Zenject::InjectTypeInfo) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

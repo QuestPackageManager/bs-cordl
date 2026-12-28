@@ -104,10 +104,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::BuildingBlocks::ButtonClickAction_ControllerButtonsMapper_ButtonClickMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::BuildingBlocks::ButtonClickAction_ControllerButtonsMapper_ButtonClickMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::BuildingBlocks
 // Dependencies Meta.XR.BuildingBlocks.ControllerButtonsMapper::ButtonClickAction::ButtonClickMode, OVRInput::Button
 namespace Meta::XR::BuildingBlocks {
@@ -163,6 +165,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::BuildingBlocks::ControllerButtonsMapper_ButtonClickAction, Title) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::BuildingBlocks::ControllerButtonsMapper_ButtonClickAction, Button) == 0x8, "Offset mismatch!");
@@ -177,6 +180,7 @@ static_assert(offsetof(::Meta::XR::BuildingBlocks::ControllerButtonsMapper_Butto
 
 static_assert(sizeof(::Meta::XR::BuildingBlocks::ControllerButtonsMapper_ButtonClickAction) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::BuildingBlocks
 // Dependencies UnityEngine.MonoBehaviour
 namespace Meta::XR::BuildingBlocks {
@@ -260,8 +264,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::BuildingBlocks::ControllerButtonsMapper, ____buttonClickActions) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::BuildingBlocks::ControllerButtonsMapper) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::BuildingBlocks

@@ -162,12 +162,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::RegularExpressions::CaptureCollection_Enumerator, ____collection) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::RegularExpressions::CaptureCollection_Enumerator, ____index) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Text::RegularExpressions::CaptureCollection_Enumerator) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text::RegularExpressions
 // [DebuggerTypeProxy(typeof(System.Text.RegularExpressions.CollectionDebuggerProxy`1<T>))]
 // [DebuggerDisplay("Count = {Count}")]
@@ -402,6 +404,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::RegularExpressions::CaptureCollection, ____group) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::RegularExpressions::CaptureCollection, ____capcount) == 0x18, "Offset mismatch!");
@@ -410,4 +413,5 @@ static_assert(offsetof(::System::Text::RegularExpressions::CaptureCollection, __
 
 static_assert(sizeof(::System::Text::RegularExpressions::CaptureCollection) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text::RegularExpressions

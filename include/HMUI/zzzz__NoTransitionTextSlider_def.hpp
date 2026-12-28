@@ -86,10 +86,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::NoTransitionTextSlider_SelectionState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::NoTransitionTextSlider_SelectionState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies HMUI.NoTransitionTextSlider::SelectionState, HMUI.TextSlider
 namespace HMUI {
@@ -167,10 +169,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::NoTransitionTextSlider, ___selectionStateDidChangeEvent) == 0x148, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::NoTransitionTextSlider, ____selectionState) == 0x150, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::NoTransitionTextSlider) == 0x158, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

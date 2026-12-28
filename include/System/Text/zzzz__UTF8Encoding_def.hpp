@@ -109,10 +109,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::UTF8Encoding_UTF8Encoder, ___surrogateChar) == 0x38, "Offset mismatch!");
 
 static_assert(sizeof(::System::Text::UTF8Encoding_UTF8Encoder) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text
 // Dependencies System.Text.DecoderNLS
 namespace System::Text {
@@ -166,10 +168,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::UTF8Encoding_UTF8Decoder, ___bits) == 0x30, "Offset mismatch!");
 
 static_assert(sizeof(::System::Text::UTF8Encoding_UTF8Decoder) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text
 // Dependencies System.Text.Encoding
 namespace System::Text {
@@ -353,10 +357,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::UTF8Encoding, ____emitUTF8Identifier) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::UTF8Encoding, ____isThrowException) == 0x39, "Offset mismatch!");
 
 static_assert(sizeof(::System::Text::UTF8Encoding) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text

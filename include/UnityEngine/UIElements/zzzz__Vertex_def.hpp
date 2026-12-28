@@ -88,6 +88,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Vertex, position) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Vertex, tint) == 0xc, "Offset mismatch!");
@@ -112,4 +113,5 @@ static_assert(offsetof(::UnityEngine::UIElements::Vertex, textureId) == 0x44, "O
 
 static_assert(sizeof(::UnityEngine::UIElements::Vertex) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

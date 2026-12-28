@@ -65,6 +65,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::Long512, f0) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::Long512, f1) == 0x200, "Offset mismatch!");
@@ -83,4 +84,5 @@ static_assert(offsetof(::Unity::Collections::Long512, f7) == 0xe00, "Offset mism
 
 static_assert(sizeof(::Unity::Collections::Long512) == 0x1000, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections

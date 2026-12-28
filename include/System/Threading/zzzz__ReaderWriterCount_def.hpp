@@ -105,6 +105,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::ReaderWriterCount, ___lockID) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Threading::ReaderWriterCount, ___readercount) == 0x18, "Offset mismatch!");
@@ -117,4 +118,5 @@ static_assert(offsetof(::System::Threading::ReaderWriterCount, ___next) == 0x28,
 
 static_assert(sizeof(::System::Threading::ReaderWriterCount) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading

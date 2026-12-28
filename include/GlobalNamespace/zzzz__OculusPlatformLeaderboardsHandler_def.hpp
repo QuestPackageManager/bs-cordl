@@ -136,8 +136,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OculusPlatformLeaderboardsHandler___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -199,12 +201,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OculusPlatformLeaderboardsHandler___c__DisplayClass4_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OculusPlatformLeaderboardsHandler___c__DisplayClass4_0, ___oculusRequest) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OculusPlatformLeaderboardsHandler___c__DisplayClass4_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -279,6 +283,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OculusPlatformLeaderboardsHandler___c__DisplayClass6_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OculusPlatformLeaderboardsHandler___c__DisplayClass6_0, ___completionHandler) == 0x18, "Offset mismatch!");
@@ -287,6 +292,7 @@ static_assert(offsetof(::GlobalNamespace::OculusPlatformLeaderboardsHandler___c_
 
 static_assert(sizeof(::GlobalNamespace::OculusPlatformLeaderboardsHandler___c__DisplayClass6_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -349,12 +355,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OculusPlatformLeaderboardsHandler___c__DisplayClass7_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OculusPlatformLeaderboardsHandler___c__DisplayClass7_0, ___completionHandler) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OculusPlatformLeaderboardsHandler___c__DisplayClass7_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies PlatformLeaderboardsHandler
 namespace GlobalNamespace {
@@ -439,10 +447,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OculusPlatformLeaderboardsHandler, ____leaderboardIdsModel) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OculusPlatformLeaderboardsHandler, ____oculusRequestIds) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OculusPlatformLeaderboardsHandler) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -136,6 +136,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ColorAdjustments, ___postExposure) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ColorAdjustments, ___contrast) == 0x40, "Offset mismatch!");
@@ -148,4 +149,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::ColorAdjustments, __
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::ColorAdjustments) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

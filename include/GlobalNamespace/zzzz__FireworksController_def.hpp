@@ -159,6 +159,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FireworksController__SpawningCoroutine_d__10, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FireworksController__SpawningCoroutine_d__10, _____2__current) == 0x18, "Offset mismatch!");
@@ -167,6 +168,7 @@ static_assert(offsetof(::GlobalNamespace::FireworksController__SpawningCoroutine
 
 static_assert(sizeof(::GlobalNamespace::FireworksController__SpawningCoroutine_d__10) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/FireworksController")]
 // Dependencies DirectionalLight, UnityEngine.MonoBehaviour, UnityEngine.Vector3
@@ -324,6 +326,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FireworksController, ____spawnSize) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FireworksController, ____minSpawnInterval) == 0x2c, "Offset mismatch!");
@@ -342,4 +345,5 @@ static_assert(offsetof(::GlobalNamespace::FireworksController, ____activeFirewor
 
 static_assert(sizeof(::GlobalNamespace::FireworksController) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

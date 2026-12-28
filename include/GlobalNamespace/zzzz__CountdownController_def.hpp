@@ -180,6 +180,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CountdownController, ____audioSource) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CountdownController, ____countdownElementControllers) == 0x28, "Offset mismatch!");
@@ -198,4 +199,5 @@ static_assert(offsetof(::GlobalNamespace::CountdownController, ____countdownElem
 
 static_assert(sizeof(::GlobalNamespace::CountdownController) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

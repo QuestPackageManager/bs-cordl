@@ -174,6 +174,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightsAnimator__DisableDirectionalLightsCoroutine_d__11, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightsAnimator__DisableDirectionalLightsCoroutine_d__11, _____2__current) == 0x18, "Offset mismatch!");
@@ -184,6 +185,7 @@ static_assert(offsetof(::GlobalNamespace::LightsAnimator__DisableDirectionalLigh
 
 static_assert(sizeof(::GlobalNamespace::LightsAnimator__DisableDirectionalLightsCoroutine_d__11) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/LightsAnimator")]
 // Dependencies DirectionalLight, TubeBloomPrePassLight, UnityEngine.MonoBehaviour
@@ -296,6 +298,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightsAnimator, ____lights) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightsAnimator, ____directionalLights) == 0x28, "Offset mismatch!");
@@ -306,4 +309,5 @@ static_assert(offsetof(::GlobalNamespace::LightsAnimator, ____tween) == 0x38, "O
 
 static_assert(sizeof(::GlobalNamespace::LightsAnimator) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

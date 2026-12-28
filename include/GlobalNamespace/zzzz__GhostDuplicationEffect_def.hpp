@@ -134,6 +134,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GhostDuplicationEffect_GhostEffectParams, startAlpha) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GhostDuplicationEffect_GhostEffectParams, startPosition) == 0x4, "Offset mismatch!");
@@ -160,6 +161,7 @@ static_assert(offsetof(::GlobalNamespace::GhostDuplicationEffect_GhostEffectPara
 
 static_assert(sizeof(::GlobalNamespace::GhostDuplicationEffect_GhostEffectParams) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies GhostDuplicationEffect::GhostEffectParams, System.Object, UnityEngine.Vector3
@@ -242,6 +244,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GhostDuplicationEffect___c__DisplayClass7_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GhostDuplicationEffect___c__DisplayClass7_0, ___ghostEffectParams) == 0x18, "Offset mismatch!");
@@ -250,6 +253,7 @@ static_assert(offsetof(::GlobalNamespace::GhostDuplicationEffect___c__DisplayCla
 
 static_assert(sizeof(::GlobalNamespace::GhostDuplicationEffect___c__DisplayClass7_0) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -375,6 +379,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GhostDuplicationEffect__HideRedundantWithDelay_d__8, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GhostDuplicationEffect__HideRedundantWithDelay_d__8, _____2__current) == 0x18, "Offset mismatch!");
@@ -385,6 +390,7 @@ static_assert(offsetof(::GlobalNamespace::GhostDuplicationEffect__HideRedundantW
 
 static_assert(sizeof(::GlobalNamespace::GhostDuplicationEffect__HideRedundantWithDelay_d__8) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/GhostDuplicationEffect")]
 // Dependencies UnityEngine.CanvasGroup, UnityEngine.MonoBehaviour
@@ -503,6 +509,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GhostDuplicationEffect, ____canvases) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GhostDuplicationEffect, ___isInitialized) == 0x28, "Offset mismatch!");
@@ -511,4 +518,5 @@ static_assert(offsetof(::GlobalNamespace::GhostDuplicationEffect, ____tweeningMa
 
 static_assert(sizeof(::GlobalNamespace::GhostDuplicationEffect) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

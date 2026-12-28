@@ -175,12 +175,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Cms::CmsSignedDataStreamGenerator_DigestAndSignerInfoGeneratorHolder, ___signerInf) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Cms::CmsSignedDataStreamGenerator_DigestAndSignerInfoGeneratorHolder, ___digestOID) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Cms::CmsSignedDataStreamGenerator_DigestAndSignerInfoGeneratorHolder) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Cms
 // Dependencies System.Object
 namespace Org::BouncyCastle::Cms {
@@ -324,6 +326,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Cms::CmsSignedDataStreamGenerator_SignerInfoGeneratorImpl, ___outer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Cms::CmsSignedDataStreamGenerator_SignerInfoGeneratorImpl, ____signerIdentifier) == 0x18, "Offset mismatch!");
@@ -342,6 +345,7 @@ static_assert(offsetof(::Org::BouncyCastle::Cms::CmsSignedDataStreamGenerator_Si
 
 static_assert(sizeof(::Org::BouncyCastle::Cms::CmsSignedDataStreamGenerator_SignerInfoGeneratorImpl) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Cms
 // Dependencies Org.BouncyCastle.Utilities.IO.BaseOutputStream
 namespace Org::BouncyCastle::Cms {
@@ -465,6 +469,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Cms::CmsSignedDataStreamGenerator_CmsSignedDataOutputStream, ___outer) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Cms::CmsSignedDataStreamGenerator_CmsSignedDataOutputStream, ____out) == 0x38, "Offset mismatch!");
@@ -479,6 +484,7 @@ static_assert(offsetof(::Org::BouncyCastle::Cms::CmsSignedDataStreamGenerator_Cm
 
 static_assert(sizeof(::Org::BouncyCastle::Cms::CmsSignedDataStreamGenerator_CmsSignedDataOutputStream) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Cms
 // Dependencies Org.BouncyCastle.Cms.CmsSignedGenerator
 namespace Org::BouncyCastle::Cms {
@@ -697,6 +703,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Cms::CmsSignedDataStreamGenerator, ____signerInfs) == 0x40, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Cms::CmsSignedDataStreamGenerator, ____messageDigestOids) == 0x48, "Offset mismatch!");
@@ -711,4 +718,5 @@ static_assert(offsetof(::Org::BouncyCastle::Cms::CmsSignedDataStreamGenerator, _
 
 static_assert(sizeof(::Org::BouncyCastle::Cms::CmsSignedDataStreamGenerator) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Cms

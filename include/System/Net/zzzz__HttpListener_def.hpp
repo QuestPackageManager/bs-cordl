@@ -402,6 +402,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::HttpListener, ___tlsProvider) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::HttpListener, ___tlsSettings) == 0x18, "Offset mismatch!");
@@ -438,4 +439,5 @@ static_assert(offsetof(::System::Net::HttpListener, ___extendedProtectionPolicy)
 
 static_assert(sizeof(::System::Net::HttpListener) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

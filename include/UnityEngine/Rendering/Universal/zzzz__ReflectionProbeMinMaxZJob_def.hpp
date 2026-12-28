@@ -73,6 +73,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ReflectionProbeMinMaxZJob, worldToViews) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::ReflectionProbeMinMaxZJob, reflectionProbes) == 0x80, "Offset mismatch!");
@@ -83,4 +84,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::ReflectionProbeMinMa
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::ReflectionProbeMinMaxZJob) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

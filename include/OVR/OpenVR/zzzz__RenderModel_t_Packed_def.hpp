@@ -65,6 +65,7 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVR::OpenVR::RenderModel_t_Packed, rVertexData) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OVR::OpenVR::RenderModel_t_Packed, unVertexCount) == 0x8, "Offset mismatch!");
@@ -77,4 +78,5 @@ static_assert(offsetof(::OVR::OpenVR::RenderModel_t_Packed, diffuseTextureId) ==
 
 static_assert(sizeof(::OVR::OpenVR::RenderModel_t_Packed) == 0x1c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR

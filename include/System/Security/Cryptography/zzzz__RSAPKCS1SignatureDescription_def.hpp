@@ -57,8 +57,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Cryptography::RSAPKCS1SignatureDescription, ____hashAlgorithm) == 0x30, "Offset mismatch!");
 
 static_assert(sizeof(::System::Security::Cryptography::RSAPKCS1SignatureDescription) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Cryptography

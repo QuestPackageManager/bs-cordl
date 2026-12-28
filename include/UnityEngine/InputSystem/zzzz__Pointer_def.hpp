@@ -259,6 +259,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Pointer, ____position_k__BackingField) == 0x188, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Pointer, ____delta_k__BackingField) == 0x190, "Offset mismatch!");
@@ -273,4 +274,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::Pointer, ____displayIndex_k__
 
 static_assert(sizeof(::UnityEngine::InputSystem::Pointer) == 0x1b8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem

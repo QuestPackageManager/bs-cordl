@@ -191,6 +191,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JsonPath::JPath, ____expression) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JsonPath::JPath, ____Filters_k__BackingField) == 0x18, "Offset mismatch!");
@@ -199,4 +200,5 @@ static_assert(offsetof(::Newtonsoft::Json::Linq::JsonPath::JPath, ____currentInd
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JsonPath::JPath) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq::JsonPath

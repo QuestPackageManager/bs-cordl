@@ -297,8 +297,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Oculus::Platform::Message_Callback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Platform
 // Dependencies
 namespace Oculus::Platform {
@@ -942,10 +944,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Oculus::Platform::Message_MessageType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Oculus::Platform::Message_MessageType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Platform
 // Dependencies System.MulticastDelegate
 namespace Oculus::Platform {
@@ -988,8 +992,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Oculus::Platform::Message_ExtraMessageTypesHandler) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Platform
 // Dependencies Oculus.Platform.Message::MessageType, System.Object
 namespace Oculus::Platform {
@@ -1315,6 +1321,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Oculus::Platform::Message, ___type) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Oculus::Platform::Message, ___requestID) == 0x18, "Offset mismatch!");
@@ -1323,4 +1330,5 @@ static_assert(offsetof(::Oculus::Platform::Message, ___error) == 0x20, "Offset m
 
 static_assert(sizeof(::Oculus::Platform::Message) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Platform

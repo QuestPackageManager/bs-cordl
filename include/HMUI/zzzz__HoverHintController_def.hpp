@@ -179,6 +179,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::HoverHintController__HideHintAfterDelay_d__15, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::HoverHintController__HideHintAfterDelay_d__15, _____2__current) == 0x18, "Offset mismatch!");
@@ -189,6 +190,7 @@ static_assert(offsetof(::HMUI::HoverHintController__HideHintAfterDelay_d__15, __
 
 static_assert(sizeof(::HMUI::HoverHintController__HideHintAfterDelay_d__15) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -326,6 +328,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::HoverHintController__ShowHintAfterDelay_d__14, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::HoverHintController__ShowHintAfterDelay_d__14, _____2__current) == 0x18, "Offset mismatch!");
@@ -338,6 +341,7 @@ static_assert(offsetof(::HMUI::HoverHintController__ShowHintAfterDelay_d__14, __
 
 static_assert(sizeof(::HMUI::HoverHintController__ShowHintAfterDelay_d__14) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies UnityEngine.MonoBehaviour
 namespace HMUI {
@@ -465,6 +469,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::HoverHintController, ____hoverHintPanel) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::HoverHintController, ____isHiding) == 0x28, "Offset mismatch!");
@@ -473,4 +478,5 @@ static_assert(offsetof(::HMUI::HoverHintController, ____activeHints) == 0x30, "O
 
 static_assert(sizeof(::HMUI::HoverHintController) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

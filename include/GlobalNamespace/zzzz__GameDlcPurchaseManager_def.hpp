@@ -143,6 +143,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameDlcPurchaseManager__GetGameDlcEntitlementStatusAsync_d__11, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameDlcPurchaseManager__GetGameDlcEntitlementStatusAsync_d__11, __t__builder) == 0x8, "Offset mismatch!");
@@ -157,6 +158,7 @@ static_assert(offsetof(::GlobalNamespace::GameDlcPurchaseManager__GetGameDlcEnti
 
 static_assert(sizeof(::GlobalNamespace::GameDlcPurchaseManager__GetGameDlcEntitlementStatusAsync_d__11) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies EntitlementStatus, GameDlcPurchaseResult, OpenProductStoreResult, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>,
@@ -225,6 +227,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameDlcPurchaseManager__PurchaseGameDlcAsync_d__12, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameDlcPurchaseManager__PurchaseGameDlcAsync_d__12, __t__builder) == 0x8, "Offset mismatch!");
@@ -241,6 +244,7 @@ static_assert(offsetof(::GlobalNamespace::GameDlcPurchaseManager__PurchaseGameDl
 
 static_assert(sizeof(::GlobalNamespace::GameDlcPurchaseManager__PurchaseGameDlcAsync_d__12) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies EntitlementStatus, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -300,6 +304,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameDlcPurchaseManager__RequestEntitlementStatusAsync_d__15, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameDlcPurchaseManager__RequestEntitlementStatusAsync_d__15, __t__builder) == 0x8, "Offset mismatch!");
@@ -312,6 +317,7 @@ static_assert(offsetof(::GlobalNamespace::GameDlcPurchaseManager__RequestEntitle
 
 static_assert(sizeof(::GlobalNamespace::GameDlcPurchaseManager__RequestEntitlementStatusAsync_d__15) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -482,6 +488,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameDlcPurchaseManager, ____entitlementModel) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameDlcPurchaseManager, ____additionalContentModel) == 0x18, "Offset mismatch!");
@@ -498,4 +505,5 @@ static_assert(offsetof(::GlobalNamespace::GameDlcPurchaseManager, ___gameDlcEnti
 
 static_assert(sizeof(::GlobalNamespace::GameDlcPurchaseManager) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

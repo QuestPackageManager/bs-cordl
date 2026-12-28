@@ -331,8 +331,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::StreamingState_xxHash3_StreamingStateData) == 0x220, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [GenerateTestsForBurstCompatibility]
 // Dependencies Unity.Collections.xxHash3::StreamingState::StreamingStateData
@@ -441,10 +443,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::xxHash3_StreamingState, State) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::xxHash3_StreamingState) == 0x220, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // Dependencies
 namespace Unity::Collections {
@@ -478,12 +482,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::xxHash3_ulong2, x) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::xxHash3_ulong2, y) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::xxHash3_ulong2) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -529,8 +535,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::xxHash3_Hash64Long_00000A7B$PostfixBurstDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // Dependencies System.IntPtr, System.Object
 namespace Unity::Collections {
@@ -576,8 +584,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::xxHash3_Hash64Long_00000A7B$BurstDirectCall) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -623,8 +633,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::xxHash3_Hash128Long_00000A82$PostfixBurstDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // Dependencies System.IntPtr, System.Object
 namespace Unity::Collections {
@@ -670,8 +682,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::xxHash3_Hash128Long_00000A82$BurstDirectCall) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [GenerateTestsForBurstCompatibility]
 // [GenerateTestsForBurstCompatibility]
@@ -956,6 +970,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::xxHash3) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections

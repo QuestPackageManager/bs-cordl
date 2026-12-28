@@ -60,6 +60,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LightBakingOutput, probeOcclusionLightIndex) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::LightBakingOutput, occlusionMaskChannel) == 0x4, "Offset mismatch!");
@@ -72,4 +73,5 @@ static_assert(offsetof(::UnityEngine::LightBakingOutput, isBaked) == 0x10, "Offs
 
 static_assert(sizeof(::UnityEngine::LightBakingOutput) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

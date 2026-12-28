@@ -121,6 +121,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Ice::BeatmapFloorLightTilesGrid, ____numberOfRows) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Ice::BeatmapFloorLightTilesGrid, ____tileWidth) == 0x24, "Offset mismatch!");
@@ -133,4 +134,5 @@ static_assert(offsetof(::Ice::BeatmapFloorLightTilesGrid, ____beatmapObjectSpawn
 
 static_assert(sizeof(::Ice::BeatmapFloorLightTilesGrid) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Ice

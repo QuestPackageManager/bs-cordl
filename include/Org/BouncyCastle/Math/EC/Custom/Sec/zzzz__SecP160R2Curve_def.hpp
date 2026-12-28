@@ -128,6 +128,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Custom::Sec::SecP160R2Curve_SecP160R2LookupTable, ___m_outer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Custom::Sec::SecP160R2Curve_SecP160R2LookupTable, ___m_table) == 0x18, "Offset mismatch!");
@@ -136,6 +137,7 @@ static_assert(offsetof(::Org::BouncyCastle::Math::EC::Custom::Sec::SecP160R2Curv
 
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::Custom::Sec::SecP160R2Curve_SecP160R2LookupTable) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC::Custom::Sec
 // Dependencies Org.BouncyCastle.Math.EC.AbstractFpCurve, Org.BouncyCastle.Math.EC.ECFieldElement
 namespace Org::BouncyCastle::Math::EC::Custom::Sec {
@@ -243,8 +245,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Custom::Sec::SecP160R2Curve, ___m_infinity) == 0x50, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::Custom::Sec::SecP160R2Curve) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC::Custom::Sec

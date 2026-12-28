@@ -99,10 +99,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ScreenshotRecorder_RecordingType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ScreenshotRecorder_RecordingType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ScreenshotRecorder::RecordingType, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -394,6 +396,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ScreenshotRecorder, ____directory) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ScreenshotRecorder, ____camera) == 0x28, "Offset mismatch!");
@@ -432,4 +435,5 @@ static_assert(offsetof(::GlobalNamespace::ScreenshotRecorder, ____cameraRenderTe
 
 static_assert(sizeof(::GlobalNamespace::ScreenshotRecorder) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

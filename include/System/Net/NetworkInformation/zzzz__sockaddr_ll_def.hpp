@@ -61,6 +61,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::NetworkInformation::sockaddr_ll, sll_family) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::NetworkInformation::sockaddr_ll, sll_protocol) == 0x2, "Offset mismatch!");
@@ -77,4 +78,5 @@ static_assert(offsetof(::System::Net::NetworkInformation::sockaddr_ll, sll_addr)
 
 static_assert(sizeof(::System::Net::NetworkInformation::sockaddr_ll) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::NetworkInformation

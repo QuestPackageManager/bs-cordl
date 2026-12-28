@@ -293,6 +293,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::ReusableTreeViewItem, ___m_Toggle) == 0x48, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::ReusableTreeViewItem, ___m_Container) == 0x50, "Offset mismatch!");
@@ -321,4 +322,5 @@ static_assert(offsetof(::UnityEngine::UIElements::ReusableTreeViewItem, ___m_Tog
 
 static_assert(sizeof(::UnityEngine::UIElements::ReusableTreeViewItem) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

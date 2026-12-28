@@ -196,6 +196,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlDictionaryReaderQuotas, ___readOnly) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlDictionaryReaderQuotas, ___maxStringContentLength) == 0x14, "Offset mismatch!");
@@ -212,4 +213,5 @@ static_assert(offsetof(::System::Xml::XmlDictionaryReaderQuotas, ___modifiedQuot
 
 static_assert(sizeof(::System::Xml::XmlDictionaryReaderQuotas) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

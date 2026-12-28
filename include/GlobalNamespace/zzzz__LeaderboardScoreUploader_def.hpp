@@ -419,6 +419,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LeaderboardScoreUploader_ScoreData, ____playerId_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LeaderboardScoreUploader_ScoreData, ____beatmapKey_k__BackingField) == 0x18, "Offset mismatch!");
@@ -445,6 +446,7 @@ static_assert(offsetof(::GlobalNamespace::LeaderboardScoreUploader_ScoreData, __
 
 static_assert(sizeof(::GlobalNamespace::LeaderboardScoreUploader_ScoreData) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -490,10 +492,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LeaderboardScoreUploader_ScoresToUploadData, ___scores) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LeaderboardScoreUploader_ScoresToUploadData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.MulticastDelegate
 namespace GlobalNamespace {
@@ -538,8 +542,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::LeaderboardScoreUploader_UploadScoreCallback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -601,12 +607,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LeaderboardScoreUploader___c__DisplayClass16_0, ___scoreData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LeaderboardScoreUploader___c__DisplayClass16_0, _____4__this) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LeaderboardScoreUploader___c__DisplayClass16_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -663,6 +671,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LeaderboardScoreUploader__LoadScoresToUploadFromFile_d__17, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LeaderboardScoreUploader__LoadScoresToUploadFromFile_d__17, __t__builder) == 0x8, "Offset mismatch!");
@@ -673,6 +682,7 @@ static_assert(offsetof(::GlobalNamespace::LeaderboardScoreUploader__LoadScoresTo
 
 static_assert(sizeof(::GlobalNamespace::LeaderboardScoreUploader__LoadScoresToUploadFromFile_d__17) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -727,6 +737,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LeaderboardScoreUploader__SaveScoresToUploadToFile_d__18, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LeaderboardScoreUploader__SaveScoresToUploadToFile_d__18, __t__builder) == 0x8, "Offset mismatch!");
@@ -737,6 +748,7 @@ static_assert(offsetof(::GlobalNamespace::LeaderboardScoreUploader__SaveScoresTo
 
 static_assert(sizeof(::GlobalNamespace::LeaderboardScoreUploader__SaveScoresToUploadToFile_d__18) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -850,6 +862,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LeaderboardScoreUploader__UploadScoresCoroutine_d__16, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LeaderboardScoreUploader__UploadScoresCoroutine_d__16, _____2__current) == 0x18, "Offset mismatch!");
@@ -858,6 +871,7 @@ static_assert(offsetof(::GlobalNamespace::LeaderboardScoreUploader__UploadScores
 
 static_assert(sizeof(::GlobalNamespace::LeaderboardScoreUploader__UploadScoresCoroutine_d__16) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -1034,6 +1048,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LeaderboardScoreUploader, ___allScoresDidUploadEvent) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LeaderboardScoreUploader, ____scoresToUpload) == 0x28, "Offset mismatch!");
@@ -1050,4 +1065,5 @@ static_assert(offsetof(::GlobalNamespace::LeaderboardScoreUploader, ____fileStor
 
 static_assert(sizeof(::GlobalNamespace::LeaderboardScoreUploader) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

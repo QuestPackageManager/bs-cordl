@@ -70,6 +70,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::AnimationOutputWeightProcessor_WeightInfo, mixer) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Timeline::AnimationOutputWeightProcessor_WeightInfo, parentMixer) == 0x10, "Offset mismatch!");
@@ -78,6 +79,7 @@ static_assert(offsetof(::UnityEngine::Timeline::AnimationOutputWeightProcessor_W
 
 static_assert(sizeof(::UnityEngine::Timeline::AnimationOutputWeightProcessor_WeightInfo) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // Dependencies System.Object, UnityEngine.Animations.AnimationMotionXToDeltaPlayable, UnityEngine.Animations.AnimationPlayableOutput
 namespace UnityEngine::Timeline {
@@ -165,6 +167,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::AnimationOutputWeightProcessor, ___m_Output) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Timeline::AnimationOutputWeightProcessor, ___m_MotionXPlayable) == 0x20, "Offset mismatch!");
@@ -173,4 +176,5 @@ static_assert(offsetof(::UnityEngine::Timeline::AnimationOutputWeightProcessor, 
 
 static_assert(sizeof(::UnityEngine::Timeline::AnimationOutputWeightProcessor) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline

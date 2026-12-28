@@ -70,10 +70,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Xml::SmallXmlParserException, ___line) == 0x8c, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Xml::SmallXmlParserException, ___column) == 0x90, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Xml::SmallXmlParserException) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Xml

@@ -237,6 +237,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AnnotatedBeatmapLevelCollectionsViewController, ____annotatedBeatmapLevelCollectionsGridView) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AnnotatedBeatmapLevelCollectionsViewController, ____loadingControl) == 0x80, "Offset mismatch!");
@@ -255,4 +256,5 @@ static_assert(offsetof(::GlobalNamespace::AnnotatedBeatmapLevelCollectionsViewCo
 
 static_assert(sizeof(::GlobalNamespace::AnnotatedBeatmapLevelCollectionsViewController) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

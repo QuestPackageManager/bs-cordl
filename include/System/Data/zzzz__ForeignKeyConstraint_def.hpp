@@ -354,6 +354,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::ForeignKeyConstraint, ____deleteRule) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::ForeignKeyConstraint, ____updateRule) == 0x3c, "Offset mismatch!");
@@ -374,4 +375,5 @@ static_assert(offsetof(::System::Data::ForeignKeyConstraint, ____parentTableName
 
 static_assert(sizeof(::System::Data::ForeignKeyConstraint) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data

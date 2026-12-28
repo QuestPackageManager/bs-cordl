@@ -380,6 +380,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerOutroAnimationController, ____outroPlayableDirector) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerOutroAnimationController, ____playerTimelineTrackNames) == 0x28, "Offset mismatch!");
@@ -422,4 +423,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerOutroAnimationController, _
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerOutroAnimationController) == 0xc0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

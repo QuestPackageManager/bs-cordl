@@ -94,10 +94,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SelectableStateController_ViewState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::SelectableStateController_ViewState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies SelectableStateController::ViewState, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -200,6 +202,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SelectableStateController, ____tweeningManager) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SelectableStateController, ___stateDidChangeEvent) == 0x28, "Offset mismatch!");
@@ -208,4 +211,5 @@ static_assert(offsetof(::GlobalNamespace::SelectableStateController, ____current
 
 static_assert(sizeof(::GlobalNamespace::SelectableStateController) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

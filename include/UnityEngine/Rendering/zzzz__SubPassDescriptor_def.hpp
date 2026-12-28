@@ -49,6 +49,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::SubPassDescriptor, inputs) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::SubPassDescriptor, colorOutputs) == 0x24, "Offset mismatch!");
@@ -57,4 +58,5 @@ static_assert(offsetof(::UnityEngine::Rendering::SubPassDescriptor, flags) == 0x
 
 static_assert(sizeof(::UnityEngine::Rendering::SubPassDescriptor) == 0x4c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

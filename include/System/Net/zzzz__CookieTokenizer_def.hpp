@@ -69,12 +69,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::CookieTokenizer_RecognizedAttribute, m_name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::CookieTokenizer_RecognizedAttribute, m_token) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::CookieTokenizer_RecognizedAttribute) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Net.CookieToken, System.Net.CookieTokenizer::RecognizedAttribute, System.Object
 namespace System::Net {
@@ -305,6 +307,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::CookieTokenizer, ___m_eofCookie) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::CookieTokenizer, ___m_index) == 0x14, "Offset mismatch!");
@@ -327,4 +330,5 @@ static_assert(offsetof(::System::Net::CookieTokenizer, ___m_value) == 0x40, "Off
 
 static_assert(sizeof(::System::Net::CookieTokenizer) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

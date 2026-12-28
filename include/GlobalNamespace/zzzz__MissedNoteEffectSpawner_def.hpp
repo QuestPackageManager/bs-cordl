@@ -136,6 +136,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissedNoteEffectSpawner, ____missedNoteFlyingSpriteSpawner) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissedNoteEffectSpawner, ____beatmapObjectManager) == 0x28, "Offset mismatch!");
@@ -148,4 +149,5 @@ static_assert(offsetof(::GlobalNamespace::MissedNoteEffectSpawner, ____spawnPosZ
 
 static_assert(sizeof(::GlobalNamespace::MissedNoteEffectSpawner) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -169,10 +169,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::DotnetExtension::Disposables::ConcurrentCompositeDisposable, ____gate) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::DotnetExtension::Disposables::ConcurrentCompositeDisposable, ____disposables) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::BGLib::DotnetExtension::Disposables::ConcurrentCompositeDisposable) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::DotnetExtension::Disposables

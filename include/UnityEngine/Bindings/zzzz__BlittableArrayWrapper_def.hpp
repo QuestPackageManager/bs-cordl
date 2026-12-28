@@ -88,10 +88,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Bindings::BlittableArrayWrapper_UpdateFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Bindings::BlittableArrayWrapper_UpdateFlags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Bindings
 // [VisibleToOtherModules]
 // [Obsolete("Types with embedded references are not supported in this version of your compiler.", true)]
@@ -139,6 +141,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Bindings::BlittableArrayWrapper, data) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Bindings::BlittableArrayWrapper, size) == 0x8, "Offset mismatch!");
@@ -147,4 +150,5 @@ static_assert(offsetof(::UnityEngine::Bindings::BlittableArrayWrapper, updateFla
 
 static_assert(sizeof(::UnityEngine::Bindings::BlittableArrayWrapper) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Bindings

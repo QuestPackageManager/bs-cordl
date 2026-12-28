@@ -47,6 +47,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapLevelSaveDataVersion4::LufsData, si) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatmapLevelSaveDataVersion4::LufsData, ei) == 0x4, "Offset mismatch!");
@@ -55,4 +56,5 @@ static_assert(offsetof(::BeatmapLevelSaveDataVersion4::LufsData, l) == 0x8, "Off
 
 static_assert(sizeof(::BeatmapLevelSaveDataVersion4::LufsData) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapLevelSaveDataVersion4

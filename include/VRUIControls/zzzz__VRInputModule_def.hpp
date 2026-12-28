@@ -307,6 +307,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::VRUIControls::VRInputModule, ____vrPointer) == 0x58, "Offset mismatch!");
 
 static_assert(offsetof(::VRUIControls::VRInputModule, ____rumblePreset) == 0x60, "Offset mismatch!");
@@ -327,4 +328,5 @@ static_assert(offsetof(::VRUIControls::VRInputModule, ____mouseState) == 0x98, "
 
 static_assert(sizeof(::VRUIControls::VRInputModule) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace VRUIControls

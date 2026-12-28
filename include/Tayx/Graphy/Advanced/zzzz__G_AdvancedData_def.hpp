@@ -330,6 +330,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::Advanced::G_AdvancedData, ___m_backgroundImages) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Tayx::Graphy::Advanced::G_AdvancedData, ___m_graphicsDeviceVersionText) == 0x28, "Offset mismatch!");
@@ -366,4 +367,5 @@ static_assert(offsetof(::Tayx::Graphy::Advanced::G_AdvancedData, ___m_windowStri
 
 static_assert(sizeof(::Tayx::Graphy::Advanced::G_AdvancedData) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy::Advanced

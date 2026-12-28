@@ -171,8 +171,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::PlayerDataFileModel___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -228,6 +230,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerDataFileModel__LoadAsStringAsync_d__35, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerDataFileModel__LoadAsStringAsync_d__35, __t__builder) == 0x8, "Offset mismatch!");
@@ -238,6 +241,7 @@ static_assert(offsetof(::GlobalNamespace::PlayerDataFileModel__LoadAsStringAsync
 
 static_assert(sizeof(::GlobalNamespace::PlayerDataFileModel__LoadAsStringAsync_d__35) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -292,6 +296,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerDataFileModel__LoadAsync_d__21, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerDataFileModel__LoadAsync_d__21, __t__builder) == 0x8, "Offset mismatch!");
@@ -302,6 +307,7 @@ static_assert(offsetof(::GlobalNamespace::PlayerDataFileModel__LoadAsync_d__21, 
 
 static_assert(sizeof(::GlobalNamespace::PlayerDataFileModel__LoadAsync_d__21) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies StoragePreference, System.Object
 namespace GlobalNamespace {
@@ -517,6 +523,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerDataFileModel, ____playerDataFileManager) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerDataFileModel, ____fileStorage) == 0x18, "Offset mismatch!");
@@ -529,4 +536,5 @@ static_assert(offsetof(::GlobalNamespace::PlayerDataFileModel, ____environmentsL
 
 static_assert(sizeof(::GlobalNamespace::PlayerDataFileModel) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

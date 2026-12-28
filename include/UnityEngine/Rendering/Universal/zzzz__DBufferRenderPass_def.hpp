@@ -191,6 +191,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DBufferRenderPass_PassData, ___drawSystem) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DBufferRenderPass_PassData, ___settings) == 0x18, "Offset mismatch!");
@@ -205,6 +206,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::DBufferRenderPass_Pa
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::DBufferRenderPass_PassData) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -261,8 +263,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::DBufferRenderPass___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies UnityEngine.Rendering.FilteringSettings, UnityEngine.Rendering.RenderGraphModule.TextureHandle, UnityEngine.Rendering.Universal.ScriptableRenderPass
 namespace UnityEngine::Rendering::Universal {
@@ -417,6 +421,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DBufferRenderPass, ___m_DrawSystem) == 0x60, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::DBufferRenderPass, ___m_Settings) == 0x68, "Offset mismatch!");
@@ -431,4 +436,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::DBufferRenderPass, _
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::DBufferRenderPass) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

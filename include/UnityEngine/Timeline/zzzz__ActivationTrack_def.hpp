@@ -101,10 +101,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::ActivationTrack_PostPlaybackState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Timeline::ActivationTrack_PostPlaybackState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // [TrackClipType(typeof(UnityEngine.Timeline.ActivationPlayableAsset))]
 // [TrackBindingType(typeof(UnityEngine.GameObject))]
@@ -191,10 +193,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::ActivationTrack, ___m_PostPlaybackState) == 0xa0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Timeline::ActivationTrack, ___m_ActivationMixer) == 0xa8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Timeline::ActivationTrack) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline

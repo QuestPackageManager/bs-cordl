@@ -198,6 +198,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::CanvasUpdateRegistry, ___m_PerformingLayoutUpdate) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::CanvasUpdateRegistry, ___m_PerformingGraphicUpdate) == 0x11, "Offset mismatch!");
@@ -210,4 +211,5 @@ static_assert(offsetof(::UnityEngine::UI::CanvasUpdateRegistry, ___m_GraphicRebu
 
 static_assert(sizeof(::UnityEngine::UI::CanvasUpdateRegistry) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI

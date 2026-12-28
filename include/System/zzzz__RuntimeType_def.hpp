@@ -212,10 +212,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::RuntimeType_MemberListType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::RuntimeType_MemberListType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // [DefaultMember("Item")]
 // Dependencies
@@ -970,6 +972,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::RuntimeType, ___type_info) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::System::RuntimeType, ___GenericCache) == 0x20, "Offset mismatch!");
@@ -978,4 +981,5 @@ static_assert(offsetof(::System::RuntimeType, ___m_serializationCtor) == 0x28, "
 
 static_assert(sizeof(::System::RuntimeType) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

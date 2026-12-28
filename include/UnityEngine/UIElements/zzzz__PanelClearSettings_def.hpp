@@ -46,6 +46,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::PanelClearSettings, clearDepthStencil) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::PanelClearSettings, clearColor) == 0x1, "Offset mismatch!");
@@ -54,4 +55,5 @@ static_assert(offsetof(::UnityEngine::UIElements::PanelClearSettings, color) == 
 
 static_assert(sizeof(::UnityEngine::UIElements::PanelClearSettings) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

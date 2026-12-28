@@ -180,6 +180,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Security::Cryptography::ARC4Managed, ___key) == 0x48, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Security::Cryptography::ARC4Managed, ___state) == 0x50, "Offset mismatch!");
@@ -192,4 +193,5 @@ static_assert(offsetof(::Mono::Security::Cryptography::ARC4Managed, ___m_dispose
 
 static_assert(sizeof(::Mono::Security::Cryptography::ARC4Managed) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security::Cryptography

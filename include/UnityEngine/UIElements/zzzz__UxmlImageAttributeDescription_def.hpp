@@ -94,10 +94,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UxmlImageAttributeDescription, ___m_AssetType) == 0x40, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UxmlImageAttributeDescription, ____defaultValue_k__BackingField) == 0x48, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::UxmlImageAttributeDescription) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

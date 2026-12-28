@@ -128,6 +128,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Asn1::Cms::EncryptedContentInfo, ___contentType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Asn1::Cms::EncryptedContentInfo, ___contentEncryptionAlgorithm) == 0x18, "Offset mismatch!");
@@ -136,4 +137,5 @@ static_assert(offsetof(::Org::BouncyCastle::Asn1::Cms::EncryptedContentInfo, ___
 
 static_assert(sizeof(::Org::BouncyCastle::Asn1::Cms::EncryptedContentInfo) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Asn1::Cms

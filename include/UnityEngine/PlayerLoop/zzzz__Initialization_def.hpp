@@ -94,8 +94,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::Initialization_ProfilerStartFrame) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop
 // [RequiredByNativeCode]
 // Dependencies
@@ -123,8 +125,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::Initialization_UpdateCameraMotionVectors) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop
 // [RequiredByNativeCode]
 // Dependencies
@@ -152,8 +156,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::Initialization_DirectorSampleTime) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop
 // [RequiredByNativeCode]
 // Dependencies
@@ -181,8 +187,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::Initialization_AsyncUploadTimeSlicedUpdate) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop
 // [RequiredByNativeCode]
 // Dependencies
@@ -210,8 +218,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::Initialization_SynchronizeState) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop
 // [RequiredByNativeCode]
 // Dependencies
@@ -239,8 +249,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::Initialization_SynchronizeInputs) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop
 // [RequiredByNativeCode]
 // Dependencies
@@ -268,8 +280,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::Initialization_XREarlyUpdate) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop
 // [RequiredByNativeCode]
 // [MovedFrom("UnityEngine.Experimental.PlayerLoop")]
@@ -312,6 +326,8 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::PlayerLoop::Initialization) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::PlayerLoop

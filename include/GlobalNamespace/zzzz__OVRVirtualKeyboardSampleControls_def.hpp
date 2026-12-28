@@ -163,6 +163,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboardSampleControls_OVRVirtualKeyboardBackup, _position) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboardSampleControls_OVRVirtualKeyboardBackup, _rotation) == 0xc, "Offset mismatch!");
@@ -197,6 +198,7 @@ static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboardSampleControls_OVRVi
 
 static_assert(sizeof(::GlobalNamespace::OVRVirtualKeyboardSampleControls_OVRVirtualKeyboardBackup) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -322,6 +324,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboardSampleControls__CreateKeyboard_d__19, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboardSampleControls__CreateKeyboard_d__19, _____2__current) == 0x18, "Offset mismatch!");
@@ -332,6 +335,7 @@ static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboardSampleControls__Crea
 
 static_assert(sizeof(::GlobalNamespace::OVRVirtualKeyboardSampleControls__CreateKeyboard_d__19) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [RequireComponent(typeof(OVRVirtualKeyboardSampleInputHandler))]
 // [HelpURL("https://developer.oculus.com/documentation/unity/VK-unity-sample/")]
@@ -589,6 +593,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboardSampleControls, ___ShowButton) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboardSampleControls, ___MoveButton) == 0x28, "Offset mismatch!");
@@ -619,4 +624,5 @@ static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboardSampleControls, ___k
 
 static_assert(sizeof(::GlobalNamespace::OVRVirtualKeyboardSampleControls) == 0xf8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

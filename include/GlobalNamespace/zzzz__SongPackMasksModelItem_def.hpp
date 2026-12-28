@@ -236,6 +236,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SongPackMasksModelItem__SelectBeatSaberPackIds_d__10, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SongPackMasksModelItem__SelectBeatSaberPackIds_d__10, _____2__current) == 0x18, "Offset mismatch!");
@@ -252,6 +253,7 @@ static_assert(offsetof(::GlobalNamespace::SongPackMasksModelItem__SelectBeatSabe
 
 static_assert(sizeof(::GlobalNamespace::SongPackMasksModelItem__SelectBeatSaberPackIds_d__10) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies PackDefinitionSO::Tags, SongPackDataType, System.Object
 namespace GlobalNamespace {
@@ -374,6 +376,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SongPackMasksModelItem, ____type) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SongPackMasksModelItem, ____serializedName) == 0x18, "Offset mismatch!");
@@ -386,4 +389,5 @@ static_assert(offsetof(::GlobalNamespace::SongPackMasksModelItem, ____excludeTag
 
 static_assert(sizeof(::GlobalNamespace::SongPackMasksModelItem) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

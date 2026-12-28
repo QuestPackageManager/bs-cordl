@@ -155,8 +155,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::EnvironmentsListModel___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies EnvironmentType, System.Object
@@ -207,10 +209,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::EnvironmentsListModel___c__DisplayClass22_0, ___environmentType) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::EnvironmentsListModel___c__DisplayClass22_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -361,6 +365,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::EnvironmentsListModel, ____envInfos) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::EnvironmentsListModel, ____environmentSerializedNames) == 0x18, "Offset mismatch!");
@@ -371,4 +376,5 @@ static_assert(offsetof(::GlobalNamespace::EnvironmentsListModel, ____envInfoMap)
 
 static_assert(sizeof(::GlobalNamespace::EnvironmentsListModel) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -96,6 +96,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CoreGameHUDController_InitData, ___hide) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CoreGameHUDController_InitData, ___showEnergyPanel) == 0x11, "Offset mismatch!");
@@ -104,6 +105,7 @@ static_assert(offsetof(::GlobalNamespace::CoreGameHUDController_InitData, ___adv
 
 static_assert(sizeof(::GlobalNamespace::CoreGameHUDController_InitData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/CoreGameHUDController")]
 // Dependencies UnityEngine.MonoBehaviour
@@ -234,6 +236,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CoreGameHUDController, ____songProgressPanelGO) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CoreGameHUDController, ____relativeScoreGO) == 0x28, "Offset mismatch!");
@@ -246,4 +249,5 @@ static_assert(offsetof(::GlobalNamespace::CoreGameHUDController, ____canvasGroup
 
 static_assert(sizeof(::GlobalNamespace::CoreGameHUDController) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -141,6 +141,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_UpdateRegistry, ___m_LayoutRebuildQueue) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_UpdateRegistry, ___m_LayoutQueueLookup) == 0x18, "Offset mismatch!");
@@ -151,4 +152,5 @@ static_assert(offsetof(::TMPro::TMP_UpdateRegistry, ___m_GraphicQueueLookup) == 
 
 static_assert(sizeof(::TMPro::TMP_UpdateRegistry) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

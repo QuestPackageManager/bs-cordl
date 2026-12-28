@@ -121,6 +121,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode, ___Next) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode, ___Prev) == 0x18, "Offset mismatch!");
@@ -133,4 +134,5 @@ static_assert(offsetof(::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode, 
 
 static_assert(sizeof(::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::Poly2Tri

@@ -186,10 +186,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::TimelineAsset_Versions, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Timeline::TimelineAsset_Versions) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // Dependencies System.Object
 namespace UnityEngine::Timeline {
@@ -218,8 +220,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Timeline::TimelineAsset_TimelineAssetUpgrade) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // [Obsolete("MediaType has been deprecated. It is no longer required, and will be removed in a future release.", false)]
 // Dependencies
@@ -292,10 +296,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::TimelineAsset_MediaType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Timeline::TimelineAsset_MediaType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // Dependencies
 namespace UnityEngine::Timeline {
@@ -347,10 +353,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::TimelineAsset_DurationMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Timeline::TimelineAsset_DurationMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // Dependencies System.Object
 namespace UnityEngine::Timeline {
@@ -462,12 +470,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::TimelineAsset_EditorSettings, ___m_Framerate) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Timeline::TimelineAsset_EditorSettings, ___m_ScenePreview) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Timeline::TimelineAsset_EditorSettings) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.Playables.PlayableBinding
@@ -648,6 +658,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::TimelineAsset__get_outputs_d__27, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Timeline::TimelineAsset__get_outputs_d__27, _____2__current) == 0x18, "Offset mismatch!");
@@ -662,6 +673,7 @@ static_assert(offsetof(::UnityEngine::Timeline::TimelineAsset__get_outputs_d__27
 
 static_assert(sizeof(::UnityEngine::Timeline::TimelineAsset__get_outputs_d__27) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // [ExcludeFromPreset]
 // Dependencies UnityEngine.Playables.PlayableAsset, UnityEngine.Timeline.TimelineAsset::DurationMode, UnityEngine.Timeline.TrackAsset
@@ -1017,6 +1029,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::TimelineAsset, ___m_Version) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Timeline::TimelineAsset, ___m_Tracks) == 0x20, "Offset mismatch!");
@@ -1037,4 +1050,5 @@ static_assert(offsetof(::UnityEngine::Timeline::TimelineAsset, ___m_MarkerTrack)
 
 static_assert(sizeof(::UnityEngine::Timeline::TimelineAsset) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline

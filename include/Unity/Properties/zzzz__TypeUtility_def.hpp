@@ -314,8 +314,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Properties::TypeUtility_NonConstructable) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Properties
 // Dependencies
 namespace Unity::Properties {
@@ -402,10 +404,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Properties::TypeUtility_TypeConstructorVisitor, ___TypeConstructor) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Properties::TypeUtility_TypeConstructorVisitor) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Properties
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -456,8 +460,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Properties::TypeUtility___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Properties
 // [Extension]
 // Dependencies System.Object
@@ -601,6 +607,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Properties::TypeUtility) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Properties

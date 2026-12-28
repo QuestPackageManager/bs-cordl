@@ -198,10 +198,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVRSimpleJSON::Enumerator_JSONNode_Type, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::OVRSimpleJSON::Enumerator_JSONNode_Type) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVRSimpleJSON
 // Dependencies OVRSimpleJSON.JSONNode::Enumerator::Type, System.Collections.Generic.Dictionary`2::Enumerator<TKey, TValue>, System.Collections.Generic.List`1::Enumerator<T>
 namespace OVRSimpleJSON {
@@ -259,6 +261,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVRSimpleJSON::JSONNode_Enumerator, type) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OVRSimpleJSON::JSONNode_Enumerator, m_Object) == 0x8, "Offset mismatch!");
@@ -267,6 +270,7 @@ static_assert(offsetof(::OVRSimpleJSON::JSONNode_Enumerator, m_Array) == 0x30, "
 
 static_assert(sizeof(::OVRSimpleJSON::JSONNode_Enumerator) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVRSimpleJSON
 // Dependencies OVRSimpleJSON.JSONNode::Enumerator
 namespace OVRSimpleJSON {
@@ -314,10 +318,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVRSimpleJSON::JSONNode_ValueEnumerator, m_Enumerator) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::OVRSimpleJSON::JSONNode_ValueEnumerator) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVRSimpleJSON
 // Dependencies OVRSimpleJSON.JSONNode::Enumerator
 namespace OVRSimpleJSON {
@@ -365,10 +371,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVRSimpleJSON::JSONNode_KeyEnumerator, m_Enumerator) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::OVRSimpleJSON::JSONNode_KeyEnumerator) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVRSimpleJSON
 // Dependencies OVRSimpleJSON.JSONNode::Enumerator, System.Object
 namespace OVRSimpleJSON {
@@ -483,12 +491,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVRSimpleJSON::JSONNode_LinqEnumerator, ___m_Node) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::OVRSimpleJSON::JSONNode_LinqEnumerator, ___m_Enumerator) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::OVRSimpleJSON::JSONNode_LinqEnumerator) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVRSimpleJSON
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -623,6 +633,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVRSimpleJSON::JSONNode__get_Children_d__43, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::OVRSimpleJSON::JSONNode__get_Children_d__43, _____2__current) == 0x18, "Offset mismatch!");
@@ -631,6 +642,7 @@ static_assert(offsetof(::OVRSimpleJSON::JSONNode__get_Children_d__43, _____l__in
 
 static_assert(sizeof(::OVRSimpleJSON::JSONNode__get_Children_d__43) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVRSimpleJSON
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -807,6 +819,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVRSimpleJSON::JSONNode__get_DeepChildren_d__45, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::OVRSimpleJSON::JSONNode__get_DeepChildren_d__45, _____2__current) == 0x18, "Offset mismatch!");
@@ -821,6 +834,7 @@ static_assert(offsetof(::OVRSimpleJSON::JSONNode__get_DeepChildren_d__45, _____7
 
 static_assert(sizeof(::OVRSimpleJSON::JSONNode__get_DeepChildren_d__45) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVRSimpleJSON
 // [DefaultMember("Item")]
 // Dependencies OVRSimpleJSON.JSONContainerType, System.Object
@@ -1315,6 +1329,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OVRSimpleJSON::JSONNode) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVRSimpleJSON

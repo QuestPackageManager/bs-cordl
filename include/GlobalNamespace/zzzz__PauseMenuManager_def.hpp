@@ -157,6 +157,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PauseMenuManager_InitData, ___backButtonText) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PauseMenuManager_InitData, ___beatmapKey) == 0x18, "Offset mismatch!");
@@ -169,6 +170,7 @@ static_assert(offsetof(::GlobalNamespace::PauseMenuManager_InitData, ___showLeve
 
 static_assert(sizeof(::GlobalNamespace::PauseMenuManager_InitData) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/PauseMenuManager")]
 // Dependencies UnityEngine.MonoBehaviour
@@ -526,6 +528,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PauseMenuManager, ____pauseAnimationController) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PauseMenuManager, ____levelBar) == 0x28, "Offset mismatch!");
@@ -566,4 +569,5 @@ static_assert(offsetof(::GlobalNamespace::PauseMenuManager, ____disabledInteract
 
 static_assert(sizeof(::GlobalNamespace::PauseMenuManager) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

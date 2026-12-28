@@ -96,6 +96,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelChecksums_DifficultyBeatmapChecksums, beatmapDifficulty) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelChecksums_DifficultyBeatmapChecksums, beatmapCharacteristic) == 0x8, "Offset mismatch!");
@@ -106,6 +107,7 @@ static_assert(offsetof(::GlobalNamespace::BeatmapLevelChecksums_DifficultyBeatma
 
 static_assert(sizeof(::GlobalNamespace::BeatmapLevelChecksums_DifficultyBeatmapChecksums) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -160,8 +162,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::BeatmapLevelChecksums___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -223,12 +227,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelChecksums___c__DisplayClass7_0, ___beatmapDifficulty) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelChecksums___c__DisplayClass7_0, ___beatmapCharacteristic) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BeatmapLevelChecksums___c__DisplayClass7_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -290,12 +296,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelChecksums___c__DisplayClass8_0, ___beatmapDifficulty) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelChecksums___c__DisplayClass8_0, ___beatmapCharacteristic) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BeatmapLevelChecksums___c__DisplayClass8_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -356,6 +364,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelChecksums, beatmapLevelChecksum) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelChecksums, coverImageChecksum) == 0x8, "Offset mismatch!");
@@ -368,4 +377,5 @@ static_assert(offsetof(::GlobalNamespace::BeatmapLevelChecksums, difficultyBeatm
 
 static_assert(sizeof(::GlobalNamespace::BeatmapLevelChecksums) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

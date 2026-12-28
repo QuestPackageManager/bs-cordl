@@ -102,6 +102,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelScenesTransitionSetupData__BeforeScenesWillBeActivatedAsync_d__11, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelScenesTransitionSetupData__BeforeScenesWillBeActivatedAsync_d__11, __t__builder) == 0x8, "Offset mismatch!");
@@ -114,6 +115,7 @@ static_assert(offsetof(::GlobalNamespace::LevelScenesTransitionSetupData__Before
 
 static_assert(sizeof(::GlobalNamespace::LevelScenesTransitionSetupData__BeforeScenesWillBeActivatedAsync_d__11) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ScenesTransitionSetupData
 namespace GlobalNamespace {
@@ -226,6 +228,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelScenesTransitionSetupData, ____telemetryModel) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LevelScenesTransitionSetupData, ____gameplayCoreSceneSetupData_k__BackingField) == 0x28, "Offset mismatch!");
@@ -234,4 +237,5 @@ static_assert(offsetof(::GlobalNamespace::LevelScenesTransitionSetupData, ____ga
 
 static_assert(sizeof(::GlobalNamespace::LevelScenesTransitionSetupData) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

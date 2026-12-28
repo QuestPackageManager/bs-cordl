@@ -89,12 +89,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NamedColorListController_ColorValuePair, ___color) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::NamedColorListController_ColorValuePair, ___value) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::NamedColorListController_ColorValuePair) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ListColorController, NamedColorListController::ColorValuePair
 namespace GlobalNamespace {
@@ -198,6 +200,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NamedColorListController, ____textValuePairs) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::NamedColorListController, ____value) == 0x38, "Offset mismatch!");
@@ -206,4 +209,5 @@ static_assert(offsetof(::GlobalNamespace::NamedColorListController, ___valueChan
 
 static_assert(sizeof(::GlobalNamespace::NamedColorListController) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

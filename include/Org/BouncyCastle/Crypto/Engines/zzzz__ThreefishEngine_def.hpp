@@ -115,12 +115,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Engines::ThreefishEngine_ThreefishCipher, ___t) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Engines::ThreefishEngine_ThreefishCipher, ___kw) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Engines::ThreefishEngine_ThreefishCipher) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Engines
 // Dependencies Org.BouncyCastle.Crypto.Engines.ThreefishEngine::ThreefishCipher
 namespace Org::BouncyCastle::Crypto::Engines {
@@ -208,8 +210,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Engines::ThreefishEngine_Threefish256Cipher) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Engines
 // Dependencies Org.BouncyCastle.Crypto.Engines.ThreefishEngine::ThreefishCipher
 namespace Org::BouncyCastle::Crypto::Engines {
@@ -345,8 +349,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Engines::ThreefishEngine_Threefish512Cipher) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Engines
 // Dependencies Org.BouncyCastle.Crypto.Engines.ThreefishEngine::ThreefishCipher
 namespace Org::BouncyCastle::Crypto::Engines {
@@ -578,8 +584,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Engines::ThreefishEngine_Threefish1024Cipher) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Engines
 // Dependencies System.Object
 namespace Org::BouncyCastle::Crypto::Engines {
@@ -815,6 +823,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Engines::ThreefishEngine, ___blocksizeBytes) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Engines::ThreefishEngine, ___blocksizeWords) == 0x14, "Offset mismatch!");
@@ -831,4 +840,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Engines::ThreefishEngine, __
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Engines::ThreefishEngine) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Engines

@@ -176,6 +176,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Cryptography::DESTransform, ___keySchedule) == 0x58, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Cryptography::DESTransform, ___byteBuff) == 0x60, "Offset mismatch!");
@@ -184,4 +185,5 @@ static_assert(offsetof(::System::Security::Cryptography::DESTransform, ___dwordB
 
 static_assert(sizeof(::System::Security::Cryptography::DESTransform) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Cryptography

@@ -159,6 +159,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::DelegateSerializationHolder_DelegateEntry, ___type) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::DelegateSerializationHolder_DelegateEntry, ___assembly) == 0x18, "Offset mismatch!");
@@ -175,6 +176,7 @@ static_assert(offsetof(::System::DelegateSerializationHolder_DelegateEntry, ___d
 
 static_assert(sizeof(::System::DelegateSerializationHolder_DelegateEntry) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies System.Object
 namespace System {
@@ -243,8 +245,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::DelegateSerializationHolder, ____delegate) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::DelegateSerializationHolder) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

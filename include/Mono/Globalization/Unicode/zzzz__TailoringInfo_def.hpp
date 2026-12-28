@@ -93,6 +93,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Globalization::Unicode::TailoringInfo, ___LCID) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Globalization::Unicode::TailoringInfo, ___TailoringIndex) == 0x14, "Offset mismatch!");
@@ -103,4 +104,5 @@ static_assert(offsetof(::Mono::Globalization::Unicode::TailoringInfo, ___FrenchS
 
 static_assert(sizeof(::Mono::Globalization::Unicode::TailoringInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Globalization::Unicode

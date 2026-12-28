@@ -90,8 +90,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::TextCore::NativeTextGenerationSettings___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore
 // [VisibleToOtherModules(new[] { "UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule" })]
 // [UsedByNativeCode("TextGenerationSettings")]
@@ -226,6 +228,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::NativeTextGenerationSettings, fontAsset) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::NativeTextGenerationSettings, textSettings) == 0x8, "Offset mismatch!");
@@ -274,4 +277,5 @@ static_assert(offsetof(::UnityEngine::TextCore::NativeTextGenerationSettings, pr
 
 static_assert(sizeof(::UnityEngine::TextCore::NativeTextGenerationSettings) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore

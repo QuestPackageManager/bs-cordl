@@ -99,8 +99,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::Http::Headers::MediaTypeHeaderValue___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http::Headers
 // Dependencies System.Object
 namespace System::Net::Http::Headers {
@@ -216,10 +218,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Http::Headers::MediaTypeHeaderValue, ___parameters) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::Http::Headers::MediaTypeHeaderValue, ___media_type) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::Http::Headers::MediaTypeHeaderValue) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Http::Headers

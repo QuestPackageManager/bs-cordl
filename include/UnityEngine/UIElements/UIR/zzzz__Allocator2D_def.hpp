@@ -117,12 +117,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::Allocator2D_Area, ___rect) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::Allocator2D_Area, ___allocator) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::Allocator2D_Area) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies UnityEngine.RectInt, UnityEngine.UIElements.UIR.Alloc, UnityEngine.UIElements.UIR.LinkedPoolItem`1<T>
 namespace UnityEngine::UIElements::UIR {
@@ -229,6 +231,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::Allocator2D_Row, ___rect) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::Allocator2D_Row, ___area) == 0x28, "Offset mismatch!");
@@ -241,6 +244,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::Allocator2D_Row, ___next)
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::Allocator2D_Row) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies UnityEngine.RectInt, UnityEngine.UIElements.UIR.Alloc
 namespace UnityEngine::UIElements::UIR {
@@ -279,6 +283,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::Allocator2D_Alloc2D, rect) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::Allocator2D_Alloc2D, row) == 0x10, "Offset mismatch!");
@@ -287,6 +292,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::Allocator2D_Alloc2D, allo
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::Allocator2D_Alloc2D) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies System.Object, UnityEngine.UIElements.UIR.Allocator2D::Row, UnityEngine.Vector2Int
 namespace UnityEngine::UIElements::UIR {
@@ -413,6 +419,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::Allocator2D, ___m_MinSize) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::Allocator2D, ___m_MaxSize) == 0x18, "Offset mismatch!");
@@ -427,4 +434,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::Allocator2D, ___m_Areas) 
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::Allocator2D) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

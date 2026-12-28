@@ -206,6 +206,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::Encoding_DefaultEncoder, ___m_encoding) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::Encoding_DefaultEncoder, ___m_hasInitializedEncoding) == 0x28, "Offset mismatch!");
@@ -214,6 +215,7 @@ static_assert(offsetof(::System::Text::Encoding_DefaultEncoder, ___charLeftOver)
 
 static_assert(sizeof(::System::Text::Encoding_DefaultEncoder) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text
 // Dependencies System.Text.Decoder
 namespace System::Text {
@@ -312,12 +314,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::Encoding_DefaultDecoder, ___m_encoding) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::Encoding_DefaultDecoder, ___m_hasInitializedEncoding) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::System::Text::Encoding_DefaultDecoder) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text
 // Dependencies System.Object
 namespace System::Text {
@@ -505,6 +509,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::Encoding_EncodingCharBuffer, ___chars) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::Encoding_EncodingCharBuffer, ___charStart) == 0x18, "Offset mismatch!");
@@ -527,6 +532,7 @@ static_assert(offsetof(::System::Text::Encoding_EncodingCharBuffer, ___fallbackB
 
 static_assert(sizeof(::System::Text::Encoding_EncodingCharBuffer) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text
 // Dependencies System.Object
 namespace System::Text {
@@ -714,6 +720,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::Encoding_EncodingByteBuffer, ___bytes) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::Encoding_EncodingByteBuffer, ___byteStart) == 0x18, "Offset mismatch!");
@@ -736,6 +743,7 @@ static_assert(offsetof(::System::Text::Encoding_EncodingByteBuffer, ___fallbackB
 
 static_assert(sizeof(::System::Text::Encoding_EncodingByteBuffer) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text
 // [ComVisible(true)]
 // Dependencies System.Object
@@ -1178,6 +1186,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::Encoding, ___m_codePage) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::Encoding, ___dataItem) == 0x18, "Offset mismatch!");
@@ -1192,4 +1201,5 @@ static_assert(offsetof(::System::Text::Encoding, ___decoderFallback) == 0x30, "O
 
 static_assert(sizeof(::System::Text::Encoding) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text

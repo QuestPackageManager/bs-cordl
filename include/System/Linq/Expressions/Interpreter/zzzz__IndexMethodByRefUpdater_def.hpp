@@ -114,6 +114,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::IndexMethodByRefUpdater, ____indexer) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::IndexMethodByRefUpdater, ____obj) == 0x20, "Offset mismatch!");
@@ -122,4 +123,5 @@ static_assert(offsetof(::System::Linq::Expressions::Interpreter::IndexMethodByRe
 
 static_assert(sizeof(::System::Linq::Expressions::Interpreter::IndexMethodByRefUpdater) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions::Interpreter

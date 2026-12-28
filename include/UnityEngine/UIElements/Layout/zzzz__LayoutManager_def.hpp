@@ -135,10 +135,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutManager_SharedManagerState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::Layout::LayoutManager_SharedManagerState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Layout
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -190,8 +192,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::Layout::LayoutManager___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Layout
 // Dependencies System.Object, Unity.Profiling.ProfilerMarker, UnityEngine.UIElements.Layout.LayoutDataStore, UnityEngine.UIElements.Layout.LayoutHandle,
 // UnityEngine.UIElements.Layout.LayoutManager::SharedManagerState
@@ -464,6 +468,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutManager, ___m_Index) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutManager, ___m_Nodes) == 0x18, "Offset mismatch!");
@@ -486,4 +491,5 @@ static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutManager, ___m_Hi
 
 static_assert(sizeof(::UnityEngine::UIElements::Layout::LayoutManager) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Layout

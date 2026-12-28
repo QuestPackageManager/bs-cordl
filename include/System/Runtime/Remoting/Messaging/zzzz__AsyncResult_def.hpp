@@ -364,6 +364,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Remoting::Messaging::AsyncResult, ___async_state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Remoting::Messaging::AsyncResult, ___handle) == 0x18, "Offset mismatch!");
@@ -398,4 +399,5 @@ static_assert(offsetof(::System::Runtime::Remoting::Messaging::AsyncResult, ___o
 
 static_assert(sizeof(::System::Runtime::Remoting::Messaging::AsyncResult) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Remoting::Messaging

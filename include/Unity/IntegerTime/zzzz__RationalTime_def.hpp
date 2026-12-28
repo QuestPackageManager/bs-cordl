@@ -180,12 +180,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::IntegerTime::RationalTime_TicksPerSecond, m_Numerator) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::IntegerTime::RationalTime_TicksPerSecond, m_Denominator) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::IntegerTime::RationalTime_TicksPerSecond) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::IntegerTime
 // [NativeHeader("Runtime/Input/RationalTime.h")]
 // Dependencies Unity.IntegerTime.RationalTime::TicksPerSecond
@@ -230,10 +232,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::IntegerTime::RationalTime, m_Count) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::IntegerTime::RationalTime, m_TicksPerSecond) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::IntegerTime::RationalTime) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::IntegerTime

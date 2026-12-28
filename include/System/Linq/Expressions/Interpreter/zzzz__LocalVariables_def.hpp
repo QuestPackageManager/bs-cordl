@@ -136,6 +136,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::LocalVariables_VariableScope, ___Start) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::LocalVariables_VariableScope, ___Stop) == 0x14, "Offset mismatch!");
@@ -148,6 +149,7 @@ static_assert(offsetof(::System::Linq::Expressions::Interpreter::LocalVariables_
 
 static_assert(sizeof(::System::Linq::Expressions::Interpreter::LocalVariables_VariableScope) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions::Interpreter
 // Dependencies System.Object
 namespace System::Linq::Expressions::Interpreter {
@@ -269,6 +271,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::LocalVariables, ____variables) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::LocalVariables, ____closureVariables) == 0x18, "Offset mismatch!");
@@ -279,4 +282,5 @@ static_assert(offsetof(::System::Linq::Expressions::Interpreter::LocalVariables,
 
 static_assert(sizeof(::System::Linq::Expressions::Interpreter::LocalVariables) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions::Interpreter

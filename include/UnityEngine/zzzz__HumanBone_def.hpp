@@ -51,6 +51,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::HumanBone, m_BoneName) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::HumanBone, m_HumanName) == 0x8, "Offset mismatch!");
@@ -59,4 +60,5 @@ static_assert(offsetof(::UnityEngine::HumanBone, limit) == 0x10, "Offset mismatc
 
 static_assert(sizeof(::UnityEngine::HumanBone) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

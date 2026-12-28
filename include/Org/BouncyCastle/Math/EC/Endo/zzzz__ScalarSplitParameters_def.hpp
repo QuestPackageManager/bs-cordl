@@ -174,6 +174,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Endo::ScalarSplitParameters, ___m_v1A) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Endo::ScalarSplitParameters, ___m_v1B) == 0x18, "Offset mismatch!");
@@ -190,4 +191,5 @@ static_assert(offsetof(::Org::BouncyCastle::Math::EC::Endo::ScalarSplitParameter
 
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::Endo::ScalarSplitParameters) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC::Endo

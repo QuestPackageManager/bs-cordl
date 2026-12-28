@@ -151,6 +151,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightPairRotationEventEffect_RotationData, ___enabled) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightPairRotationEventEffect_RotationData, ___rotationSpeed) == 0x14, "Offset mismatch!");
@@ -165,6 +166,7 @@ static_assert(offsetof(::GlobalNamespace::LightPairRotationEventEffect_RotationD
 
 static_assert(sizeof(::GlobalNamespace::LightPairRotationEventEffect_RotationData) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [DefaultExecutionOrder(-1)]
 // [AddComponentMenu("Beat Saber/Gameplay/LightPairRotationEventEffect")]
@@ -479,6 +481,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightPairRotationEventEffect, ____eventL) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightPairRotationEventEffect, ____eventR) == 0x24, "Offset mismatch!");
@@ -521,4 +524,5 @@ static_assert(offsetof(::GlobalNamespace::LightPairRotationEventEffect, ____beat
 
 static_assert(sizeof(::GlobalNamespace::LightPairRotationEventEffect) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

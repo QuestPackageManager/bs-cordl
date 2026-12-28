@@ -91,10 +91,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LightAnchor_UpDirection, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::LightAnchor_UpDirection) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies UnityEngine.Vector3
 namespace UnityEngine {
@@ -129,6 +131,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LightAnchor_Axes, up) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::LightAnchor_Axes, right) == 0xc, "Offset mismatch!");
@@ -137,6 +140,7 @@ static_assert(offsetof(::UnityEngine::LightAnchor_Axes, forward) == 0x18, "Offse
 
 static_assert(sizeof(::UnityEngine::LightAnchor_Axes) == 0x24, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [AddComponentMenu("Rendering/Light Anchor")]
 // [ExecuteInEditMode]
@@ -360,6 +364,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LightAnchor, ___m_Distance) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::LightAnchor, ___m_FrameSpace) == 0x24, "Offset mismatch!");
@@ -376,4 +381,5 @@ static_assert(offsetof(::UnityEngine::LightAnchor, ___m_Roll) == 0x44, "Offset m
 
 static_assert(sizeof(::UnityEngine::LightAnchor) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

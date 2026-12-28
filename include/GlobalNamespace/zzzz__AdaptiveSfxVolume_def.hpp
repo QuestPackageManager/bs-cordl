@@ -104,6 +104,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AdaptiveSfxVolume_InitData, ___userSettingsVolumeOffset) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AdaptiveSfxVolume_InitData, ___adaptiveSfx) == 0x14, "Offset mismatch!");
@@ -112,6 +113,7 @@ static_assert(offsetof(::GlobalNamespace::AdaptiveSfxVolume_InitData, ___frequen
 
 static_assert(sizeof(::GlobalNamespace::AdaptiveSfxVolume_InitData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -242,6 +244,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AdaptiveSfxVolume, ____audioManager) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AdaptiveSfxVolume, ____initData) == 0x28, "Offset mismatch!");
@@ -256,4 +259,5 @@ static_assert(offsetof(::GlobalNamespace::AdaptiveSfxVolume, ____loudnessHistory
 
 static_assert(sizeof(::GlobalNamespace::AdaptiveSfxVolume) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

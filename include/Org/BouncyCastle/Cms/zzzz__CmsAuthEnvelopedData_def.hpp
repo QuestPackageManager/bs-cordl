@@ -115,10 +115,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Cms::CmsAuthEnvelopedData_AuthEnvelopedSecureReadable, ___parent) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Cms::CmsAuthEnvelopedData_AuthEnvelopedSecureReadable) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Cms
 // Dependencies System.Object
 namespace Org::BouncyCastle::Cms {
@@ -248,6 +250,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Cms::CmsAuthEnvelopedData, ___recipientInfoStore) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Cms::CmsAuthEnvelopedData, ___contentInfo) == 0x18, "Offset mismatch!");
@@ -264,4 +267,5 @@ static_assert(offsetof(::Org::BouncyCastle::Cms::CmsAuthEnvelopedData, ___unauth
 
 static_assert(sizeof(::Org::BouncyCastle::Cms::CmsAuthEnvelopedData) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Cms

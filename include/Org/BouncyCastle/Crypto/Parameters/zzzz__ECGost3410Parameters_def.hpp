@@ -117,6 +117,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Parameters::ECGost3410Parameters, ____publicKeyParamSet) == 0x48, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Parameters::ECGost3410Parameters, ____digestParamSet) == 0x50, "Offset mismatch!");
@@ -125,4 +126,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Parameters::ECGost3410Parame
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Parameters::ECGost3410Parameters) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Parameters

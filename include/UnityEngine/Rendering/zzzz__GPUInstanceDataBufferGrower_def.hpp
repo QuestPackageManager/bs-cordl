@@ -149,8 +149,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::GPUInstanceDataBufferGrower_CopyInstancesKernelIDs) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -197,12 +199,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUInstanceDataBufferGrower_GPUResources, cs) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GPUInstanceDataBufferGrower_GPUResources, kernelId) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUInstanceDataBufferGrower_GPUResources) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -253,10 +257,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUInstanceDataBufferGrower, m_SrcBuffer) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GPUInstanceDataBufferGrower, m_DstBuffer) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUInstanceDataBufferGrower) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

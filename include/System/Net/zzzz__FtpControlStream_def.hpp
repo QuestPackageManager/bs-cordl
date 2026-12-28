@@ -147,10 +147,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::FtpControlStream_GetPathOption, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::FtpControlStream_GetPathOption) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -212,12 +214,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::FtpControlStream___c__DisplayClass31_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::FtpControlStream___c__DisplayClass31_0, ___tlsStream) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::FtpControlStream___c__DisplayClass31_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.DateTime, System.Net.CommandStream, System.Net.FtpLoginState, System.Net.FtpStatusCode
 namespace System::Net {
@@ -607,6 +611,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::FtpControlStream, ____dataSocket) == 0x88, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::FtpControlStream, ____passiveEndPoint) == 0x90, "Offset mismatch!");
@@ -645,4 +650,5 @@ static_assert(offsetof(::System::Net::FtpControlStream, ___StatusLine) == 0x108,
 
 static_assert(sizeof(::System::Net::FtpControlStream) == 0x110, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

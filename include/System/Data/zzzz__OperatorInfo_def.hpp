@@ -85,6 +85,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::OperatorInfo, ____type) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::OperatorInfo, ____op) == 0x14, "Offset mismatch!");
@@ -93,4 +94,5 @@ static_assert(offsetof(::System::Data::OperatorInfo, ____priority) == 0x18, "Off
 
 static_assert(sizeof(::System::Data::OperatorInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data

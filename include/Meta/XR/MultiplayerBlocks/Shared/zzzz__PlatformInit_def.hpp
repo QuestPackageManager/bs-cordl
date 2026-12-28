@@ -106,10 +106,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::PlatformInit___c__DisplayClass5_0, ___callback) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::PlatformInit___c__DisplayClass5_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -172,12 +174,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::PlatformInit___c__DisplayClass5_1, ___accessToken) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::MultiplayerBlocks::Shared::PlatformInit___c__DisplayClass5_1, ___CS$__8__locals1) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::PlatformInit___c__DisplayClass5_1) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared
 // Dependencies Meta.XR.MultiplayerBlocks.Shared.BBPlatformInitStatus, Meta.XR.MultiplayerBlocks.Shared.PlatformInfo, System.Object
 namespace Meta::XR::MultiplayerBlocks::Shared {
@@ -235,6 +239,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Meta::XR::MultiplayerBlocks::Shared::PlatformInit) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::MultiplayerBlocks::Shared

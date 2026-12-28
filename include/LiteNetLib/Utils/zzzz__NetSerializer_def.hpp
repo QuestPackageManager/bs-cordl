@@ -1534,8 +1534,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::LiteNetLib::Utils::NetSerializer_CustomType) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib::Utils
 // Dependencies LiteNetLib.Utils.NetSerializer::CustomType
 namespace LiteNetLib::Utils {
@@ -1855,6 +1857,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::LiteNetLib::Utils::NetSerializer, ____writer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::LiteNetLib::Utils::NetSerializer, ____maxStringLength) == 0x18, "Offset mismatch!");
@@ -1863,4 +1866,5 @@ static_assert(offsetof(::LiteNetLib::Utils::NetSerializer, ____registeredTypes) 
 
 static_assert(sizeof(::LiteNetLib::Utils::NetSerializer) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib::Utils

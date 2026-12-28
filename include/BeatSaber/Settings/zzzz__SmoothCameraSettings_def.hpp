@@ -62,6 +62,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::SmoothCameraSettings, enabled) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Settings::SmoothCameraSettings, fov) == 0x4, "Offset mismatch!");
@@ -78,4 +79,5 @@ static_assert(offsetof(::BeatSaber::Settings::SmoothCameraSettings, thirdPersonR
 
 static_assert(sizeof(::BeatSaber::Settings::SmoothCameraSettings) == 0x2c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings

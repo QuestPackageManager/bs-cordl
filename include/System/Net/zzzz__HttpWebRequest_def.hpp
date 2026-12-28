@@ -269,10 +269,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::HttpWebRequest_NtlmAuthState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::HttpWebRequest_NtlmAuthState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Net.HttpWebRequest::NtlmAuthState
 namespace System::Net {
@@ -338,6 +340,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::HttpWebRequest_AuthorizationState, request) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::HttpWebRequest_AuthorizationState, isProxy) == 0x8, "Offset mismatch!");
@@ -348,6 +351,7 @@ static_assert(offsetof(::System::Net::HttpWebRequest_AuthorizationState, ntlm_au
 
 static_assert(sizeof(::System::Net::HttpWebRequest_AuthorizationState) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -590,6 +594,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::HttpWebRequest__MyGetResponseAsync_d__243, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::HttpWebRequest__MyGetResponseAsync_d__243, __t__builder) == 0x8, "Offset mismatch!");
@@ -626,6 +631,7 @@ static_assert(offsetof(::System::Net::HttpWebRequest__MyGetResponseAsync_d__243,
 
 static_assert(sizeof(::System::Net::HttpWebRequest__MyGetResponseAsync_d__243) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -714,6 +720,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::HttpWebRequest__GetResponseFromData_d__244, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::HttpWebRequest__GetResponseFromData_d__244, __t__builder) == 0x8, "Offset mismatch!");
@@ -738,6 +745,7 @@ static_assert(offsetof(::System::Net::HttpWebRequest__GetResponseFromData_d__244
 
 static_assert(sizeof(::System::Net::HttpWebRequest__GetResponseFromData_d__244) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter
@@ -796,6 +804,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::HttpWebRequest___GetRewriteHandler_b__271_0_d, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::HttpWebRequest___GetRewriteHandler_b__271_0_d, __t__builder) == 0x8, "Offset mismatch!");
@@ -808,6 +817,7 @@ static_assert(offsetof(::System::Net::HttpWebRequest___GetRewriteHandler_b__271_
 
 static_assert(sizeof(::System::Net::HttpWebRequest___GetRewriteHandler_b__271_0_d) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Net.DecompressionMethods, System.Net.HttpWebRequest::AuthorizationState, System.Net.WebRequest
 namespace System::Net {
@@ -1922,6 +1932,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::HttpWebRequest, ___requestUri) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::HttpWebRequest, ___actualUri) == 0x40, "Offset mismatch!");
@@ -2032,4 +2043,5 @@ static_assert(offsetof(::System::Net::HttpWebRequest, ___unsafe_auth_blah) == 0x
 
 static_assert(sizeof(::System::Net::HttpWebRequest) == 0x198, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

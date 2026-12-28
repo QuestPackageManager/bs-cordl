@@ -101,10 +101,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ListLogger_LogType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ListLogger_LogType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ListLogger::LogType, System.Object
 namespace GlobalNamespace {
@@ -177,6 +179,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ListLogger_LogMessage, ___type) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ListLogger_LogMessage, ___message) == 0x18, "Offset mismatch!");
@@ -185,6 +188,7 @@ static_assert(offsetof(::GlobalNamespace::ListLogger_LogMessage, ___context) == 
 
 static_assert(sizeof(::GlobalNamespace::ListLogger_LogMessage) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -269,8 +273,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ListLogger, ____messages) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ListLogger) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

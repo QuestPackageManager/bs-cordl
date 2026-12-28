@@ -135,8 +135,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::IMGUIContainer_UxmlFactory) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", false)]
 // Dependencies UnityEngine.UIElements.VisualElement::UxmlTraits
@@ -171,8 +173,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::IMGUIContainer_UxmlTraits) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies
 namespace UnityEngine::UIElements {
@@ -212,10 +216,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::IMGUIContainer_UITKScope, wasUITK) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::IMGUIContainer_UITKScope) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies
 namespace UnityEngine::UIElements {
@@ -255,10 +261,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::IMGUIContainer_NotUITKScope, wasUITK) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::IMGUIContainer_NotUITKScope) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.Color, UnityEngine.Matrix4x4
 namespace UnityEngine::UIElements {
@@ -312,6 +320,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::IMGUIContainer_GUIGlobals, matrix) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::IMGUIContainer_GUIGlobals, color) == 0x40, "Offset mismatch!");
@@ -330,6 +339,7 @@ static_assert(offsetof(::UnityEngine::UIElements::IMGUIContainer_GUIGlobals, pix
 
 static_assert(sizeof(::UnityEngine::UIElements::IMGUIContainer_GUIGlobals) == 0x7c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies Unity.Profiling.ProfilerMarker, UnityEngine.Matrix4x4, UnityEngine.Rect, UnityEngine.UIElements.BindingId, UnityEngine.UIElements.ContextType,
 // UnityEngine.UIElements.IMGUIContainer::GUIGlobals, UnityEngine.UIElements.VisualElement
@@ -829,6 +839,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::IMGUIContainer, ___m_OnGUIHandler) == 0x2c8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::IMGUIContainer, ___m_ObjectGUIState) == 0x2d0, "Offset mismatch!");
@@ -867,4 +878,5 @@ static_assert(offsetof(::UnityEngine::UIElements::IMGUIContainer, ___m_GUIGlobal
 
 static_assert(sizeof(::UnityEngine::UIElements::IMGUIContainer) == 0x3e0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

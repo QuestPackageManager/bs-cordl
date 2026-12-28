@@ -149,6 +149,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::XRPassUniversal, ____isLateLatchEnabled_k__BackingField) == 0x744, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::XRPassUniversal, ____canMarkLateLatch_k__BackingField) == 0x745, "Offset mismatch!");
@@ -159,4 +160,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::XRPassUniversal, ___
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::XRPassUniversal) == 0x748, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

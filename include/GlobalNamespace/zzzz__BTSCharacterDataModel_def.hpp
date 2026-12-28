@@ -102,12 +102,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BTSCharacterDataModel_PrefabWithId, ____id) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BTSCharacterDataModel_PrefabWithId, ____prefabAssetReference) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BTSCharacterDataModel_PrefabWithId) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -178,12 +180,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BTSCharacterDataModel_AnimationClipWithId, ____id) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BTSCharacterDataModel_AnimationClipWithId, ____animationClipAssetReference) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BTSCharacterDataModel_AnimationClipWithId) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BTSCharacterDataModel::AnimationClipWithId, BTSCharacterDataModel::PrefabWithId, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -258,10 +262,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BTSCharacterDataModel, ____prefabsWithIds) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BTSCharacterDataModel, ____animationClipsWithIds) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BTSCharacterDataModel) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

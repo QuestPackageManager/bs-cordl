@@ -72,10 +72,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomPrePassGraphicsSettingsPresetsSO_Preset, ___bloomPrePassEffect) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BloomPrePassGraphicsSettingsPresetsSO_Preset) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BloomPrePassGraphicsSettingsPresetsSO::Preset, NamedPresetsSO
 namespace GlobalNamespace {
@@ -134,8 +136,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomPrePassGraphicsSettingsPresetsSO, ____presets) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BloomPrePassGraphicsSettingsPresetsSO) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

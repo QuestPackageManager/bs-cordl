@@ -98,10 +98,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::DropdownMenuAction_Status, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::DropdownMenuAction_Status) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.DropdownMenuAction::Status, UnityEngine.UIElements.DropdownMenuItem
 namespace UnityEngine::UIElements {
@@ -257,6 +259,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::DropdownMenuAction, ____name_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::DropdownMenuAction, ____status_k__BackingField) == 0x18, "Offset mismatch!");
@@ -271,4 +274,5 @@ static_assert(offsetof(::UnityEngine::UIElements::DropdownMenuAction, ___actionS
 
 static_assert(sizeof(::UnityEngine::UIElements::DropdownMenuAction) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

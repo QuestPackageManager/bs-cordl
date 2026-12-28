@@ -69,10 +69,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::LogarithmicAttribute, ___min) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::LogarithmicAttribute, ___max) == 0x1c, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::LogarithmicAttribute) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

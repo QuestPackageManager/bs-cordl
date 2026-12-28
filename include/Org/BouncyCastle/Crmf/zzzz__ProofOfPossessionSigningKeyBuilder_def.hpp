@@ -128,6 +128,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crmf::ProofOfPossessionSigningKeyBuilder, ____certRequest) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crmf::ProofOfPossessionSigningKeyBuilder, ____pubKeyInfo) == 0x18, "Offset mismatch!");
@@ -138,4 +139,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crmf::ProofOfPossessionSigningKeyBui
 
 static_assert(sizeof(::Org::BouncyCastle::Crmf::ProofOfPossessionSigningKeyBuilder) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crmf

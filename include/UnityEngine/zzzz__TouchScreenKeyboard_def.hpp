@@ -113,10 +113,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TouchScreenKeyboard_Status, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::TouchScreenKeyboard_Status) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -172,10 +174,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TouchScreenKeyboard_InputFieldAppearance, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::TouchScreenKeyboard_InputFieldAppearance) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies System.Object
 namespace UnityEngine {
@@ -207,8 +211,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::TouchScreenKeyboard_BindingsMarshaller) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [NativeHeader("Runtime/Input/KeyboardOnScreen.h")]
 // [NativeConditional("ENABLE_ONSCREEN_KEYBOARD")]
@@ -409,8 +415,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TouchScreenKeyboard, ___m_Ptr) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::TouchScreenKeyboard) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

@@ -117,6 +117,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightWithIdManager_LightMapData, ___lightInstances) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightWithIdManager_LightMapData, ___color) == 0x18, "Offset mismatch!");
@@ -125,6 +126,7 @@ static_assert(offsetof(::GlobalNamespace::LightWithIdManager_LightMapData, ___ha
 
 static_assert(sizeof(::GlobalNamespace::LightWithIdManager_LightMapData) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -176,8 +178,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::LightWithIdManager___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [ExecuteAlways]
 // Dependencies LightGroup, LightWithIdManager::LightMapData, UnityEngine.MonoBehaviour
@@ -319,6 +323,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightWithIdManager, ___didChangeSomeColorsThisFrameEvent) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightWithIdManager, ____lightGroups) == 0x28, "Offset mismatch!");
@@ -331,4 +336,5 @@ static_assert(offsetof(::GlobalNamespace::LightWithIdManager, ____didChangeSomeC
 
 static_assert(sizeof(::GlobalNamespace::LightWithIdManager) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

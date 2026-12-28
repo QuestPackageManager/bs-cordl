@@ -851,6 +851,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Serialization::JsonProperty, ____required) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Serialization::JsonProperty, ____hasExplicitDefaultValue) == 0x18, "Offset mismatch!");
@@ -917,4 +918,5 @@ static_assert(offsetof(::Newtonsoft::Json::Serialization::JsonProperty, ____Item
 
 static_assert(sizeof(::Newtonsoft::Json::Serialization::JsonProperty) == 0xf0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Serialization

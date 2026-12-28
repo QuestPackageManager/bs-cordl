@@ -116,6 +116,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::RegularExpressions::Group, ____caps) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::RegularExpressions::Group, ____capcount) == 0x28, "Offset mismatch!");
@@ -126,4 +127,5 @@ static_assert(offsetof(::System::Text::RegularExpressions::Group, ____Name_k__Ba
 
 static_assert(sizeof(::System::Text::RegularExpressions::Group) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text::RegularExpressions

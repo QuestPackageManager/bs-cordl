@@ -101,6 +101,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Painter2D_Painter2DJobData, node) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Painter2D_Painter2DJobData, snapshotIndex) == 0x8, "Offset mismatch!");
@@ -111,6 +112,7 @@ static_assert(offsetof(::UnityEngine::UIElements::Painter2D_Painter2DJobData, te
 
 static_assert(sizeof(::UnityEngine::UIElements::Painter2D_Painter2DJobData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.IntPtr, Unity.Collections.NativeSlice`1<T>, UnityEngine.UIElements.Painter2D::Painter2DJobData, UnityEngine.UIElements.TempMeshAllocator
 namespace UnityEngine::UIElements {
@@ -159,6 +161,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Painter2D_Painter2DJob, painterHandle) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Painter2D_Painter2DJob, allocator) == 0x8, "Offset mismatch!");
@@ -167,6 +170,7 @@ static_assert(offsetof(::UnityEngine::UIElements::Painter2D_Painter2DJob, jobPar
 
 static_assert(sizeof(::UnityEngine::UIElements::Painter2D_Painter2DJob) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object, Unity.Collections.MemoryLabel, Unity.Collections.NativeArray`1<T>, Unity.Profiling.ProfilerMarker, UnityEngine.UIElements.FillGradient,
 // UnityEngine.UIElements.Painter2D::Painter2DJobData, UnityEngine.UIElements.SafeHandleAccess
@@ -419,6 +423,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Painter2D, ___m_Ctx) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Painter2D, ___m_DetachedAllocator) == 0x18, "Offset mismatch!");
@@ -445,4 +450,5 @@ static_assert(offsetof(::UnityEngine::UIElements::Painter2D, ___m_OnMeshGenerati
 
 static_assert(sizeof(::UnityEngine::UIElements::Painter2D) == 0xd8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

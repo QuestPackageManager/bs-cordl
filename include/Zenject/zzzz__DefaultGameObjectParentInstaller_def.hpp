@@ -95,10 +95,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::DefaultGameObjectParentInstaller_DefaultParentObjectDestroyer, ____gameObject) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::DefaultGameObjectParentInstaller_DefaultParentObjectDestroyer) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // Dependencies Zenject.Installer`2<TParam1, TDerived>
 namespace Zenject {
@@ -156,8 +158,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::DefaultGameObjectParentInstaller, ____name) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::DefaultGameObjectParentInstaller) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

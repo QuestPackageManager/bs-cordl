@@ -108,6 +108,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::FontAssetCreationSettings, sourceFontFileName) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::FontAssetCreationSettings, sourceFontFileGUID) == 0x8, "Offset mismatch!");
@@ -146,4 +147,5 @@ static_assert(offsetof(::TMPro::FontAssetCreationSettings, includeFontFeatures) 
 
 static_assert(sizeof(::TMPro::FontAssetCreationSettings) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

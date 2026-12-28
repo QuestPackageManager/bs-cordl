@@ -121,12 +121,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::Initialization::CacheInitialization_CacheInitOp, ___m_Callback) == 0x98, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::Initialization::CacheInitialization_CacheInitOp, ___m_UpdateRequired) == 0xa0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::Initialization::CacheInitialization_CacheInitOp) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets::Initialization
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -200,6 +202,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::Initialization::CacheInitialization___c__DisplayClass1_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::Initialization::CacheInitialization___c__DisplayClass1_0, ___id) == 0x18, "Offset mismatch!");
@@ -208,6 +211,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::Initialization::CacheIn
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::Initialization::CacheInitialization___c__DisplayClass1_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets::Initialization
 // Dependencies System.Object
 namespace UnityEngine::AddressableAssets::Initialization {
@@ -260,6 +264,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::AddressableAssets::Initialization::CacheInitialization) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets::Initialization

@@ -119,10 +119,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRMesh_MeshType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRMesh_MeshType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRMesh::MeshType, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -256,6 +258,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRMesh, ____dataProvider) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRMesh, ____meshType) == 0x28, "Offset mismatch!");
@@ -268,4 +271,5 @@ static_assert(offsetof(::GlobalNamespace::OVRMesh, ____IsInitialized_k__BackingF
 
 static_assert(sizeof(::GlobalNamespace::OVRMesh) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

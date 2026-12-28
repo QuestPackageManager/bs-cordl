@@ -119,12 +119,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::StencilCrossFadeRenderPass_PassData, ___depthTarget) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::StencilCrossFadeRenderPass_PassData, ___stencilDitherMaskSeedMaterials) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::StencilCrossFadeRenderPass_PassData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -181,8 +183,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::StencilCrossFadeRenderPass___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.Object, UnityEngine.Material
 namespace UnityEngine::Rendering::Universal {
@@ -292,6 +296,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::StencilCrossFadeRenderPass, ___m_StencilDitherMaskSeedMaterials) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::StencilCrossFadeRenderPass, ____StencilDitherPattern) == 0x18, "Offset mismatch!");
@@ -304,4 +309,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::StencilCrossFadeRend
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::StencilCrossFadeRenderPass) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

@@ -143,10 +143,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::KawaseBlurRendererSO_KernelSize, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::KawaseBlurRendererSO_KernelSize) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -202,10 +204,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::KawaseBlurRendererSO_WeightsType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::KawaseBlurRendererSO_WeightsType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies KawaseBlurRendererSO::KernelSize, System.Object
 namespace GlobalNamespace {
@@ -263,12 +267,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::KawaseBlurRendererSO_BloomKernel, ___kernelSize) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::KawaseBlurRendererSO_BloomKernel, ___sharedPartWithNext) == 0x14, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::KawaseBlurRendererSO_BloomKernel) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -340,10 +346,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::KawaseBlurRendererSO_Pass, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::KawaseBlurRendererSO_Pass) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies KawaseBlurRendererSO::BloomKernel, PersistentScriptableObject, UnityEngine.RenderTexture
 namespace GlobalNamespace {
@@ -608,6 +616,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::KawaseBlurRendererSO, ____kawaseBlurShader) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::KawaseBlurRendererSO, ____additiveShader) == 0x20, "Offset mismatch!");
@@ -630,4 +639,5 @@ static_assert(offsetof(::GlobalNamespace::KawaseBlurRendererSO, ____blurTextures
 
 static_assert(sizeof(::GlobalNamespace::KawaseBlurRendererSO) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

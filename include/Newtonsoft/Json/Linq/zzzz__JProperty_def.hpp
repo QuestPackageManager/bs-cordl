@@ -229,6 +229,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JPropertyList_JProperty__GetEnumerator_d__1, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JPropertyList_JProperty__GetEnumerator_d__1, _____2__current) == 0x18, "Offset mismatch!");
@@ -237,6 +238,7 @@ static_assert(offsetof(::Newtonsoft::Json::Linq::JPropertyList_JProperty__GetEnu
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JPropertyList_JProperty__GetEnumerator_d__1) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq
 // [Nullable(0)]
 // [DefaultMember("Item")]
@@ -360,10 +362,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JProperty_JPropertyList, ____token) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JProperty_JPropertyList) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -441,6 +445,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JProperty__LoadAsync_d__4, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JProperty__LoadAsync_d__4, __t__builder) == 0x8, "Offset mismatch!");
@@ -459,6 +464,7 @@ static_assert(offsetof(::Newtonsoft::Json::Linq::JProperty__LoadAsync_d__4, __u_
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JProperty__LoadAsync_d__4) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq
 // [CompilerGenerated]
 // Dependencies Newtonsoft.Json.JsonConverter, System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -533,6 +539,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JProperty__WriteToAsync_d__1, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JProperty__WriteToAsync_d__1, __t__builder) == 0x8, "Offset mismatch!");
@@ -551,6 +558,7 @@ static_assert(offsetof(::Newtonsoft::Json::Linq::JProperty__WriteToAsync_d__1, _
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JProperty__WriteToAsync_d__1) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -733,10 +741,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JProperty, ____content) == 0x58, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JProperty, ____name) == 0x60, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JProperty) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq

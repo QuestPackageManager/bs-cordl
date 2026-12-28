@@ -142,12 +142,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SliderIntensityEffect_InitData, ___sliderColorIntensity) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SliderIntensityEffect_InitData, ___hapticFeedback) == 0x14, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::SliderIntensityEffect_InitData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies EaseType, System.Object
 namespace GlobalNamespace {
@@ -241,6 +243,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SliderIntensityEffect_FadeElement, ___duration) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SliderIntensityEffect_FadeElement, ___startIntensity) == 0x14, "Offset mismatch!");
@@ -253,6 +256,7 @@ static_assert(offsetof(::GlobalNamespace::SliderIntensityEffect_FadeElement, ___
 
 static_assert(sizeof(::GlobalNamespace::SliderIntensityEffect_FadeElement) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.MulticastDelegate
 namespace GlobalNamespace {
@@ -295,8 +299,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::SliderIntensityEffect_IntensityCalculationDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -463,6 +469,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SliderIntensityEffect__ProcessEffectCoroutine_d__26, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SliderIntensityEffect__ProcessEffectCoroutine_d__26, _____2__current) == 0x18, "Offset mismatch!");
@@ -479,6 +486,7 @@ static_assert(offsetof(::GlobalNamespace::SliderIntensityEffect__ProcessEffectCo
 
 static_assert(sizeof(::GlobalNamespace::SliderIntensityEffect__ProcessEffectCoroutine_d__26) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/SliderIntensityEffect")]
 // Dependencies SliderIntensityEffect::FadeElement, UnityEngine.MonoBehaviour
@@ -746,6 +754,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SliderIntensityEffect, ____longSliderHeadIntensity) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SliderIntensityEffect, ____shortSliderHeadIntensity) == 0x24, "Offset mismatch!");
@@ -776,4 +785,5 @@ static_assert(offsetof(::GlobalNamespace::SliderIntensityEffect, ____fadeInEffec
 
 static_assert(sizeof(::GlobalNamespace::SliderIntensityEffect) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

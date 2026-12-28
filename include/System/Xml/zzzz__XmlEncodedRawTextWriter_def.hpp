@@ -627,6 +627,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlEncodedRawTextWriter, ___useAsync) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlEncodedRawTextWriter, ___bufBytes) == 0x30, "Offset mismatch!");
@@ -693,4 +694,5 @@ static_assert(offsetof(::System::Xml::XmlEncodedRawTextWriter, ___mergeCDataSect
 
 static_assert(sizeof(::System::Xml::XmlEncodedRawTextWriter) == 0xc0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

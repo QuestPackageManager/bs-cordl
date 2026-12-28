@@ -95,10 +95,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::DotnetExtension::CommandLine::CommandLineParserResult___c__DisplayClass10_0, ___identifier) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::BGLib::DotnetExtension::CommandLine::CommandLineParserResult___c__DisplayClass10_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::DotnetExtension::CommandLine
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -163,12 +165,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::DotnetExtension::CommandLine::CommandLineParserResult___c__DisplayClass7_0, ___identifier) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::DotnetExtension::CommandLine::CommandLineParserResult___c__DisplayClass7_0, _____9__0) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::BGLib::DotnetExtension::CommandLine::CommandLineParserResult___c__DisplayClass7_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::DotnetExtension::CommandLine
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -240,6 +244,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::DotnetExtension::CommandLine::CommandLineParserResult, applicationPath) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::DotnetExtension::CommandLine::CommandLineParserResult, _parsed) == 0x8, "Offset mismatch!");
@@ -248,4 +253,5 @@ static_assert(offsetof(::BGLib::DotnetExtension::CommandLine::CommandLineParserR
 
 static_assert(sizeof(::BGLib::DotnetExtension::CommandLine::CommandLineParserResult) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::DotnetExtension::CommandLine

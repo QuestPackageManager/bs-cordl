@@ -124,6 +124,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::Hook, ____instanceHandle) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::Hook, ____attribute) == 0x28, "Offset mismatch!");
@@ -134,4 +135,5 @@ static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::Hook, ____instanc
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Manager::Hook) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::Manager

@@ -411,10 +411,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Burst::Intrinsics::Avx_X86_CMP, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Burst::Intrinsics::Avx_X86_CMP) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // Dependencies System.Object
 namespace Unity::Burst::Intrinsics {
@@ -1238,8 +1240,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::Intrinsics::X86_Avx) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // Dependencies System.IComparable`1<T>, System.Object
 namespace Unity::Burst::Intrinsics {
@@ -2079,8 +2083,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::Intrinsics::X86_Avx2) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // Dependencies System.Object
 namespace Unity::Burst::Intrinsics {
@@ -2168,8 +2174,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::Intrinsics::X86_Bmi1) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // Dependencies System.Object
 namespace Unity::Burst::Intrinsics {
@@ -2233,8 +2241,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::Intrinsics::X86_Bmi2) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // [Flags]
 // Dependencies
@@ -2363,10 +2373,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Burst::Intrinsics::X86_MXCSRBits, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Burst::Intrinsics::X86_MXCSRBits) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // [Flags]
 // Dependencies
@@ -2483,10 +2495,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Burst::Intrinsics::X86_RoundingMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Burst::Intrinsics::X86_RoundingMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // Dependencies Unity.Burst.Intrinsics.X86::MXCSRBits
 namespace Unity::Burst::Intrinsics {
@@ -2526,10 +2540,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Burst::Intrinsics::X86_RoundingScope, OldBits) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Burst::Intrinsics::X86_RoundingScope) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // Dependencies System.Object
 namespace Unity::Burst::Intrinsics {
@@ -2599,8 +2615,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::Intrinsics::X86_F16C) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // Dependencies
 namespace Unity::Burst::Intrinsics {
@@ -2677,8 +2695,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::Intrinsics::Fma_X86_Union) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // Dependencies System.Object
 namespace Unity::Burst::Intrinsics {
@@ -2848,8 +2868,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::Intrinsics::X86_Fma) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // Dependencies System.Object
 namespace Unity::Burst::Intrinsics {
@@ -2889,8 +2911,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::Intrinsics::X86_Popcnt) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // Dependencies System.Object
 namespace Unity::Burst::Intrinsics {
@@ -3302,8 +3326,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::Intrinsics::X86_Sse) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // Dependencies System.Object
 namespace Unity::Burst::Intrinsics {
@@ -4122,8 +4148,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::Intrinsics::X86_Sse2) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // Dependencies System.Object
 namespace Unity::Burst::Intrinsics {
@@ -4191,8 +4219,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::Intrinsics::X86_Sse3) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // Dependencies System.Object
 namespace Unity::Burst::Intrinsics {
@@ -4490,8 +4520,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::Intrinsics::X86_Sse4_1) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // [Flags]
 // Dependencies
@@ -4600,10 +4632,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Burst::Intrinsics::Sse4_2_X86_SIDD, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Burst::Intrinsics::Sse4_2_X86_SIDD) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // [CompilerGenerated]
 // [UnsafeValueType]
@@ -4638,10 +4672,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Burst::Intrinsics::StrBoolArray_Sse4_2_X86__Bits_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Burst::Intrinsics::StrBoolArray_Sse4_2_X86__Bits_e__FixedBuffer) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // Dependencies Unity.Burst.Intrinsics.X86::Sse4_2::StrBoolArray::<Bits>e__FixedBuffer
 namespace Unity::Burst::Intrinsics {
@@ -4678,10 +4714,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Burst::Intrinsics::Sse4_2_X86_StrBoolArray, Bits) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Burst::Intrinsics::Sse4_2_X86_StrBoolArray) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // Dependencies System.IComparable`1<T>, System.IEquatable`1<T>, System.Object
 namespace Unity::Burst::Intrinsics {
@@ -4849,8 +4887,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::Intrinsics::X86_Sse4_2) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // Dependencies System.Object
 namespace Unity::Burst::Intrinsics {
@@ -4946,8 +4986,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::Intrinsics::X86_Ssse3) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -4992,8 +5034,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::Intrinsics::X86_DoSetCSRTrampoline_00000129$PostfixBurstDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // Dependencies System.IntPtr, System.Object
 namespace Unity::Burst::Intrinsics {
@@ -5039,8 +5083,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::Intrinsics::X86_DoSetCSRTrampoline_00000129$BurstDirectCall) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -5085,8 +5131,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::Intrinsics::X86_DoGetCSRTrampoline_0000012A$PostfixBurstDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // Dependencies System.IntPtr, System.Object
 namespace Unity::Burst::Intrinsics {
@@ -5132,8 +5180,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::Intrinsics::X86_DoGetCSRTrampoline_0000012A$BurstDirectCall) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics
 // [BurstCompile]
 // Dependencies System.Object
@@ -5265,6 +5315,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::Intrinsics::X86) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst::Intrinsics

@@ -154,6 +154,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Experimental::GlobalIllumination::LightDataGI, entityId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Experimental::GlobalIllumination::LightDataGI, cookieTextureEntityId) == 0x4, "Offset mismatch!");
@@ -188,4 +189,5 @@ static_assert(offsetof(::UnityEngine::Experimental::GlobalIllumination::LightDat
 
 static_assert(sizeof(::UnityEngine::Experimental::GlobalIllumination::LightDataGI) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Experimental::GlobalIllumination

@@ -273,6 +273,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Bson::BsonWriter, ____writer) == 0x60, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Bson::BsonWriter, ____root) == 0x68, "Offset mismatch!");
@@ -283,4 +284,5 @@ static_assert(offsetof(::Newtonsoft::Json::Bson::BsonWriter, ____propertyName) =
 
 static_assert(sizeof(::Newtonsoft::Json::Bson::BsonWriter) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Bson

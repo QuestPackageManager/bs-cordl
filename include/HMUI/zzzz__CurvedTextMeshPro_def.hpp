@@ -71,10 +71,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::CurvedTextMeshPro_CurvedMeshInfo, uvs3) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::CurvedTextMeshPro_CurvedMeshInfo) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [DisallowMultipleComponent]
 // [ExecuteAlways]
@@ -203,6 +205,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::CurvedTextMeshPro, ____useScriptableObjectColors) == 0x7c8, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::CurvedTextMeshPro, ____colorSo) == 0x7d0, "Offset mismatch!");
@@ -213,4 +216,5 @@ static_assert(offsetof(::HMUI::CurvedTextMeshPro, ____curvedCanvasSettingsHelper
 
 static_assert(sizeof(::HMUI::CurvedTextMeshPro) == 0x7e8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

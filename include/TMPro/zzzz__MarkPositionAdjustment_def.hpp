@@ -64,10 +64,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::MarkPositionAdjustment, m_XPositionAdjustment) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::MarkPositionAdjustment, m_YPositionAdjustment) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::TMPro::MarkPositionAdjustment) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

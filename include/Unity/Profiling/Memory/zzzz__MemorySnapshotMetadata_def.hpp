@@ -91,10 +91,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Profiling::Memory::MemorySnapshotMetadata, ____Description_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Profiling::Memory::MemorySnapshotMetadata, ____Data_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Profiling::Memory::MemorySnapshotMetadata) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Profiling::Memory

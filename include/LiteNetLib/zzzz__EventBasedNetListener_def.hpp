@@ -161,8 +161,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::LiteNetLib::EventBasedNetListener_OnPeerConnected) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib
 // Dependencies System.MulticastDelegate
 namespace LiteNetLib {
@@ -205,8 +207,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::LiteNetLib::EventBasedNetListener_OnPeerDisconnected) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib
 // Dependencies System.MulticastDelegate
 namespace LiteNetLib {
@@ -249,8 +253,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::LiteNetLib::EventBasedNetListener_OnNetworkError) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib
 // Dependencies System.MulticastDelegate
 namespace LiteNetLib {
@@ -294,8 +300,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::LiteNetLib::EventBasedNetListener_OnNetworkReceive) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib
 // Dependencies System.MulticastDelegate
 namespace LiteNetLib {
@@ -339,8 +347,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::LiteNetLib::EventBasedNetListener_OnNetworkReceiveUnconnected) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib
 // Dependencies System.MulticastDelegate
 namespace LiteNetLib {
@@ -383,8 +393,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::LiteNetLib::EventBasedNetListener_OnNetworkLatencyUpdate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib
 // Dependencies System.MulticastDelegate
 namespace LiteNetLib {
@@ -427,8 +439,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::LiteNetLib::EventBasedNetListener_OnConnectionRequest) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib
 // Dependencies System.MulticastDelegate
 namespace LiteNetLib {
@@ -471,8 +485,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::LiteNetLib::EventBasedNetListener_OnDeliveryEvent) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib
 // Dependencies System.Object
 namespace LiteNetLib {
@@ -755,6 +771,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::LiteNetLib::EventBasedNetListener, ___PeerConnectedEvent) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::LiteNetLib::EventBasedNetListener, ___PeerDisconnectedEvent) == 0x18, "Offset mismatch!");
@@ -773,4 +790,5 @@ static_assert(offsetof(::LiteNetLib::EventBasedNetListener, ___DeliveryEvent) ==
 
 static_assert(sizeof(::LiteNetLib::EventBasedNetListener) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LiteNetLib

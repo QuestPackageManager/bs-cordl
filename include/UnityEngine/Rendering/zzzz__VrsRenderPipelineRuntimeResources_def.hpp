@@ -174,6 +174,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources, ___m_TextureComputeShader) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources, ___m_VisualizationShader) == 0x18, "Offset mismatch!");
@@ -184,4 +185,5 @@ static_assert(offsetof(::UnityEngine::Rendering::VrsRenderPipelineRuntimeResourc
 
 static_assert(sizeof(::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

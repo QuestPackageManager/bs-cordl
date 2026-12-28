@@ -57,8 +57,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Hierarchy::HierarchyCommandList_BindingsMarshaller) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Hierarchy
 // [NativeHeader("Modules/HierarchyCore/Public/HierarchyCommandList.h")]
 // [NativeHeader("Modules/HierarchyCore/HierarchyCommandListBindings.h")]
@@ -147,10 +149,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Hierarchy::HierarchyCommandList, ___m_Ptr) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Hierarchy::HierarchyCommandList, ___m_IsOwner) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Hierarchy::HierarchyCommandList) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Hierarchy

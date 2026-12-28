@@ -57,12 +57,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SwitchGameObjectArrayEffectTarget_GameObjectActivation, threshold) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SwitchGameObjectArrayEffectTarget_GameObjectActivation, gameObject) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::SwitchGameObjectArrayEffectTarget_GameObjectActivation) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies FloatFxGroupEffectTarget, SwitchGameObjectArrayEffectTarget::GameObjectActivation
 namespace GlobalNamespace {
@@ -120,8 +122,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SwitchGameObjectArrayEffectTarget, ___gameObjects) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::SwitchGameObjectArrayEffectTarget) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -71,8 +71,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::Experimental::PointerMoveLinkTagEvent___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Experimental
 // [EventCategory((UnityEngine.UIElements.EventCategory)2)]
 // Dependencies UnityEngine.UIElements.PointerEventBase`1<T>
@@ -161,10 +163,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Experimental::PointerMoveLinkTagEvent, ____linkID_k__BackingField) == 0x118, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Experimental::PointerMoveLinkTagEvent, ____linkText_k__BackingField) == 0x120, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::Experimental::PointerMoveLinkTagEvent) == 0x128, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Experimental

@@ -137,6 +137,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::RegularExpressions::Regex_CachedCodeEntryKey, _options) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::RegularExpressions::Regex_CachedCodeEntryKey, _cultureKey) == 0x8, "Offset mismatch!");
@@ -145,6 +146,7 @@ static_assert(offsetof(::System::Text::RegularExpressions::Regex_CachedCodeEntry
 
 static_assert(sizeof(::System::Text::RegularExpressions::Regex_CachedCodeEntryKey) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text::RegularExpressions
 // Dependencies System.Object, System.Text.RegularExpressions.Regex::CachedCodeEntryKey
 namespace System::Text::RegularExpressions {
@@ -304,6 +306,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::RegularExpressions::Regex_CachedCodeEntry, ___Next) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::RegularExpressions::Regex_CachedCodeEntry, ___Previous) == 0x18, "Offset mismatch!");
@@ -326,6 +329,7 @@ static_assert(offsetof(::System::Text::RegularExpressions::Regex_CachedCodeEntry
 
 static_assert(sizeof(::System::Text::RegularExpressions::Regex_CachedCodeEntry) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text::RegularExpressions
 // Dependencies System.Object, System.Text.RegularExpressions.RegexOptions, System.TimeSpan
 namespace System::Text::RegularExpressions {
@@ -708,6 +712,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::RegularExpressions::Regex, ___internalMatchTimeout) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::RegularExpressions::Regex, ___pattern) == 0x18, "Offset mismatch!");
@@ -734,4 +739,5 @@ static_assert(offsetof(::System::Text::RegularExpressions::Regex, ____refsInitia
 
 static_assert(sizeof(::System::Text::RegularExpressions::Regex) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text::RegularExpressions

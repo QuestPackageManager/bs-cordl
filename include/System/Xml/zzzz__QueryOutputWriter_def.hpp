@@ -304,6 +304,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::QueryOutputWriter, ___wrapped) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::QueryOutputWriter, ___inCDataSection) == 0x30, "Offset mismatch!");
@@ -330,4 +331,5 @@ static_assert(offsetof(::System::Xml::QueryOutputWriter, ___depth) == 0x68, "Off
 
 static_assert(sizeof(::System::Xml::QueryOutputWriter) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

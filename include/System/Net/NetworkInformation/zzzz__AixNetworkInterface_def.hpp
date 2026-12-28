@@ -84,10 +84,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::NetworkInformation::AixNetworkInterface, ____ifa_flags) == 0x34, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::NetworkInformation::AixNetworkInterface, ____ifru_mtu) == 0x38, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::NetworkInformation::AixNetworkInterface) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::NetworkInformation

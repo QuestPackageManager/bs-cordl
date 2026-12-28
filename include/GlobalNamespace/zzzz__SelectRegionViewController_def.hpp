@@ -91,8 +91,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::SelectRegionViewController___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies CompletableViewController`1<T>, Region, RegionToLocalizationKeyPair
 namespace GlobalNamespace {
@@ -182,6 +184,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SelectRegionViewController, ____continueButton) == 0x80, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SelectRegionViewController, ____regionSelectionDropdown) == 0x88, "Offset mismatch!");
@@ -190,4 +193,5 @@ static_assert(offsetof(::GlobalNamespace::SelectRegionViewController, ____region
 
 static_assert(sizeof(::GlobalNamespace::SelectRegionViewController) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

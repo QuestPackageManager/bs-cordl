@@ -168,6 +168,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlRegisteredNonCachedStream, ___stream) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlRegisteredNonCachedStream, ___downloadManager) == 0x30, "Offset mismatch!");
@@ -176,4 +177,5 @@ static_assert(offsetof(::System::Xml::XmlRegisteredNonCachedStream, ___host) == 
 
 static_assert(sizeof(::System::Xml::XmlRegisteredNonCachedStream) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

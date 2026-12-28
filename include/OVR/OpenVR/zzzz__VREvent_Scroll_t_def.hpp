@@ -47,6 +47,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVR::OpenVR::VREvent_Scroll_t, xdelta) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OVR::OpenVR::VREvent_Scroll_t, ydelta) == 0x4, "Offset mismatch!");
@@ -55,4 +56,5 @@ static_assert(offsetof(::OVR::OpenVR::VREvent_Scroll_t, repeatCount) == 0x8, "Of
 
 static_assert(sizeof(::OVR::OpenVR::VREvent_Scroll_t) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR

@@ -111,8 +111,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Threading::LinkedNCancellationTokenSource_CancellationTokenSource___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading
 // Dependencies System.Object, System.Threading.SparselyPopulatedArray`1<T>
 namespace System::Threading {
@@ -368,6 +370,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::CancellationTokenSource, ____kernelEvent) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Threading::CancellationTokenSource, ____registeredCallbacksLists) == 0x18, "Offset mismatch!");
@@ -384,4 +387,5 @@ static_assert(offsetof(::System::Threading::CancellationTokenSource, ____timer) 
 
 static_assert(sizeof(::System::Threading::CancellationTokenSource) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading

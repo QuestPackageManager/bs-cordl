@@ -101,12 +101,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneLoader_SceneInfo, scenes) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneLoader_SceneInfo, version) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneLoader_SceneInfo) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -220,6 +222,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneLoader__DelayCanvasPosUpdate_d__24, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneLoader__DelayCanvasPosUpdate_d__24, _____2__current) == 0x18, "Offset mismatch!");
@@ -228,6 +231,7 @@ static_assert(offsetof(::GlobalNamespace::OVRSceneLoader__DelayCanvasPosUpdate_d
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneLoader__DelayCanvasPosUpdate_d__24) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -341,6 +345,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneLoader__onCheckSceneCoroutine_d__25, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneLoader__onCheckSceneCoroutine_d__25, _____2__current) == 0x18, "Offset mismatch!");
@@ -349,6 +354,7 @@ static_assert(offsetof(::GlobalNamespace::OVRSceneLoader__onCheckSceneCoroutine_
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneLoader__onCheckSceneCoroutine_d__25) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Feature((Meta.XR.Util.Feature)7)]
 // Dependencies OVRSceneLoader::SceneInfo, UnityEngine.MonoBehaviour
@@ -587,6 +593,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneLoader, ___sceneCheckIntervalSeconds) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneLoader, ___logCloseTime) == 0x24, "Offset mismatch!");
@@ -615,4 +622,5 @@ static_assert(offsetof(::GlobalNamespace::OVRSceneLoader, ___currentSceneInfo) =
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneLoader) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

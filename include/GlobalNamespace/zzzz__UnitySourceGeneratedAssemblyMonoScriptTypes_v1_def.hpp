@@ -41,7 +41,7 @@ public:
                                                                           bool IsEditorOnly) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22241 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22690 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };
@@ -64,6 +64,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::UnitySourceGeneratedAssemblyMonoScriptTypes_v1_MonoScriptData, FilePathsData) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::UnitySourceGeneratedAssemblyMonoScriptTypes_v1_MonoScriptData, TypesData) == 0x8, "Offset mismatch!");
@@ -76,6 +77,7 @@ static_assert(offsetof(::GlobalNamespace::UnitySourceGeneratedAssemblyMonoScript
 
 static_assert(sizeof(::GlobalNamespace::UnitySourceGeneratedAssemblyMonoScriptTypes_v1_MonoScriptData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // [EditorBrowsable((System.ComponentModel.EditorBrowsableState)1)]
@@ -89,12 +91,12 @@ public:
   // Declarations
   using MonoScriptData = ::GlobalNamespace::UnitySourceGeneratedAssemblyMonoScriptTypes_v1_MonoScriptData;
 
-  /// @brief Method Get, addr 0x35a1998, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x34fa288, size 0xc0, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::UnitySourceGeneratedAssemblyMonoScriptTypes_v1_MonoScriptData Get();
 
   static inline ::GlobalNamespace::UnitySourceGeneratedAssemblyMonoScriptTypes_v1* New_ctor();
 
-  /// @brief Method .ctor, addr 0x35a1a58, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x34fa348, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -112,11 +114,13 @@ public:
   UnitySourceGeneratedAssemblyMonoScriptTypes_v1(UnitySourceGeneratedAssemblyMonoScriptTypes_v1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22242 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22691 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::UnitySourceGeneratedAssemblyMonoScriptTypes_v1) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -145,8 +145,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::TextCore::Text::FontFeatureTable___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::Text
 // Dependencies System.Object
 namespace UnityEngine::TextCore::Text {
@@ -338,6 +340,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::Text::FontFeatureTable, ___m_MultipleSubstitutionRecords) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::Text::FontFeatureTable, ___m_LigatureSubstitutionRecords) == 0x18, "Offset mismatch!");
@@ -358,4 +361,5 @@ static_assert(offsetof(::UnityEngine::TextCore::Text::FontFeatureTable, ___m_Mar
 
 static_assert(sizeof(::UnityEngine::TextCore::Text::FontFeatureTable) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::Text

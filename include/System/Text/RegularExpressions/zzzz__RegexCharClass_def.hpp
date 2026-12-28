@@ -98,6 +98,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::RegularExpressions::RegexCharClass_LowerCaseMapping, ChMin) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::RegularExpressions::RegexCharClass_LowerCaseMapping, ChMax) == 0x2, "Offset mismatch!");
@@ -108,6 +109,7 @@ static_assert(offsetof(::System::Text::RegularExpressions::RegexCharClass_LowerC
 
 static_assert(sizeof(::System::Text::RegularExpressions::RegexCharClass_LowerCaseMapping) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text::RegularExpressions
 // Dependencies System.Object
 namespace System::Text::RegularExpressions {
@@ -158,8 +160,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Text::RegularExpressions::RegexCharClass_SingleRangeComparer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text::RegularExpressions
 // [IsReadOnly]
 // Dependencies
@@ -195,12 +199,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::RegularExpressions::RegexCharClass_SingleRange, First) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::RegularExpressions::RegexCharClass_SingleRange, Last) == 0x2, "Offset mismatch!");
 
 static_assert(sizeof(::System::Text::RegularExpressions::RegexCharClass_SingleRange) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text::RegularExpressions
 // Dependencies System.Object, System.Text.RegularExpressions.RegexCharClass::LowerCaseMapping
 namespace System::Text::RegularExpressions {
@@ -519,6 +525,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Text::RegularExpressions::RegexCharClass, ____rangelist) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Text::RegularExpressions::RegexCharClass, ____categories) == 0x18, "Offset mismatch!");
@@ -531,4 +538,5 @@ static_assert(offsetof(::System::Text::RegularExpressions::RegexCharClass, ____s
 
 static_assert(sizeof(::System::Text::RegularExpressions::RegexCharClass) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Text::RegularExpressions

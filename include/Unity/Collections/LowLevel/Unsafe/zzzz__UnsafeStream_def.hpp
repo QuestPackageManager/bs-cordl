@@ -192,10 +192,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeStream, m_BlockData) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::LowLevel::Unsafe::UnsafeStream) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections::LowLevel::Unsafe
 // [BurstCompile]
 // Dependencies Unity.Collections.LowLevel.Unsafe.UnsafeStream
@@ -233,10 +235,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeStream_DisposeJob, Container) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::LowLevel::Unsafe::UnsafeStream_DisposeJob) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections::LowLevel::Unsafe
 // [BurstCompile]
 // Dependencies Unity.Collections.LowLevel.Unsafe.UnsafeStream
@@ -280,12 +284,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeStream_ConstructJobList, Container) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeStream_ConstructJobList, List) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::LowLevel::Unsafe::UnsafeStream_ConstructJobList) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections::LowLevel::Unsafe
 // [BurstCompile]
 // Dependencies Unity.Collections.LowLevel.Unsafe.UnsafeStream, Unity.Collections.NativeArray`1<T>
@@ -328,12 +334,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeStream_ConstructJob, Container) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeStream_ConstructJob, Length) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::LowLevel::Unsafe::UnsafeStream_ConstructJob) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections::LowLevel::Unsafe
 // [GenerateTestsForBurstCompatibility]
 // Dependencies Unity.Collections.AllocatorManager::Block
@@ -432,6 +440,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeStream_Writer, m_BlockData) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeStream_Writer, m_CurrentBlock) == 0x20, "Offset mismatch!");
@@ -454,6 +463,7 @@ static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeStream_Writ
 
 static_assert(sizeof(::Unity::Collections::LowLevel::Unsafe::UnsafeStream_Writer) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections::LowLevel::Unsafe
 // [GenerateTestsForBurstCompatibility]
 // Dependencies Unity.Collections.AllocatorManager::Block
@@ -542,6 +552,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeStream_Reader, m_BlockData) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeStream_Reader, m_CurrentBlock) == 0x20, "Offset mismatch!");
@@ -556,4 +567,5 @@ static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeStream_Read
 
 static_assert(sizeof(::Unity::Collections::LowLevel::Unsafe::UnsafeStream_Reader) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections::LowLevel::Unsafe

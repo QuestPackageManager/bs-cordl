@@ -141,8 +141,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::DateTimeParse_MatchNumberDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies
 namespace System {
@@ -270,10 +272,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::DateTimeParse_DTT, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::DateTimeParse_DTT) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies
 namespace System {
@@ -329,10 +333,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::DateTimeParse_TM, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::DateTimeParse_TM) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies
 namespace System {
@@ -532,10 +538,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::DateTimeParse_DS, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::DateTimeParse_DS) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -587,8 +595,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::DateTimeParse___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies System.DateTimeParse::DS, System.Object
 namespace System {
@@ -906,6 +916,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::DateTimeParse) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

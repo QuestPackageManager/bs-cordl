@@ -75,6 +75,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::BuddyAllocator_Header, branchingOrder) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::BuddyAllocator_Header, levelCount) == 0x4, "Offset mismatch!");
@@ -85,6 +86,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::BuddyAllocator_Heade
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::BuddyAllocator_Header) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // Dependencies System.ValueTuple`2<T1, T2>, Unity.Collections.Allocator
 namespace UnityEngine::Rendering::Universal {
@@ -213,6 +215,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::BuddyAllocator, m_Data) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::BuddyAllocator, m_ActiveFreeMaskCounts) == 0x8, "Offset mismatch!");
@@ -225,4 +228,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::BuddyAllocator, m_Al
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::BuddyAllocator) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

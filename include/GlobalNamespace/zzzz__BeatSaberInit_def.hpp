@@ -102,6 +102,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatSaberInit__TransitionToNextSceneAsync_d__14, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatSaberInit__TransitionToNextSceneAsync_d__14, __t__builder) == 0x8, "Offset mismatch!");
@@ -112,6 +113,7 @@ static_assert(offsetof(::GlobalNamespace::BeatSaberInit__TransitionToNextSceneAs
 
 static_assert(sizeof(::GlobalNamespace::BeatSaberInit__TransitionToNextSceneAsync_d__14) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies AppInit, BGLib.DotnetExtension.CommandLine.CommandLineParserResult
 namespace GlobalNamespace {
@@ -260,6 +262,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatSaberInit, ____mainSystemInit) == 0x40, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatSaberInit, ____questSettingsApplicator) == 0x48, "Offset mismatch!");
@@ -274,4 +277,5 @@ static_assert(offsetof(::GlobalNamespace::BeatSaberInit, ___commandLineArguments
 
 static_assert(sizeof(::GlobalNamespace::BeatSaberInit) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

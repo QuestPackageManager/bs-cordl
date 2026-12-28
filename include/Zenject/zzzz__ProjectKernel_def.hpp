@@ -114,12 +114,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::ProjectKernel___c__DisplayClass4_0, ___sceneOrder) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::ProjectKernel___c__DisplayClass4_0, _____9__0) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::ProjectKernel___c__DisplayClass4_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // Dependencies Zenject.MonoKernel
 namespace Zenject {
@@ -200,10 +202,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::ProjectKernel, ____settings) == 0x40, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::ProjectKernel, ____contextRegistry) == 0x48, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::ProjectKernel) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

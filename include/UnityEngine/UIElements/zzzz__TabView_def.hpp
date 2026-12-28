@@ -127,8 +127,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::TabView_UxmlFactory) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", false)]
 // Dependencies UnityEngine.UIElements.VisualElement::UxmlTraits
@@ -178,10 +180,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TabView_UxmlTraits, ___m_Reorderable) == 0x88, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::TabView_UxmlTraits) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object
 namespace UnityEngine::UIElements {
@@ -271,6 +275,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TabView_ViewState, ___m_HasPersistedData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TabView_ViewState, ___m_TabOrder) == 0x18, "Offset mismatch!");
@@ -279,6 +284,7 @@ static_assert(offsetof(::UnityEngine::UIElements::TabView_ViewState, ___m_Active
 
 static_assert(sizeof(::UnityEngine::UIElements::TabView_ViewState) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.VisualElement
 namespace UnityEngine::UIElements {
@@ -318,8 +324,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::TabView_TabViewContentContainer) == 0x2c8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -369,10 +377,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TabView___c__DisplayClass82_0, ___key) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::TabView___c__DisplayClass82_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [UxmlElement(null, new[] { typeof(UnityEngine.UIElements.Tab) })]
 // Dependencies UnityEngine.UIElements.BindingId, UnityEngine.UIElements.VisualElement
@@ -800,6 +810,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TabView, ____contentViewport_k__BackingField) == 0x2c8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TabView, ___m_HeaderContainer) == 0x2d0, "Offset mismatch!");
@@ -832,4 +843,5 @@ static_assert(offsetof(::UnityEngine::UIElements::TabView, ___m_Reorderable) == 
 
 static_assert(sizeof(::UnityEngine::UIElements::TabView) == 0x338, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

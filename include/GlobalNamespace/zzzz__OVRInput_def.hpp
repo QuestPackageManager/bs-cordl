@@ -532,10 +532,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_Button, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_Button) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Flags]
 // Dependencies
@@ -700,10 +702,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_RawButton, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_RawButton) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Flags]
 // Dependencies
@@ -804,10 +808,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_Touch, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_Touch) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Flags]
 // Dependencies
@@ -908,10 +914,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_RawTouch, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_RawTouch) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Flags]
 // Dependencies
@@ -980,10 +988,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_NearTouch, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_NearTouch) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Flags]
 // Dependencies
@@ -1052,10 +1062,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_RawNearTouch, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_RawNearTouch) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Flags]
 // Dependencies
@@ -1164,10 +1176,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_Axis1D, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_Axis1D) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Flags]
 // Dependencies
@@ -1276,10 +1290,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_RawAxis1D, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_RawAxis1D) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Flags]
 // Dependencies
@@ -1348,10 +1364,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_Axis2D, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_Axis2D) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Flags]
 // Dependencies
@@ -1420,10 +1438,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_RawAxis2D, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_RawAxis2D) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Flags]
 // Dependencies
@@ -1484,10 +1504,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_OpenVRButton, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_OpenVRButton) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Flags]
 // Dependencies
@@ -1576,10 +1598,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_Controller, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_Controller) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -1635,10 +1659,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_Handedness, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_Handedness) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -1698,10 +1724,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_HapticsLocation, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_HapticsLocation) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -1761,10 +1789,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_InteractionProfile, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_InteractionProfile) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -1820,10 +1850,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_Hand, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_Hand) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -1887,10 +1919,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_InputDeviceShowState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_InputDeviceShowState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -1946,10 +1980,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_ControllerInHandState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_ControllerInHandState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -1984,6 +2020,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_HapticsAmplitudeEnvelopeVibration, SamplesCount) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRInput_HapticsAmplitudeEnvelopeVibration, Samples) == 0x8, "Offset mismatch!");
@@ -1992,6 +2029,7 @@ static_assert(offsetof(::GlobalNamespace::OVRInput_HapticsAmplitudeEnvelopeVibra
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_HapticsAmplitudeEnvelopeVibration) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -2030,6 +2068,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_HapticsPcmVibration, SamplesCount) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRInput_HapticsPcmVibration, Samples) == 0x8, "Offset mismatch!");
@@ -2040,6 +2079,7 @@ static_assert(offsetof(::GlobalNamespace::OVRInput_HapticsPcmVibration, Append) 
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_HapticsPcmVibration) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Flags]
 // Dependencies
@@ -2100,10 +2140,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_OpenVRController, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_OpenVRController) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVR.OpenVR.VRControllerState_t, OVRInput::OpenVRController, UnityEngine.Quaternion, UnityEngine.Vector3
 namespace GlobalNamespace {
@@ -2147,6 +2189,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_OpenVRControllerDetails, state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRInput_OpenVRControllerDetails, controllerType) == 0x40, "Offset mismatch!");
@@ -2159,6 +2202,7 @@ static_assert(offsetof(::GlobalNamespace::OVRInput_OpenVRControllerDetails, loca
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_OpenVRControllerDetails) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object, UnityEngine.XR.XRNode
 namespace GlobalNamespace {
@@ -2252,6 +2296,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_HapticInfo, ___playingHaptics) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRInput_HapticInfo, ___hapticsDurationPlayed) == 0x14, "Offset mismatch!");
@@ -2264,6 +2309,7 @@ static_assert(offsetof(::GlobalNamespace::OVRInput_HapticInfo, ___node) == 0x20,
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_HapticInfo) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRInput::RawButton, System.Object
 namespace GlobalNamespace {
@@ -2696,6 +2742,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRControllerBase_OVRInput_VirtualButtonMap, ___None) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRControllerBase_OVRInput_VirtualButtonMap, ___One) == 0x14, "Offset mismatch!");
@@ -2764,6 +2811,7 @@ static_assert(offsetof(::GlobalNamespace::OVRControllerBase_OVRInput_VirtualButt
 
 static_assert(sizeof(::GlobalNamespace::OVRControllerBase_OVRInput_VirtualButtonMap) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRInput::RawTouch, System.Object
 namespace GlobalNamespace {
@@ -2956,6 +3004,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRControllerBase_OVRInput_VirtualTouchMap, ___None) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRControllerBase_OVRInput_VirtualTouchMap, ___One) == 0x14, "Offset mismatch!");
@@ -2984,6 +3033,7 @@ static_assert(offsetof(::GlobalNamespace::OVRControllerBase_OVRInput_VirtualTouc
 
 static_assert(sizeof(::GlobalNamespace::OVRControllerBase_OVRInput_VirtualTouchMap) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRInput::RawNearTouch, System.Object
 namespace GlobalNamespace {
@@ -3080,6 +3130,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRControllerBase_OVRInput_VirtualNearTouchMap, ___None) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRControllerBase_OVRInput_VirtualNearTouchMap, ___PrimaryIndexTrigger) == 0x14, "Offset mismatch!");
@@ -3092,6 +3143,7 @@ static_assert(offsetof(::GlobalNamespace::OVRControllerBase_OVRInput_VirtualNear
 
 static_assert(sizeof(::GlobalNamespace::OVRControllerBase_OVRInput_VirtualNearTouchMap) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRInput::RawAxis1D, System.Object
 namespace GlobalNamespace {
@@ -3308,6 +3360,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRControllerBase_OVRInput_VirtualAxis1DMap, ___None) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRControllerBase_OVRInput_VirtualAxis1DMap, ___PrimaryIndexTrigger) == 0x14, "Offset mismatch!");
@@ -3340,6 +3393,7 @@ static_assert(offsetof(::GlobalNamespace::OVRControllerBase_OVRInput_VirtualAxis
 
 static_assert(sizeof(::GlobalNamespace::OVRControllerBase_OVRInput_VirtualAxis1DMap) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRInput::RawAxis2D, System.Object
 namespace GlobalNamespace {
@@ -3436,6 +3490,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRControllerBase_OVRInput_VirtualAxis2DMap, ___None) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRControllerBase_OVRInput_VirtualAxis2DMap, ___PrimaryThumbstick) == 0x14, "Offset mismatch!");
@@ -3448,6 +3503,7 @@ static_assert(offsetof(::GlobalNamespace::OVRControllerBase_OVRInput_VirtualAxis
 
 static_assert(sizeof(::GlobalNamespace::OVRControllerBase_OVRInput_VirtualAxis2DMap) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRInput::Controller, OVRPlugin::ControllerState6, System.Object
 namespace GlobalNamespace {
@@ -3666,6 +3722,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRInput_OVRControllerBase, ___controllerType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRInput_OVRControllerBase, ___buttonMap) == 0x18, "Offset mismatch!");
@@ -3688,6 +3745,7 @@ static_assert(offsetof(::GlobalNamespace::OVRInput_OVRControllerBase, ___Haptics
 
 static_assert(sizeof(::GlobalNamespace::OVRInput_OVRControllerBase) == 0x128, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRInput::OVRControllerBase
 namespace GlobalNamespace {
@@ -3740,8 +3798,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRInput_OVRControllerTouch) == 0x128, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRInput::OVRControllerBase
 namespace GlobalNamespace {
@@ -3794,8 +3854,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRInput_OVRControllerLTouch) == 0x128, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRInput::OVRControllerBase
 namespace GlobalNamespace {
@@ -3848,8 +3910,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRInput_OVRControllerRTouch) == 0x128, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRInput::OVRControllerBase
 namespace GlobalNamespace {
@@ -3902,8 +3966,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRInput_OVRControllerHands) == 0x128, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRInput::OVRControllerBase
 namespace GlobalNamespace {
@@ -3956,8 +4022,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRInput_OVRControllerLHand) == 0x128, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRInput::OVRControllerBase
 namespace GlobalNamespace {
@@ -4010,8 +4078,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRInput_OVRControllerRHand) == 0x128, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRInput::OVRControllerBase
 namespace GlobalNamespace {
@@ -4060,8 +4130,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRInput_OVRControllerRemote) == 0x128, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRInput::OVRControllerBase
 namespace GlobalNamespace {
@@ -4110,8 +4182,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRInput_OVRControllerGamepadPC) == 0x128, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRInput::OVRControllerBase
 namespace GlobalNamespace {
@@ -4160,8 +4234,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRInput_OVRControllerGamepadAndroid) == 0x128, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [HelpURL("https://developer.oculus.com/documentation/unity/unity-ovrinput/")]
 // Dependencies OVRInput::Controller, OVRInput::HapticInfo, OVRInput::OpenVRControllerDetails, OVRPlugin::Step, System.Object
@@ -4620,6 +4696,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRInput) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

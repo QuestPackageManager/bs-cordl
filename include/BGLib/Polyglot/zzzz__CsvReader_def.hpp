@@ -80,10 +80,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::Polyglot::CsvReader_ParsingMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BGLib::Polyglot::CsvReader_ParsingMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::Polyglot
 // Dependencies System.Object
 namespace BGLib::Polyglot {
@@ -123,6 +125,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BGLib::Polyglot::CsvReader) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::Polyglot

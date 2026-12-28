@@ -114,8 +114,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Runtime::Diagnostics::EtwDiagnosticTrace_StringBuilderPool) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Diagnostics
 // Dependencies System.Guid, System.Runtime.Diagnostics.DiagnosticTraceBase, System.Runtime.Diagnostics.EventDescriptor
 namespace System::Runtime::Diagnostics {
@@ -320,10 +322,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Diagnostics::EtwDiagnosticTrace, ___etwProvider) == 0x40, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Diagnostics::EtwDiagnosticTrace, ___etwProviderId) == 0x48, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::Diagnostics::EtwDiagnosticTrace) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Diagnostics

@@ -186,8 +186,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ProBuilder::SelectionPickerRenderer_SelectionPickerRendererHDRP) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder
 // Dependencies System.Object
 namespace UnityEngine::ProBuilder {
@@ -230,8 +232,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ProBuilder::SelectionPickerRenderer_SelectionPickerRendererStandard) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder
 // Dependencies System.Object
 namespace UnityEngine::ProBuilder {
@@ -284,8 +288,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ProBuilder::SelectionPickerRenderer_SelectionPickerRendererURP) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -337,8 +343,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ProBuilder::SelectionPickerRenderer___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.ProBuilder.SharedVertex, UnityEngine.Vector3
@@ -400,12 +408,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::SelectionPickerRenderer___c__DisplayClass19_0, ___positions) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::SelectionPickerRenderer___c__DisplayClass19_0, ___sharedVertices) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ProBuilder::SelectionPickerRenderer___c__DisplayClass19_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder
 // Dependencies System.Object, UnityEngine.Color, UnityEngine.RenderTextureFormat
 namespace UnityEngine::ProBuilder {
@@ -590,6 +600,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ProBuilder::SelectionPickerRenderer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder

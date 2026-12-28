@@ -111,12 +111,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BufferedLightColorGroupEffect_InitData, ___lightGroup) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BufferedLightColorGroupEffect_InitData, ___materialPropertyBlockController) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BufferedLightColorGroupEffect_InitData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapDataCallbackWrapper, System.Object, UnityEngine.Vector4
 namespace GlobalNamespace {
@@ -331,6 +333,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BufferedLightColorGroupEffect, ____colorManager) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BufferedLightColorGroupEffect, ____materialPropertyBlockController) == 0x18, "Offset mismatch!");
@@ -355,4 +358,5 @@ static_assert(offsetof(::GlobalNamespace::BufferedLightColorGroupEffect, ____did
 
 static_assert(sizeof(::GlobalNamespace::BufferedLightColorGroupEffect) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

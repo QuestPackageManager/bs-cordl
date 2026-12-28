@@ -117,6 +117,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Linq::JsonLoadSettings, ____commentHandling) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Linq::JsonLoadSettings, ____lineInfoHandling) == 0x14, "Offset mismatch!");
@@ -125,4 +126,5 @@ static_assert(offsetof(::Newtonsoft::Json::Linq::JsonLoadSettings, ____duplicate
 
 static_assert(sizeof(::Newtonsoft::Json::Linq::JsonLoadSettings) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Linq

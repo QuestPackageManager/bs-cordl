@@ -278,8 +278,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::AllocatorManager_TryFunction) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // Dependencies
 namespace Unity::Collections {
@@ -444,12 +446,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::AllocatorManager_AllocatorHandle, Index) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::AllocatorManager_AllocatorHandle, Version) == 0x2, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::AllocatorManager_AllocatorHandle) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // Dependencies
 namespace Unity::Collections {
@@ -477,10 +481,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::AllocatorManager_BlockHandle, Value) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::AllocatorManager_BlockHandle) == 0x2, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // Dependencies System.IntPtr, Unity.Collections.AllocatorManager::AllocatorHandle
 namespace Unity::Collections {
@@ -524,6 +530,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::AllocatorManager_Range, Pointer) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::AllocatorManager_Range, Items) == 0x8, "Offset mismatch!");
@@ -532,6 +539,7 @@ static_assert(offsetof(::Unity::Collections::AllocatorManager_Range, Allocator) 
 
 static_assert(sizeof(::Unity::Collections::AllocatorManager_Range) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // Dependencies Unity.Collections.AllocatorManager::Range
 namespace Unity::Collections {
@@ -630,6 +638,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::AllocatorManager_Block, Range) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::AllocatorManager_Block, BytesPerItem) == 0x10, "Offset mismatch!");
@@ -646,6 +655,7 @@ static_assert(offsetof(::Unity::Collections::AllocatorManager_Block, Padding2) =
 
 static_assert(sizeof(::Unity::Collections::AllocatorManager_Block) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // Dependencies
 namespace Unity::Collections {
@@ -746,8 +756,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::StackAllocator_AllocatorManager_Try_000000AB$PostfixBurstDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // Dependencies System.IntPtr, System.Object
 namespace Unity::Collections {
@@ -793,8 +805,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::StackAllocator_AllocatorManager_Try_000000AB$BurstDirectCall) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [BurstCompile]
 // Dependencies Unity.Collections.AllocatorManager::AllocatorHandle, Unity.Collections.AllocatorManager::Block
@@ -888,6 +902,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::AllocatorManager_StackAllocator, m_handle) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::AllocatorManager_StackAllocator, m_storage) == 0x8, "Offset mismatch!");
@@ -896,6 +911,7 @@ static_assert(offsetof(::Unity::Collections::AllocatorManager_StackAllocator, m_
 
 static_assert(sizeof(::Unity::Collections::AllocatorManager_StackAllocator) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [UnmanagedFunctionPointer((System.Runtime.InteropServices.CallingConvention)2)]
 // Dependencies System.MulticastDelegate
@@ -941,8 +957,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::SlabAllocator_AllocatorManager_Try_000000B9$PostfixBurstDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // Dependencies System.IntPtr, System.Object
 namespace Unity::Collections {
@@ -988,8 +1006,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::SlabAllocator_AllocatorManager_Try_000000B9$BurstDirectCall) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [BurstCompile]
 // Dependencies Unity.Collections.AllocatorManager::AllocatorHandle, Unity.Collections.AllocatorManager::Block, Unity.Collections.FixedList4096Bytes`1<T>
@@ -1118,6 +1138,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::AllocatorManager_SlabAllocator, m_handle) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::AllocatorManager_SlabAllocator, Storage) == 0x8, "Offset mismatch!");
@@ -1132,6 +1153,7 @@ static_assert(offsetof(::Unity::Collections::AllocatorManager_SlabAllocator, all
 
 static_assert(sizeof(::Unity::Collections::AllocatorManager_SlabAllocator) == 0x1040, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // Dependencies System.IntPtr
 namespace Unity::Collections {
@@ -1163,12 +1185,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::AllocatorManager_TableEntry, function) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::AllocatorManager_TableEntry, state) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::AllocatorManager_TableEntry) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // Dependencies
 namespace Unity::Collections {
@@ -1548,8 +1572,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::SharedStatics_AllocatorManager_IsInstalled) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // Dependencies System.Object, Unity.Burst.SharedStatic`1<T>, Unity.Collections.AllocatorManager::Array32768`1<T>, Unity.Collections.AllocatorManager::TableEntry
 namespace Unity::Collections {
@@ -1592,8 +1618,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::SharedStatics_AllocatorManager_TableEntry) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // Dependencies System.Object, Unity.Burst.SharedStatic`1<T>, Unity.Collections.Long1024
 namespace Unity::Collections {
@@ -1634,8 +1662,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::SharedStatics_AllocatorManager_IsAutoDispose) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // Dependencies System.Object
 namespace Unity::Collections {
@@ -1675,8 +1705,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::AllocatorManager_SharedStatics) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // Dependencies System.Object, Unity.Collections.AllocatorManager::TryFunction
 namespace Unity::Collections {
@@ -1720,8 +1752,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::AllocatorManager_Managed) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // Dependencies System.Object, Unity.Burst.FunctionPointer`1<T>
 namespace Unity::Collections {
@@ -2085,6 +2119,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::AllocatorManager) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections

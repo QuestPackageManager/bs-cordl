@@ -103,10 +103,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputForUI::NavigationEvent_Type, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputForUI::NavigationEvent_Type) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputForUI
 // Dependencies
 namespace UnityEngine::InputForUI {
@@ -178,10 +180,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputForUI::NavigationEvent_Direction, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputForUI::NavigationEvent_Direction) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputForUI
 // [VisibleToOtherModules(new[] { "UnityEngine.UIElementsModule" })]
 // Dependencies Unity.IntegerTime.DiscreteTime, UnityEngine.InputForUI.EventModifiers, UnityEngine.InputForUI.EventSource, UnityEngine.InputForUI.NavigationEvent::Direction,
@@ -293,6 +297,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputForUI::NavigationEvent, type) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputForUI::NavigationEvent, direction) == 0x4, "Offset mismatch!");
@@ -309,4 +314,5 @@ static_assert(offsetof(::UnityEngine::InputForUI::NavigationEvent, _eventModifie
 
 static_assert(sizeof(::UnityEngine::InputForUI::NavigationEvent) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputForUI

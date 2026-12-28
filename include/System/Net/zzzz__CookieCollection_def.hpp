@@ -113,10 +113,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::CookieCollection_Stamp, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::CookieCollection_Stamp) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Object
 namespace System::Net {
@@ -215,6 +217,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::CookieCollection_CookieCollectionEnumerator, ___m_cookies) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::CookieCollection_CookieCollectionEnumerator, ___m_count) == 0x18, "Offset mismatch!");
@@ -225,6 +228,7 @@ static_assert(offsetof(::System::Net::CookieCollection_CookieCollectionEnumerato
 
 static_assert(sizeof(::System::Net::CookieCollection_CookieCollectionEnumerator) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [DefaultMember("Item")]
 // Dependencies System.DateTime, System.Object
@@ -385,6 +389,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::CookieCollection, ___m_version) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::CookieCollection, ___m_list) == 0x18, "Offset mismatch!");
@@ -397,4 +402,5 @@ static_assert(offsetof(::System::Net::CookieCollection, ___m_IsReadOnly) == 0x29
 
 static_assert(sizeof(::System::Net::CookieCollection) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

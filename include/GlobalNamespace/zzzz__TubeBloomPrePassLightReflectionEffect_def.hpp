@@ -185,6 +185,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TubeBloomPrePassLightReflectionEffect_TubeBloomPrePassLightWithHitPoint, ___light) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TubeBloomPrePassLightReflectionEffect_TubeBloomPrePassLightWithHitPoint, ___showHitPoint) == 0x18, "Offset mismatch!");
@@ -201,6 +202,7 @@ static_assert(offsetof(::GlobalNamespace::TubeBloomPrePassLightReflectionEffect_
 
 static_assert(sizeof(::GlobalNamespace::TubeBloomPrePassLightReflectionEffect_TubeBloomPrePassLightWithHitPoint) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies TubeBloomPrePassLightReflectionEffect::TubeBloomPrePassLightWithHitPoint, UnityEngine.LayerMask, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -317,6 +319,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TubeBloomPrePassLightReflectionEffect, ____mainTubeBloomPrePassLight) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TubeBloomPrePassLightReflectionEffect, ____tubeBloomPrePassLightBounces) == 0x28, "Offset mismatch!");
@@ -329,4 +332,5 @@ static_assert(offsetof(::GlobalNamespace::TubeBloomPrePassLightReflectionEffect,
 
 static_assert(sizeof(::GlobalNamespace::TubeBloomPrePassLightReflectionEffect) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

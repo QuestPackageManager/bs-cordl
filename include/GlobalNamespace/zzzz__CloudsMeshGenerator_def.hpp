@@ -119,6 +119,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CloudsMeshGenerator_Cloud, precisionOpaqueMesh) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CloudsMeshGenerator_Cloud, lowPolyMesh) == 0x8, "Offset mismatch!");
@@ -137,6 +138,7 @@ static_assert(offsetof(::GlobalNamespace::CloudsMeshGenerator_Cloud, generatedCo
 
 static_assert(sizeof(::GlobalNamespace::CloudsMeshGenerator_Cloud) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -178,6 +180,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CloudsMeshGenerator_Ring, radius) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CloudsMeshGenerator_Ring, normalizedRadius) == 0x4, "Offset mismatch!");
@@ -190,6 +193,7 @@ static_assert(offsetof(::GlobalNamespace::CloudsMeshGenerator_Ring, sizeMultipli
 
 static_assert(sizeof(::GlobalNamespace::CloudsMeshGenerator_Ring) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -226,6 +230,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CloudsMeshGenerator_ProhibitedRadius, transform) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CloudsMeshGenerator_ProhibitedRadius, distance) == 0x8, "Offset mismatch!");
@@ -234,6 +239,7 @@ static_assert(offsetof(::GlobalNamespace::CloudsMeshGenerator_ProhibitedRadius, 
 
 static_assert(sizeof(::GlobalNamespace::CloudsMeshGenerator_ProhibitedRadius) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -272,6 +278,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CloudsMeshGenerator_RadiusChunk, normalizedStart) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CloudsMeshGenerator_RadiusChunk, normalizedEnd) == 0x4, "Offset mismatch!");
@@ -282,6 +289,7 @@ static_assert(offsetof(::GlobalNamespace::CloudsMeshGenerator_RadiusChunk, absol
 
 static_assert(sizeof(::GlobalNamespace::CloudsMeshGenerator_RadiusChunk) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies CloudsMeshGenerator::Cloud, CloudsMeshGenerator::ProhibitedRadius, CloudsMeshGenerator::RadiusChunk, CloudsMeshGenerator::Ring, UnityEngine.Bounds, UnityEngine.MonoBehaviour,
 // UnityEngine.Vector2
@@ -766,6 +774,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CloudsMeshGenerator, ____meshFilter) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CloudsMeshGenerator, ____meshName) == 0x28, "Offset mismatch!");
@@ -834,4 +843,5 @@ static_assert(offsetof(::GlobalNamespace::CloudsMeshGenerator, ____sortedProhibi
 
 static_assert(sizeof(::GlobalNamespace::CloudsMeshGenerator) == 0xf0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

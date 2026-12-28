@@ -125,6 +125,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Utilities::ForDeviceEventObservable_ForDevice, ___m_Observer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Utilities::ForDeviceEventObservable_ForDevice, ___m_Device) == 0x18, "Offset mismatch!");
@@ -133,6 +134,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::Utilities::ForDeviceEventObse
 
 static_assert(sizeof(::UnityEngine::InputSystem::Utilities::ForDeviceEventObservable_ForDevice) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Utilities
 // Dependencies System.Object
 namespace UnityEngine::InputSystem::Utilities {
@@ -214,6 +216,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Utilities::ForDeviceEventObservable, ___m_Source) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Utilities::ForDeviceEventObservable, ___m_Device) == 0x18, "Offset mismatch!");
@@ -222,4 +225,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::Utilities::ForDeviceEventObse
 
 static_assert(sizeof(::UnityEngine::InputSystem::Utilities::ForDeviceEventObservable) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Utilities

@@ -140,10 +140,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlBinaryReader_ArrayState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlBinaryReader_ArrayState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Xml.XmlBaseReader, System.Xml.XmlBinaryNodeType, System.Xml.XmlBinaryReader::ArrayState
 namespace System::Xml {
@@ -501,6 +503,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlBinaryReader, ___isTextWithEndElement) == 0xf8, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlBinaryReader, ___buffered) == 0xf9, "Offset mismatch!");
@@ -517,4 +520,5 @@ static_assert(offsetof(::System::Xml::XmlBinaryReader, ___onClose) == 0x110, "Of
 
 static_assert(sizeof(::System::Xml::XmlBinaryReader) == 0x118, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

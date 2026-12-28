@@ -139,10 +139,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Burst::tBigInt_BurstString__m_blocks_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Burst::tBigInt_BurstString__m_blocks_e__FixedBuffer) == 0x8c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst
 // Dependencies Unity.Burst.BurstString::tBigInt::<m_blocks>e__FixedBuffer
 namespace Unity::Burst {
@@ -201,12 +203,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Burst::BurstString_tBigInt, m_length) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Burst::BurstString_tBigInt, m_blocks) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Burst::BurstString_tBigInt) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst
 // Dependencies
 namespace Unity::Burst {
@@ -262,10 +266,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Burst::BurstString_CutoffMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Burst::BurstString_CutoffMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst
 // Dependencies
 namespace Unity::Burst {
@@ -317,10 +323,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Burst::BurstString_PrintFloatFormat, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Burst::BurstString_PrintFloatFormat) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst
 // Dependencies
 namespace Unity::Burst {
@@ -407,8 +415,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::BurstString_tFloatUnion32) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst
 // Dependencies
 namespace Unity::Burst {
@@ -495,8 +505,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::BurstString_tFloatUnion64) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst
 // Dependencies System.Attribute
 namespace Unity::Burst {
@@ -530,8 +542,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::BurstString_PreserveAttribute) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst
 // Dependencies
 namespace Unity::Burst {
@@ -583,10 +597,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Burst::BurstString_NumberBufferKind, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Burst::BurstString_NumberBufferKind) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst
 // Dependencies Unity.Burst.BurstString::NumberBufferKind
 namespace Unity::Burst {
@@ -634,6 +650,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Burst::BurstString_NumberBuffer, _buffer) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Burst::BurstString_NumberBuffer, Kind) == 0x8, "Offset mismatch!");
@@ -646,6 +663,7 @@ static_assert(offsetof(::Unity::Burst::BurstString_NumberBuffer, IsNegative) == 
 
 static_assert(sizeof(::Unity::Burst::BurstString_NumberBuffer) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst
 // Dependencies
 namespace Unity::Burst {
@@ -705,10 +723,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Burst::BurstString_NumberFormatKind, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Burst::BurstString_NumberFormatKind) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst
 // Dependencies Unity.Burst.BurstString::NumberFormatKind
 namespace Unity::Burst {
@@ -764,6 +784,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Burst::BurstString_FormatOptions, Kind) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Burst::BurstString_FormatOptions, AlignAndSize) == 0x1, "Offset mismatch!");
@@ -774,6 +795,7 @@ static_assert(offsetof(::Unity::Burst::BurstString_FormatOptions, Lowercase) == 
 
 static_assert(sizeof(::Unity::Burst::BurstString_FormatOptions) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst
 // Dependencies System.Object
 namespace Unity::Burst {
@@ -1047,6 +1069,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Burst::BurstString) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Burst

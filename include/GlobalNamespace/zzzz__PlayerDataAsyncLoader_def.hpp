@@ -94,6 +94,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerDataAsyncLoader__LoadResourcesBeforeInstallAsync_d__1, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerDataAsyncLoader__LoadResourcesBeforeInstallAsync_d__1, __t__builder) == 0x8, "Offset mismatch!");
@@ -106,6 +107,7 @@ static_assert(offsetof(::GlobalNamespace::PlayerDataAsyncLoader__LoadResourcesBe
 
 static_assert(sizeof(::GlobalNamespace::PlayerDataAsyncLoader__LoadResourcesBeforeInstallAsync_d__1) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BGLib.AppFlow.Initialization.AsyncInstaller
 namespace GlobalNamespace {
@@ -160,8 +162,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerDataAsyncLoader, ____playerDataContent) == 0x38, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PlayerDataAsyncLoader) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

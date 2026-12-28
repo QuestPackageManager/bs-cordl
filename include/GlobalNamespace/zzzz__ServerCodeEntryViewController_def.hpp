@@ -163,6 +163,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ServerCodeEntryViewController, ____uiKeyboard) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ServerCodeEntryViewController, ____codeInputField) == 0x80, "Offset mismatch!");
@@ -177,4 +178,5 @@ static_assert(offsetof(::GlobalNamespace::ServerCodeEntryViewController, ____inp
 
 static_assert(sizeof(::GlobalNamespace::ServerCodeEntryViewController) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

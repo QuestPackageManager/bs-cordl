@@ -572,8 +572,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::ProbeReferenceVolume_ShaderIDs) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -643,6 +645,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellInstancedDebugProbes, ___probeBuffers) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellInstancedDebugProbes, ___offsetBuffers) == 0x18, "Offset mismatch!");
@@ -651,6 +654,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellInstan
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeReferenceVolume_CellInstancedDebugProbes) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.TextureHandle
 namespace UnityEngine::Rendering {
@@ -756,6 +760,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_RenderFragmentationOverlayPassData, ___debugFragmentationMaterial) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_RenderFragmentationOverlayPassData, ___debugOverlay) == 0x18, "Offset mismatch!");
@@ -770,6 +775,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_RenderFrag
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeReferenceVolume_RenderFragmentationOverlayPassData) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, Unity.Collections.NativeArray`1<T>, Unity.IO.LowLevel.Unsafe.ReadCommand, Unity.IO.LowLevel.Unsafe.ReadCommandArray, Unity.IO.LowLevel.Unsafe.ReadHandle
 namespace UnityEngine::Rendering {
@@ -873,6 +879,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_DiskStreamingRequest, ___m_ReadHandle) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_DiskStreamingRequest, ___m_ReadCommandArray) == 0x20, "Offset mismatch!");
@@ -883,6 +890,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_DiskStream
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeReferenceVolume_DiskStreamingRequest) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [GenerateHLSL((UnityEngine.Rendering.PackingRules)0, true, false, false, 1, false, false, false, -1,
 // ".\\Library\\PackageCache\\com.unity.render-pipelines.core@c3bbbae46ff1\\Runtime\\Lighting\\ProbeVolume\\ProbeReferenceVolume.Streaming.cs", needAccessors = false, generateCBuffer = true)]
@@ -1014,6 +1022,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellStreamingScratchBufferLayout, _SharedDestChunksOffset) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellStreamingScratchBufferLayout, _L0L1rxOffset) == 0x4, "Offset mismatch!");
@@ -1072,6 +1081,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellStream
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeReferenceVolume_CellStreamingScratchBufferLayout) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -1105,10 +1115,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_BufferLayoutBuilder, _Offset) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeReferenceVolume_BufferLayoutBuilder) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, Unity.Collections.NativeArray`1<T>, UnityEngine.GraphicsBuffer
 namespace UnityEngine::Rendering {
@@ -1227,6 +1239,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellStreamingScratchBuffer, ___stagingBuffer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellStreamingScratchBuffer, ____chunkCount_k__BackingField) == 0x20, "Offset mismatch!");
@@ -1239,6 +1252,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellStream
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeReferenceVolume_CellStreamingScratchBuffer) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -1302,10 +1316,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::CellStreamingRequest_ProbeReferenceVolume_State, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::CellStreamingRequest_ProbeReferenceVolume_State) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.MulticastDelegate
 namespace UnityEngine::Rendering {
@@ -1349,8 +1365,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::CellStreamingRequest_ProbeReferenceVolume_OnStreamingCompleteDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [DebuggerDisplay("Index = {cell.desc.index} State = {state}")]
 // Dependencies System.Object, UnityEngine.Rendering.ProbeReferenceVolume::CellStreamingRequest::State, UnityEngine.Rendering.ProbeReferenceVolume::CellStreamingScratchBufferLayout
@@ -1682,6 +1700,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellStreamingRequest, ____cell_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellStreamingRequest, ____state_k__BackingField) == 0x18, "Offset mismatch!");
@@ -1714,6 +1733,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellStream
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeReferenceVolume_CellStreamingRequest) == 0xe8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Vector3Int
 namespace UnityEngine::Rendering {
@@ -1760,6 +1780,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_IndirectionEntryInfo, positionInBricks) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_IndirectionEntryInfo, minSubdiv) == 0xc, "Offset mismatch!");
@@ -1774,6 +1795,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_Indirectio
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeReferenceVolume_IndirectionEntryInfo) == 0x2c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.Rendering.ProbeReferenceVolume::IndirectionEntryInfo, UnityEngine.Vector3Int
 namespace UnityEngine::Rendering {
@@ -1907,6 +1929,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellDesc, ___position) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellDesc, ___index) == 0x1c, "Offset mismatch!");
@@ -1925,6 +1948,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellDesc, 
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeReferenceVolume_CellDesc) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies Unity.Collections.NativeArray`1<T>
 namespace UnityEngine::Rendering {
@@ -1981,6 +2005,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::CellData_ProbeReferenceVolume_PerScenarioData, shL0L1RxData) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::CellData_ProbeReferenceVolume_PerScenarioData, shL1GL1RyData) == 0x10, "Offset mismatch!");
@@ -1999,6 +2024,7 @@ static_assert(offsetof(::UnityEngine::Rendering::CellData_ProbeReferenceVolume_P
 
 static_assert(sizeof(::UnityEngine::Rendering::CellData_ProbeReferenceVolume_PerScenarioData) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, Unity.Collections.NativeArray`1<T>, UnityEngine.Rendering.ProbeBrickIndex::Brick, UnityEngine.Vector3
 namespace UnityEngine::Rendering {
@@ -2261,6 +2287,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellData, ___validityNeighMaskData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellData, ____skyOcclusionDataL0L1_k__BackingField) == 0x20, "Offset mismatch!");
@@ -2283,6 +2310,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellData, 
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeReferenceVolume_CellData) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -2344,12 +2372,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellPoolInfo, ___chunkList) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellPoolInfo, ___shChunkCount) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeReferenceVolume_CellPoolInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.Rendering.ProbeBrickIndex::CellIndexUpdateInfo, UnityEngine.Rendering.ProbeReferenceVolume::IndirectionEntryInfo
 namespace UnityEngine::Rendering {
@@ -2447,6 +2477,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellIndexInfo, ___flatIndicesInGlobalIndirection) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellIndexInfo, ___updateInfo) == 0x18, "Offset mismatch!");
@@ -2459,6 +2490,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellIndexI
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeReferenceVolume_CellIndexInfo) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -2562,6 +2594,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellBlendingInfo, ___chunkList) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellBlendingInfo, ___blendingScore) == 0x18, "Offset mismatch!");
@@ -2572,6 +2605,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellBlendi
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeReferenceVolume_CellBlendingInfo) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -2662,6 +2696,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellStreamingInfo, ___request) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellStreamingInfo, ___blendingRequest0) == 0x18, "Offset mismatch!");
@@ -2672,6 +2707,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_CellStream
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeReferenceVolume_CellStreamingInfo) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [DebuggerDisplay("Index = {desc.index} Loaded = {loaded}")]
 // Dependencies System.Object, UnityEngine.Rendering.ProbeReferenceVolume::CellData::PerScenarioData
@@ -2865,6 +2901,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_Cell, ___desc) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_Cell, ___data) == 0x18, "Offset mismatch!");
@@ -2891,6 +2928,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_Cell, ___d
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeReferenceVolume_Cell) == 0x158, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Vector3
 namespace UnityEngine::Rendering {
@@ -2970,6 +3008,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_Volume, corner) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_Volume, X) == 0xc, "Offset mismatch!");
@@ -2984,6 +3023,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_Volume, mi
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeReferenceVolume_Volume) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Quaternion, UnityEngine.Vector3
 namespace UnityEngine::Rendering {
@@ -3018,6 +3058,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_RefVolTransform, posWS) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_RefVolTransform, rot) == 0xc, "Offset mismatch!");
@@ -3026,6 +3067,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_RefVolTran
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeReferenceVolume_RefVolTransform) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -3110,6 +3152,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_RuntimeResources, index) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_RuntimeResources, cellIndices) == 0x8, "Offset mismatch!");
@@ -3142,6 +3185,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume_RuntimeRes
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeReferenceVolume_RuntimeResources) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -3168,8 +3212,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::ProbeReferenceVolume_ExtraDataActionInput) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -3557,8 +3603,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::ProbeReferenceVolume___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -3608,10 +3656,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume___c__DisplayClass141_0, ___cell) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeReferenceVolume___c__DisplayClass141_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.Bounds, UnityEngine.Color, UnityEngine.GUIContent, UnityEngine.Plane, UnityEngine.Rendering.DebugUI::Widget,
 // UnityEngine.Rendering.ProbeBrickPool::DataLocation, UnityEngine.Rendering.ProbeVolumeBlendingTextureMemoryBudget, UnityEngine.Rendering.ProbeVolumeSHBands,
@@ -5783,6 +5833,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume, ___m_EmptyIndexBuffer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume, ____probeVolumeDebug_k__BackingField) == 0x18, "Offset mismatch!");
@@ -5973,4 +6024,5 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeReferenceVolume, ____perSc
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeReferenceVolume) == 0x2f8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

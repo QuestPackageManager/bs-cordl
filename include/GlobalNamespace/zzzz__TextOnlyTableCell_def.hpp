@@ -124,6 +124,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TextOnlyTableCell, ____selectedHighlightColor) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TextOnlyTableCell, ____text) == 0x88, "Offset mismatch!");
@@ -134,4 +135,5 @@ static_assert(offsetof(::GlobalNamespace::TextOnlyTableCell, ____highlightImage)
 
 static_assert(sizeof(::GlobalNamespace::TextOnlyTableCell) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

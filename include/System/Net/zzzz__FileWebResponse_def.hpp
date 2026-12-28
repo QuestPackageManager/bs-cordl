@@ -196,6 +196,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::FileWebResponse, ___m_closed) == 0x19, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::FileWebResponse, ___m_contentLength) == 0x20, "Offset mismatch!");
@@ -210,4 +211,5 @@ static_assert(offsetof(::System::Net::FileWebResponse, ___m_uri) == 0x40, "Offse
 
 static_assert(sizeof(::System::Net::FileWebResponse) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

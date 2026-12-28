@@ -99,10 +99,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Net::Security::AsyncReadOrWriteRequest, ____UserBuffer_k__BackingField) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Net::Security::AsyncReadOrWriteRequest, ____CurrentSize_k__BackingField) == 0x40, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Net::Security::AsyncReadOrWriteRequest) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Net::Security

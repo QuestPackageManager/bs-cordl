@@ -134,12 +134,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Tsp::TimeStampToken_CertID, ___certID) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Tsp::TimeStampToken_CertID, ___certIDv2) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Tsp::TimeStampToken_CertID) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Tsp
 // Dependencies System.Object
 namespace Org::BouncyCastle::Tsp {
@@ -269,6 +271,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Tsp::TimeStampToken, ___tsToken) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Tsp::TimeStampToken, ___tsaSignerInfo) == 0x18, "Offset mismatch!");
@@ -279,4 +282,5 @@ static_assert(offsetof(::Org::BouncyCastle::Tsp::TimeStampToken, ___certID) == 0
 
 static_assert(sizeof(::Org::BouncyCastle::Tsp::TimeStampToken) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Tsp

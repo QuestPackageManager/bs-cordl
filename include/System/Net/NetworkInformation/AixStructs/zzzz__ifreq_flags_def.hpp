@@ -54,10 +54,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::NetworkInformation::AixStructs::ifreq_flags__ifr_name_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::NetworkInformation::AixStructs::ifreq_flags__ifr_name_e__FixedBuffer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::NetworkInformation::AixStructs
 // Dependencies System.Net.NetworkInformation.AixStructs.ifreq_flags::<ifr_name>e__FixedBuffer
 namespace System::Net::NetworkInformation::AixStructs {
@@ -141,6 +143,8 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::NetworkInformation::AixStructs::ifreq_flags) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::NetworkInformation::AixStructs

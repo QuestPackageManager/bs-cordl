@@ -98,6 +98,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Analytics::BatchRenderGroupUsageAnalytic, ___maxBRGInstance) == 0x2c, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Analytics::BatchRenderGroupUsageAnalytic, ___maxMeshCount) == 0x30, "Offset mismatch!");
@@ -108,4 +109,5 @@ static_assert(offsetof(::UnityEngine::Analytics::BatchRenderGroupUsageAnalytic, 
 
 static_assert(sizeof(::UnityEngine::Analytics::BatchRenderGroupUsageAnalytic) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Analytics

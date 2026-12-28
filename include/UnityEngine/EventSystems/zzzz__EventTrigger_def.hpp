@@ -132,8 +132,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::EventSystems::EventTrigger_TriggerEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::EventSystems
 // Dependencies System.Object, UnityEngine.EventSystems.EventTriggerType
 namespace UnityEngine::EventSystems {
@@ -191,12 +193,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::EventSystems::EventTrigger_Entry, ___eventID) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::EventSystems::EventTrigger_Entry, ___callback) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::EventSystems::EventTrigger_Entry) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::EventSystems
 // [AddComponentMenu("Event/Event Trigger")]
 // Dependencies UnityEngine.MonoBehaviour
@@ -430,8 +434,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::EventSystems::EventTrigger, ___m_Delegates) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::EventSystems::EventTrigger) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::EventSystems

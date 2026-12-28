@@ -207,6 +207,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::OcclusionCullingCommon_OccluderContextSlot, valid) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::OcclusionCullingCommon_OccluderContextSlot, lastUsedFrameIndex) == 0x4, "Offset mismatch!");
@@ -215,6 +216,7 @@ static_assert(offsetof(::UnityEngine::Rendering::OcclusionCullingCommon_Occluder
 
 static_assert(sizeof(::UnityEngine::Rendering::OcclusionCullingCommon_OccluderContextSlot) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -271,8 +273,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::OcclusionCullingCommon_ShaderIDs) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.Rendering.OcclusionCullingDebugShaderVariables
 namespace UnityEngine::Rendering {
@@ -318,10 +322,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::OcclusionCullingCommon_OcclusionTestOverlaySetupPassData, ___cb) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::OcclusionCullingCommon_OcclusionTestOverlaySetupPassData) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.BufferHandle
 namespace UnityEngine::Rendering {
@@ -367,10 +373,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::OcclusionCullingCommon_OcclusionTestOverlayPassData, ___debugPyramid) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::OcclusionCullingCommon_OcclusionTestOverlayPassData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rect
 namespace UnityEngine::Rendering {
@@ -405,6 +413,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::OcclusionCullingCommon_DebugOccluderViewData, passIndex) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::OcclusionCullingCommon_DebugOccluderViewData, viewport) == 0x4, "Offset mismatch!");
@@ -413,6 +422,7 @@ static_assert(offsetof(::UnityEngine::Rendering::OcclusionCullingCommon_DebugOcc
 
 static_assert(sizeof(::UnityEngine::Rendering::OcclusionCullingCommon_DebugOccluderViewData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.Rect, UnityEngine.Vector2
 namespace UnityEngine::Rendering {
@@ -506,6 +516,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::OcclusionCullingCommon_OccluderOverlayPassData, ___debugMaterial) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::OcclusionCullingCommon_OccluderOverlayPassData, ___occluderTexture) == 0x18, "Offset mismatch!");
@@ -518,6 +529,7 @@ static_assert(offsetof(::UnityEngine::Rendering::OcclusionCullingCommon_Occluder
 
 static_assert(sizeof(::UnityEngine::Rendering::OcclusionCullingCommon_OccluderOverlayPassData) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, UnityEngine.Rendering.OccluderHandles, UnityEngine.Rendering.OccluderParameters
 namespace UnityEngine::Rendering {
@@ -588,6 +600,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::OcclusionCullingCommon_UpdateOccludersPassData, ___occluderParams) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::OcclusionCullingCommon_UpdateOccludersPassData, ___occluderSubviewUpdates) == 0x38, "Offset mismatch!");
@@ -596,6 +609,7 @@ static_assert(offsetof(::UnityEngine::Rendering::OcclusionCullingCommon_UpdateOc
 
 static_assert(sizeof(::UnityEngine::Rendering::OcclusionCullingCommon_UpdateOccludersPassData) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -684,8 +698,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::OcclusionCullingCommon___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, Unity.Collections.NativeArray`1<T>, Unity.Collections.NativeList`1<T>, Unity.Collections.NativeParallelHashMap`2<TKey, TValue>,
 // UnityEngine.Rendering.OcclusionCullingCommon::OccluderContextSlot, UnityEngine.Rendering.OcclusionCullingCommonShaderVariables, UnityEngine.Rendering.OcclusionCullingDebugShaderVariables,
@@ -1066,6 +1082,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::OcclusionCullingCommon, ___m_DebugOcclusionTestMaterial) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::OcclusionCullingCommon, ___m_OccluderDebugViewMaterial) == 0x18, "Offset mismatch!");
@@ -1106,4 +1123,5 @@ static_assert(offsetof(::UnityEngine::Rendering::OcclusionCullingCommon, ___m_Pr
 
 static_assert(sizeof(::UnityEngine::Rendering::OcclusionCullingCommon) == 0xd8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

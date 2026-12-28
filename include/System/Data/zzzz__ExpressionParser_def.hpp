@@ -76,6 +76,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::ExpressionParser_ReservedWords, _word) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::ExpressionParser_ReservedWords, _token) == 0x8, "Offset mismatch!");
@@ -84,6 +85,7 @@ static_assert(offsetof(::System::Data::ExpressionParser_ReservedWords, _op) == 0
 
 static_assert(sizeof(::System::Data::ExpressionParser_ReservedWords) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data
 // Dependencies System.Data.ExpressionNode, System.Data.ExpressionParser::ReservedWords, System.Data.OperatorInfo, System.Data.Tokens, System.Object
 namespace System::Data {
@@ -399,6 +401,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::ExpressionParser, ____escape) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::ExpressionParser, ____decimalSeparator) == 0x12, "Offset mismatch!");
@@ -435,4 +438,5 @@ static_assert(offsetof(::System::Data::ExpressionParser, ____expression) == 0x60
 
 static_assert(sizeof(::System::Data::ExpressionParser) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data

@@ -63,8 +63,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Experimental::Audio::AudioSampleProvider_SampleFramesHandler) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Experimental::Audio
 // [NativeType(Header = "Modules/Audio/Public/ScriptBindings/AudioSampleProvider.bindings.h")]
 // [StaticAccessor("AudioSampleProviderBindings", (UnityEngine.Bindings.StaticAccessorType)2)]
@@ -135,10 +137,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Experimental::Audio::AudioSampleProvider, ___sampleFramesAvailable) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Experimental::Audio::AudioSampleProvider, ___sampleFramesOverflow) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Experimental::Audio::AudioSampleProvider) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Experimental::Audio

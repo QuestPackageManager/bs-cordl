@@ -109,6 +109,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BlurredCoverImageView__SetTextureAsync_d__7, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BlurredCoverImageView__SetTextureAsync_d__7, __t__builder) == 0x8, "Offset mismatch!");
@@ -123,6 +124,7 @@ static_assert(offsetof(::GlobalNamespace::BlurredCoverImageView__SetTextureAsync
 
 static_assert(sizeof(::GlobalNamespace::BlurredCoverImageView__SetTextureAsync_d__7) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -240,6 +242,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BlurredCoverImageView, ____coverImage) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BlurredCoverImageView, ____kawaseBlurRenderer) == 0x28, "Offset mismatch!");
@@ -254,4 +257,5 @@ static_assert(offsetof(::GlobalNamespace::BlurredCoverImageView, ____blurredCove
 
 static_assert(sizeof(::GlobalNamespace::BlurredCoverImageView) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

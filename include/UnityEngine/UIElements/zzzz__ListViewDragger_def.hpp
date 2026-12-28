@@ -123,6 +123,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::ListViewDragger_DragPosition, insertAtIndex) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::ListViewDragger_DragPosition, parentId) == 0x4, "Offset mismatch!");
@@ -135,6 +136,7 @@ static_assert(offsetof(::UnityEngine::UIElements::ListViewDragger_DragPosition, 
 
 static_assert(sizeof(::UnityEngine::UIElements::ListViewDragger_DragPosition) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.DragEventsProcessor, UnityEngine.UIElements.ListViewDragger::DragPosition
 namespace UnityEngine::UIElements {
@@ -359,6 +361,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::ListViewDragger, ___m_LastDragPosition) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::ListViewDragger, ___m_DragHoverBar) == 0x50, "Offset mismatch!");
@@ -377,4 +380,5 @@ static_assert(offsetof(::UnityEngine::UIElements::ListViewDragger, ____dragAndDr
 
 static_assert(sizeof(::UnityEngine::UIElements::ListViewDragger) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

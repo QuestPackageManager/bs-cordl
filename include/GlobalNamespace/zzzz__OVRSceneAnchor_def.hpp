@@ -268,6 +268,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSceneAnchor, ____Space_k__BackingField) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSceneAnchor, ____Uuid_k__BackingField) == 0x28, "Offset mismatch!");
@@ -284,4 +285,5 @@ static_assert(offsetof(::GlobalNamespace::OVRSceneAnchor, ____supportedComponent
 
 static_assert(sizeof(::GlobalNamespace::OVRSceneAnchor) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

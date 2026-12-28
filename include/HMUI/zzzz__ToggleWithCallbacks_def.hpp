@@ -90,10 +90,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ToggleWithCallbacks_SelectionState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::ToggleWithCallbacks_SelectionState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies UnityEngine.UI.Toggle
 namespace HMUI {
@@ -159,8 +161,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ToggleWithCallbacks, ___stateDidChangeEvent) == 0x128, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::ToggleWithCallbacks) == 0x130, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

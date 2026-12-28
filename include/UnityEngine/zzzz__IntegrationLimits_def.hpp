@@ -61,10 +61,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::IntegrationLimits__m_Joints_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::IntegrationLimits__m_Joints_e__FixedBuffer) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies UnityEngine.IntegrationLimits::<m_Joints>e__FixedBuffer
 namespace UnityEngine {
@@ -101,8 +103,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::IntegrationLimits, m_Joints) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::IntegrationLimits) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

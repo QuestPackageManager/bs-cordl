@@ -73,6 +73,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVR::OpenVR::VRVulkanTextureData_t, m_nImage) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OVR::OpenVR::VRVulkanTextureData_t, m_pDevice) == 0x8, "Offset mismatch!");
@@ -95,4 +96,5 @@ static_assert(offsetof(::OVR::OpenVR::VRVulkanTextureData_t, m_nSampleCount) == 
 
 static_assert(sizeof(::OVR::OpenVR::VRVulkanTextureData_t) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR

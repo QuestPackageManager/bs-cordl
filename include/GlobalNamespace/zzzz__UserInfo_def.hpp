@@ -85,10 +85,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::UserInfo_Platform, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::UserInfo_Platform) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object, UserInfo::Platform
 namespace GlobalNamespace {
@@ -160,6 +162,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::UserInfo, ___platform) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::UserInfo, ___platformUserId) == 0x18, "Offset mismatch!");
@@ -168,4 +171,5 @@ static_assert(offsetof(::GlobalNamespace::UserInfo, ___userName) == 0x20, "Offse
 
 static_assert(sizeof(::GlobalNamespace::UserInfo) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

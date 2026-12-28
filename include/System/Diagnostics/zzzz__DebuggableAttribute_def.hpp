@@ -86,10 +86,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Diagnostics::DebuggableAttribute_DebuggingModes, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Diagnostics::DebuggableAttribute_DebuggingModes) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Diagnostics
 // [ComVisible(true)]
 // [AttributeUsage((System.AttributeTargets)3, AllowMultiple = false)]
@@ -139,8 +141,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Diagnostics::DebuggableAttribute, ___m_debuggingModes) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Diagnostics::DebuggableAttribute) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Diagnostics

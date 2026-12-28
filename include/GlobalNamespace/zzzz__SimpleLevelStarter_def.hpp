@@ -202,6 +202,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SimpleLevelStarter__StartLevel_d__16, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SimpleLevelStarter__StartLevel_d__16, _____2__current) == 0x18, "Offset mismatch!");
@@ -212,6 +213,7 @@ static_assert(offsetof(::GlobalNamespace::SimpleLevelStarter__StartLevel_d__16, 
 
 static_assert(sizeof(::GlobalNamespace::SimpleLevelStarter__StartLevel_d__16) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapCharacteristic, BeatmapDifficulty, GameplayType, UnityEngine.Component, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -456,6 +458,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SimpleLevelStarter, ____beatmapLevel) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SimpleLevelStarter, ____gameplayType) == 0x28, "Offset mismatch!");
@@ -486,4 +489,5 @@ static_assert(offsetof(::GlobalNamespace::SimpleLevelStarter, ____buttonBinder) 
 
 static_assert(sizeof(::GlobalNamespace::SimpleLevelStarter) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

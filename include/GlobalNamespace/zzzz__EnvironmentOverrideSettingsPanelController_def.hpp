@@ -180,6 +180,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::EnvironmentOverrideSettingsPanelController_Elements, ___label) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::EnvironmentOverrideSettingsPanelController_Elements, ___simpleTextDropdown) == 0x18, "Offset mismatch!");
@@ -192,6 +193,7 @@ static_assert(offsetof(::GlobalNamespace::EnvironmentOverrideSettingsPanelContro
 
 static_assert(sizeof(::GlobalNamespace::EnvironmentOverrideSettingsPanelController_Elements) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -243,8 +245,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::EnvironmentOverrideSettingsPanelController___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies EnvironmentOverrideSettingsPanelController::Elements, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -441,6 +445,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::EnvironmentOverrideSettingsPanelController, ____overrideEnvironmentsToggle) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::EnvironmentOverrideSettingsPanelController, ____elementsGO) == 0x28, "Offset mismatch!");
@@ -463,4 +468,5 @@ static_assert(offsetof(::GlobalNamespace::EnvironmentOverrideSettingsPanelContro
 
 static_assert(sizeof(::GlobalNamespace::EnvironmentOverrideSettingsPanelController) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

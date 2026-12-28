@@ -75,8 +75,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::MirroredSliderController_Pool) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies SliderControllerBase
 namespace GlobalNamespace {
@@ -236,6 +238,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MirroredSliderController, ____meshFilter) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MirroredSliderController, ____jumpOffsetYProvider) == 0x40, "Offset mismatch!");
@@ -252,4 +255,5 @@ static_assert(offsetof(::GlobalNamespace::MirroredSliderController, ____followed
 
 static_assert(sizeof(::GlobalNamespace::MirroredSliderController) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -118,6 +118,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NetworkPlayerEntitlementChecker__GetEntitlementStatus_d__10, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::NetworkPlayerEntitlementChecker__GetEntitlementStatus_d__10, __t__builder) == 0x8, "Offset mismatch!");
@@ -130,6 +131,7 @@ static_assert(offsetof(::GlobalNamespace::NetworkPlayerEntitlementChecker__GetEn
 
 static_assert(sizeof(::GlobalNamespace::NetworkPlayerEntitlementChecker__GetEntitlementStatus_d__10) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies EntitlementsStatus, System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -188,6 +190,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NetworkPlayerEntitlementChecker__HandleGetIsEntitledToLevel_d__8, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::NetworkPlayerEntitlementChecker__HandleGetIsEntitledToLevel_d__8, __t__builder) == 0x8, "Offset mismatch!");
@@ -200,6 +203,7 @@ static_assert(offsetof(::GlobalNamespace::NetworkPlayerEntitlementChecker__Handl
 
 static_assert(sizeof(::GlobalNamespace::NetworkPlayerEntitlementChecker__HandleGetIsEntitledToLevel_d__8) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -322,6 +326,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NetworkPlayerEntitlementChecker, ____rpcManager) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::NetworkPlayerEntitlementChecker, ____additionalContentModel) == 0x28, "Offset mismatch!");
@@ -334,4 +339,5 @@ static_assert(offsetof(::GlobalNamespace::NetworkPlayerEntitlementChecker, ____b
 
 static_assert(sizeof(::GlobalNamespace::NetworkPlayerEntitlementChecker) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

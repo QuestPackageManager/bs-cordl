@@ -95,8 +95,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::BaseMeshEffect, ___m_Graphic) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UI::BaseMeshEffect) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI

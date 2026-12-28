@@ -77,8 +77,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Tayx::Graphy::Fps::G_FpsMonitor___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy::Fps
 // Dependencies UnityEngine.MonoBehaviour
 namespace Tayx::Graphy::Fps {
@@ -314,6 +316,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::Fps::G_FpsMonitor, ___m_fpsSamples) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Tayx::Graphy::Fps::G_FpsMonitor, ___m_fpsSamplesSorted) == 0x28, "Offset mismatch!");
@@ -340,4 +343,5 @@ static_assert(offsetof(::Tayx::Graphy::Fps::G_FpsMonitor, ____Zero1PercentFps_k_
 
 static_assert(sizeof(::Tayx::Graphy::Fps::G_FpsMonitor) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy::Fps

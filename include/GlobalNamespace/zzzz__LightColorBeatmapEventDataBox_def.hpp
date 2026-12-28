@@ -454,6 +454,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightColorBeatmapEventDataBox__Unpack_d__7, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightColorBeatmapEventDataBox__Unpack_d__7, _____2__current) == 0x18, "Offset mismatch!");
@@ -504,6 +505,7 @@ static_assert(offsetof(::GlobalNamespace::LightColorBeatmapEventDataBox__Unpack_
 
 static_assert(sizeof(::GlobalNamespace::LightColorBeatmapEventDataBox__Unpack_d__7) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapEventDataBox
 namespace GlobalNamespace {
@@ -588,10 +590,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightColorBeatmapEventDataBox, ____lightColorBaseDataList) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightColorBeatmapEventDataBox, ____beatStep) == 0x40, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LightColorBeatmapEventDataBox) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

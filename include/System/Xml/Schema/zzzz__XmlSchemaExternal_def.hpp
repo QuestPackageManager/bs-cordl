@@ -188,6 +188,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XmlSchemaExternal, ___location) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XmlSchemaExternal, ___baseUri) == 0x40, "Offset mismatch!");
@@ -202,4 +203,5 @@ static_assert(offsetof(::System::Xml::Schema::XmlSchemaExternal, ___compositor) 
 
 static_assert(sizeof(::System::Xml::Schema::XmlSchemaExternal) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema

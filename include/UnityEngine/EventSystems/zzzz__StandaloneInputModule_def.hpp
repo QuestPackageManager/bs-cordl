@@ -91,10 +91,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::EventSystems::StandaloneInputModule_InputMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::EventSystems::StandaloneInputModule_InputMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::EventSystems
 // [AddComponentMenu("Event/Standalone Input Module")]
 // Dependencies UnityEngine.EventSystems.PointerInputModule, UnityEngine.Vector2
@@ -442,6 +444,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::EventSystems::StandaloneInputModule, ___m_PrevActionTime) == 0x68, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::EventSystems::StandaloneInputModule, ___m_LastMoveVector) == 0x6c, "Offset mismatch!");
@@ -472,4 +475,5 @@ static_assert(offsetof(::UnityEngine::EventSystems::StandaloneInputModule, ___m_
 
 static_assert(sizeof(::UnityEngine::EventSystems::StandaloneInputModule) == 0xc8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::EventSystems

@@ -460,6 +460,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::ServicePoint, ___uri) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::ServicePoint, ___lastDnsResolve) == 0x18, "Offset mismatch!");
@@ -506,4 +507,5 @@ static_assert(offsetof(::System::Net::ServicePoint, ___m_ClientCertificateOrByte
 
 static_assert(sizeof(::System::Net::ServicePoint) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

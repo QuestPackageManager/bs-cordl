@@ -128,6 +128,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerSensitivitySettingsCommand__ExecuteAsync_d__9, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerSensitivitySettingsCommand__ExecuteAsync_d__9, __t__builder) == 0x8, "Offset mismatch!");
@@ -146,6 +147,7 @@ static_assert(offsetof(::GlobalNamespace::PlayerSensitivitySettingsCommand__Exec
 
 static_assert(sizeof(::GlobalNamespace::PlayerSensitivitySettingsCommand__ExecuteAsync_d__9) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [UsedImplicitly]
 // Dependencies ConsoleCommandBase
@@ -259,6 +261,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerSensitivitySettingsCommand, ____playerDataModel) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerSensitivitySettingsCommand, ____beatmapLevelsModel) == 0x40, "Offset mismatch!");
@@ -271,4 +274,5 @@ static_assert(offsetof(::GlobalNamespace::PlayerSensitivitySettingsCommand, ____
 
 static_assert(sizeof(::GlobalNamespace::PlayerSensitivitySettingsCommand) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

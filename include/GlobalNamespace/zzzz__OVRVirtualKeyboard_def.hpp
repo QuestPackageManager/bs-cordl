@@ -347,10 +347,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard_KeyboardPosition, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRVirtualKeyboard_KeyboardPosition) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -478,8 +480,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRVirtualKeyboard_AbstractTextHandler) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -587,12 +591,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard_TextHandlerScope, ____textHandler) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard_TextHandlerScope, ____textChangeHandler) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRVirtualKeyboard_TextHandlerScope) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.CustomYieldInstruction
 namespace GlobalNamespace {
@@ -643,10 +649,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard_WaitUntilKeyboardVisible, ____keyboard) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRVirtualKeyboard_WaitUntilKeyboardVisible) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPose
 namespace GlobalNamespace {
@@ -682,6 +690,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::InteractorRootTransformOverride_OVRVirtualKeyboard_InteractorRootOverrideData, root) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::InteractorRootTransformOverride_OVRVirtualKeyboard_InteractorRootOverrideData, originalPose) == 0x8, "Offset mismatch!");
@@ -690,6 +699,7 @@ static_assert(offsetof(::GlobalNamespace::InteractorRootTransformOverride_OVRVir
 
 static_assert(sizeof(::GlobalNamespace::InteractorRootTransformOverride_OVRVirtualKeyboard_InteractorRootOverrideData) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -803,6 +813,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::InteractorRootTransformOverride_OVRVirtualKeyboard__RevertInteractorOverrides_d__6, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::InteractorRootTransformOverride_OVRVirtualKeyboard__RevertInteractorOverrides_d__6, _____2__current) == 0x18, "Offset mismatch!");
@@ -811,6 +822,7 @@ static_assert(offsetof(::GlobalNamespace::InteractorRootTransformOverride_OVRVir
 
 static_assert(sizeof(::GlobalNamespace::InteractorRootTransformOverride_OVRVirtualKeyboard__RevertInteractorOverrides_d__6) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -892,12 +904,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard_InteractorRootTransformOverride, ___applyQueue) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard_InteractorRootTransformOverride, ___revertQueue) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRVirtualKeyboard_InteractorRootTransformOverride) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -957,10 +971,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard_InputSource, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRVirtualKeyboard_InputSource) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -1081,6 +1097,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard_BaseInputSource, ____operatingWithoutOVRCameraRig) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard_BaseInputSource, ____rig) == 0x18, "Offset mismatch!");
@@ -1089,6 +1106,7 @@ static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard_BaseInputSource, __
 
 static_assert(sizeof(::GlobalNamespace::OVRVirtualKeyboard_BaseInputSource) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRInput::Controller, OVRVirtualKeyboard::BaseInputSource, OVRVirtualKeyboard::InputSource
 namespace GlobalNamespace {
@@ -1205,6 +1223,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard_ControllerInputSource, ____rootTransform) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard_ControllerInputSource, ____directTransform) == 0x30, "Offset mismatch!");
@@ -1219,6 +1238,7 @@ static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard_ControllerInputSour
 
 static_assert(sizeof(::GlobalNamespace::OVRVirtualKeyboard_ControllerInputSource) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies OVRSkeleton::BoneId, System.Object
@@ -1283,12 +1303,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::HandInputSource_OVRVirtualKeyboard___c__DisplayClass6_0, ___indexTipJoint) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::HandInputSource_OVRVirtualKeyboard___c__DisplayClass6_0, ___wristRootJoint) == 0x14, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::HandInputSource_OVRVirtualKeyboard___c__DisplayClass6_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRVirtualKeyboard::BaseInputSource, OVRVirtualKeyboard::InputSource
 namespace GlobalNamespace {
@@ -1388,6 +1410,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard_HandInputSource, ____hand) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard_HandInputSource, ____inputSource) == 0x30, "Offset mismatch!");
@@ -1400,6 +1423,7 @@ static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard_HandInputSource, __
 
 static_assert(sizeof(::GlobalNamespace::OVRVirtualKeyboard_HandInputSource) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -1454,10 +1478,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard_KeyboardEventListener, ___keyboard_) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRVirtualKeyboard_KeyboardEventListener) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.IntPtr
 namespace GlobalNamespace {
@@ -1501,6 +1527,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard_VirtualKeyboardTextureInfo, buffer) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard_VirtualKeyboardTextureInfo, bufferLength) == 0x8, "Offset mismatch!");
@@ -1513,6 +1540,7 @@ static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard_VirtualKeyboardText
 
 static_assert(sizeof(::GlobalNamespace::OVRVirtualKeyboard_VirtualKeyboardTextureInfo) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.Events.UnityEvent`1<T0>
 namespace GlobalNamespace {
@@ -1546,8 +1574,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRVirtualKeyboard_CommitTextUnityEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1609,8 +1639,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRVirtualKeyboard___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1736,6 +1768,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard__InitializeGlTFModel_d__92, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard__InitializeGlTFModel_d__92, _____2__current) == 0x18, "Offset mismatch!");
@@ -1746,6 +1779,7 @@ static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard__InitializeGlTFMode
 
 static_assert(sizeof(::GlobalNamespace::OVRVirtualKeyboard__InitializeGlTFModel_d__92) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [DisallowMultipleComponent]
 // [HelpURL("https://developer.oculus.com/documentation/unity/VK-unity-IntegratePrefab/")]
@@ -2607,6 +2641,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard, ___CommitText) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard, ___Backspace) == 0x28, "Offset mismatch!");
@@ -2701,4 +2736,5 @@ static_assert(offsetof(::GlobalNamespace::OVRVirtualKeyboard, ____animationState
 
 static_assert(sizeof(::GlobalNamespace::OVRVirtualKeyboard) == 0x180, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

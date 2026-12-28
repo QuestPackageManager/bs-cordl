@@ -92,8 +92,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Interpreter::LabelInfo___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions::Interpreter
 // Dependencies System.Object
 namespace System::Linq::Expressions::Interpreter {
@@ -232,6 +234,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::LabelInfo, ____node) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Linq::Expressions::Interpreter::LabelInfo, ____label) == 0x18, "Offset mismatch!");
@@ -244,4 +247,5 @@ static_assert(offsetof(::System::Linq::Expressions::Interpreter::LabelInfo, ____
 
 static_assert(sizeof(::System::Linq::Expressions::Interpreter::LabelInfo) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions::Interpreter

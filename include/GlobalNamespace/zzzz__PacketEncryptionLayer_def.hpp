@@ -310,6 +310,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PacketEncryptionLayer_EncryptionStatistics, ____packetsReceivedPlaintext) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PacketEncryptionLayer_EncryptionStatistics, ____packetsReceivedEncrypted) == 0x18, "Offset mismatch!");
@@ -328,6 +329,7 @@ static_assert(offsetof(::GlobalNamespace::PacketEncryptionLayer_EncryptionStatis
 
 static_assert(sizeof(::GlobalNamespace::PacketEncryptionLayer_EncryptionStatistics) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -385,8 +387,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::PendingEncryptionStateList_PacketEncryptionLayer___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -436,10 +440,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PendingEncryptionStateList_PacketEncryptionLayer___c__DisplayClass4_0, ___port) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PendingEncryptionStateList_PacketEncryptionLayer___c__DisplayClass4_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -489,10 +495,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PendingEncryptionStateList_PacketEncryptionLayer___c__DisplayClass8_0, ___encryptionState) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PendingEncryptionStateList_PacketEncryptionLayer___c__DisplayClass8_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -575,10 +583,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PacketEncryptionLayer_PendingEncryptionStateList, ____pendingStatesByPort) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PacketEncryptionLayer_PendingEncryptionStateList) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -654,6 +664,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PacketEncryptionLayer__AddEncryptedEndpointAsync_d__25, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PacketEncryptionLayer__AddEncryptedEndpointAsync_d__25, __t__builder) == 0x8, "Offset mismatch!");
@@ -674,6 +685,7 @@ static_assert(offsetof(::GlobalNamespace::PacketEncryptionLayer__AddEncryptedEnd
 
 static_assert(sizeof(::GlobalNamespace::PacketEncryptionLayer__AddEncryptedEndpointAsync_d__25) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -747,6 +759,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PacketEncryptionLayer__AddPendingEncryptedEndpointAsync_d__27, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PacketEncryptionLayer__AddPendingEncryptedEndpointAsync_d__27, __t__builder) == 0x8, "Offset mismatch!");
@@ -767,6 +780,7 @@ static_assert(offsetof(::GlobalNamespace::PacketEncryptionLayer__AddPendingEncry
 
 static_assert(sizeof(::GlobalNamespace::PacketEncryptionLayer__AddPendingEncryptedEndpointAsync_d__27) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies LiteNetLib.Layers.PacketLayerBase
 namespace GlobalNamespace {
@@ -996,6 +1010,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PacketEncryptionLayer, ___statistics) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PacketEncryptionLayer, ____taskUtility) == 0x20, "Offset mismatch!");
@@ -1012,4 +1027,5 @@ static_assert(offsetof(::GlobalNamespace::PacketEncryptionLayer, ____enableStati
 
 static_assert(sizeof(::GlobalNamespace::PacketEncryptionLayer) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

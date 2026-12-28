@@ -90,10 +90,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::Navigation_Mode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UI::Navigation_Mode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies UnityEngine.UI.Navigation::Mode
 namespace UnityEngine::UI {
@@ -209,6 +211,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::Navigation, m_Mode) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::Navigation, m_WrapAround) == 0x4, "Offset mismatch!");
@@ -223,4 +226,5 @@ static_assert(offsetof(::UnityEngine::UI::Navigation, m_SelectOnRight) == 0x20, 
 
 static_assert(sizeof(::UnityEngine::UI::Navigation) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI

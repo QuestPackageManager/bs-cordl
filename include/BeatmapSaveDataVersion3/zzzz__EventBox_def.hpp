@@ -107,6 +107,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapSaveDataVersion3::EventBox, ___f) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatmapSaveDataVersion3::EventBox, ___w) == 0x18, "Offset mismatch!");
@@ -115,4 +116,5 @@ static_assert(offsetof(::BeatmapSaveDataVersion3::EventBox, ___d) == 0x1c, "Offs
 
 static_assert(sizeof(::BeatmapSaveDataVersion3::EventBox) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapSaveDataVersion3

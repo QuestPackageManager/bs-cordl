@@ -105,10 +105,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::StackLayoutGroup, ___m_ChildForceExpandWidth) == 0x60, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::StackLayoutGroup, ___m_ChildForceExpandHeight) == 0x61, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::StackLayoutGroup) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

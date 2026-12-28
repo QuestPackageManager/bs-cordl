@@ -80,8 +80,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpCompressedDataGenerator_SafeCBZip2OutputStream) == 0xf8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Bcpg::OpenPgp
 // Dependencies Org.BouncyCastle.Utilities.Zlib.ZOutputStream
 namespace Org::BouncyCastle::Bcpg::OpenPgp {
@@ -118,8 +120,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpCompressedDataGenerator_SafeZOutputStream) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Bcpg::OpenPgp
 // Dependencies Org.BouncyCastle.Bcpg.CompressionAlgorithmTag, System.Object
 namespace Org::BouncyCastle::Bcpg::OpenPgp {
@@ -228,6 +232,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpCompressedDataGenerator, ___algorithm) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpCompressedDataGenerator, ___compression) == 0x14, "Offset mismatch!");
@@ -238,4 +243,5 @@ static_assert(offsetof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpCompressedDataGene
 
 static_assert(sizeof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpCompressedDataGenerator) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Bcpg::OpenPgp

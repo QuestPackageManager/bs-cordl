@@ -141,6 +141,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::GCHandlePool, ___m_Handles) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::GCHandlePool, ___m_UsedHandlesCount) == 0x18, "Offset mismatch!");
@@ -151,4 +152,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::GCHandlePool, ____dispose
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::GCHandlePool) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

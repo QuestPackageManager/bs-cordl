@@ -74,8 +74,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::VFX::VFXEventAttribute_BindingsMarshaller) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX
 // [NativeType(Header = "Modules/VFX/Public/VFXEventAttribute.h")]
 // [RequiredByNativeCode]
@@ -299,6 +301,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::VFXEventAttribute, ___m_Ptr) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::VFX::VFXEventAttribute, ___m_Owner) == 0x18, "Offset mismatch!");
@@ -307,4 +310,5 @@ static_assert(offsetof(::UnityEngine::VFX::VFXEventAttribute, ___m_VfxAsset) == 
 
 static_assert(sizeof(::UnityEngine::VFX::VFXEventAttribute) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX

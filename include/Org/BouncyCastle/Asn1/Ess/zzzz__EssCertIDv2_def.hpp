@@ -144,6 +144,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Asn1::Ess::EssCertIDv2, ___hashAlgorithm) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Asn1::Ess::EssCertIDv2, ___certHash) == 0x18, "Offset mismatch!");
@@ -152,4 +153,5 @@ static_assert(offsetof(::Org::BouncyCastle::Asn1::Ess::EssCertIDv2, ___issuerSer
 
 static_assert(sizeof(::Org::BouncyCastle::Asn1::Ess::EssCertIDv2) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Asn1::Ess

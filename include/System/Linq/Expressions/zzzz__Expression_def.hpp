@@ -376,8 +376,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_BinaryExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -406,8 +408,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_BlockExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -436,8 +440,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_CatchBlockProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -466,8 +472,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_ConditionalExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -496,8 +504,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_ConstantExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -526,8 +536,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_DebugInfoExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -556,8 +568,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_DefaultExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -586,8 +600,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_GotoExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -616,8 +632,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_IndexExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -646,8 +664,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_InvocationExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -676,8 +696,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_LabelExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -706,8 +728,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_LambdaExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -736,8 +760,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_ListInitExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -766,8 +792,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_LoopExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -796,8 +824,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_MemberExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -826,8 +856,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_MemberInitExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -856,8 +888,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_MethodCallExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -886,8 +920,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_NewArrayExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -916,8 +952,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_NewExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -946,8 +984,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_ParameterExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -976,8 +1016,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_RuntimeVariablesExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -1006,8 +1048,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_SwitchCaseProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -1036,8 +1080,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_SwitchExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -1066,8 +1112,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_TryExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -1096,8 +1144,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_TypeBinaryExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -1126,8 +1176,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression_UnaryExpressionProxy) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Linq.Expressions.ExpressionType, System.Object
 namespace System::Linq::Expressions {
@@ -1180,12 +1232,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Linq::Expressions::Expression_ExtensionInfo, ___NodeType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Linq::Expressions::Expression_ExtensionInfo, ___Type) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Linq::Expressions::Expression_ExtensionInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions
 // Dependencies System.Object
 namespace System::Linq::Expressions {
@@ -2081,6 +2135,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Expressions::Expression) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq::Expressions

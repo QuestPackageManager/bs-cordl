@@ -112,8 +112,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Hierarchy::HierarchyViewModel_BindingsMarshaller) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Hierarchy
 // Dependencies System.MulticastDelegate
 namespace Unity::Hierarchy {
@@ -150,8 +152,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Hierarchy::HierarchyViewModel_FlagsChangedEventHandler) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Hierarchy
 // Dependencies Unity.Hierarchy.HierarchyNode, Unity.Hierarchy.ReadOnlyNativeVector`1<T>
 namespace Unity::Hierarchy {
@@ -203,6 +207,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Hierarchy::HierarchyViewModel_Enumerator, m_ViewModel) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Hierarchy::HierarchyViewModel_Enumerator, m_Nodes) == 0x8, "Offset mismatch!");
@@ -213,6 +218,7 @@ static_assert(offsetof(::Unity::Hierarchy::HierarchyViewModel_Enumerator, m_Inde
 
 static_assert(sizeof(::Unity::Hierarchy::HierarchyViewModel_Enumerator) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Hierarchy
 // [DefaultMember("Item")]
 // [NativeHeader("Modules/HierarchyCore/Public/HierarchyViewModel.h")]
@@ -574,6 +580,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Hierarchy::HierarchyViewModel, ___m_Ptr) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Hierarchy::HierarchyViewModel, ___m_Hierarchy) == 0x18, "Offset mismatch!");
@@ -594,4 +601,5 @@ static_assert(offsetof(::Unity::Hierarchy::HierarchyViewModel, ____QueryParser_k
 
 static_assert(sizeof(::Unity::Hierarchy::HierarchyViewModel) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Hierarchy

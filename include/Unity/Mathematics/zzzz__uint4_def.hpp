@@ -134,6 +134,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Mathematics::uint4_DebuggerProxy, ___x) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Mathematics::uint4_DebuggerProxy, ___y) == 0x14, "Offset mismatch!");
@@ -144,6 +145,7 @@ static_assert(offsetof(::Unity::Mathematics::uint4_DebuggerProxy, ___w) == 0x1c,
 
 static_assert(sizeof(::Unity::Mathematics::uint4_DebuggerProxy) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Mathematics
 // [DefaultMember("Item")]
 // [DebuggerTypeProxy(typeof(Unity.Mathematics.uint4::DebuggerProxy))]
@@ -2649,6 +2651,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Mathematics::uint4, x) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Mathematics::uint4, y) == 0x4, "Offset mismatch!");
@@ -2659,4 +2662,5 @@ static_assert(offsetof(::Unity::Mathematics::uint4, w) == 0xc, "Offset mismatch!
 
 static_assert(sizeof(::Unity::Mathematics::uint4) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Mathematics

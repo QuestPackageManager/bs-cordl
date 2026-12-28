@@ -297,6 +297,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerLevelSelectionFlowCoordinator, ____notAllowedCharacteristics) == 0xd0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerLevelSelectionFlowCoordinator, ____lobbyGameStateController) == 0xd8, "Offset mismatch!");
@@ -319,4 +320,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerLevelSelectionFlowCoordinat
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerLevelSelectionFlowCoordinator) == 0x138, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

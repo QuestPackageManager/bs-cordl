@@ -279,6 +279,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::FreeCamera, ___m_LookSpeedController) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::FreeCamera, ___m_LookSpeedMouse) == 0x24, "Offset mismatch!");
@@ -317,4 +318,5 @@ static_assert(offsetof(::UnityEngine::Rendering::FreeCamera, ___fire1) == 0x72, 
 
 static_assert(sizeof(::UnityEngine::Rendering::FreeCamera) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

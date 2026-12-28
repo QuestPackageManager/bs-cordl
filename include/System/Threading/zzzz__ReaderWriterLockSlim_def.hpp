@@ -77,12 +77,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::ReaderWriterLockSlim_TimeoutTracker, m_total) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Threading::ReaderWriterLockSlim_TimeoutTracker, m_start) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::System::Threading::ReaderWriterLockSlim_TimeoutTracker) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading
 // Dependencies System.Object
 namespace System::Threading {
@@ -506,6 +508,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::ReaderWriterLockSlim, ___fIsReentrant) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Threading::ReaderWriterLockSlim, ___myLock) == 0x14, "Offset mismatch!");
@@ -542,4 +545,5 @@ static_assert(offsetof(::System::Threading::ReaderWriterLockSlim, ___fDisposed) 
 
 static_assert(sizeof(::System::Threading::ReaderWriterLockSlim) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading

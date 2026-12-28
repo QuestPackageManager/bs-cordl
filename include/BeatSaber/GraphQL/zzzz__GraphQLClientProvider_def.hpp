@@ -166,6 +166,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::GraphQL::GraphQLClientProvider_Settings, ___endpoint) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::GraphQL::GraphQLClientProvider_Settings, ___autoInitialize) == 0x18, "Offset mismatch!");
@@ -174,6 +175,7 @@ static_assert(offsetof(::BeatSaber::GraphQL::GraphQLClientProvider_Settings, ___
 
 static_assert(sizeof(::BeatSaber::GraphQL::GraphQLClientProvider_Settings) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::GraphQL
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>, System.Threading.CancellationToken
@@ -236,6 +238,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::GraphQL::GraphQLClientProvider__InitializationTask_d__27, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::GraphQL::GraphQLClientProvider__InitializationTask_d__27, __t__builder) == 0x8, "Offset mismatch!");
@@ -250,6 +253,7 @@ static_assert(offsetof(::BeatSaber::GraphQL::GraphQLClientProvider__Initializati
 
 static_assert(sizeof(::BeatSaber::GraphQL::GraphQLClientProvider__InitializationTask_d__27) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::GraphQL
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter, System.Threading.CancellationToken
@@ -308,6 +312,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::GraphQL::GraphQLClientProvider__InitializeAsync_d__26, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::GraphQL::GraphQLClientProvider__InitializeAsync_d__26, __t__builder) == 0x8, "Offset mismatch!");
@@ -320,6 +325,7 @@ static_assert(offsetof(::BeatSaber::GraphQL::GraphQLClientProvider__InitializeAs
 
 static_assert(sizeof(::BeatSaber::GraphQL::GraphQLClientProvider__InitializeAsync_d__26) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::GraphQL
 // Dependencies BeatSaber.GraphQL.BSClientProviderInitializationState, System.Object
 namespace BeatSaber::GraphQL {
@@ -621,6 +627,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::GraphQL::GraphQLClientProvider, ____settings) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::GraphQL::GraphQLClientProvider, ____platform) == 0x18, "Offset mismatch!");
@@ -649,4 +656,5 @@ static_assert(offsetof(::BeatSaber::GraphQL::GraphQLClientProvider, ____isSubscr
 
 static_assert(sizeof(::BeatSaber::GraphQL::GraphQLClientProvider) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::GraphQL

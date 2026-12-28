@@ -470,6 +470,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Security::X509::X509Certificate, ___decoder) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Security::X509::X509Certificate, ___m_encodedcert) == 0x18, "Offset mismatch!");
@@ -516,4 +517,5 @@ static_assert(offsetof(::Mono::Security::X509::X509Certificate, ___extensions) =
 
 static_assert(sizeof(::Mono::Security::X509::X509Certificate) == 0xc0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security::X509

@@ -220,6 +220,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::TlsDHKeyExchange, ___mTlsSigner) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::TlsDHKeyExchange, ___mDHVerifier) == 0x30, "Offset mismatch!");
@@ -236,4 +237,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::TlsDHKeyExchange, ___mD
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Tls::TlsDHKeyExchange) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Tls

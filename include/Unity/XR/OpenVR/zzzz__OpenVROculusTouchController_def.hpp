@@ -334,6 +334,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::XR::OpenVR::OpenVROculusTouchController, ____thumbstick_k__BackingField) == 0x1a8, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::XR::OpenVR::OpenVROculusTouchController, ____trigger_k__BackingField) == 0x1b0, "Offset mismatch!");
@@ -358,4 +359,5 @@ static_assert(offsetof(::Unity::XR::OpenVR::OpenVROculusTouchController, ____dev
 
 static_assert(sizeof(::Unity::XR::OpenVR::OpenVROculusTouchController) == 0x200, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::XR::OpenVR

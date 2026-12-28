@@ -95,6 +95,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::InteropServices::ComCompatibleVersionAttribute, ____major) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::InteropServices::ComCompatibleVersionAttribute, ____minor) == 0x14, "Offset mismatch!");
@@ -105,4 +106,5 @@ static_assert(offsetof(::System::Runtime::InteropServices::ComCompatibleVersionA
 
 static_assert(sizeof(::System::Runtime::InteropServices::ComCompatibleVersionAttribute) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::InteropServices

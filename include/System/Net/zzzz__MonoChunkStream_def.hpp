@@ -134,6 +134,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::MonoChunkStream__ProcessReadAsync_d__7, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::MonoChunkStream__ProcessReadAsync_d__7, __t__builder) == 0x8, "Offset mismatch!");
@@ -154,6 +155,7 @@ static_assert(offsetof(::System::Net::MonoChunkStream__ProcessReadAsync_d__7, __
 
 static_assert(sizeof(::System::Net::MonoChunkStream__ProcessReadAsync_d__7) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -221,6 +223,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::MonoChunkStream__FinishReading_d__8, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::MonoChunkStream__FinishReading_d__8, __t__builder) == 0x8, "Offset mismatch!");
@@ -237,6 +240,7 @@ static_assert(offsetof(::System::Net::MonoChunkStream__FinishReading_d__8, __u__
 
 static_assert(sizeof(::System::Net::MonoChunkStream__FinishReading_d__8) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Net.WebReadStream
 namespace System::Net {
@@ -322,10 +326,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::MonoChunkStream, ____Headers_k__BackingField) == 0x40, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::MonoChunkStream, ____Decoder_k__BackingField) == 0x48, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::MonoChunkStream) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

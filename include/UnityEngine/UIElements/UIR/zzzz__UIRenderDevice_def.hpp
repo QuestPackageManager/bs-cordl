@@ -211,6 +211,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::UIRenderDevice_AllocToUpdate, id) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::UIRenderDevice_AllocToUpdate, allocTime) == 0x4, "Offset mismatch!");
@@ -227,6 +228,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::UIRenderDevice_AllocToUpd
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::UIRenderDevice_AllocToUpdate) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies UnityEngine.UIElements.UIR.Alloc
 namespace UnityEngine::UIElements::UIR {
@@ -261,6 +263,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::UIRenderDevice_AllocToFree, alloc) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::UIRenderDevice_AllocToFree, page) == 0x18, "Offset mismatch!");
@@ -269,6 +272,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::UIRenderDevice_AllocToFre
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::UIRenderDevice_AllocToFree) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies
 namespace UnityEngine::UIElements::UIR {
@@ -306,6 +310,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::UIRenderDevice_DeviceToFree, handle) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::UIRenderDevice_DeviceToFree, page) == 0x8, "Offset mismatch!");
@@ -314,6 +319,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::UIRenderDevice_DeviceToFr
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::UIRenderDevice_DeviceToFree) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // [Flags]
 // Dependencies
@@ -430,10 +436,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::UIRenderDevice_EvaluationFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::UIRenderDevice_EvaluationFlags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies UnityEngine.UIElements.UIR.UIRenderDevice::EvaluationFlags
 namespace UnityEngine::UIElements::UIR {
@@ -494,6 +502,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::UIRenderDevice_EvaluationState, activeCommandList) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::UIRenderDevice_EvaluationState, constantProps) == 0x8, "Offset mismatch!");
@@ -514,6 +523,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::UIRenderDevice_Evaluation
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::UIRenderDevice_EvaluationState) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies
 namespace UnityEngine::UIElements::UIR {
@@ -578,6 +588,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::UIRenderDevice_DrawStatistics, currentFrameIndex) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::UIRenderDevice_DrawStatistics, totalIndices) == 0x4, "Offset mismatch!");
@@ -602,6 +613,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::UIRenderDevice_DrawStatis
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::UIRenderDevice_DrawStatistics) == 0x2c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -663,8 +675,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::UIR::UIRenderDevice___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies System.IntPtr, System.Object, Unity.Profiling.ProfilerMarker, UnityEngine.UIElements.UIR.UIRenderDevice::DrawStatistics
 namespace UnityEngine::UIElements::UIR {
@@ -1289,6 +1303,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::UIRenderDevice, ___m_DefaultStencilState) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::UIRenderDevice, ___m_VertexDecl) == 0x18, "Offset mismatch!");
@@ -1341,4 +1356,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::UIRenderDevice, ____dispo
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::UIRenderDevice) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

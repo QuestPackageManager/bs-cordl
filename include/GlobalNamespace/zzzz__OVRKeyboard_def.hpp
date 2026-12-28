@@ -86,6 +86,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRKeyboard_TrackedKeyboardState, isPositionValid) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRKeyboard_TrackedKeyboardState, isPositionTracked) == 0x1, "Offset mismatch!");
@@ -102,6 +103,7 @@ static_assert(offsetof(::GlobalNamespace::OVRKeyboard_TrackedKeyboardState, time
 
 static_assert(sizeof(::GlobalNamespace::OVRKeyboard_TrackedKeyboardState) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPlugin::TrackedKeyboardFlags, OVRPlugin::TrackedKeyboardPresentationStyles, UnityEngine.Vector3
 namespace GlobalNamespace {
@@ -145,6 +147,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRKeyboard_TrackedKeyboardInfo, Name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRKeyboard_TrackedKeyboardInfo, Identifier) == 0x8, "Offset mismatch!");
@@ -157,6 +160,7 @@ static_assert(offsetof(::GlobalNamespace::OVRKeyboard_TrackedKeyboardInfo, Suppo
 
 static_assert(sizeof(::GlobalNamespace::OVRKeyboard_TrackedKeyboardInfo) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Feature((Meta.XR.Util.Feature)8)]
 // [Obsolete("The TrackedKeyboard feature has been removed as of v72. For real-time object tracking such as physical keyboards, we recommend using Trackables in MR Utility Kit.", true)]
@@ -200,6 +204,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRKeyboard) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

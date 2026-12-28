@@ -271,6 +271,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::DataMember_CriticalHelper, ___memberTypeContract) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Runtime::Serialization::DataMember_CriticalHelper, ___name) == 0x18, "Offset mismatch!");
@@ -293,6 +294,7 @@ static_assert(offsetof(::System::Runtime::Serialization::DataMember_CriticalHelp
 
 static_assert(sizeof(::System::Runtime::Serialization::DataMember_CriticalHelper) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization
 // Dependencies System.Object
 namespace System::Runtime::Serialization {
@@ -425,8 +427,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Runtime::Serialization::DataMember, ___helper) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Runtime::Serialization::DataMember) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Serialization

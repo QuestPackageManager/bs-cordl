@@ -228,8 +228,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalRenderPipelineAsset_Strings) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [ReloadGroup]
 // [Obsolete("Moved to UniversalRenderPipelineRuntimeTextures on GraphicsSettings. #from(2023.3)")]
@@ -294,12 +296,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderPipelineAsset_TextureResources, ___blueNoise64LTex) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderPipelineAsset_TextureResources, ___bayerMatrixTex) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalRenderPipelineAsset_TextureResources) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal
 // [ExcludeFromPreset]
 // Dependencies UnityEngine.Experimental.Rendering.GraphicsFormat, UnityEngine.Rendering.GPUResidentDrawerMode, UnityEngine.Rendering.ProbeVolumeBlendingTextureMemoryBudget,
@@ -2334,6 +2338,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderPipelineAsset, ___m_DefaultShader) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderPipelineAsset, ___m_Renderers) == 0x28, "Offset mismatch!");
@@ -2506,4 +2511,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::UniversalRenderPipel
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::UniversalRenderPipelineAsset) == 0x168, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

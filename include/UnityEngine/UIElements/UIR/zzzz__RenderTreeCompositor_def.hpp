@@ -135,10 +135,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::RenderTreeCompositor_DrawOperationType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::RenderTreeCompositor_DrawOperationType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies System.Object, UnityEngine.RectInt, UnityEngine.UIElements.FilterFunction, UnityEngine.UIElements.PostProcessingPass, UnityEngine.UIElements.TextureId,
 // UnityEngine.UIElements.UIR.RenderTreeAtlas::AtlasBlock, UnityEngine.UIElements.UIR.RenderTreeCompositor::DrawOperationType, UnityEngine.Vector4
@@ -411,6 +413,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::RenderTreeCompositor_DrawOperation, ___m_Type) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::RenderTreeCompositor_DrawOperation, ___m_VisualElement) == 0x18, "Offset mismatch!");
@@ -445,6 +448,7 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::RenderTreeCompositor_Draw
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::RenderTreeCompositor_DrawOperation) == 0x188, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -496,8 +500,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::UIR::RenderTreeCompositor___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR
 // Dependencies System.Object, UnityEngine.Vector4
 namespace UnityEngine::UIElements::UIR {
@@ -680,6 +686,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::RenderTreeCompositor, ___m_RenderTreeManager) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::RenderTreeCompositor, ___m_RootOperation) == 0x18, "Offset mismatch!");
@@ -694,4 +701,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::RenderTreeCompositor, ___
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::RenderTreeCompositor) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

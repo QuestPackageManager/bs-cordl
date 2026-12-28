@@ -67,6 +67,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::StyleSheets::Syntax::ExpressionMultiplier, m_Type) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::StyleSheets::Syntax::ExpressionMultiplier, min) == 0x4, "Offset mismatch!");
@@ -75,4 +76,5 @@ static_assert(offsetof(::UnityEngine::UIElements::StyleSheets::Syntax::Expressio
 
 static_assert(sizeof(::UnityEngine::UIElements::StyleSheets::Syntax::ExpressionMultiplier) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::StyleSheets::Syntax

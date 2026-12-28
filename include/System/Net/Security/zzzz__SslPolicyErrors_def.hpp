@@ -72,8 +72,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::Security::SslPolicyErrors, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::Security::SslPolicyErrors) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net::Security

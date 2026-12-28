@@ -112,10 +112,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::BadImageFormatException, ____fileName) == 0x90, "Offset mismatch!");
 
 static_assert(offsetof(::System::BadImageFormatException, ____fusionLog) == 0x98, "Offset mismatch!");
 
 static_assert(sizeof(::System::BadImageFormatException) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

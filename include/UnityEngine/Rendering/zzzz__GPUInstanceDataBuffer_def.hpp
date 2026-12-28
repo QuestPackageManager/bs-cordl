@@ -93,10 +93,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUInstanceDataBuffer_ReadOnly, instancesNumPrefixSum) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUInstanceDataBuffer_ReadOnly) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [BurstCompile(DisableSafetyChecks = true, OptimizeFor = (Unity.Burst.OptimizeFor)1)]
 // Dependencies Unity.Collections.NativeArray`1<T>, UnityEngine.Rendering.GPUInstanceIndex, UnityEngine.Rendering.InstanceHandle
@@ -150,6 +152,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUInstanceDataBuffer_ConvertCPUInstancesToGPUInstancesJob, instancesNumPrefixSum) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GPUInstanceDataBuffer_ConvertCPUInstancesToGPUInstancesJob, instances) == 0x10, "Offset mismatch!");
@@ -158,6 +161,7 @@ static_assert(offsetof(::UnityEngine::Rendering::GPUInstanceDataBuffer_ConvertCP
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUInstanceDataBuffer_ConvertCPUInstancesToGPUInstancesJob) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, Unity.Collections.NativeArray`1<T>, Unity.Collections.NativeParallelHashMap`2<TKey, TValue>, UnityEngine.Rendering.GPUInstanceComponentDesc,
 // UnityEngine.Rendering.InstanceNumInfo, UnityEngine.Rendering.MetadataValue
@@ -443,6 +447,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUInstanceDataBuffer, ___instanceNumInfo) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GPUInstanceDataBuffer, ___instancesNumPrefixSum) == 0x18, "Offset mismatch!");
@@ -477,4 +482,5 @@ static_assert(offsetof(::UnityEngine::Rendering::GPUInstanceDataBuffer, ___nameT
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUInstanceDataBuffer) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

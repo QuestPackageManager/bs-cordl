@@ -133,6 +133,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightmapLightWithIdsGroupEntry_GroupLightData, ____lightGroup) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightmapLightWithIdsGroupEntry_GroupLightData, ____groupIntensity) == 0x18, "Offset mismatch!");
@@ -141,6 +142,7 @@ static_assert(offsetof(::GlobalNamespace::LightmapLightWithIdsGroupEntry_GroupLi
 
 static_assert(sizeof(::GlobalNamespace::LightmapLightWithIdsGroupEntry_GroupLightData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -228,6 +230,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightmapLightWithIdsGroupEntry_LightIntensitiesWithId, ____lightId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightmapLightWithIdsGroupEntry_LightIntensitiesWithId, ____intensity) == 0x14, "Offset mismatch!");
@@ -236,6 +239,7 @@ static_assert(offsetof(::GlobalNamespace::LightmapLightWithIdsGroupEntry_LightIn
 
 static_assert(sizeof(::GlobalNamespace::LightmapLightWithIdsGroupEntry_LightIntensitiesWithId) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ColorMixAndWeightingApproach, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -376,6 +380,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightmapLightWithIdsGroupEntry, ____lightmapLightWithIds) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightmapLightWithIdsGroupEntry, ____groupLightData) == 0x28, "Offset mismatch!");
@@ -390,4 +395,5 @@ static_assert(offsetof(::GlobalNamespace::LightmapLightWithIdsGroupEntry, ____us
 
 static_assert(sizeof(::GlobalNamespace::LightmapLightWithIdsGroupEntry) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

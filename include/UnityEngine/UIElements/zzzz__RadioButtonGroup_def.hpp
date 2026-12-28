@@ -129,8 +129,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::RadioButtonGroup_UxmlFactory) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", false)]
 // Dependencies UnityEngine.UIElements.BaseFieldTraits`2<TValueType, TValueUxmlAttributeType>
@@ -180,10 +182,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::RadioButtonGroup_UxmlTraits, ___m_Choices) == 0xa0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::RadioButtonGroup_UxmlTraits) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Collections.Generic.List`1::Enumerator<T>, System.Object, UnityEngine.Pool.PooledObject`1<T>
@@ -386,6 +390,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::RadioButtonGroup__get_choices_d__17, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::RadioButtonGroup__get_choices_d__17, _____2__current) == 0x18, "Offset mismatch!");
@@ -404,6 +409,7 @@ static_assert(offsetof(::UnityEngine::UIElements::RadioButtonGroup__get_choices_
 
 static_assert(sizeof(::UnityEngine::UIElements::RadioButtonGroup__get_choices_d__17) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.BaseField`1<TValueType>, UnityEngine.UIElements.BindingId, UnityEngine.UIElements.UQueryBuilder`1<T>
 namespace UnityEngine::UIElements {
@@ -649,6 +655,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::RadioButtonGroup, ___m_ChoiceRadioButtonContainer) == 0x358, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::RadioButtonGroup, ___m_ContentContainer) == 0x360, "Offset mismatch!");
@@ -667,4 +674,5 @@ static_assert(offsetof(::UnityEngine::UIElements::RadioButtonGroup, ___m_Choices
 
 static_assert(sizeof(::UnityEngine::UIElements::RadioButtonGroup) == 0x3c0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

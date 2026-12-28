@@ -876,6 +876,8 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Collections::FixedBytes512Align8) == 0x200, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections

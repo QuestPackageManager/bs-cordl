@@ -171,10 +171,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::FeatureFlags::FeatureFlagService_State, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::FeatureFlags::FeatureFlagService_State) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::FeatureFlags
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -226,8 +228,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatSaber::FeatureFlags::FeatureFlagService___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::FeatureFlags
 // [CompilerGenerated]
 // Dependencies BeatSaber.FeatureFlags.FeatureFlagService::State, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter
@@ -283,6 +287,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::FeatureFlags::FeatureFlagService__InitializeAsync_d__12, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::FeatureFlags::FeatureFlagService__InitializeAsync_d__12, __t__builder) == 0x8, "Offset mismatch!");
@@ -293,6 +298,7 @@ static_assert(offsetof(::BeatSaber::FeatureFlags::FeatureFlagService__Initialize
 
 static_assert(sizeof(::BeatSaber::FeatureFlags::FeatureFlagService__InitializeAsync_d__12) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::FeatureFlags
 // [CompilerGenerated]
 // Dependencies BeatSaber.FeatureFlags.Feature, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter
@@ -351,6 +357,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::FeatureFlags::FeatureFlagService__IsFeatureEnabledAsync_d__15, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::FeatureFlags::FeatureFlagService__IsFeatureEnabledAsync_d__15, __t__builder) == 0x8, "Offset mismatch!");
@@ -363,6 +370,7 @@ static_assert(offsetof(::BeatSaber::FeatureFlags::FeatureFlagService__IsFeatureE
 
 static_assert(sizeof(::BeatSaber::FeatureFlags::FeatureFlagService__IsFeatureEnabledAsync_d__15) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::FeatureFlags
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -418,6 +426,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::FeatureFlags::FeatureFlagService__QueryRemoteFlagsAsync_d__13, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::FeatureFlags::FeatureFlagService__QueryRemoteFlagsAsync_d__13, __t__builder) == 0x8, "Offset mismatch!");
@@ -428,6 +437,7 @@ static_assert(offsetof(::BeatSaber::FeatureFlags::FeatureFlagService__QueryRemot
 
 static_assert(sizeof(::BeatSaber::FeatureFlags::FeatureFlagService__QueryRemoteFlagsAsync_d__13) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::FeatureFlags
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -481,6 +491,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::FeatureFlags::FeatureFlagService__WaitForInitialization_d__18, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::FeatureFlags::FeatureFlagService__WaitForInitialization_d__18, __t__builder) == 0x8, "Offset mismatch!");
@@ -491,6 +502,7 @@ static_assert(offsetof(::BeatSaber::FeatureFlags::FeatureFlagService__WaitForIni
 
 static_assert(sizeof(::BeatSaber::FeatureFlags::FeatureFlagService__WaitForInitialization_d__18) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::FeatureFlags
 // Dependencies BeatSaber.FeatureFlags.FeatureFlagService::State, System.Object, System.TimeSpan
 namespace BeatSaber::FeatureFlags {
@@ -690,6 +702,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::FeatureFlags::FeatureFlagService, ____graphQlClientProvider) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::FeatureFlags::FeatureFlagService, ____features) == 0x18, "Offset mismatch!");
@@ -708,4 +721,5 @@ static_assert(offsetof(::BeatSaber::FeatureFlags::FeatureFlagService, ____graphQ
 
 static_assert(sizeof(::BeatSaber::FeatureFlags::FeatureFlagService) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::FeatureFlags

@@ -145,10 +145,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Pkcs::Pkcs12Store_CertId, ___id) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Pkcs::Pkcs12Store_CertId) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Pkcs
 // [DefaultMember("Item")]
 // Dependencies System.Object
@@ -245,12 +247,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Pkcs::Pkcs12Store_IgnoresCaseHashtable, ___orig) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Pkcs::Pkcs12Store_IgnoresCaseHashtable, ___keys) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Pkcs::Pkcs12Store_IgnoresCaseHashtable) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Pkcs
 // Dependencies System.Object
 namespace Org::BouncyCastle::Pkcs {
@@ -522,6 +526,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Pkcs::Pkcs12Store, ___keys) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Pkcs::Pkcs12Store, ___localIds) == 0x18, "Offset mismatch!");
@@ -546,4 +551,5 @@ static_assert(offsetof(::Org::BouncyCastle::Pkcs::Pkcs12Store, ___unmarkedKeyEnt
 
 static_assert(sizeof(::Org::BouncyCastle::Pkcs::Pkcs12Store) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Pkcs

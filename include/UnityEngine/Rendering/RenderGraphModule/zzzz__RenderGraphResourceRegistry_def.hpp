@@ -207,8 +207,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::RenderGraphModule::RenderGraphResourceRegistry_ResourceCreateCallback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::RenderGraphModule
 // Dependencies System.MulticastDelegate
 namespace UnityEngine::Rendering::RenderGraphModule {
@@ -252,8 +254,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::RenderGraphModule::RenderGraphResourceRegistry_ResourceCallback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::RenderGraphModule
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.IRenderGraphResource
 namespace UnityEngine::Rendering::RenderGraphModule {
@@ -364,6 +368,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RenderGraphModule::RenderGraphResourceRegistry_RenderGraphResourcesData, ___resourceArray) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RenderGraphModule::RenderGraphResourceRegistry_RenderGraphResourcesData, ___sharedResourcesCount) == 0x18, "Offset mismatch!");
@@ -376,6 +381,7 @@ static_assert(offsetof(::UnityEngine::Rendering::RenderGraphModule::RenderGraphR
 
 static_assert(sizeof(::UnityEngine::Rendering::RenderGraphModule::RenderGraphResourceRegistry_RenderGraphResourcesData) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::RenderGraphModule
 // Dependencies System.Object, UnityEngine.Rendering.RenderGraphModule.RenderGraphResourceRegistry::RenderGraphResourcesData, UnityEngine.Rendering.RenderTargetIdentifier
 namespace UnityEngine::Rendering::RenderGraphModule {
@@ -903,6 +909,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RenderGraphModule::RenderGraphResourceRegistry, ___m_RenderGraphResources) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RenderGraphModule::RenderGraphResourceRegistry, ___m_RendererListResources) == 0x18, "Offset mismatch!");
@@ -927,4 +934,5 @@ static_assert(offsetof(::UnityEngine::Rendering::RenderGraphModule::RenderGraphR
 
 static_assert(sizeof(::UnityEngine::Rendering::RenderGraphModule::RenderGraphResourceRegistry) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::RenderGraphModule

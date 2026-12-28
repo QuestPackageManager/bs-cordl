@@ -75,8 +75,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Net::FtpWebResponse_EmptyStream) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.DateTime, System.Net.FtpStatusCode, System.Net.WebResponse
 namespace System::Net {
@@ -267,6 +269,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::FtpWebResponse, ____responseStream) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::FtpWebResponse, ____contentLength) == 0x28, "Offset mismatch!");
@@ -289,4 +292,5 @@ static_assert(offsetof(::System::Net::FtpWebResponse, ____exitMessage) == 0x68, 
 
 static_assert(sizeof(::System::Net::FtpWebResponse) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

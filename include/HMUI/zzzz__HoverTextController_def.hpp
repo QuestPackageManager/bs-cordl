@@ -159,6 +159,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::HoverTextController__HideTextCoroutine_d__12, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::HoverTextController__HideTextCoroutine_d__12, _____2__current) == 0x18, "Offset mismatch!");
@@ -167,6 +168,7 @@ static_assert(offsetof(::HMUI::HoverTextController__HideTextCoroutine_d__12, ___
 
 static_assert(sizeof(::HMUI::HoverTextController__HideTextCoroutine_d__12) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -280,6 +282,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::HoverTextController__ShowTextCoroutine_d__10, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::HoverTextController__ShowTextCoroutine_d__10, _____2__current) == 0x18, "Offset mismatch!");
@@ -288,6 +291,7 @@ static_assert(offsetof(::HMUI::HoverTextController__ShowTextCoroutine_d__10, ___
 
 static_assert(sizeof(::HMUI::HoverTextController__ShowTextCoroutine_d__10) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies UnityEngine.MonoBehaviour
 namespace HMUI {
@@ -424,6 +428,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::HoverTextController, ____textMesh) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::HoverTextController, ____fadeInDelay) == 0x28, "Offset mismatch!");
@@ -438,4 +443,5 @@ static_assert(offsetof(::HMUI::HoverTextController, ____isFadingIn) == 0x35, "Of
 
 static_assert(sizeof(::HMUI::HoverTextController) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

@@ -186,10 +186,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Awaitable_AwaiterCompletionThreadAffinity, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Awaitable_AwaiterCompletionThreadAffinity) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -248,12 +250,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Awaitable_AwaitableAsyncMethodBuilder, _stateMachineBox) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Awaitable_AwaitableAsyncMethodBuilder, _resultingCoroutine) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Awaitable_AwaitableAsyncMethodBuilder) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies
 namespace UnityEngine {
@@ -366,12 +370,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Awaitable_AwaitableAndFrameIndex, _Awaitable_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Awaitable_AwaitableAndFrameIndex, _FrameIndex_k__BackingField) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Awaitable_AwaitableAndFrameIndex) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // Dependencies System.Object
 namespace UnityEngine {
@@ -436,12 +442,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Awaitable_DoubleBufferedAwaitableList, ____awaitables) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Awaitable_DoubleBufferedAwaitableList, ____scratch) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Awaitable_DoubleBufferedAwaitableList) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [IsReadOnly]
 // Dependencies System.IntPtr
@@ -500,10 +508,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Awaitable_AwaitableHandle, _handle) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Awaitable_AwaitableHandle) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -558,8 +568,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Awaitable___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [AsyncMethodBuilder(typeof(UnityEngine.Awaitable::AwaitableAsyncMethodBuilder))]
 // [NativeHeader("Runtime/Mono/DelayedCallAwaitable.h")]
@@ -849,6 +861,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Awaitable, ____spinLock) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Awaitable, ____handle) == 0x18, "Offset mismatch!");
@@ -867,4 +880,5 @@ static_assert(offsetof(::UnityEngine::Awaitable, ____managedCompletionQueue) == 
 
 static_assert(sizeof(::UnityEngine::Awaitable) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

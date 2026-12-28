@@ -318,6 +318,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_QueryRendererGroupInstancesCountJob, instanceData) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_QueryRendererGroupInstancesCountJob, sharedInstanceData) == 0xf0, "Offset mismatch!");
@@ -330,6 +331,7 @@ static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_QueryRendere
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceDataSystem_QueryRendererGroupInstancesCountJob) == 0x1d8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [BurstCompile(DisableSafetyChecks = true, OptimizeFor = (Unity.Burst.OptimizeFor)1)]
 // Dependencies Unity.Collections.NativeArray`1<T>, Unity.Collections.NativeList`1<T>, UnityEngine.Rendering.InstanceHandle
@@ -379,6 +381,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_ComputeInstancesOffsetAndResizeInstancesArrayJob, instancesCount) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_ComputeInstancesOffsetAndResizeInstancesArrayJob, instancesOffset) == 0x10, "Offset mismatch!");
@@ -387,6 +390,7 @@ static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_ComputeInsta
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceDataSystem_ComputeInstancesOffsetAndResizeInstancesArrayJob) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [BurstCompile(DisableSafetyChecks = true, OptimizeFor = (Unity.Burst.OptimizeFor)1)]
 // Dependencies Unity.Collections.LowLevel.Unsafe.UnsafeAtomicCounter32, Unity.Collections.NativeArray`1<T>, Unity.Collections.NativeParallelMultiHashMap`2<TKey, TValue>, UnityEngine.EntityId,
@@ -451,6 +455,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_QueryRendererGroupInstancesJob, rendererGroupInstanceMultiHash) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_QueryRendererGroupInstancesJob, rendererGroupIDs) == 0x10, "Offset mismatch!");
@@ -461,6 +466,7 @@ static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_QueryRendere
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceDataSystem_QueryRendererGroupInstancesJob) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [BurstCompile(DisableSafetyChecks = true, OptimizeFor = (Unity.Burst.OptimizeFor)1)]
 // Dependencies Unity.Collections.LowLevel.Unsafe.UnsafeAtomicCounter32, Unity.Collections.NativeArray`1<T>, Unity.Collections.NativeParallelMultiHashMap`2<TKey, TValue>, UnityEngine.EntityId,
@@ -546,6 +552,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_QueryRendererGroupInstancesMultiJob, rendererGroupInstanceMultiHash) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_QueryRendererGroupInstancesMultiJob, rendererGroupIDs) == 0x10, "Offset mismatch!");
@@ -562,6 +569,7 @@ static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_QueryRendere
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceDataSystem_QueryRendererGroupInstancesMultiJob) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [BurstCompile(DisableSafetyChecks = true, OptimizeFor = (Unity.Burst.OptimizeFor)1)]
 // Dependencies Unity.Collections.NativeArray`1<T>, Unity.Collections.NativeList`1<T>, UnityEngine.EntityId, UnityEngine.Rendering.CPUInstanceData, UnityEngine.Rendering.CPUSharedInstanceData,
@@ -622,6 +630,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_QuerySortedMeshInstancesJob, instanceData) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_QuerySortedMeshInstancesJob, sharedInstanceData) == 0xf0, "Offset mismatch!");
@@ -632,6 +641,7 @@ static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_QuerySortedM
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceDataSystem_QuerySortedMeshInstancesJob) == 0x1c0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [BurstCompile(DisableSafetyChecks = true, OptimizeFor = (Unity.Burst.OptimizeFor)1)]
 // Dependencies Unity.Collections.NativeArray`1<T>, UnityEngine.LightProbesQuery, UnityEngine.Rendering.SphericalHarmonicsL2, UnityEngine.Vector3, UnityEngine.Vector4
@@ -707,6 +717,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_CalculateInterpolatedLightAndOcclusionProbesBatchJob, probesCount) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_CalculateInterpolatedLightAndOcclusionProbesBatchJob, lightProbesQuery) == 0x8, "Offset mismatch!");
@@ -721,6 +732,7 @@ static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_CalculateInt
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceDataSystem_CalculateInterpolatedLightAndOcclusionProbesBatchJob) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [BurstCompile(DisableSafetyChecks = true, OptimizeFor = (Unity.Burst.OptimizeFor)1)]
 // Dependencies Unity.Collections.NativeArray`1<T>, UnityEngine.Rendering.CPUInstanceData, UnityEngine.Rendering.InstanceHandle
@@ -775,6 +787,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_ScatterTetrahedronCacheIndicesJob, probeInstances) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_ScatterTetrahedronCacheIndicesJob, compactTetrahedronCache) == 0x10, "Offset mismatch!");
@@ -783,6 +796,7 @@ static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_ScatterTetra
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceDataSystem_ScatterTetrahedronCacheIndicesJob) == 0x110, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [BurstCompile(DisableSafetyChecks = true, OptimizeFor = (Unity.Burst.OptimizeFor)1)]
 // Dependencies Unity.Collections.LowLevel.Unsafe.UnsafeAtomicCounter32, Unity.Collections.NativeArray`1<T>, Unity.Mathematics.float4, UnityEngine.Matrix4x4, UnityEngine.Rendering.CPUInstanceData,
@@ -881,6 +895,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_TransformUpdateJob, initialize) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_TransformUpdateJob, enableBoundingSpheres) == 0x1, "Offset mismatch!");
@@ -905,6 +920,7 @@ static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_TransformUpd
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceDataSystem_TransformUpdateJob) == 0x218, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [BurstCompile(DisableSafetyChecks = true, OptimizeFor = (Unity.Burst.OptimizeFor)1)]
 // Dependencies Unity.Collections.LowLevel.Unsafe.UnsafeAtomicCounter32, Unity.Collections.NativeArray`1<T>, UnityEngine.Rendering.CPUInstanceData, UnityEngine.Rendering.CPUSharedInstanceData,
@@ -985,6 +1001,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_ProbesUpdateJob, instances) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_ProbesUpdateJob, instanceData) == 0x10, "Offset mismatch!");
@@ -1001,6 +1018,7 @@ static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_ProbesUpdate
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceDataSystem_ProbesUpdateJob) == 0x1f0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [BurstCompile(DisableSafetyChecks = true, OptimizeFor = (Unity.Burst.OptimizeFor)1)]
 // Dependencies Unity.Collections.LowLevel.Unsafe.UnsafeAtomicCounter32, Unity.Collections.NativeArray`1<T>, UnityEngine.Rendering.CPUInstanceData, UnityEngine.Rendering.InstanceHandle
@@ -1060,6 +1078,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_MotionUpdateJob, queueWriteBase) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_MotionUpdateJob, instanceData) == 0x8, "Offset mismatch!");
@@ -1070,6 +1089,7 @@ static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_MotionUpdate
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceDataSystem_MotionUpdateJob) == 0x110, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [BurstCompile(DisableSafetyChecks = true, OptimizeFor = (Unity.Burst.OptimizeFor)1)]
 // Dependencies Unity.Collections.NativeArray`1<T>, Unity.Collections.NativeParallelHashMap`2<TKey, TValue>, UnityEngine.Rendering.CPUInstanceData, UnityEngine.Rendering.CPUPerCameraInstanceData,
@@ -1152,6 +1172,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_UpdateRendererInstancesJob, implicitInstanceIndices) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_UpdateRendererInstancesJob, rendererData) == 0x8, "Offset mismatch!");
@@ -1168,6 +1189,7 @@ static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_UpdateRender
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceDataSystem_UpdateRendererInstancesJob) == 0x3e0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [BurstCompile(DisableSafetyChecks = true, OptimizeFor = (Unity.Burst.OptimizeFor)1)]
 // Dependencies Unity.Collections.NativeArray`1<T>, UnityEngine.Rendering.CPUInstanceData::ReadOnly, UnityEngine.Rendering.CPUSharedInstanceData::ReadOnly, UnityEngine.Rendering.InstanceHandle
@@ -1227,6 +1249,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_CollectInstancesLODGroupsAndMasksJob, instances) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_CollectInstancesLODGroupsAndMasksJob, instanceData) == 0x10, "Offset mismatch!");
@@ -1237,6 +1260,7 @@ static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_CollectInsta
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceDataSystem_CollectInstancesLODGroupsAndMasksJob) == 0x1b8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [BurstCompile(DisableSafetyChecks = true, OptimizeFor = (Unity.Burst.OptimizeFor)1)]
 // Dependencies Unity.Collections.LowLevel.Unsafe.UnsafeAtomicCounter32, Unity.Collections.NativeArray`1<T>, UnityEngine.Rendering.CPUInstanceData, UnityEngine.Rendering.CPUSharedInstanceData,
@@ -1320,6 +1344,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_GetVisibleNonProcessedTreeInstancesJob, instanceData) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_GetVisibleNonProcessedTreeInstancesJob, sharedInstanceData) == 0xf0, "Offset mismatch!");
@@ -1338,6 +1363,7 @@ static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_GetVisibleNo
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceDataSystem_GetVisibleNonProcessedTreeInstancesJob) == 0x218, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [BurstCompile(DisableSafetyChecks = true, OptimizeFor = (Unity.Burst.OptimizeFor)1)]
 // Dependencies UnityEngine.Rendering.CPUInstanceData, UnityEngine.Rendering.ParallelBitArray
@@ -1387,12 +1413,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_UpdateCompactedInstanceVisibilityJob, compactedVisibilityMasks) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem_UpdateCompactedInstanceVisibilityJob, instanceData) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceDataSystem_UpdateCompactedInstanceVisibilityJob) == 0x110, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -1533,8 +1561,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::InstanceDataSystem_InstanceTransformUpdateIDs) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -1598,8 +1628,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::InstanceDataSystem_InstanceWindDataUpdateIDs) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object, Unity.Collections.NativeParallelMultiHashMap`2<TKey, TValue>, UnityEngine.Rendering.CPUInstanceData, UnityEngine.Rendering.CPUPerCameraInstanceData,
 // UnityEngine.Rendering.CPUSharedInstanceData, UnityEngine.Rendering.InstanceAllocators, UnityEngine.Rendering.InstanceHandle
@@ -2094,6 +2126,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem, ___m_InstanceAllocators) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem, ___m_SharedInstanceData) == 0x70, "Offset mismatch!");
@@ -2136,4 +2169,5 @@ static_assert(offsetof(::UnityEngine::Rendering::InstanceDataSystem, ___m_Scratc
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceDataSystem) == 0x2a8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

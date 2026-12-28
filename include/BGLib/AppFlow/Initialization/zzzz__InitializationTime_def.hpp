@@ -95,8 +95,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BGLib::AppFlow::Initialization::InitializationTime___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::AppFlow::Initialization
 // Dependencies System.Object, System.TimeSpan
 namespace BGLib::AppFlow::Initialization {
@@ -276,6 +278,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::AppFlow::Initialization::InitializationTime, ___asyncLoadersDuration) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::AppFlow::Initialization::InitializationTime, ___asyncInstallersDuration) == 0x18, "Offset mismatch!");
@@ -294,4 +297,5 @@ static_assert(offsetof(::BGLib::AppFlow::Initialization::InitializationTime, ___
 
 static_assert(sizeof(::BGLib::AppFlow::Initialization::InitializationTime) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::AppFlow::Initialization

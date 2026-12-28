@@ -88,10 +88,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XmlSchemaParticle_Occurs, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::Schema::XmlSchemaParticle_Occurs) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.Decimal, System.Xml.Schema.XmlSchemaAnnotated, System.Xml.Schema.XmlSchemaParticle::Occurs
 namespace System::Xml::Schema {
@@ -221,6 +223,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XmlSchemaParticle, ___minOccurs) == 0x50, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XmlSchemaParticle, ___maxOccurs) == 0x60, "Offset mismatch!");
@@ -229,4 +232,5 @@ static_assert(offsetof(::System::Xml::Schema::XmlSchemaParticle, ___flags) == 0x
 
 static_assert(sizeof(::System::Xml::Schema::XmlSchemaParticle) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema

@@ -465,10 +465,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Interop_Error, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::Interop_Error) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies Interop::Error
 namespace GlobalNamespace {
@@ -522,12 +524,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Interop_ErrorInfo, _error) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::Interop_ErrorInfo, _rawErrno) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::Interop_ErrorInfo) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -607,10 +611,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Sys_Interop_NodeType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::Sys_Interop_NodeType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies Interop::Sys::NodeType
 namespace GlobalNamespace {
@@ -648,6 +654,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Sys_Interop_DirectoryEntry, Name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::Sys_Interop_DirectoryEntry, NameLength) == 0x8, "Offset mismatch!");
@@ -656,6 +663,7 @@ static_assert(offsetof(::GlobalNamespace::Sys_Interop_DirectoryEntry, InodeType)
 
 static_assert(sizeof(::GlobalNamespace::Sys_Interop_DirectoryEntry) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Flags]
 // Dependencies
@@ -708,10 +716,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Sys_Interop_FileStatusFlags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::Sys_Interop_FileStatusFlags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies Interop::Sys::FileStatusFlags
 namespace GlobalNamespace {
@@ -792,6 +802,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Sys_Interop_FileStatus, Flags) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::Sys_Interop_FileStatus, Mode) == 0x4, "Offset mismatch!");
@@ -826,6 +837,7 @@ static_assert(offsetof(::GlobalNamespace::Sys_Interop_FileStatus, UserFlags) == 
 
 static_assert(sizeof(::GlobalNamespace::Sys_Interop_FileStatus) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Flags]
 // Dependencies
@@ -922,10 +934,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::Sys_Interop_Permissions, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::Sys_Interop_Permissions) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -1058,8 +1072,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::Interop_Sys) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -1113,6 +1129,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::Interop) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

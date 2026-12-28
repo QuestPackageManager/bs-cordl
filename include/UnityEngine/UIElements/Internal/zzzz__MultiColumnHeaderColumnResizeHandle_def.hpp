@@ -82,8 +82,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Internal::MultiColumnHeaderColumnResizeHandle, ____dragArea_k__BackingField) == 0x2c8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::Internal::MultiColumnHeaderColumnResizeHandle) == 0x2d0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Internal

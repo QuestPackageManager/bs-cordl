@@ -104,8 +104,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatSaber::TrackDefinitions::DataModels::EnvironmentTrackDefinitionsListModel___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::TrackDefinitions::DataModels
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -168,8 +170,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::TrackDefinitions::DataModels::EnvironmentTrackDefinitionsListModel, ____environmentTracksTypeMap) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::TrackDefinitions::DataModels::EnvironmentTrackDefinitionsListModel) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::TrackDefinitions::DataModels

@@ -101,8 +101,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::Foldout_UxmlFactory) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", false)]
 // Dependencies UnityEngine.UIElements.BindableElement::UxmlTraits
@@ -164,12 +166,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Foldout_UxmlTraits, ___m_Text) == 0x90, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Foldout_UxmlTraits, ___m_Value) == 0x98, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::Foldout_UxmlTraits) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.BindableElement, UnityEngine.UIElements.BindingId
 namespace UnityEngine::UIElements {
@@ -413,6 +417,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Foldout, ___m_Toggle) == 0x2d8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Foldout, ___m_Container) == 0x2e0, "Offset mismatch!");
@@ -423,4 +428,5 @@ static_assert(offsetof(::UnityEngine::UIElements::Foldout, ___m_NavigationManipu
 
 static_assert(sizeof(::UnityEngine::UIElements::Foldout) == 0x2f8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

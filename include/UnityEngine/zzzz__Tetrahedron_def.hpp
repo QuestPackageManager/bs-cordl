@@ -63,10 +63,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Tetrahedron__indices_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Tetrahedron__indices_e__FixedBuffer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [CompilerGenerated]
 // [UnsafeValueType]
@@ -101,10 +103,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Tetrahedron__neighbors_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Tetrahedron__neighbors_e__FixedBuffer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [NativeType("Runtime/Camera/LightProbeStructs.h")]
 // Dependencies UnityEngine.Matrix3x4f, UnityEngine.Tetrahedron::<indices>e__FixedBuffer, UnityEngine.Tetrahedron::<neighbors>e__FixedBuffer
@@ -151,6 +155,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Tetrahedron, indices) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Tetrahedron, neighbors) == 0x10, "Offset mismatch!");
@@ -161,4 +166,5 @@ static_assert(offsetof(::UnityEngine::Tetrahedron, isValid) == 0x50, "Offset mis
 
 static_assert(sizeof(::UnityEngine::Tetrahedron) == 0x54, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

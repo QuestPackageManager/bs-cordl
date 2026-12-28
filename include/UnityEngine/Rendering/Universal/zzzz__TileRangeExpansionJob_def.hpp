@@ -76,6 +76,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::TileRangeExpansionJob, tileRanges) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::TileRangeExpansionJob, tileMasks) == 0x10, "Offset mismatch!");
@@ -90,4 +91,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::TileRangeExpansionJo
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::TileRangeExpansionJob) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal

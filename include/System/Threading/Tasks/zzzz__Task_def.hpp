@@ -304,6 +304,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::Tasks::Task_ContingentProperties, ___m_capturedContext) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Threading::Tasks::Task_ContingentProperties, ___m_completionEvent) == 0x18, "Offset mismatch!");
@@ -322,6 +323,7 @@ static_assert(offsetof(::System::Threading::Tasks::Task_ContingentProperties, __
 
 static_assert(sizeof(::System::Threading::Tasks::Task_ContingentProperties) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading::Tasks
 // Dependencies System.Threading.ManualResetEventSlim
 namespace System::Threading::Tasks {
@@ -369,8 +371,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Threading::Tasks::Task_SetOnInvokeMres) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading::Tasks
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -441,8 +445,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Threading::Tasks::Task___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading::Tasks
 // [DebuggerTypeProxy(typeof(System.Threading.Tasks.SystemThreadingTasks_TaskDebugView))]
 // [DebuggerDisplay("Id = {Id}, Status = {Status}, Method = {DebuggerDisplayMethodDescription}")]
@@ -1209,6 +1215,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::Tasks::Task, ___m_taskId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Threading::Tasks::Task, ___m_action) == 0x18, "Offset mismatch!");
@@ -1227,4 +1234,5 @@ static_assert(offsetof(::System::Threading::Tasks::Task, ___m_contingentProperti
 
 static_assert(sizeof(::System::Threading::Tasks::Task) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading::Tasks

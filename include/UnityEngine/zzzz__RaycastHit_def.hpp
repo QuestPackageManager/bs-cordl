@@ -184,6 +184,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::RaycastHit, m_Point) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::RaycastHit, m_Normal) == 0xc, "Offset mismatch!");
@@ -198,4 +199,5 @@ static_assert(offsetof(::UnityEngine::RaycastHit, m_Collider) == 0x28, "Offset m
 
 static_assert(sizeof(::UnityEngine::RaycastHit) == 0x2c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

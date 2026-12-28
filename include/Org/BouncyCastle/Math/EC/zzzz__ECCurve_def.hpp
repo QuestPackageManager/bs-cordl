@@ -159,6 +159,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::ECCurve_Config, ___outer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::ECCurve_Config, ___coord) == 0x18, "Offset mismatch!");
@@ -169,6 +170,7 @@ static_assert(offsetof(::Org::BouncyCastle::Math::EC::ECCurve_Config, ___multipl
 
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::ECCurve_Config) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC
 // Dependencies Org.BouncyCastle.Math.EC.AbstractECLookupTable
 namespace Org::BouncyCastle::Math::EC {
@@ -252,6 +254,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::ECCurve_DefaultLookupTable, ___m_outer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::ECCurve_DefaultLookupTable, ___m_table) == 0x18, "Offset mismatch!");
@@ -260,6 +263,7 @@ static_assert(offsetof(::Org::BouncyCastle::Math::EC::ECCurve_DefaultLookupTable
 
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::ECCurve_DefaultLookupTable) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC
 // Dependencies System.Object
 namespace Org::BouncyCastle::Math::EC {
@@ -554,6 +558,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::ECCurve, ___m_field) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::ECCurve, ___m_a) == 0x18, "Offset mismatch!");
@@ -572,4 +577,5 @@ static_assert(offsetof(::Org::BouncyCastle::Math::EC::ECCurve, ___m_multiplier) 
 
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::ECCurve) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC

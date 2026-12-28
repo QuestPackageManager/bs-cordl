@@ -130,8 +130,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UI::DefaultControls_DefaultRuntimeFactory) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies
 namespace UnityEngine::UI {
@@ -183,6 +185,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::DefaultControls_Resources, standard) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::DefaultControls_Resources, background) == 0x8, "Offset mismatch!");
@@ -199,6 +202,7 @@ static_assert(offsetof(::UnityEngine::UI::DefaultControls_Resources, mask) == 0x
 
 static_assert(sizeof(::UnityEngine::UI::DefaultControls_Resources) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies System.Object, UnityEngine.Color, UnityEngine.Vector2
 namespace UnityEngine::UI {
@@ -345,6 +349,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UI::DefaultControls) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI

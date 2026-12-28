@@ -232,10 +232,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceManager_DiagnosticEventType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::ResourceManager_DiagnosticEventType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement
 // Dependencies
 namespace UnityEngine::ResourceManagement {
@@ -267,12 +269,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceManager_DeferredCallbackRegisterRequest, operation) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceManager_DeferredCallbackRegisterRequest, incrementRefCount) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::ResourceManager_DeferredCallbackRegisterRequest) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement
 // Dependencies UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationBase`1<TObject>
 namespace UnityEngine::ResourceManagement {
@@ -492,6 +496,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceManager_InstanceOperation, ___m_dependency) == 0x98, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceManager_InstanceOperation, ___m_instantiationParams) == 0xb0, "Offset mismatch!");
@@ -504,6 +509,7 @@ static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceManager_Instan
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::ResourceManager_InstanceOperation) == 0xf8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1233,6 +1239,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceManager, ____InternalIdTransformFunc_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceManager, ____WebRequestOverride_k__BackingField) == 0x18, "Offset mismatch!");
@@ -1279,4 +1286,5 @@ static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceManager, ___m_
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::ResourceManager) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement

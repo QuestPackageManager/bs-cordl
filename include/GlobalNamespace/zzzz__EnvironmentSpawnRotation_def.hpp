@@ -202,6 +202,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::EnvironmentSpawnRotation, ____aheadTime) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::EnvironmentSpawnRotation, ____smooth) == 0x24, "Offset mismatch!");
@@ -220,4 +221,5 @@ static_assert(offsetof(::GlobalNamespace::EnvironmentSpawnRotation, ____targetRo
 
 static_assert(sizeof(::GlobalNamespace::EnvironmentSpawnRotation) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -79,10 +79,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::DropdownWithTitleView, ____rectTransform) == 0x80, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::DropdownWithTitleView, ____titleRectTransform) == 0x88, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::DropdownWithTitleView) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

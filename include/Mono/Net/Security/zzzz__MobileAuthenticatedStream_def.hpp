@@ -220,10 +220,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Net::Security::MobileAuthenticatedStream_Operation, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Net::Security::MobileAuthenticatedStream_Operation) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Net::Security
 // Dependencies
 namespace Mono::Net::Security {
@@ -283,10 +285,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Net::Security::MobileAuthenticatedStream_OperationType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Net::Security::MobileAuthenticatedStream_OperationType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Net::Security
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>, System.Threading.CancellationToken
@@ -354,6 +358,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Net::Security::MobileAuthenticatedStream__ProcessAuthentication_d__48, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Net::Security::MobileAuthenticatedStream__ProcessAuthentication_d__48, __t__builder) == 0x8, "Offset mismatch!");
@@ -370,6 +375,7 @@ static_assert(offsetof(::Mono::Net::Security::MobileAuthenticatedStream__Process
 
 static_assert(sizeof(::Mono::Net::Security::MobileAuthenticatedStream__ProcessAuthentication_d__48) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Net::Security
 // [CompilerGenerated]
 // Dependencies Mono.Net.Security.MobileAuthenticatedStream::OperationType, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>,
@@ -439,6 +445,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Net::Security::MobileAuthenticatedStream__StartOperation_d__57, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Net::Security::MobileAuthenticatedStream__StartOperation_d__57, __t__builder) == 0x8, "Offset mismatch!");
@@ -455,6 +462,7 @@ static_assert(offsetof(::Mono::Net::Security::MobileAuthenticatedStream__StartOp
 
 static_assert(sizeof(::Mono::Net::Security::MobileAuthenticatedStream__StartOperation_d__57) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Net::Security
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -516,12 +524,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Net::Security::MobileAuthenticatedStream___c__DisplayClass66_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Net::Security::MobileAuthenticatedStream___c__DisplayClass66_0, ___len) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Net::Security::MobileAuthenticatedStream___c__DisplayClass66_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Net::Security
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>,
@@ -589,6 +599,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Net::Security::MobileAuthenticatedStream__InnerRead_d__66, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Net::Security::MobileAuthenticatedStream__InnerRead_d__66, __t__builder) == 0x8, "Offset mismatch!");
@@ -605,6 +616,7 @@ static_assert(offsetof(::Mono::Net::Security::MobileAuthenticatedStream__InnerRe
 
 static_assert(sizeof(::Mono::Net::Security::MobileAuthenticatedStream__InnerRead_d__66) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Net::Security
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter, System.Threading.CancellationToken
@@ -667,6 +679,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Net::Security::MobileAuthenticatedStream__InnerWrite_d__67, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Net::Security::MobileAuthenticatedStream__InnerWrite_d__67, __t__builder) == 0x8, "Offset mismatch!");
@@ -681,6 +694,7 @@ static_assert(offsetof(::Mono::Net::Security::MobileAuthenticatedStream__InnerWr
 
 static_assert(sizeof(::Mono::Net::Security::MobileAuthenticatedStream__InnerWrite_d__67) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Net::Security
 // Dependencies Mono.Net.Security.MobileAuthenticatedStream::Operation, System.Net.Security.AuthenticatedStream
 namespace Mono::Net::Security {
@@ -1141,6 +1155,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Net::Security::MobileAuthenticatedStream, ___xobileTlsContext) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Net::Security::MobileAuthenticatedStream, ___lastException) == 0x40, "Offset mismatch!");
@@ -1175,4 +1190,5 @@ static_assert(offsetof(::Mono::Net::Security::MobileAuthenticatedStream, ____cor
 
 static_assert(sizeof(::Mono::Net::Security::MobileAuthenticatedStream) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Net::Security

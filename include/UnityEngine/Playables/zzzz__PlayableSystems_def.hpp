@@ -125,8 +125,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Playables::PlayableSystems_PlayableSystemDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Playables
 // Dependencies
 namespace UnityEngine::Playables {
@@ -198,10 +200,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Playables::PlayableSystems_PlayableSystemStage, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Playables::PlayableSystems_PlayableSystemStage) == 0x2, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Playables
 // Dependencies System.Object
 namespace UnityEngine::Playables {
@@ -297,12 +301,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Playables::DataPlayableOutputList_PlayableSystems_DataPlayableOutputEnumerator, ___m_List) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Playables::DataPlayableOutputList_PlayableSystems_DataPlayableOutputEnumerator, ___m_Index) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Playables::DataPlayableOutputList_PlayableSystems_DataPlayableOutputEnumerator) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Playables
 // [DefaultMember("Item")]
 // Dependencies System.Object
@@ -406,12 +412,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Playables::PlayableSystems_DataPlayableOutputList, ___m_Outputs) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Playables::PlayableSystems_DataPlayableOutputList, ___m_Count) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Playables::PlayableSystems_DataPlayableOutputList) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Playables
 // [StaticAccessor("PlayableSystemsBindings", (UnityEngine.Bindings.StaticAccessorType)2)]
 // [NativeHeader("Modules/Director/ScriptBindings/PlayableSystems.bindings.h")]
@@ -477,6 +485,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Playables::PlayableSystems) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Playables

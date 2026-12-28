@@ -4143,6 +4143,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Linq::Enumerable__RangeIterator_d__115, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Linq::Enumerable__RangeIterator_d__115, _____2__current) == 0x14, "Offset mismatch!");
@@ -4161,6 +4162,7 @@ static_assert(offsetof(::System::Linq::Enumerable__RangeIterator_d__115, ____i_5
 
 static_assert(sizeof(::System::Linq::Enumerable__RangeIterator_d__115) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq
 // [Extension]
 // Dependencies System.Object
@@ -4621,6 +4623,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Linq::Enumerable) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Linq

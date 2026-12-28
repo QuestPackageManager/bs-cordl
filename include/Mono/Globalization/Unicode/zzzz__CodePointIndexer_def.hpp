@@ -66,6 +66,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Globalization::Unicode::CodePointIndexer_TableRange, Start) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Globalization::Unicode::CodePointIndexer_TableRange, End) == 0x4, "Offset mismatch!");
@@ -78,6 +79,7 @@ static_assert(offsetof(::Mono::Globalization::Unicode::CodePointIndexer_TableRan
 
 static_assert(sizeof(::Mono::Globalization::Unicode::CodePointIndexer_TableRange) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Globalization::Unicode
 // Dependencies Mono.Globalization.Unicode.CodePointIndexer::TableRange, System.Object
 namespace Mono::Globalization::Unicode {
@@ -164,6 +166,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Globalization::Unicode::CodePointIndexer, ___ranges) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Globalization::Unicode::CodePointIndexer, ___TotalCount) == 0x18, "Offset mismatch!");
@@ -174,4 +177,5 @@ static_assert(offsetof(::Mono::Globalization::Unicode::CodePointIndexer, ___defa
 
 static_assert(sizeof(::Mono::Globalization::Unicode::CodePointIndexer) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Globalization::Unicode

@@ -174,6 +174,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GenerateHLSL, ___packingRules) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GenerateHLSL, ___containsPackedFields) == 0x14, "Offset mismatch!");
@@ -196,4 +197,5 @@ static_assert(offsetof(::UnityEngine::Rendering::GenerateHLSL, ___sourcePath) ==
 
 static_assert(sizeof(::UnityEngine::Rendering::GenerateHLSL) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

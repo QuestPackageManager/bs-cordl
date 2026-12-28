@@ -146,6 +146,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameEnergyCounter_InitData, ___energyType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameEnergyCounter_InitData, ___noFail) == 0x14, "Offset mismatch!");
@@ -156,6 +157,7 @@ static_assert(offsetof(::GlobalNamespace::GameEnergyCounter_InitData, ___failOnS
 
 static_assert(sizeof(::GlobalNamespace::GameEnergyCounter_InitData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/GameEnergyCounter")]
 // Dependencies GameplayModifiers::EnergyType, UnityEngine.MonoBehaviour
@@ -595,6 +597,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameEnergyCounter, ____batteryLives) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameEnergyCounter, ____initData) == 0x28, "Offset mismatch!");
@@ -637,4 +640,5 @@ static_assert(offsetof(::GlobalNamespace::GameEnergyCounter, ____obstacleEnterTi
 
 static_assert(sizeof(::GlobalNamespace::GameEnergyCounter) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

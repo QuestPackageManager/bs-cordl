@@ -110,8 +110,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Data::Scope_TypeLimiter___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data
 // Dependencies System.Object
 namespace System::Data {
@@ -195,12 +197,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::TypeLimiter_Scope, ___m_allowedTypes) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Data::TypeLimiter_Scope, ___m_previousScope) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Data::TypeLimiter_Scope) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -262,8 +266,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Data::TypeLimiter___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data
 // Dependencies System.Object
 namespace System::Data {
@@ -343,8 +349,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Data::TypeLimiter, ___m_instanceScope) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Data::TypeLimiter) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Data

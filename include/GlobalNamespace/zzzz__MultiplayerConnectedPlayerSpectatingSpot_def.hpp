@@ -227,6 +227,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerConnectedPlayerSpectatingSpot, ____connectedPlayer) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerConnectedPlayerSpectatingSpot, ____multiplayerSessionManager) == 0x28, "Offset mismatch!");
@@ -243,4 +244,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerConnectedPlayerSpectatingSp
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerConnectedPlayerSpectatingSpot) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

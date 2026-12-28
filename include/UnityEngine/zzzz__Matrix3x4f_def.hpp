@@ -54,10 +54,12 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Matrix3x4f__m_Data_e__FixedBuffer, FixedElementField) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Matrix3x4f__m_Data_e__FixedBuffer) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine
 // [NativeType("Runtime/Camera/LightProbeStructs.h")]
 // Dependencies UnityEngine.Matrix3x4f::<m_Data>e__FixedBuffer
@@ -89,8 +91,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Matrix3x4f, m_Data) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Matrix3x4f) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

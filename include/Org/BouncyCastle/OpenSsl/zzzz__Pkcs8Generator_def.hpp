@@ -190,6 +190,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::OpenSsl::Pkcs8Generator, ___password) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::OpenSsl::Pkcs8Generator, ___algorithm) == 0x18, "Offset mismatch!");
@@ -202,4 +203,5 @@ static_assert(offsetof(::Org::BouncyCastle::OpenSsl::Pkcs8Generator, ___random) 
 
 static_assert(sizeof(::Org::BouncyCastle::OpenSsl::Pkcs8Generator) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::OpenSsl

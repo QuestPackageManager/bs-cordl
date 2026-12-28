@@ -166,6 +166,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ScoreModel_NoteScoreDefinition, ___maxCenterDistanceCutScore) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ScoreModel_NoteScoreDefinition, ___minBeforeCutScore) == 0x14, "Offset mismatch!");
@@ -180,6 +181,7 @@ static_assert(offsetof(::GlobalNamespace::ScoreModel_NoteScoreDefinition, ___fix
 
 static_assert(sizeof(::GlobalNamespace::ScoreModel_NoteScoreDefinition) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -246,12 +248,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ScoreModel_MaxScoreCounterElement, ___noteScoreDefinition) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ScoreModel_MaxScoreCounterElement, ___time) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ScoreModel_MaxScoreCounterElement) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -340,6 +344,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::ScoreModel) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

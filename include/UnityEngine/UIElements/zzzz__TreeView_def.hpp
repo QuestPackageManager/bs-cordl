@@ -91,8 +91,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::TreeView_UxmlFactory) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", false)]
 // Dependencies UnityEngine.UIElements.BaseTreeView::UxmlTraits
@@ -143,10 +145,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TreeView_UxmlTraits, ___m_ItemTemplate) == 0xd0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::TreeView_UxmlTraits) == 0xd8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.BaseTreeView, UnityEngine.UIElements.BindingId
 namespace UnityEngine::UIElements {
@@ -351,6 +355,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::TreeView, ___m_MakeItem) == 0x3e8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::TreeView, ___m_TemplateMakeItem) == 0x3f0, "Offset mismatch!");
@@ -365,4 +370,5 @@ static_assert(offsetof(::UnityEngine::UIElements::TreeView, ___m_DestroyItem) ==
 
 static_assert(sizeof(::UnityEngine::UIElements::TreeView) == 0x418, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

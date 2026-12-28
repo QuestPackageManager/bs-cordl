@@ -196,6 +196,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomPrePassRendererSO_InputData, limitAlpha) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BloomPrePassRendererSO_InputData, useCollision) == 0x4, "Offset mismatch!");
@@ -234,6 +235,7 @@ static_assert(offsetof(::GlobalNamespace::BloomPrePassRendererSO_InputData, loca
 
 static_assert(sizeof(::GlobalNamespace::BloomPrePassRendererSO_InputData) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -291,12 +293,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomPrePassRendererSO_PreallocationData, ___lightType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BloomPrePassRendererSO_PreallocationData, ___preallocateCount) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BloomPrePassRendererSO_PreallocationData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BloomPrePassRendererSO::InputData, System.Object, UnityEngine.Rendering.SubMeshDescriptor
 namespace GlobalNamespace {
@@ -438,6 +442,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomPrePassRendererSO_LightsRenderingData, ___mesh) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BloomPrePassRendererSO_LightsRenderingData, ___subMeshDescriptor) == 0x18, "Offset mismatch!");
@@ -456,6 +461,7 @@ static_assert(offsetof(::GlobalNamespace::BloomPrePassRendererSO_LightsRendering
 
 static_assert(sizeof(::GlobalNamespace::BloomPrePassRendererSO_LightsRenderingData) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BloomPrePassRendererSO::PreallocationData, PersistentScriptableObject
 namespace GlobalNamespace {
@@ -724,6 +730,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomPrePassRendererSO, ____bloomFog) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BloomPrePassRendererSO, ____preallocationData) == 0x20, "Offset mismatch!");
@@ -740,4 +747,5 @@ static_assert(offsetof(::GlobalNamespace::BloomPrePassRendererSO, ____blackTextu
 
 static_assert(sizeof(::GlobalNamespace::BloomPrePassRendererSO) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

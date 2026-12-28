@@ -180,10 +180,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Guid_GuidStyles, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Guid_GuidStyles) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies
 namespace System {
@@ -239,10 +241,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Guid_GuidParseThrowStyle, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Guid_GuidParseThrowStyle) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies
 namespace System {
@@ -310,10 +314,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Guid_ParseFailureKind, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Guid_ParseFailureKind) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // [NonVersionable]
 // Dependencies
@@ -544,6 +550,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Guid, _a) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Guid, _b) == 0x4, "Offset mismatch!");
@@ -568,6 +575,7 @@ static_assert(offsetof(::System::Guid, _k) == 0xf, "Offset mismatch!");
 
 static_assert(sizeof(::System::Guid) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies System.Guid, System.Guid::GuidParseThrowStyle, System.Guid::ParseFailureKind
 namespace System {
@@ -637,6 +645,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Guid_GuidResult, _parsedGuid) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Guid_GuidResult, _throwStyle) == 0x10, "Offset mismatch!");
@@ -653,4 +662,5 @@ static_assert(offsetof(::System::Guid_GuidResult, _innerException) == 0x30, "Off
 
 static_assert(sizeof(::System::Guid_GuidResult) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

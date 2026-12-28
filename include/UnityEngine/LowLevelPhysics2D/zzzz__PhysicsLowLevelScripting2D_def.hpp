@@ -201,6 +201,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsLowLevelScripting2D_PhysicsBuffer, m_Buffer) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsLowLevelScripting2D_PhysicsBuffer, m_Size) == 0x8, "Offset mismatch!");
@@ -209,6 +210,7 @@ static_assert(offsetof(::UnityEngine::LowLevelPhysics2D::PhysicsLowLevelScriptin
 
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::PhysicsLowLevelScripting2D_PhysicsBuffer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D
 // [StaticAccessor("PhysicsLowLevel2D", (UnityEngine.Bindings.StaticAccessorType)2)]
 // [NativeHeader("Modules/Physics2D/LowLevel/PhysicsWorldManager2D.h")]
@@ -508,6 +510,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::LowLevelPhysics2D::PhysicsLowLevelScripting2D) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::LowLevelPhysics2D

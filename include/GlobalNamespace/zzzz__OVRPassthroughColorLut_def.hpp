@@ -145,10 +145,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughColorLut_ColorChannels, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPassthroughColorLut_ColorChannels) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies Unity.Collections.NativeArray`1<T>, UnityEngine.Color
 namespace GlobalNamespace {
@@ -198,6 +200,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughColorLut_WriteColorsAsBytesJob, target) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughColorLut_WriteColorsAsBytesJob, source) == 0x10, "Offset mismatch!");
@@ -206,6 +209,7 @@ static_assert(offsetof(::GlobalNamespace::OVRPassthroughColorLut_WriteColorsAsBy
 
 static_assert(sizeof(::GlobalNamespace::OVRPassthroughColorLut_WriteColorsAsBytesJob) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -303,6 +307,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ColorLutTextureConverter_OVRPassthroughColorLut_TextureSettings, _Width_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ColorLutTextureConverter_OVRPassthroughColorLut_TextureSettings, _Height_k__BackingField) == 0x4, "Offset mismatch!");
@@ -317,6 +322,7 @@ static_assert(offsetof(::GlobalNamespace::ColorLutTextureConverter_OVRPassthroug
 
 static_assert(sizeof(::GlobalNamespace::ColorLutTextureConverter_OVRPassthroughColorLut_TextureSettings) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRPassthroughColorLut::ColorLutTextureConverter::TextureSettings, Unity.Collections.NativeArray`1<T>
 namespace GlobalNamespace {
@@ -366,6 +372,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ColorLutTextureConverter_OVRPassthroughColorLut_MapColorValuesJob, settings) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ColorLutTextureConverter_OVRPassthroughColorLut_MapColorValuesJob, target) == 0x18, "Offset mismatch!");
@@ -374,6 +381,7 @@ static_assert(offsetof(::GlobalNamespace::ColorLutTextureConverter_OVRPassthroug
 
 static_assert(sizeof(::GlobalNamespace::ColorLutTextureConverter_OVRPassthroughColorLut_MapColorValuesJob) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -419,8 +427,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVRPassthroughColorLut_ColorLutTextureConverter) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -476,10 +486,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughColorLut_CreateState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRPassthroughColorLut_CreateState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [HelpURL("https://developer.oculus.com/documentation/unity/unity-customize-passthrough-color-mapping/#color-look-up-tables-luts")]
 // [Feature((Meta.XR.Util.Feature)6)]
@@ -784,6 +796,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughColorLut, ____Resolution_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRPassthroughColorLut, ____Channels_k__BackingField) == 0x14, "Offset mismatch!");
@@ -804,4 +817,5 @@ static_assert(offsetof(::GlobalNamespace::OVRPassthroughColorLut, ____createStat
 
 static_assert(sizeof(::GlobalNamespace::OVRPassthroughColorLut) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

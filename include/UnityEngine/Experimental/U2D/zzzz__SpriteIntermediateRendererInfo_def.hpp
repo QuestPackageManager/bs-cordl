@@ -96,6 +96,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Experimental::U2D::SpriteIntermediateRendererInfo, SpriteID) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Experimental::U2D::SpriteIntermediateRendererInfo, TextureID) == 0x4, "Offset mismatch!");
@@ -128,4 +129,5 @@ static_assert(offsetof(::UnityEngine::Experimental::U2D::SpriteIntermediateRende
 
 static_assert(sizeof(::UnityEngine::Experimental::U2D::SpriteIntermediateRendererInfo) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Experimental::U2D

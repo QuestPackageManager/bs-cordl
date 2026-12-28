@@ -105,10 +105,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NoteCutHapticEffect_Type, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::NoteCutHapticEffect_Type) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/NoteCutHapticEffect")]
 // Dependencies UnityEngine.MonoBehaviour
@@ -266,6 +268,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NoteCutHapticEffect, ____normalPreset) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::NoteCutHapticEffect, ____chainHeadPreset) == 0x28, "Offset mismatch!");
@@ -286,4 +289,5 @@ static_assert(offsetof(::GlobalNamespace::NoteCutHapticEffect, ____hapticFeedbac
 
 static_assert(sizeof(::GlobalNamespace::NoteCutHapticEffect) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

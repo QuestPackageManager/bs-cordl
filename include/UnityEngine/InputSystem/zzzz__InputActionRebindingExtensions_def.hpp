@@ -232,6 +232,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionRebindingExtensions_Parameter, instance) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionRebindingExtensions_Parameter, field) == 0x8, "Offset mismatch!");
@@ -240,6 +241,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputActionRebindingExtension
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputActionRebindingExtensions_Parameter) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.InputBinding, UnityEngine.InputSystem.Utilities.PrimitiveValue
 namespace UnityEngine::InputSystem {
@@ -304,6 +306,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionRebindingExtensions_ParameterOverride, objectRegistrationName) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionRebindingExtensions_ParameterOverride, parameter) == 0x8, "Offset mismatch!");
@@ -314,6 +317,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputActionRebindingExtension
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputActionRebindingExtensions_ParameterOverride) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.InputActionRebindingExtensions::ParameterOverride
 namespace UnityEngine::InputSystem {
@@ -377,6 +381,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionRebindingExtensions_ParameterEnumerable, m_State) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionRebindingExtensions_ParameterEnumerable, m_Parameter) == 0x8, "Offset mismatch!");
@@ -385,6 +390,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputActionRebindingExtension
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputActionRebindingExtensions_ParameterEnumerable) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.InputBinding
 namespace UnityEngine::InputSystem {
@@ -526,6 +532,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionRebindingExtensions_ParameterEnumerator, m_State) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionRebindingExtensions_ParameterEnumerator, m_MapIndex) == 0x8, "Offset mismatch!");
@@ -562,6 +569,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputActionRebindingExtension
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputActionRebindingExtensions_ParameterEnumerator) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // [Flags]
 // Dependencies
@@ -642,10 +650,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::RebindingOperation_InputActionRebindingExtensions_Flags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::RebindingOperation_InputActionRebindingExtensions_Flags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -695,10 +705,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::RebindingOperation_InputActionRebindingExtensions___c__DisplayClass32_0, ___group) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::RebindingOperation_InputActionRebindingExtensions___c__DisplayClass32_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies System.Nullable`1<T>, System.Object, UnityEngine.InputSystem.InputActionRebindingExtensions::RebindingOperation::Flags, UnityEngine.InputSystem.InputBinding,
 // UnityEngine.InputSystem.InputControl, UnityEngine.InputSystem.InputControlList`1<TControl>, UnityEngine.InputSystem.Layouts.InputControlLayout::Cache,
@@ -1361,6 +1373,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation, ___m_ActionToRebind) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation, ___m_BindingMask) == 0x18, "Offset mismatch!");
@@ -1429,6 +1442,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputActionRebindingExtension
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation) == 0x180, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies System.Object
 namespace UnityEngine::InputSystem {
@@ -1474,8 +1488,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::InputActionRebindingExtensions_DeferBindingResolutionWrapper) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.InputSystem.InputBinding, UnityEngine.InputSystem.Utilities.ReadOnlyArray`1<TValue>
@@ -1562,6 +1578,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionRebindingExtensions___c__DisplayClass25_0, ___bindings) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionRebindingExtensions___c__DisplayClass25_0, ___firstPartIndex) == 0x20, "Offset mismatch!");
@@ -1572,6 +1589,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputActionRebindingExtension
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputActionRebindingExtensions___c__DisplayClass25_0) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // [Extension]
 // Dependencies System.Object
@@ -1826,6 +1844,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::InputActionRebindingExtensions) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem

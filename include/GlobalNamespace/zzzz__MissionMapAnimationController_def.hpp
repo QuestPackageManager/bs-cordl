@@ -150,8 +150,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::MissionMapAnimationController___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -277,6 +279,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionMapAnimationController__UpdateClearedNodeStateCoroutine_d__13, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissionMapAnimationController__UpdateClearedNodeStateCoroutine_d__13, _____2__current) == 0x18, "Offset mismatch!");
@@ -287,6 +290,7 @@ static_assert(offsetof(::GlobalNamespace::MissionMapAnimationController__UpdateC
 
 static_assert(sizeof(::GlobalNamespace::MissionMapAnimationController__UpdateClearedNodeStateCoroutine_d__13) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -424,6 +428,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionMapAnimationController__UpdateMissionMapCoroutine_d__12, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissionMapAnimationController__UpdateMissionMapCoroutine_d__12, _____2__current) == 0x18, "Offset mismatch!");
@@ -436,6 +441,7 @@ static_assert(offsetof(::GlobalNamespace::MissionMapAnimationController__UpdateM
 
 static_assert(sizeof(::GlobalNamespace::MissionMapAnimationController__UpdateMissionMapCoroutine_d__12) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies MissionNodeConnection, System.Object
@@ -586,6 +592,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionMapAnimationController__UpdateNodesAndConnectionCoroutine_d__15, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissionMapAnimationController__UpdateNodesAndConnectionCoroutine_d__15, _____2__current) == 0x18, "Offset mismatch!");
@@ -600,6 +607,7 @@ static_assert(offsetof(::GlobalNamespace::MissionMapAnimationController__UpdateN
 
 static_assert(sizeof(::GlobalNamespace::MissionMapAnimationController__UpdateNodesAndConnectionCoroutine_d__15) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -713,6 +721,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionMapAnimationController__UpdateStageCoroutine_d__14, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissionMapAnimationController__UpdateStageCoroutine_d__14, _____2__current) == 0x18, "Offset mismatch!");
@@ -721,6 +730,7 @@ static_assert(offsetof(::GlobalNamespace::MissionMapAnimationController__UpdateS
 
 static_assert(sizeof(::GlobalNamespace::MissionMapAnimationController__UpdateStageCoroutine_d__14) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -898,6 +908,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionMapAnimationController, ____missionNodesManager) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissionMapAnimationController, ____mapScrollView) == 0x28, "Offset mismatch!");
@@ -916,4 +927,5 @@ static_assert(offsetof(::GlobalNamespace::MissionMapAnimationController, ____sho
 
 static_assert(sizeof(::GlobalNamespace::MissionMapAnimationController) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -119,12 +119,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TriangulateBoundaryJob_OVRScenePlaneMeshFilter_NList, _Count_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TriangulateBoundaryJob_OVRScenePlaneMeshFilter_NList, _data) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::TriangulateBoundaryJob_OVRScenePlaneMeshFilter_NList) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies Unity.Collections.NativeArray`1<T>, UnityEngine.Vector2
 namespace GlobalNamespace {
@@ -175,12 +177,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRScenePlaneMeshFilter_TriangulateBoundaryJob, Boundary) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRScenePlaneMeshFilter_TriangulateBoundaryJob, Triangles) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRScenePlaneMeshFilter_TriangulateBoundaryJob) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [RequireComponent(typeof(UnityEngine.MeshFilter))]
 // [HelpURL("https://developer.oculus.com/documentation/unity/unity-scene-use-scene-anchors/#further-scene-model-unity-components")]
@@ -307,6 +311,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRScenePlaneMeshFilter, ____meshFilter) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRScenePlaneMeshFilter, ____mesh) == 0x28, "Offset mismatch!");
@@ -321,4 +326,5 @@ static_assert(offsetof(::GlobalNamespace::OVRScenePlaneMeshFilter, ____triangles
 
 static_assert(sizeof(::GlobalNamespace::OVRScenePlaneMeshFilter) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

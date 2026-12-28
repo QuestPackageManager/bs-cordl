@@ -87,6 +87,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::SerializationAdatapter_ProviderLoadRequestOptions_Data, ignoreFailures) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::SerializationAdatapter_ProviderLoadRequestOptions_Data, requestTimeout) == 0x4, "Offset mismatch!");
@@ -95,6 +96,7 @@ static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::Ser
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::ResourceProviders::SerializationAdatapter_ProviderLoadRequestOptions_Data) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::ResourceProviders
 // Dependencies System.Object
 namespace UnityEngine::ResourceManagement::ResourceProviders {
@@ -160,8 +162,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ResourceManagement::ResourceProviders::ProviderLoadRequestOptions_SerializationAdatapter) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::ResourceProviders
 // Dependencies System.Object
 namespace UnityEngine::ResourceManagement::ResourceProviders {
@@ -263,6 +267,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::ProviderLoadRequestOptions, ___m_IgnoreFailures) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::ProviderLoadRequestOptions, ___m_WebRequestTimeout) == 0x14, "Offset mismatch!");
@@ -271,4 +276,5 @@ static_assert(offsetof(::UnityEngine::ResourceManagement::ResourceProviders::Pro
 
 static_assert(sizeof(::UnityEngine::ResourceManagement::ResourceProviders::ProviderLoadRequestOptions) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ResourceManagement::ResourceProviders

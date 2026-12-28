@@ -95,10 +95,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::CoroutineTween::ColorTween_ColorTweenMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UI::CoroutineTween::ColorTween_ColorTweenMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI::CoroutineTween
 // Dependencies UnityEngine.Color, UnityEngine.Events.UnityEvent`1<T0>
 namespace UnityEngine::UI::CoroutineTween {
@@ -132,8 +134,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UI::CoroutineTween::ColorTween_ColorTweenCallback) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI::CoroutineTween
 // Dependencies UnityEngine.Color, UnityEngine.UI.CoroutineTween.ColorTween::ColorTweenMode
 namespace UnityEngine::UI::CoroutineTween {
@@ -245,6 +249,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::CoroutineTween::ColorTween, m_Target) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::CoroutineTween::ColorTween, m_StartColor) == 0x8, "Offset mismatch!");
@@ -259,4 +264,5 @@ static_assert(offsetof(::UnityEngine::UI::CoroutineTween::ColorTween, m_IgnoreTi
 
 static_assert(sizeof(::UnityEngine::UI::CoroutineTween::ColorTween) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI::CoroutineTween

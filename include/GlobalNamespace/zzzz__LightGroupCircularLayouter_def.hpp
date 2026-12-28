@@ -74,10 +74,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightGroupCircularLayouter_RotationDirection, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LightGroupCircularLayouter_RotationDirection) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [ExecuteAlways]
 // Dependencies LightGroupCircularLayouter::RotationDirection, LightGroupSubsystem, UnityEngine.Vector3
@@ -193,6 +195,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightGroupCircularLayouter, ____radius) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightGroupCircularLayouter, ____angle) == 0x2c, "Offset mismatch!");
@@ -207,4 +210,5 @@ static_assert(offsetof(::GlobalNamespace::LightGroupCircularLayouter, ____additi
 
 static_assert(sizeof(::GlobalNamespace::LightGroupCircularLayouter) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -87,8 +87,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::InitializeLocalInstruction_MutableValue, ____type) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::InitializeLocalInstruction_MutableValue) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

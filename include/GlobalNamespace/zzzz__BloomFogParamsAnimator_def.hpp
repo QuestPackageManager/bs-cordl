@@ -189,6 +189,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomFogParamsAnimator__AnimationCoroutine_d__2, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BloomFogParamsAnimator__AnimationCoroutine_d__2, _____2__current) == 0x18, "Offset mismatch!");
@@ -203,6 +204,7 @@ static_assert(offsetof(::GlobalNamespace::BloomFogParamsAnimator__AnimationCorou
 
 static_assert(sizeof(::GlobalNamespace::BloomFogParamsAnimator__AnimationCoroutine_d__2) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -267,8 +269,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomFogParamsAnimator, ____bloomFog) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BloomFogParamsAnimator) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

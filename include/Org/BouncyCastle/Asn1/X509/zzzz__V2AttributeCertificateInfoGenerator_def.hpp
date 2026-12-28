@@ -231,6 +231,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Asn1::X509::V2AttributeCertificateInfoGenerator, ___version) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Asn1::X509::V2AttributeCertificateInfoGenerator, ___holder) == 0x18, "Offset mismatch!");
@@ -253,4 +254,5 @@ static_assert(offsetof(::Org::BouncyCastle::Asn1::X509::V2AttributeCertificateIn
 
 static_assert(sizeof(::Org::BouncyCastle::Asn1::X509::V2AttributeCertificateInfoGenerator) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Asn1::X509

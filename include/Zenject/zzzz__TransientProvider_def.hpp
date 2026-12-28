@@ -158,6 +158,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::TransientProvider___c__DisplayClass11_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::TransientProvider___c__DisplayClass11_0, ___instance) == 0x18, "Offset mismatch!");
@@ -170,6 +171,7 @@ static_assert(offsetof(::Zenject::TransientProvider___c__DisplayClass11_0, ___co
 
 static_assert(sizeof(::Zenject::TransientProvider___c__DisplayClass11_0) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [NoReflectionBaking]
 // Dependencies System.Object
@@ -296,6 +298,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::TransientProvider, ____container) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::TransientProvider, ____concreteType) == 0x18, "Offset mismatch!");
@@ -308,4 +311,5 @@ static_assert(offsetof(::Zenject::TransientProvider, ____instantiateCallback) ==
 
 static_assert(sizeof(::Zenject::TransientProvider) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

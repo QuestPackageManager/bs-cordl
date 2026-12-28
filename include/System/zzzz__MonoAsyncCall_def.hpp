@@ -120,6 +120,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::MonoAsyncCall, ___msg) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::MonoAsyncCall, ___cb_method) == 0x18, "Offset mismatch!");
@@ -134,4 +135,5 @@ static_assert(offsetof(::System::MonoAsyncCall, ___out_args) == 0x38, "Offset mi
 
 static_assert(sizeof(::System::MonoAsyncCall) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

@@ -532,6 +532,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Diagnostics::ProcessStartInfo, ___fileName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Diagnostics::ProcessStartInfo, ___arguments) == 0x18, "Offset mismatch!");
@@ -582,4 +583,5 @@ static_assert(offsetof(::System::Diagnostics::ProcessStartInfo, ____StandardInpu
 
 static_assert(sizeof(::System::Diagnostics::ProcessStartInfo) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Diagnostics

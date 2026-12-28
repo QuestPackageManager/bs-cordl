@@ -109,12 +109,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BTSCharacterMaterialSwitcher_RendererMaterialsPairs, ____renderer) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BTSCharacterMaterialSwitcher_RendererMaterialsPairs, ____materialPairs) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BTSCharacterMaterialSwitcher_RendererMaterialsPairs) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -184,6 +186,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BTSCharacterMaterialSwitcher_MaterialPairs, ___materialIndex) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BTSCharacterMaterialSwitcher_MaterialPairs, ___defaultMaterial) == 0x18, "Offset mismatch!");
@@ -192,6 +195,7 @@ static_assert(offsetof(::GlobalNamespace::BTSCharacterMaterialSwitcher_MaterialP
 
 static_assert(sizeof(::GlobalNamespace::BTSCharacterMaterialSwitcher_MaterialPairs) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BTSCharacterMaterialSwitcher::RendererMaterialsPairs, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -247,8 +251,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BTSCharacterMaterialSwitcher, ____rendererMaterialsPairs) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BTSCharacterMaterialSwitcher) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

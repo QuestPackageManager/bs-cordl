@@ -90,10 +90,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::XR::XRLayoutBuilder___c__DisplayClass5_0, ___layout) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::XR::XRLayoutBuilder___c__DisplayClass5_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::XR
 // Dependencies System.Object, UnityEngine.InputSystem.XR.FeatureType
 namespace UnityEngine::InputSystem::XR {
@@ -204,6 +206,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::XR::XRLayoutBuilder, ___parentLayout) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::XR::XRLayoutBuilder, ___interfaceName) == 0x18, "Offset mismatch!");
@@ -212,4 +215,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::XR::XRLayoutBuilder, ___descr
 
 static_assert(sizeof(::UnityEngine::InputSystem::XR::XRLayoutBuilder) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::XR

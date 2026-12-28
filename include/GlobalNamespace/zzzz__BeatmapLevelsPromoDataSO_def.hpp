@@ -139,6 +139,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelsPromoDataSO_BeatmapLevelsPromo, ____promotedBeatmapLevelPacks) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelsPromoDataSO_BeatmapLevelsPromo, ____updatedBeatmapLevelPacks) == 0x18, "Offset mismatch!");
@@ -149,6 +150,7 @@ static_assert(offsetof(::GlobalNamespace::BeatmapLevelsPromoDataSO_BeatmapLevels
 
 static_assert(sizeof(::GlobalNamespace::BeatmapLevelsPromoDataSO_BeatmapLevelsPromo) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.ScriptableObject
 namespace GlobalNamespace {
@@ -205,8 +207,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatmapLevelsPromoDataSO, ____promo) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BeatmapLevelsPromoDataSO) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

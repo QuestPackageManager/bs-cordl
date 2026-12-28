@@ -146,6 +146,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::Shapes::Arch, ___m_Thickness) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::Shapes::Arch, ___m_NumberOfSides) == 0x14, "Offset mismatch!");
@@ -158,4 +159,5 @@ static_assert(offsetof(::UnityEngine::ProBuilder::Shapes::Arch, ___m_Smooth) == 
 
 static_assert(sizeof(::UnityEngine::ProBuilder::Shapes::Arch) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::Shapes

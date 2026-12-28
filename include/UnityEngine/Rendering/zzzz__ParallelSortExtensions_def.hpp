@@ -115,6 +115,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ParallelSortExtensions_RadixSortBucketCountJob, radix) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ParallelSortExtensions_RadixSortBucketCountJob, jobsCount) == 0x4, "Offset mismatch!");
@@ -127,6 +128,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ParallelSortExtensions_RadixSor
 
 static_assert(sizeof(::UnityEngine::Rendering::ParallelSortExtensions_RadixSortBucketCountJob) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [BurstCompile(DisableSafetyChecks = true, OptimizeFor = (Unity.Burst.OptimizeFor)1)]
 // Dependencies Unity.Collections.NativeArray`1<T>
@@ -207,6 +209,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ParallelSortExtensions_RadixSortBatchPrefixSumJob, radix) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ParallelSortExtensions_RadixSortBatchPrefixSumJob, jobsCount) == 0x4, "Offset mismatch!");
@@ -223,6 +226,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ParallelSortExtensions_RadixSor
 
 static_assert(sizeof(::UnityEngine::Rendering::ParallelSortExtensions_RadixSortBatchPrefixSumJob) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [BurstCompile(DisableSafetyChecks = true, OptimizeFor = (Unity.Burst.OptimizeFor)1)]
 // Dependencies Unity.Collections.NativeArray`1<T>
@@ -272,6 +276,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ParallelSortExtensions_RadixSortPrefixSumJob, jobsCount) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ParallelSortExtensions_RadixSortPrefixSumJob, indicesSum) == 0x8, "Offset mismatch!");
@@ -280,6 +285,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ParallelSortExtensions_RadixSor
 
 static_assert(sizeof(::UnityEngine::Rendering::ParallelSortExtensions_RadixSortPrefixSumJob) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [BurstCompile(DisableSafetyChecks = true, OptimizeFor = (Unity.Burst.OptimizeFor)1)]
 // Dependencies Unity.Collections.NativeArray`1<T>
@@ -342,6 +348,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ParallelSortExtensions_RadixSortBucketSortJob, radix) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ParallelSortExtensions_RadixSortBucketSortJob, batchSize) == 0x4, "Offset mismatch!");
@@ -354,6 +361,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ParallelSortExtensions_RadixSor
 
 static_assert(sizeof(::UnityEngine::Rendering::ParallelSortExtensions_RadixSortBucketSortJob) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [Extension]
 // Dependencies System.Object
@@ -405,6 +413,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::ParallelSortExtensions) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

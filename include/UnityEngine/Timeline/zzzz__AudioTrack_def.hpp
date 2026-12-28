@@ -218,6 +218,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::AudioTrack__get_outputs_d__4, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Timeline::AudioTrack__get_outputs_d__4, _____2__current) == 0x18, "Offset mismatch!");
@@ -228,6 +229,7 @@ static_assert(offsetof(::UnityEngine::Timeline::AudioTrack__get_outputs_d__4, __
 
 static_assert(sizeof(::UnityEngine::Timeline::AudioTrack__get_outputs_d__4) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline
 // [TrackClipType(typeof(UnityEngine.Timeline.AudioPlayableAsset), false)]
 // [TrackBindingType(typeof(UnityEngine.AudioSource))]
@@ -296,8 +298,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Timeline::AudioTrack, ___m_TrackProperties) == 0xa0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Timeline::AudioTrack) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Timeline

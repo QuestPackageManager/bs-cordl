@@ -251,10 +251,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::ConditionCopyNonLazyBinder___c__DisplayClass2_0, ___instance) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::ConditionCopyNonLazyBinder___c__DisplayClass2_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object, System.Type
@@ -311,10 +313,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::ConditionCopyNonLazyBinder___c__DisplayClass3_0, ___targets) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::ConditionCopyNonLazyBinder___c__DisplayClass3_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -371,10 +375,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::ConditionCopyNonLazyBinder___c__DisplayClass3_1, ___r) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::ConditionCopyNonLazyBinder___c__DisplayClass3_1) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [NoReflectionBaking]
 // Dependencies Zenject.CopyNonLazyBinder
@@ -434,6 +440,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Zenject::ConditionCopyNonLazyBinder) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

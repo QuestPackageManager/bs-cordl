@@ -427,12 +427,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_BeatmapDataItemConverter, ____bpmTimeProcessor) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_BeatmapDataItemConverter, ____rotationTimeProcessor) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_BeatmapDataItemConverter) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // Dependencies BeatmapDataLoaderVersion3.BeatmapDataLoader::BeatmapDataItemConverter
 namespace BeatmapDataLoaderVersion3 {
@@ -485,10 +487,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_BasicEventConverter, ____specialEventsFilter) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_BasicEventConverter) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // Dependencies BeatmapDataLoaderVersion3.BeatmapDataLoader::BeatmapDataItemConverter
 namespace BeatmapDataLoaderVersion3 {
@@ -526,8 +530,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_BombNoteConverter) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // Dependencies BeatmapDataLoaderVersion3.BeatmapDataLoader::BeatmapDataItemConverter
 namespace BeatmapDataLoaderVersion3 {
@@ -565,8 +571,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_BpmEventConverter) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // Dependencies BeatmapDataLoaderVersion3.BeatmapDataLoader::BeatmapDataItemConverter
 namespace BeatmapDataLoaderVersion3 {
@@ -604,8 +612,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_ColorBoostEventConverter) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // Dependencies BeatmapDataLoaderVersion3.BeatmapDataLoader::BeatmapDataItemConverter
 namespace BeatmapDataLoaderVersion3 {
@@ -643,8 +653,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_ColorNoteConverter) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // Dependencies System.Object
 namespace BeatmapDataLoaderVersion3 {
@@ -693,10 +705,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_IntVfxEventBoxConverter, ____fxEventsCollection) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_IntVfxEventBoxConverter) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // Dependencies System.Object
 namespace BeatmapDataLoaderVersion3 {
@@ -745,10 +759,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_FloatVfxEventBoxConverter, ____fxEventsCollection) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_FloatVfxEventBoxConverter) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // Dependencies System.Object
 namespace BeatmapDataLoaderVersion3 {
@@ -780,8 +796,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_IntVfxBaseDataConvertor) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // Dependencies System.Object
 namespace BeatmapDataLoaderVersion3 {
@@ -813,8 +831,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_FloatVfxBaseDataConvertor) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // Dependencies System.Object
 namespace BeatmapDataLoaderVersion3 {
@@ -846,8 +866,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_IndexFilterConverter) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // Dependencies System.Object
 namespace BeatmapDataLoaderVersion3 {
@@ -884,8 +906,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_LightColorEventBoxConverter) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // Dependencies System.Object
 namespace BeatmapDataLoaderVersion3 {
@@ -917,8 +941,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_LightColoBaseDataConvertor) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // Dependencies System.Object
 namespace BeatmapDataLoaderVersion3 {
@@ -955,8 +981,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_LightRotationEventBoxConverter) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // Dependencies System.Object
 namespace BeatmapDataLoaderVersion3 {
@@ -988,8 +1016,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_LightRotationBaseDataConvertor) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // Dependencies System.Object
 namespace BeatmapDataLoaderVersion3 {
@@ -1026,8 +1056,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_LightTranslationEventBoxConverter) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // Dependencies System.Object
 namespace BeatmapDataLoaderVersion3 {
@@ -1059,8 +1091,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_LightTranslationBaseDataConvertor) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // Dependencies BeatmapDataLoaderVersion3.BeatmapDataLoader::BeatmapDataItemConverter
 namespace BeatmapDataLoaderVersion3 {
@@ -1101,8 +1135,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_ObstacleConverter) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // Dependencies BeatmapDataLoaderVersion3.BeatmapDataLoader::BeatmapDataItemConverter
 namespace BeatmapDataLoaderVersion3 {
@@ -1140,8 +1176,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_SliderConverter) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // Dependencies BeatmapDataLoaderVersion3.BeatmapDataLoader::BeatmapDataItemConverter
 namespace BeatmapDataLoaderVersion3 {
@@ -1179,8 +1217,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_BurstSliderConverter) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // Dependencies System.Object
 namespace BeatmapDataLoaderVersion3 {
@@ -1231,10 +1271,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_SpecialEventsFilter, ____eventTypesToFilter) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_SpecialEventsFilter) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // Dependencies BeatmapDataLoaderVersion3.BeatmapDataLoader::BeatmapDataItemConverter
 namespace BeatmapDataLoaderVersion3 {
@@ -1272,8 +1314,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader_WaypointConverter) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1325,8 +1369,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // [CompilerGenerated]
 // Dependencies BeatmapDifficulty, BeatmapLevelDataVersion, System.Object
@@ -1472,6 +1518,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapDataLoaderVersion3::BeatmapDataLoader___c__DisplayClass3_0, ___beatmapJson) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatmapDataLoaderVersion3::BeatmapDataLoader___c__DisplayClass3_0, ___defaultLightshowJson) == 0x18, "Offset mismatch!");
@@ -1492,6 +1539,7 @@ static_assert(offsetof(::BeatmapDataLoaderVersion3::BeatmapDataLoader___c__Displ
 
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader___c__DisplayClass3_0) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -1541,10 +1589,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatmapDataLoaderVersion3::BeatmapDataLoader___c__DisplayClass4_0, ___beatmapJson) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader___c__DisplayClass4_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3
 // Dependencies System.Object
 namespace BeatmapDataLoaderVersion3 {
@@ -1674,6 +1724,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatmapDataLoaderVersion3::BeatmapDataLoader) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatmapDataLoaderVersion3

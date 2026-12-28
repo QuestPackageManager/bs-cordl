@@ -58,6 +58,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TouchScreenKeyboard_InternalConstructorHelperArguments, keyboardType) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TouchScreenKeyboard_InternalConstructorHelperArguments, autocorrection) == 0x4, "Offset mismatch!");
@@ -72,4 +73,5 @@ static_assert(offsetof(::UnityEngine::TouchScreenKeyboard_InternalConstructorHel
 
 static_assert(sizeof(::UnityEngine::TouchScreenKeyboard_InternalConstructorHelperArguments) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

@@ -114,10 +114,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomPrePassBackgroundNonLightInstancedGroupRenderer_PropertyType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BloomPrePassBackgroundNonLightInstancedGroupRenderer_PropertyType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BloomPrePassBackgroundNonLightInstancedGroupRenderer::PropertyType, System.Object
 namespace GlobalNamespace {
@@ -188,6 +190,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomPrePassBackgroundNonLightInstancedGroupRenderer_SupportedProperty, ___propertyType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BloomPrePassBackgroundNonLightInstancedGroupRenderer_SupportedProperty, ___propertyName) == 0x18, "Offset mismatch!");
@@ -196,6 +199,7 @@ static_assert(offsetof(::GlobalNamespace::BloomPrePassBackgroundNonLightInstance
 
 static_assert(sizeof(::GlobalNamespace::BloomPrePassBackgroundNonLightInstancedGroupRenderer_SupportedProperty) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [ExecuteAlways]
 // Dependencies BloomPrePassBackgroundNonLightInstancedGroupRenderer::SupportedProperty, BloomPrePassBackgroundNonLightRenderer, BloomPrePassNonLightPass
@@ -385,6 +389,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BloomPrePassBackgroundNonLightInstancedGroupRenderer, ____timeHelper) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BloomPrePassBackgroundNonLightInstancedGroupRenderer, ____renderers) == 0x30, "Offset mismatch!");
@@ -405,4 +410,5 @@ static_assert(offsetof(::GlobalNamespace::BloomPrePassBackgroundNonLightInstance
 
 static_assert(sizeof(::GlobalNamespace::BloomPrePassBackgroundNonLightInstancedGroupRenderer) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

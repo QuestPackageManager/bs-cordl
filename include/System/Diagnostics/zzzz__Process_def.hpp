@@ -143,10 +143,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Diagnostics::Process_StreamReadMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Diagnostics::Process_StreamReadMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Diagnostics
 // Dependencies
 namespace System::Diagnostics {
@@ -222,10 +224,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Diagnostics::Process_State, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Diagnostics::Process_State) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Diagnostics
 // Dependencies System.IntPtr
 namespace System::Diagnostics {
@@ -275,6 +279,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Diagnostics::Process_ProcInfo, process_handle) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Diagnostics::Process_ProcInfo, pid) == 0x8, "Offset mismatch!");
@@ -291,6 +296,7 @@ static_assert(offsetof(::System::Diagnostics::Process_ProcInfo, LoadUserProfile)
 
 static_assert(sizeof(::System::Diagnostics::Process_ProcInfo) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Diagnostics
 // [DefaultProperty("StartInfo")]
 // [DefaultEvent("Exited")]
@@ -934,6 +940,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Diagnostics::Process, ___haveProcessId) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::System::Diagnostics::Process, ___processId) == 0x2c, "Offset mismatch!");
@@ -1002,4 +1009,5 @@ static_assert(offsetof(::System::Diagnostics::Process, ___process_name) == 0xe8,
 
 static_assert(sizeof(::System::Diagnostics::Process) == 0xf0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Diagnostics

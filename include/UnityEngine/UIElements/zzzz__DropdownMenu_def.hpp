@@ -106,10 +106,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::DropdownMenu___c__DisplayClass14_0, ___status) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::DropdownMenu___c__DisplayClass14_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -159,10 +161,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::DropdownMenu___c__DisplayClass17_0, ___subMenuPath) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::DropdownMenu___c__DisplayClass17_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object
 namespace UnityEngine::UIElements {
@@ -271,6 +275,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::DropdownMenu, ___m_MenuItems) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::DropdownMenu, ___m_DropdownMenuEventInfo) == 0x18, "Offset mismatch!");
@@ -279,4 +284,5 @@ static_assert(offsetof(::UnityEngine::UIElements::DropdownMenu, ____repaintPanel
 
 static_assert(sizeof(::UnityEngine::UIElements::DropdownMenu) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

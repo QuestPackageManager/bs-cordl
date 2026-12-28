@@ -174,6 +174,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::TMPro::TMP_Style, ___m_Name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::TMPro::TMP_Style, ___m_HashCode) == 0x18, "Offset mismatch!");
@@ -188,4 +189,5 @@ static_assert(offsetof(::TMPro::TMP_Style, ___m_ClosingTagArray) == 0x38, "Offse
 
 static_assert(sizeof(::TMPro::TMP_Style) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace TMPro

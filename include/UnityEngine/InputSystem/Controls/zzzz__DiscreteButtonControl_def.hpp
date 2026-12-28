@@ -73,10 +73,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Controls::DiscreteButtonControl_WriteMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Controls::DiscreteButtonControl_WriteMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Controls
 // Dependencies UnityEngine.InputSystem.Controls.ButtonControl, UnityEngine.InputSystem.Controls.DiscreteButtonControl::WriteMode
 namespace UnityEngine::InputSystem::Controls {
@@ -181,6 +183,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Controls::DiscreteButtonControl, ___minValue) == 0x140, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Controls::DiscreteButtonControl, ___maxValue) == 0x144, "Offset mismatch!");
@@ -193,4 +196,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::Controls::DiscreteButtonContr
 
 static_assert(sizeof(::UnityEngine::InputSystem::Controls::DiscreteButtonControl) == 0x158, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Controls

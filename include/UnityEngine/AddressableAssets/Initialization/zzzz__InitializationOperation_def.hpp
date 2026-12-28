@@ -129,8 +129,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::AddressableAssets::Initialization::InitializationOperation___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets::Initialization
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -206,6 +208,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::Initialization::InitializationOperation___c__DisplayClass16_0, ___addressables) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::Initialization::InitializationOperation___c__DisplayClass16_0, ___providerSuffix) == 0x18, "Offset mismatch!");
@@ -214,6 +217,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::Initialization::Initial
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::Initialization::InitializationOperation___c__DisplayClass16_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets::Initialization
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -313,6 +317,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::Initialization::InitializationOperation___c__DisplayClass17_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::Initialization::InitializationOperation___c__DisplayClass17_0, ___catalogs) == 0x18, "Offset mismatch!");
@@ -325,6 +330,7 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::Initialization::Initial
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::Initialization::InitializationOperation___c__DisplayClass17_0) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets::Initialization
 // Dependencies UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationBase`1<TObject>, UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle`1<TObject>
 namespace UnityEngine::AddressableAssets::Initialization {
@@ -486,6 +492,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::Initialization::InitializationOperation, ___m_rtdOp) == 0x98, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::Initialization::InitializationOperation, ___m_loadCatalogOp) == 0xb0, "Offset mismatch!");
@@ -498,4 +505,5 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::Initialization::Initial
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::Initialization::InitializationOperation) == 0xe0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets::Initialization

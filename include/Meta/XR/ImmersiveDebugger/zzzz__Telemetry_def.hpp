@@ -129,8 +129,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Telemetry_MarkerId) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger
 // Dependencies
 namespace Meta::XR::ImmersiveDebugger {
@@ -186,10 +188,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Telemetry_State, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Telemetry_State) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger
 // Dependencies
 namespace Meta::XR::ImmersiveDebugger {
@@ -245,10 +249,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Telemetry_Method, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Telemetry_Method) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger
 // Dependencies System.Object
 namespace Meta::XR::ImmersiveDebugger {
@@ -319,8 +325,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Telemetry_AnnotationType) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger
 // Dependencies Meta.XR.ImmersiveDebugger.Telemetry::Method, OVRTelemetryMarker, System.Object
 namespace Meta::XR::ImmersiveDebugger {
@@ -427,6 +435,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Telemetry_TelemetryTracker, ____method) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Telemetry_TelemetryTracker, ____cache) == 0x18, "Offset mismatch!");
@@ -437,6 +446,7 @@ static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Telemetry_TelemetryTracker
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Telemetry_TelemetryTracker) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger
 // [Extension]
 // Dependencies System.Object
@@ -500,6 +510,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Telemetry) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger

@@ -77,6 +77,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumePerSceneData_ObsoletePerScenarioData, sceneHash) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumePerSceneData_ObsoletePerScenarioData, cellDataAsset) == 0x8, "Offset mismatch!");
@@ -85,6 +86,7 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumePerSceneData_Obsolet
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeVolumePerSceneData_ObsoletePerScenarioData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.ProbeVolumePerSceneData::ObsoletePerScenarioData
 namespace UnityEngine::Rendering {
@@ -116,12 +118,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumePerSceneData_ObsoleteSerializablePerScenarioDataItem, scenario) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumePerSceneData_ObsoleteSerializablePerScenarioDataItem, data) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeVolumePerSceneData_ObsoleteSerializablePerScenarioDataItem) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [ExecuteAlways]
 // [AddComponentMenu("")]
@@ -277,6 +281,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumePerSceneData, ___serializedBakingSet) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumePerSceneData, ___sceneGUID) == 0x28, "Offset mismatch!");
@@ -291,4 +296,5 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumePerSceneData, ___obs
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeVolumePerSceneData) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

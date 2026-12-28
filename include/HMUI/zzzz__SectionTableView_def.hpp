@@ -116,6 +116,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::SectionTableView_Section, unfolded) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::SectionTableView_Section, startBaseRow) == 0x4, "Offset mismatch!");
@@ -124,6 +125,7 @@ static_assert(offsetof(::HMUI::SectionTableView_Section, numberOfBaseRows) == 0x
 
 static_assert(sizeof(::HMUI::SectionTableView_Section) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies HMUI.SectionTableView::Section, HMUI.TableView
 namespace HMUI {
@@ -295,6 +297,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::SectionTableView, ____unfoldSectionsByDefault) == 0xc2, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::SectionTableView, ___didSelectRowInSectionEvent) == 0xc8, "Offset mismatch!");
@@ -307,4 +310,5 @@ static_assert(offsetof(::HMUI::SectionTableView, ____sections) == 0xe0, "Offset 
 
 static_assert(sizeof(::HMUI::SectionTableView) == 0xe8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

@@ -105,10 +105,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::RecordStream_HandshakeHashUpdateStream, ___mOuter) == 0x30, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Tls::RecordStream_HandshakeHashUpdateStream) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Tls
 // Dependencies System.Object
 namespace Org::BouncyCastle::Crypto::Tls {
@@ -169,12 +171,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::RecordStream_SequenceNumber, ___value) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::RecordStream_SequenceNumber, ___exhausted) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Tls::RecordStream_SequenceNumber) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Tls
 // Dependencies System.Object
 namespace Org::BouncyCastle::Crypto::Tls {
@@ -545,6 +549,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::RecordStream, ___mHandler) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::RecordStream, ___mInput) == 0x18, "Offset mismatch!");
@@ -587,4 +592,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Tls::RecordStream, ___mCiphe
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Tls::RecordStream) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Tls

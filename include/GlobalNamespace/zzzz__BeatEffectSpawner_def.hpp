@@ -94,10 +94,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatEffectSpawner_InitData, ___hideNoteSpawnEffect) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BeatEffectSpawner_InitData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/BeatEffectSpawner")]
 // Dependencies UnityEngine.Color, UnityEngine.MonoBehaviour
@@ -264,6 +266,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatEffectSpawner, ____effectDuration) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatEffectSpawner, ____bombColorEffect) == 0x24, "Offset mismatch!");
@@ -282,4 +285,5 @@ static_assert(offsetof(::GlobalNamespace::BeatEffectSpawner, ____beatEffectPoolC
 
 static_assert(sizeof(::GlobalNamespace::BeatEffectSpawner) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -182,6 +182,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::AddressableAssets::ResourceLocators::ResourceLocationData, ___m_Keys) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::AddressableAssets::ResourceLocators::ResourceLocationData, ___m_InternalId) == 0x18, "Offset mismatch!");
@@ -198,4 +199,5 @@ static_assert(offsetof(::UnityEngine::AddressableAssets::ResourceLocators::Resou
 
 static_assert(sizeof(::UnityEngine::AddressableAssets::ResourceLocators::ResourceLocationData) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::AddressableAssets::ResourceLocators

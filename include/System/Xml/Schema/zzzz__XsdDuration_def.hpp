@@ -106,10 +106,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XsdDuration_Parts, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::Schema::XsdDuration_Parts) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies
 namespace System::Xml::Schema {
@@ -165,10 +167,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XsdDuration_DurationType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::Schema::XsdDuration_DurationType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies
 namespace System::Xml::Schema {
@@ -303,6 +307,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XsdDuration, years) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XsdDuration, months) == 0x4, "Offset mismatch!");
@@ -319,4 +324,5 @@ static_assert(offsetof(::System::Xml::Schema::XsdDuration, nanoseconds) == 0x18,
 
 static_assert(sizeof(::System::Xml::Schema::XsdDuration) == 0x1c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema

@@ -325,6 +325,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Net::Security::MobileTlsContext, ___certificateValidator) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Net::Security::MobileTlsContext, ____Options_k__BackingField) == 0x18, "Offset mismatch!");
@@ -347,4 +348,5 @@ static_assert(offsetof(::Mono::Net::Security::MobileTlsContext, ____LocalServerC
 
 static_assert(sizeof(::Mono::Net::Security::MobileTlsContext) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Net::Security

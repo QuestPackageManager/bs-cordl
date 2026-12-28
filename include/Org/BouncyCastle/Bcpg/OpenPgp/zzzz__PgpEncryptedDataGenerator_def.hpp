@@ -150,6 +150,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpEncryptedDataGenerator_EncMethod, ___sessionInfo) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpEncryptedDataGenerator_EncMethod, ___encAlgorithm) == 0x18, "Offset mismatch!");
@@ -158,6 +159,7 @@ static_assert(offsetof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpEncryptedDataGener
 
 static_assert(sizeof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpEncryptedDataGenerator_EncMethod) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Bcpg::OpenPgp
 // Dependencies Org.BouncyCastle.Bcpg.OpenPgp.PgpEncryptedDataGenerator::EncMethod
 namespace Org::BouncyCastle::Bcpg::OpenPgp {
@@ -213,10 +215,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpEncryptedDataGenerator_PbeMethod, ___s2k) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpEncryptedDataGenerator_PbeMethod) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Bcpg::OpenPgp
 // Dependencies Org.BouncyCastle.Bcpg.OpenPgp.PgpEncryptedDataGenerator::EncMethod
 namespace Org::BouncyCastle::Bcpg::OpenPgp {
@@ -301,6 +305,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpEncryptedDataGenerator_PubMethod, ___pubKey) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpEncryptedDataGenerator_PubMethod, ___sessionKeyObfuscation) == 0x30, "Offset mismatch!");
@@ -309,6 +314,7 @@ static_assert(offsetof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpEncryptedDataGener
 
 static_assert(sizeof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpEncryptedDataGenerator_PubMethod) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Bcpg::OpenPgp
 // Dependencies Org.BouncyCastle.Bcpg.SymmetricKeyAlgorithmTag, System.Object
 namespace Org::BouncyCastle::Bcpg::OpenPgp {
@@ -525,6 +531,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpEncryptedDataGenerator, ___pOut) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpEncryptedDataGenerator, ___cOut) == 0x18, "Offset mismatch!");
@@ -545,4 +552,5 @@ static_assert(offsetof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpEncryptedDataGener
 
 static_assert(sizeof(::Org::BouncyCastle::Bcpg::OpenPgp::PgpEncryptedDataGenerator) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Bcpg::OpenPgp

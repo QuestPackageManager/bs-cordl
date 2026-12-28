@@ -146,6 +146,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Collections::BitArray_BitArrayEnumeratorSimple, ___bitarray) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Collections::BitArray_BitArrayEnumeratorSimple, ___index) == 0x18, "Offset mismatch!");
@@ -156,6 +157,7 @@ static_assert(offsetof(::System::Collections::BitArray_BitArrayEnumeratorSimple,
 
 static_assert(sizeof(::System::Collections::BitArray_BitArrayEnumeratorSimple) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections
 // [DefaultMember("Item")]
 // Dependencies System.Object
@@ -323,6 +325,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Collections::BitArray, ___m_array) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Collections::BitArray, ___m_length) == 0x18, "Offset mismatch!");
@@ -333,4 +336,5 @@ static_assert(offsetof(::System::Collections::BitArray, ____syncRoot) == 0x20, "
 
 static_assert(sizeof(::System::Collections::BitArray) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections

@@ -132,10 +132,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerSettingsPanelController_PlayerSettingsPanelLayout, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PlayerSettingsPanelController_PlayerSettingsPanelLayout) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ArcVisibilityType, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -748,6 +750,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerSettingsPanelController, ____leftHandedToggle) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerSettingsPanelController, ____reduceDebrisToggle) == 0x28, "Offset mismatch!");
@@ -816,4 +819,5 @@ static_assert(offsetof(::GlobalNamespace::PlayerSettingsPanelController, ____eve
 
 static_assert(sizeof(::GlobalNamespace::PlayerSettingsPanelController) == 0x120, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

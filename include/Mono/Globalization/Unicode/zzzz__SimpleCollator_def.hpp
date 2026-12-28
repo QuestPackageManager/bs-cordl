@@ -126,6 +126,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Globalization::Unicode::SimpleCollator_Context, Option) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Globalization::Unicode::SimpleCollator_Context, NeverMatchFlags) == 0x8, "Offset mismatch!");
@@ -142,6 +143,7 @@ static_assert(offsetof(::Mono::Globalization::Unicode::SimpleCollator_Context, P
 
 static_assert(sizeof(::Mono::Globalization::Unicode::SimpleCollator_Context) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Globalization::Unicode
 // Dependencies
 namespace Mono::Globalization::Unicode {
@@ -176,12 +178,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Globalization::Unicode::SimpleCollator_PreviousInfo, Code) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Globalization::Unicode::SimpleCollator_PreviousInfo, SortKey) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Globalization::Unicode::SimpleCollator_PreviousInfo) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Globalization::Unicode
 // Dependencies
 namespace Mono::Globalization::Unicode {
@@ -223,6 +227,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Globalization::Unicode::SimpleCollator_Escape, Source) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Globalization::Unicode::SimpleCollator_Escape, Index) == 0x8, "Offset mismatch!");
@@ -235,6 +240,7 @@ static_assert(offsetof(::Mono::Globalization::Unicode::SimpleCollator_Escape, Op
 
 static_assert(sizeof(::Mono::Globalization::Unicode::SimpleCollator_Escape) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Globalization::Unicode
 // Dependencies
 namespace Mono::Globalization::Unicode {
@@ -298,10 +304,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Globalization::Unicode::SimpleCollator_ExtenderType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Globalization::Unicode::SimpleCollator_ExtenderType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Globalization::Unicode
 // Dependencies Mono.Globalization.Unicode.Contraction, Mono.Globalization.Unicode.Level2Map, System.Object
 namespace Mono::Globalization::Unicode {
@@ -636,6 +644,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Globalization::Unicode::SimpleCollator, ___textInfo) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Mono::Globalization::Unicode::SimpleCollator, ___cjkIndexer) == 0x18, "Offset mismatch!");
@@ -660,4 +669,5 @@ static_assert(offsetof(::Mono::Globalization::Unicode::SimpleCollator, ___french
 
 static_assert(sizeof(::Mono::Globalization::Unicode::SimpleCollator) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Globalization::Unicode

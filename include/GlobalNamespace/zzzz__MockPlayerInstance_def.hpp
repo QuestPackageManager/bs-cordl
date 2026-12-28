@@ -206,12 +206,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MockPlayerInstance_FsmTickRunnable, ____instance) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MockPlayerInstance_FsmTickRunnable, ____cancellationToken) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MockPlayerInstance_FsmTickRunnable) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -328,6 +330,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MockPlayerInstance__DisposeAsync_d__34, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MockPlayerInstance__DisposeAsync_d__34, __t__builder) == 0x8, "Offset mismatch!");
@@ -338,6 +341,7 @@ static_assert(offsetof(::GlobalNamespace::MockPlayerInstance__DisposeAsync_d__34
 
 static_assert(sizeof(::GlobalNamespace::MockPlayerInstance__DisposeAsync_d__34) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter, System.Threading.CancellationToken
@@ -400,6 +404,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MockPlayerInstance__RunAsync_d__28, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MockPlayerInstance__RunAsync_d__28, __t__builder) == 0x8, "Offset mismatch!");
@@ -414,6 +419,7 @@ static_assert(offsetof(::GlobalNamespace::MockPlayerInstance__RunAsync_d__28, __
 
 static_assert(sizeof(::GlobalNamespace::MockPlayerInstance__RunAsync_d__28) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -467,6 +473,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MockPlayerInstance__Stop_d__31, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MockPlayerInstance__Stop_d__31, __t__builder) == 0x8, "Offset mismatch!");
@@ -477,6 +484,7 @@ static_assert(offsetof(::GlobalNamespace::MockPlayerInstance__Stop_d__31, __u__1
 
 static_assert(sizeof(::GlobalNamespace::MockPlayerInstance__Stop_d__31) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ConnectionFailedReason, DisconnectedReason, IConnectionManager, System.Nullable`1<T>, System.Object
 namespace GlobalNamespace {
@@ -772,6 +780,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MockPlayerInstance, ____id) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MockPlayerInstance, ____userId) == 0x18, "Offset mismatch!");
@@ -800,4 +809,5 @@ static_assert(offsetof(::GlobalNamespace::MockPlayerInstance, ____gameplayPoseGe
 
 static_assert(sizeof(::GlobalNamespace::MockPlayerInstance) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -200,10 +200,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::ProBuilderMesh_CacheValidState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ProBuilder::ProBuilderMesh_CacheValidState) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder
 // Dependencies
 namespace UnityEngine::ProBuilder {
@@ -247,12 +249,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::ProBuilderMesh_NonVersionedEditScope, m_Mesh) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::ProBuilderMesh_NonVersionedEditScope, m_VersionIndex) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ProBuilder::ProBuilderMesh_NonVersionedEditScope) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -344,8 +348,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::ProBuilder::ProBuilderMesh___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -395,10 +401,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::ProBuilderMesh___c__DisplayClass176_0, ___i) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ProBuilder::ProBuilderMesh___c__DisplayClass176_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -448,10 +456,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::ProBuilderMesh___c__DisplayClass178_0, ___i) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::ProBuilder::ProBuilderMesh___c__DisplayClass178_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder
 // [AddComponentMenu("//ProBuilder MeshFilter")]
 // [HelpURL("https://docs.unity3d.com/Packages/com.unity.probuilder@latest")]
@@ -1591,6 +1601,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::ProBuilderMesh, ___m_MeshFormatVersion) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::ProBuilderMesh, ___m_Faces) == 0x28, "Offset mismatch!");
@@ -1657,4 +1668,5 @@ static_assert(offsetof(::UnityEngine::ProBuilder::ProBuilderMesh, ___m_SelectedC
 
 static_assert(sizeof(::UnityEngine::ProBuilder::ProBuilderMesh) == 0x108, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder

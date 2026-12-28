@@ -133,12 +133,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeBitArray_ReadOnly, Ptr) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeBitArray_ReadOnly, Length) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::LowLevel::Unsafe::UnsafeBitArray_ReadOnly) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections::LowLevel::Unsafe
 // [DebuggerDisplay("Length = {Length}, IsCreated = {IsCreated}")]
 // [DebuggerTypeProxy(typeof(Unity.Collections.LowLevel.Unsafe.UnsafeBitArrayDebugView))]
@@ -317,6 +319,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeBitArray, Ptr) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeBitArray, Length) == 0x8, "Offset mismatch!");
@@ -327,4 +330,5 @@ static_assert(offsetof(::Unity::Collections::LowLevel::Unsafe::UnsafeBitArray, A
 
 static_assert(sizeof(::Unity::Collections::LowLevel::Unsafe::UnsafeBitArray) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections::LowLevel::Unsafe

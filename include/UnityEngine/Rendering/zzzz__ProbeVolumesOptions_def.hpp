@@ -208,6 +208,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumesOptions, ___normalBias) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumesOptions, ___viewBias) == 0x40, "Offset mismatch!");
@@ -232,4 +233,5 @@ static_assert(offsetof(::UnityEngine::Rendering::ProbeVolumesOptions, ___worldOf
 
 static_assert(sizeof(::UnityEngine::Rendering::ProbeVolumesOptions) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

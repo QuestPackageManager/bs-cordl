@@ -405,6 +405,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RTHandleAllocInfo, _slices_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RTHandleAllocInfo, _format_k__BackingField) == 0x4, "Offset mismatch!");
@@ -449,4 +450,5 @@ static_assert(offsetof(::UnityEngine::Rendering::RTHandleAllocInfo, _name_k__Bac
 
 static_assert(sizeof(::UnityEngine::Rendering::RTHandleAllocInfo) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

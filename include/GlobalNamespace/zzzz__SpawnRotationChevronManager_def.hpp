@@ -148,6 +148,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SpawnRotationChevronManager_DirectionData, ___chevron) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SpawnRotationChevronManager_DirectionData, ___fullyLit) == 0x18, "Offset mismatch!");
@@ -158,6 +159,7 @@ static_assert(offsetof(::GlobalNamespace::SpawnRotationChevronManager_DirectionD
 
 static_assert(sizeof(::GlobalNamespace::SpawnRotationChevronManager_DirectionData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [IsReadOnly]
 // Dependencies
@@ -196,6 +198,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SpawnRotationChevronManager_QueuedDirectionData, time) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SpawnRotationChevronManager_QueuedDirectionData, duration) == 0x4, "Offset mismatch!");
@@ -204,6 +207,7 @@ static_assert(offsetof(::GlobalNamespace::SpawnRotationChevronManager_QueuedDire
 
 static_assert(sizeof(::GlobalNamespace::SpawnRotationChevronManager_QueuedDirectionData) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/SpawnRotationChevronManager")]
 // Dependencies UnityEngine.MonoBehaviour
@@ -476,6 +480,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SpawnRotationChevronManager, ____fadeInTime) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SpawnRotationChevronManager, ____fadeOutTime) == 0x24, "Offset mismatch!");
@@ -512,4 +517,5 @@ static_assert(offsetof(::GlobalNamespace::SpawnRotationChevronManager, ____curre
 
 static_assert(sizeof(::GlobalNamespace::SpawnRotationChevronManager) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

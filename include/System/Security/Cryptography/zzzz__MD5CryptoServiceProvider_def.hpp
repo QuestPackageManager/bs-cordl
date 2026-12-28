@@ -138,6 +138,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Cryptography::MD5CryptoServiceProvider, ____H) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Cryptography::MD5CryptoServiceProvider, ___buff) == 0x30, "Offset mismatch!");
@@ -150,4 +151,5 @@ static_assert(offsetof(::System::Security::Cryptography::MD5CryptoServiceProvide
 
 static_assert(sizeof(::System::Security::Cryptography::MD5CryptoServiceProvider) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Cryptography

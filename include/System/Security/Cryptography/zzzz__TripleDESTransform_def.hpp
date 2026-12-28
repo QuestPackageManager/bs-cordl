@@ -130,6 +130,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Cryptography::TripleDESTransform, ___E1) == 0x58, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Cryptography::TripleDESTransform, ___D2) == 0x60, "Offset mismatch!");
@@ -144,4 +145,5 @@ static_assert(offsetof(::System::Security::Cryptography::TripleDESTransform, ___
 
 static_assert(sizeof(::System::Security::Cryptography::TripleDESTransform) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Cryptography

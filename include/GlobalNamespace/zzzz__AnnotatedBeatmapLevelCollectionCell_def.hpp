@@ -139,6 +139,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AnnotatedBeatmapLevelCollectionCell__RefreshAvailabilityAsync_d__23, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AnnotatedBeatmapLevelCollectionCell__RefreshAvailabilityAsync_d__23, __t__builder) == 0x8, "Offset mismatch!");
@@ -159,6 +160,7 @@ static_assert(offsetof(::GlobalNamespace::AnnotatedBeatmapLevelCollectionCell__R
 
 static_assert(sizeof(::GlobalNamespace::AnnotatedBeatmapLevelCollectionCell__RefreshAvailabilityAsync_d__23) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies HMUI.SelectableCell, UnityEngine.Color
 namespace GlobalNamespace {
@@ -415,6 +417,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::AnnotatedBeatmapLevelCollectionCell, ____infoText) == 0x68, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::AnnotatedBeatmapLevelCollectionCell, ____coverImage) == 0x70, "Offset mismatch!");
@@ -445,4 +448,5 @@ static_assert(offsetof(::GlobalNamespace::AnnotatedBeatmapLevelCollectionCell, _
 
 static_assert(sizeof(::GlobalNamespace::AnnotatedBeatmapLevelCollectionCell) == 0xf8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

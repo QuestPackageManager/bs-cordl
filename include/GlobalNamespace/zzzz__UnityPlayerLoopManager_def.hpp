@@ -103,10 +103,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::UnityPlayerLoopManager_InsertPosition, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::UnityPlayerLoopManager_InsertPosition) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.LowLevel.PlayerLoopSystem, UnityPlayerLoopManager::InsertPosition
 namespace GlobalNamespace {
@@ -145,6 +147,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::UnityPlayerLoopManager_SystemToInsert, Position) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::UnityPlayerLoopManager_SystemToInsert, RelativeToSystem) == 0x8, "Offset mismatch!");
@@ -153,6 +156,7 @@ static_assert(offsetof(::GlobalNamespace::UnityPlayerLoopManager_SystemToInsert,
 
 static_assert(sizeof(::GlobalNamespace::UnityPlayerLoopManager_SystemToInsert) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -229,6 +233,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::UnityPlayerLoopManager___c__DisplayClass3_0, ___currentSystemName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::UnityPlayerLoopManager___c__DisplayClass3_0, _____9__0) == 0x18, "Offset mismatch!");
@@ -237,6 +242,7 @@ static_assert(offsetof(::GlobalNamespace::UnityPlayerLoopManager___c__DisplayCla
 
 static_assert(sizeof(::GlobalNamespace::UnityPlayerLoopManager___c__DisplayClass3_0) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -281,6 +287,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::UnityPlayerLoopManager) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

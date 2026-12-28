@@ -217,6 +217,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRMicrogesturesSample__HighlightIconCoroutine_d__22, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRMicrogesturesSample__HighlightIconCoroutine_d__22, _____2__current) == 0x18, "Offset mismatch!");
@@ -231,6 +232,7 @@ static_assert(offsetof(::GlobalNamespace::OVRMicrogesturesSample__HighlightIconC
 
 static_assert(sizeof(::GlobalNamespace::OVRMicrogesturesSample__HighlightIconCoroutine_d__22) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -368,6 +370,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRMicrogesturesSample__ShowGestureLabel_d__26, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRMicrogesturesSample__ShowGestureLabel_d__26, _____2__current) == 0x18, "Offset mismatch!");
@@ -380,6 +383,7 @@ static_assert(offsetof(::GlobalNamespace::OVRMicrogesturesSample__ShowGestureLab
 
 static_assert(sizeof(::GlobalNamespace::OVRMicrogesturesSample__ShowGestureLabel_d__26) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.Color, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -703,6 +707,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRMicrogesturesSample, ___leftGestureSource) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRMicrogesturesSample, ___rightGestureSource) == 0x28, "Offset mismatch!");
@@ -743,4 +748,5 @@ static_assert(offsetof(::GlobalNamespace::OVRMicrogesturesSample, ___highlightCo
 
 static_assert(sizeof(::GlobalNamespace::OVRMicrogesturesSample) == 0xc8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

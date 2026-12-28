@@ -116,10 +116,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Serialization::JsonContract___c__DisplayClass57_0, ___callbackMethodInfo) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Serialization::JsonContract___c__DisplayClass57_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Serialization
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -170,10 +172,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Serialization::JsonContract___c__DisplayClass58_0, ___callbackMethodInfo) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Serialization::JsonContract___c__DisplayClass58_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Serialization
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -605,6 +609,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Serialization::JsonContract, ___IsNullable) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Serialization::JsonContract, ___IsConvertable) == 0x11, "Offset mismatch!");
@@ -649,4 +654,5 @@ static_assert(offsetof(::Newtonsoft::Json::Serialization::JsonContract, ____Defa
 
 static_assert(sizeof(::Newtonsoft::Json::Serialization::JsonContract) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Serialization

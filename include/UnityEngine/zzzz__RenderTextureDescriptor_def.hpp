@@ -392,6 +392,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::RenderTextureDescriptor, _width_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::RenderTextureDescriptor, _height_k__BackingField) == 0x4, "Offset mismatch!");
@@ -420,4 +421,5 @@ static_assert(offsetof(::UnityEngine::RenderTextureDescriptor, _memoryless_k__Ba
 
 static_assert(sizeof(::UnityEngine::RenderTextureDescriptor) == 0x34, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

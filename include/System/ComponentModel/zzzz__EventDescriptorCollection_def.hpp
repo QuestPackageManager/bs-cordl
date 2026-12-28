@@ -133,6 +133,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::EventDescriptorCollection_ArraySubsetEnumerator, ____array) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::ComponentModel::EventDescriptorCollection_ArraySubsetEnumerator, ____total) == 0x18, "Offset mismatch!");
@@ -141,6 +142,7 @@ static_assert(offsetof(::System::ComponentModel::EventDescriptorCollection_Array
 
 static_assert(sizeof(::System::ComponentModel::EventDescriptorCollection_ArraySubsetEnumerator) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel
 // [DefaultMember("Item")]
 // Dependencies System.ComponentModel.EventDescriptor, System.Object
@@ -411,6 +413,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::EventDescriptorCollection, ____events) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::ComponentModel::EventDescriptorCollection, ____namedSort) == 0x18, "Offset mismatch!");
@@ -427,4 +430,5 @@ static_assert(offsetof(::System::ComponentModel::EventDescriptorCollection, ____
 
 static_assert(sizeof(::System::ComponentModel::EventDescriptorCollection) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel

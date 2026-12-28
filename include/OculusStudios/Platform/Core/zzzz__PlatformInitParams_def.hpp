@@ -172,6 +172,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::Platform::Core::PlatformInitParams, ___achievementIdDefinitions) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::Platform::Core::PlatformInitParams, ___appId) == 0x18, "Offset mismatch!");
@@ -190,4 +191,5 @@ static_assert(offsetof(::OculusStudios::Platform::Core::PlatformInitParams, ___p
 
 static_assert(sizeof(::OculusStudios::Platform::Core::PlatformInitParams) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::Platform::Core

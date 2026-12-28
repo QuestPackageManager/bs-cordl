@@ -81,10 +81,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::UnityExtension::InfoBoxAttribute_Type, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BGLib::UnityExtension::InfoBoxAttribute_Type) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::UnityExtension
 // [AttributeUsage((System.AttributeTargets)384, AllowMultiple = true)]
 // Dependencies BGLib.UnityExtension.InfoBoxAttribute::Type, UnityEngine.PropertyAttribute
@@ -145,10 +147,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::UnityExtension::InfoBoxAttribute, ___info) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::UnityExtension::InfoBoxAttribute, ___messageType) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::BGLib::UnityExtension::InfoBoxAttribute) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::UnityExtension

@@ -212,6 +212,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerResultsViewController, ____levelClearedGO) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerResultsViewController, ____levelFailedGO) == 0x80, "Offset mismatch!");
@@ -232,4 +233,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerResultsViewController, ___b
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerResultsViewController) == 0xc0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

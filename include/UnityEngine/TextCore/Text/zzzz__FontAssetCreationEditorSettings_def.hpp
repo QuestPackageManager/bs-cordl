@@ -102,6 +102,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::Text::FontAssetCreationEditorSettings, sourceFontFileGUID) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::Text::FontAssetCreationEditorSettings, faceIndex) == 0x8, "Offset mismatch!");
@@ -138,4 +139,5 @@ static_assert(offsetof(::UnityEngine::TextCore::Text::FontAssetCreationEditorSet
 
 static_assert(sizeof(::UnityEngine::TextCore::Text::FontAssetCreationEditorSettings) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::Text

@@ -243,10 +243,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_Flags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputActionMap_Flags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.InputDevice
 namespace UnityEngine::InputSystem {
@@ -293,6 +295,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_DeviceArray, m_HaveValue) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_DeviceArray, m_DeviceCount) == 0x4, "Offset mismatch!");
@@ -301,6 +304,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_DeviceArray, m
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputActionMap_DeviceArray) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies
 namespace UnityEngine::InputSystem {
@@ -329,10 +333,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_BindingOverrideListJson, bindings) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputActionMap_BindingOverrideListJson) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies
 namespace UnityEngine::InputSystem {
@@ -383,6 +389,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_BindingOverrideJson, action) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_BindingOverrideJson, id) == 0x8, "Offset mismatch!");
@@ -395,6 +402,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_BindingOverrid
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputActionMap_BindingOverrideJson) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies
 namespace UnityEngine::InputSystem {
@@ -457,6 +465,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_BindingJson, name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_BindingJson, id) == 0x8, "Offset mismatch!");
@@ -477,6 +486,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_BindingJson, i
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputActionMap_BindingJson) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.InputActionMap::BindingJson
 namespace UnityEngine::InputSystem {
@@ -540,6 +550,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_ReadActionJson, name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_ReadActionJson, type) == 0x8, "Offset mismatch!");
@@ -562,6 +573,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_ReadActionJson
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputActionMap_ReadActionJson) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies
 namespace UnityEngine::InputSystem {
@@ -613,6 +625,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_WriteActionJson, name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_WriteActionJson, type) == 0x8, "Offset mismatch!");
@@ -629,6 +642,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_WriteActionJso
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputActionMap_WriteActionJson) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.InputActionMap::BindingJson, UnityEngine.InputSystem.InputActionMap::ReadActionJson
 namespace UnityEngine::InputSystem {
@@ -668,6 +682,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_ReadMapJson, name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_ReadMapJson, id) == 0x8, "Offset mismatch!");
@@ -678,6 +693,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_ReadMapJson, b
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputActionMap_ReadMapJson) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.InputActionMap::BindingJson, UnityEngine.InputSystem.InputActionMap::WriteActionJson
 namespace UnityEngine::InputSystem {
@@ -720,6 +736,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_WriteMapJson, name) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_WriteMapJson, id) == 0x8, "Offset mismatch!");
@@ -730,6 +747,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_WriteMapJson, 
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputActionMap_WriteMapJson) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.InputActionMap::WriteMapJson
 namespace UnityEngine::InputSystem {
@@ -763,10 +781,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_WriteFileJson, maps) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputActionMap_WriteFileJson) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // Dependencies UnityEngine.InputSystem.InputActionMap::ReadActionJson, UnityEngine.InputSystem.InputActionMap::ReadMapJson
 namespace UnityEngine::InputSystem {
@@ -801,12 +821,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_ReadFileJson, actions) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap_ReadFileJson, maps) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputActionMap_ReadFileJson) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem
 // [DefaultMember("Item")]
 // Dependencies System.Nullable`1<T>, System.Object, Unity.Profiling.ProfilerMarker, UnityEngine.InputSystem.InputAction, UnityEngine.InputSystem.InputActionMap::DeviceArray,
@@ -1370,6 +1392,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap, ___m_Name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap, ___m_Id) == 0x18, "Offset mismatch!");
@@ -1408,4 +1431,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::InputActionMap, ___m_ActionIn
 
 static_assert(sizeof(::UnityEngine::InputSystem::InputActionMap) == 0x140, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem

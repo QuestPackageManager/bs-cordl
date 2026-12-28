@@ -97,10 +97,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::StringHandle_StringHandleType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::StringHandle_StringHandleType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Object, System.Xml.StringHandle::StringHandleType
 namespace System::Xml {
@@ -279,6 +281,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::StringHandle, ___bufferReader) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::StringHandle, ___type) == 0x18, "Offset mismatch!");
@@ -291,4 +294,5 @@ static_assert(offsetof(::System::Xml::StringHandle, ___length) == 0x24, "Offset 
 
 static_assert(sizeof(::System::Xml::StringHandle) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

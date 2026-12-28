@@ -104,10 +104,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Mono::Security::X509::X509CertificateCollection_X509CertificateEnumerator, ___enumerator) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Mono::Security::X509::X509CertificateCollection_X509CertificateEnumerator) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security::X509
 // [DefaultMember("Item")]
 // Dependencies System.Collections.CollectionBase
@@ -179,6 +181,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Mono::Security::X509::X509CertificateCollection) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Mono::Security::X509

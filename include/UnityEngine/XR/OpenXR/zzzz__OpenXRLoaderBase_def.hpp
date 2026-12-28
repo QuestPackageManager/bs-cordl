@@ -173,6 +173,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRLoaderBase_FeatureLoggingInfo, ___m_nameUi) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRLoaderBase_FeatureLoggingInfo, ___m_version) == 0x18, "Offset mismatch!");
@@ -183,6 +184,7 @@ static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRLoaderBase_FeatureLoggin
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::OpenXRLoaderBase_FeatureLoggingInfo) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // Dependencies
 namespace UnityEngine::XR::OpenXR {
@@ -258,10 +260,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRLoaderBase_LoaderState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::OpenXRLoaderBase_LoaderState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // Dependencies System.MulticastDelegate
 namespace UnityEngine::XR::OpenXR {
@@ -304,8 +308,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::OpenXR::OpenXRLoaderBase_ReceiveNativeEventDelegate) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -377,8 +383,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::XR::OpenXR::OpenXRLoaderBase___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR
 // Dependencies UnityEngine.ISubsystem, UnityEngine.ISubsystemDescriptor, UnityEngine.XR.Management.XRLoaderHelper, UnityEngine.XR.OpenXR.Features.OpenXRFeature::NativeEvent,
 // UnityEngine.XR.OpenXR.OpenXRLoaderBase::LoaderState
@@ -776,6 +784,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRLoaderBase, ___featureLoggingInfo) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRLoaderBase, ____currentLoaderState_k__BackingField) == 0x28, "Offset mismatch!");
@@ -802,4 +811,5 @@ static_assert(offsetof(::UnityEngine::XR::OpenXR::OpenXRLoaderBase, ___lastPollC
 
 static_assert(sizeof(::UnityEngine::XR::OpenXR::OpenXRLoaderBase) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::XR::OpenXR

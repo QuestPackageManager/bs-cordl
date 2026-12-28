@@ -150,6 +150,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::MS::Internal::Xml::XPath::XPathParser_ParamInfo, ____ftype) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::MS::Internal::Xml::XPath::XPathParser_ParamInfo, ____minargs) == 0x14, "Offset mismatch!");
@@ -160,6 +161,7 @@ static_assert(offsetof(::MS::Internal::Xml::XPath::XPathParser_ParamInfo, ____ar
 
 static_assert(sizeof(::MS::Internal::Xml::XPath::XPathParser_ParamInfo) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace MS::Internal::Xml::XPath
 // Dependencies System.Object, System.Xml.XPath.XPathResultType
 namespace MS::Internal::Xml::XPath {
@@ -388,10 +390,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::MS::Internal::Xml::XPath::XPathParser, ____scanner) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::MS::Internal::Xml::XPath::XPathParser, ____parseDepth) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::MS::Internal::Xml::XPath::XPathParser) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace MS::Internal::Xml::XPath

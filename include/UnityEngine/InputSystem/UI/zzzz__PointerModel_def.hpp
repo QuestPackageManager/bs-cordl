@@ -175,6 +175,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::UI::PointerModel_ButtonState, m_IsPressed) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::UI::PointerModel_ButtonState, m_FramePressState) == 0x4, "Offset mismatch!");
@@ -205,6 +206,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::UI::PointerModel_ButtonState,
 
 static_assert(sizeof(::UnityEngine::InputSystem::UI::PointerModel_ButtonState) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::UI
 // Dependencies UnityEngine.InputSystem.UI.PointerModel::ButtonState, UnityEngine.Quaternion, UnityEngine.Vector2, UnityEngine.Vector3
 namespace UnityEngine::InputSystem::UI {
@@ -371,6 +373,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::UI::PointerModel, changedThisFrame) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::UI::PointerModel, leftButton) == 0x8, "Offset mismatch!");
@@ -401,4 +404,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::UI::PointerModel, m_Radius) =
 
 static_assert(sizeof(::UnityEngine::InputSystem::UI::PointerModel) == 0x280, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::UI

@@ -208,6 +208,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::BeatAvatarSDK::AvatarPropertyBlockColorSetter, ____defaultColor) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::BeatAvatarSDK::AvatarPropertyBlockColorSetter, ____darkerColorMultiplier) == 0x30, "Offset mismatch!");
@@ -230,4 +231,5 @@ static_assert(offsetof(::BeatSaber::BeatAvatarSDK::AvatarPropertyBlockColorSette
 
 static_assert(sizeof(::BeatSaber::BeatAvatarSDK::AvatarPropertyBlockColorSetter) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::BeatAvatarSDK

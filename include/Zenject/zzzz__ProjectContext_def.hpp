@@ -300,6 +300,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::ProjectContext, ___PreInstall) == 0x48, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::ProjectContext, ___PostInstall) == 0x50, "Offset mismatch!");
@@ -320,4 +321,5 @@ static_assert(offsetof(::Zenject::ProjectContext, ____container) == 0x80, "Offse
 
 static_assert(sizeof(::Zenject::ProjectContext) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

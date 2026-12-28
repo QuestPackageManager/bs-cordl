@@ -355,10 +355,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Uri_Flags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Uri_Flags) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies
 namespace System {
@@ -412,6 +414,7 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Uri_Offset, Scheme) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Uri_Offset, User) == 0x2, "Offset mismatch!");
@@ -430,6 +433,7 @@ static_assert(offsetof(::System::Uri_Offset, End) == 0xe, "Offset mismatch!");
 
 static_assert(sizeof(::System::Uri_Offset) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies System.Object, System.Uri::Offset
 namespace System {
@@ -535,6 +539,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Uri_UriInfo, ___Host) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Uri_UriInfo, ___ScopeId) == 0x18, "Offset mismatch!");
@@ -549,6 +554,7 @@ static_assert(offsetof(::System::Uri_UriInfo, ___MoreInfo) == 0x40, "Offset mism
 
 static_assert(sizeof(::System::Uri_UriInfo) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies System.Object
 namespace System {
@@ -654,6 +660,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Uri_MoreInfo, ___Path) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Uri_MoreInfo, ___Query) == 0x18, "Offset mismatch!");
@@ -668,6 +675,7 @@ static_assert(offsetof(::System::Uri_MoreInfo, ___RemoteUrl) == 0x38, "Offset mi
 
 static_assert(sizeof(::System::Uri_MoreInfo) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // [Flags]
 // Dependencies
@@ -748,10 +756,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Uri_Check, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Uri_Check) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // [TypeConverter(typeof(System.UriTypeConverter))]
 // Dependencies System.Object, System.Uri::Flags, System.UriFormat, System.UriIdnScope, System.UriKind
@@ -1527,6 +1537,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Uri, ___m_String) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Uri, ___m_originalUnicodeString) == 0x18, "Offset mismatch!");
@@ -1543,4 +1554,5 @@ static_assert(offsetof(::System::Uri, ___m_iriParsing) == 0x40, "Offset mismatch
 
 static_assert(sizeof(::System::Uri) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

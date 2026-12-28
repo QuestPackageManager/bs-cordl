@@ -199,6 +199,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::ColorGradingLutPass_PassData, ___cameraData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::ColorGradingLutPass_PassData, ___postProcessingData) == 0x18, "Offset mismatch!");
@@ -213,6 +214,7 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::ColorGradi
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::ColorGradingLutPass_PassData) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // Dependencies System.Object
 namespace UnityEngine::Rendering::Universal::Internal {
@@ -409,8 +411,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::ColorGradingLutPass_ShaderConstants) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -467,8 +471,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::ColorGradingLutPass___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal
 // Dependencies UnityEngine.Experimental.Rendering.GraphicsFormat, UnityEngine.Rendering.Universal.ScriptableRenderPass
 namespace UnityEngine::Rendering::Universal::Internal {
@@ -602,6 +608,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::ColorGradingLutPass, ___m_LutBuilderLdr) == 0x60, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::ColorGradingLutPass, ___m_LutBuilderHdr) == 0x68, "Offset mismatch!");
@@ -614,4 +621,5 @@ static_assert(offsetof(::UnityEngine::Rendering::Universal::Internal::ColorGradi
 
 static_assert(sizeof(::UnityEngine::Rendering::Universal::Internal::ColorGradingLutPass) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::Universal::Internal

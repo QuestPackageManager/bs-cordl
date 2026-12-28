@@ -53,6 +53,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::Settings::AudioSettings, volume) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::Settings::AudioSettings, ambientVolumeScale) == 0x4, "Offset mismatch!");
@@ -63,4 +64,5 @@ static_assert(offsetof(::BeatSaber::Settings::AudioSettings, overrideLatency) ==
 
 static_assert(sizeof(::BeatSaber::Settings::AudioSettings) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::Settings

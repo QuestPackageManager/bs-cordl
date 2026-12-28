@@ -94,6 +94,8 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Collections::Concurrent::PaddedHeadAndTail) == 0x180, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Collections::Concurrent

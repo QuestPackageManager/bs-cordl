@@ -137,6 +137,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::BeatAvatarAdapterInstallerSO, ____avatarPartsModel) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::BeatAvatarAdapterInstallerSO, ____skinColorSet) == 0x28, "Offset mismatch!");
@@ -149,4 +150,5 @@ static_assert(offsetof(::BeatSaber::BeatAvatarAdapter::BeatAvatarAdapterInstalle
 
 static_assert(sizeof(::BeatSaber::BeatAvatarAdapter::BeatAvatarAdapterInstallerSO) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::BeatAvatarAdapter

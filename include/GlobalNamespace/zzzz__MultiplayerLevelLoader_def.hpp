@@ -124,10 +124,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerLevelLoader_MultiplayerBeatmapLoaderState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerLevelLoader_MultiplayerBeatmapLoaderState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies BeatmapLevelDataVersion, LoadBeatmapLevelDataResult, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -193,6 +195,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerLevelLoader__LoadBeatmapLevelDataAsync_d__21, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerLevelLoader__LoadBeatmapLevelDataAsync_d__21, __t__builder) == 0x8, "Offset mismatch!");
@@ -207,6 +210,7 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerLevelLoader__LoadBeatmapLev
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerLevelLoader__LoadBeatmapLevelDataAsync_d__21) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies MultiplayerLevelLoader::MultiplayerBeatmapLoaderState, System.Object
 namespace GlobalNamespace {
@@ -437,6 +441,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplayerLevelLoader, ____multiplayerSessionManager) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplayerLevelLoader, ____beatmapLevelsModel) == 0x18, "Offset mismatch!");
@@ -463,4 +468,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplayerLevelLoader, ____stillDownl
 
 static_assert(sizeof(::GlobalNamespace::MultiplayerLevelLoader) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

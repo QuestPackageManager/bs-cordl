@@ -122,6 +122,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::PrefixSumDrawsAndInstances, drawRanges) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::PrefixSumDrawsAndInstances, drawBatchIndices) == 0x8, "Offset mismatch!");
@@ -146,4 +147,5 @@ static_assert(offsetof(::UnityEngine::Rendering::PrefixSumDrawsAndInstances, ind
 
 static_assert(sizeof(::UnityEngine::Rendering::PrefixSumDrawsAndInstances) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

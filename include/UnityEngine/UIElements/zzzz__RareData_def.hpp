@@ -124,6 +124,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::RareData, cursor) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::RareData, textOverflow) == 0x18, "Offset mismatch!");
@@ -148,4 +149,5 @@ static_assert(offsetof(::UnityEngine::UIElements::RareData, unityTextOverflowPos
 
 static_assert(sizeof(::UnityEngine::UIElements::RareData) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

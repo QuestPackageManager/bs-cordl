@@ -71,8 +71,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Oculus::Platform::CallbackRunner, ___IsPersistantBetweenSceneLoads) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::Oculus::Platform::CallbackRunner) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Oculus::Platform

@@ -198,12 +198,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TutorialSongController_InitData, ___songBpm) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TutorialSongController_InitData, ___beatmapData) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::TutorialSongController_InitData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -259,10 +261,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SequenceCutInfo_TutorialSongController_NoteType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::SequenceCutInfo_TutorialSongController_NoteType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object, TutorialSongController::SequenceCutInfo::NoteType
 namespace GlobalNamespace {
@@ -415,6 +419,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TutorialSongController_SequenceCutInfo, ___anyWasCutTooSoon) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TutorialSongController_SequenceCutInfo, ___allSaberTypeOK) == 0x11, "Offset mismatch!");
@@ -433,6 +438,7 @@ static_assert(offsetof(::GlobalNamespace::TutorialSongController_SequenceCutInfo
 
 static_assert(sizeof(::GlobalNamespace::TutorialSongController_SequenceCutInfo) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -514,6 +520,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TutorialSongController_TutorialObjectSpawnData, ___signal) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TutorialSongController_TutorialObjectSpawnData, ___beatOffset) == 0x18, "Offset mismatch!");
@@ -524,6 +531,7 @@ static_assert(offsetof(::GlobalNamespace::TutorialSongController_TutorialObjectS
 
 static_assert(sizeof(::GlobalNamespace::TutorialSongController_TutorialObjectSpawnData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies NoteLineLayer, TutorialSongController::TutorialObjectSpawnData
 namespace GlobalNamespace {
@@ -570,10 +578,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TutorialSongController_TutorialJumpingNoteSpawnData, ___noteLineLayer) == 0x24, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::TutorialSongController_TutorialJumpingNoteSpawnData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ColorType, NoteCutDirection, TutorialSongController::TutorialJumpingNoteSpawnData
 namespace GlobalNamespace {
@@ -634,12 +644,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TutorialSongController_TutorialBasicNoteSpawnData, ___cutDirection) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TutorialSongController_TutorialBasicNoteSpawnData, ___colorType) == 0x2c, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::TutorialSongController_TutorialBasicNoteSpawnData) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ColorType, NoteCutDirection, NoteLineLayer, TutorialSongController::TutorialObjectSpawnData
 namespace GlobalNamespace {
@@ -780,6 +792,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TutorialSongController_TutorialChainSpawnData, ___colorType) == 0x24, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TutorialSongController_TutorialChainSpawnData, ___headLineLayer) == 0x28, "Offset mismatch!");
@@ -798,6 +811,7 @@ static_assert(offsetof(::GlobalNamespace::TutorialSongController_TutorialChainSp
 
 static_assert(sizeof(::GlobalNamespace::TutorialSongController_TutorialChainSpawnData) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies TutorialSongController::TutorialObjectSpawnData
 namespace GlobalNamespace {
@@ -858,12 +872,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TutorialSongController_TutorialArcSpawnData, ___headNote) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TutorialSongController_TutorialArcSpawnData, ___tailNote) == 0x30, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::TutorialSongController_TutorialArcSpawnData) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies TutorialSongController::TutorialJumpingNoteSpawnData
 namespace GlobalNamespace {
@@ -898,8 +914,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::TutorialSongController_TutorialBombNoteSpawnData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies NoteLineLayer, TutorialSongController::TutorialObjectSpawnData
 namespace GlobalNamespace {
@@ -971,6 +989,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TutorialSongController_TutorialObstacleSpawnData, ___noteLineLayer) == 0x24, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TutorialSongController_TutorialObstacleSpawnData, ___width) == 0x28, "Offset mismatch!");
@@ -979,6 +998,7 @@ static_assert(offsetof(::GlobalNamespace::TutorialSongController_TutorialObstacl
 
 static_assert(sizeof(::GlobalNamespace::TutorialSongController_TutorialObstacleSpawnData) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies SongController, TutorialSongController::TutorialObjectSpawnData
 namespace GlobalNamespace {
@@ -1493,6 +1513,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TutorialSongController, ____audioTimeSyncController) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TutorialSongController, ____startWaitTimeInBeats) == 0x38, "Offset mismatch!");
@@ -1553,4 +1574,5 @@ static_assert(offsetof(::GlobalNamespace::TutorialSongController, ____normalMode
 
 static_assert(sizeof(::GlobalNamespace::TutorialSongController) == 0x108, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

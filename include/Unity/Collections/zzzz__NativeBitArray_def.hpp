@@ -131,10 +131,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::NativeBitArray_ReadOnly, m_BitArray) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::NativeBitArray_ReadOnly) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [NativeContainer]
 // [DebuggerDisplay("Length = {Length}, IsCreated = {IsCreated}")]
@@ -296,10 +298,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::NativeBitArray, m_BitArray) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::NativeBitArray, m_Allocator) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::NativeBitArray) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections

@@ -87,12 +87,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationStats_BoolStats, off) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationStats_BoolStats, on) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PerformanceConfigurationStats_BoolStats) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -137,12 +139,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationStats_IntStats, min) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationStats_IntStats, max) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PerformanceConfigurationStats_IntStats) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -187,12 +191,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationStats_FloatStats, min) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationStats_FloatStats, max) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PerformanceConfigurationStats_FloatStats) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -371,6 +377,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationStats, ___processorFrequency) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationStats, ___batteryStatus) == 0x18, "Offset mismatch!");
@@ -387,4 +394,5 @@ static_assert(offsetof(::GlobalNamespace::PerformanceConfigurationStats, ___boun
 
 static_assert(sizeof(::GlobalNamespace::PerformanceConfigurationStats) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

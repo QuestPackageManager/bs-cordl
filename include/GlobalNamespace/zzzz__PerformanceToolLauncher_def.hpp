@@ -105,12 +105,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PerformanceToolLauncher_Assets, visualizer) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PerformanceToolLauncher_Assets, recorder) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PerformanceToolLauncher_Assets) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -175,12 +177,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PerformanceToolLauncher___c__DisplayClass3_0, ___songController) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PerformanceToolLauncher___c__DisplayClass3_0, ___recorder) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PerformanceToolLauncher___c__DisplayClass3_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies PerformanceToolLauncher::Assets, UnityEngine.MonoBehaviour
 namespace GlobalNamespace {
@@ -242,8 +246,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PerformanceToolLauncher, ____assets) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PerformanceToolLauncher) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

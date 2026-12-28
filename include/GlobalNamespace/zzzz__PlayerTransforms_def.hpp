@@ -365,6 +365,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerTransforms, ____headTransform) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerTransforms, ____originTransform) == 0x28, "Offset mismatch!");
@@ -405,4 +406,5 @@ static_assert(offsetof(::GlobalNamespace::PlayerTransforms, ____useOriginParentT
 
 static_assert(sizeof(::GlobalNamespace::PlayerTransforms) == 0x110, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

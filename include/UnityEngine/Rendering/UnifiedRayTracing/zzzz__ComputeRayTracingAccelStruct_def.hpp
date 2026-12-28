@@ -153,6 +153,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::ComputeRayTracingAccelStruct_Triangle, v0) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::ComputeRayTracingAccelStruct_Triangle, v1) == 0xc, "Offset mismatch!");
@@ -161,6 +162,7 @@ static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::ComputeRayTr
 
 static_assert(sizeof(::UnityEngine::Rendering::UnifiedRayTracing::ComputeRayTracingAccelStruct_Triangle) == 0x24, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UnifiedRayTracing
 // Dependencies System.Object, System.ValueTuple`2<T1, T2>, UnityEngine.Rendering.RadeonRays.Transform
 namespace UnityEngine::Rendering::UnifiedRayTracing {
@@ -291,6 +293,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::ComputeRayTracingAccelStruct_RadeonRaysInstance, ___geomKey) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::ComputeRayTracingAccelStruct_RadeonRaysInstance, ___blas) == 0x18, "Offset mismatch!");
@@ -309,6 +312,7 @@ static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::ComputeRayTr
 
 static_assert(sizeof(::UnityEngine::Rendering::UnifiedRayTracing::ComputeRayTracingAccelStruct_RadeonRaysInstance) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UnifiedRayTracing
 // Dependencies System.Object, UnityEngine.Rendering.RadeonRays.MeshBuildInfo, UnityEngine.Rendering.UnifiedRayTracing.BlockAllocator::Allocation
 namespace UnityEngine::Rendering::UnifiedRayTracing {
@@ -423,6 +427,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::ComputeRayTracingAccelStruct_MeshBlas, ___buildInfo) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::ComputeRayTracingAccelStruct_MeshBlas, ___bvhAlloc) == 0x40, "Offset mismatch!");
@@ -437,6 +442,7 @@ static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::ComputeRayTr
 
 static_assert(sizeof(::UnityEngine::Rendering::UnifiedRayTracing::ComputeRayTracingAccelStruct_MeshBlas) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UnifiedRayTracing
 // Dependencies System.Nullable`1<T>, System.Object, UnityEngine.Rendering.RadeonRays.TopLevelAccelStruct, UnityEngine.Rendering.UnifiedRayTracing.BlockAllocator,
 // UnityEngine.Rendering.UnifiedRayTracing.BuildFlags
@@ -785,6 +791,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::ComputeRayTracingAccelStruct, ___m_HandleObfuscation) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::ComputeRayTracingAccelStruct, ___m_RadeonRaysAPI) == 0x18, "Offset mismatch!");
@@ -815,4 +822,5 @@ static_assert(offsetof(::UnityEngine::Rendering::UnifiedRayTracing::ComputeRayTr
 
 static_assert(sizeof(::UnityEngine::Rendering::UnifiedRayTracing::ComputeRayTracingAccelStruct) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UnifiedRayTracing

@@ -65,12 +65,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplierValuesRecorder_MultiplierValue, multiplier) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplierValuesRecorder_MultiplierValue, time) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MultiplierValuesRecorder_MultiplierValue) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/MultiplierValuesRecorder")]
 // Dependencies UnityEngine.MonoBehaviour
@@ -161,6 +163,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MultiplierValuesRecorder, ____scoreController) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MultiplierValuesRecorder, ____audioTimeSyncController) == 0x28, "Offset mismatch!");
@@ -169,4 +172,5 @@ static_assert(offsetof(::GlobalNamespace::MultiplierValuesRecorder, ____multipli
 
 static_assert(sizeof(::GlobalNamespace::MultiplierValuesRecorder) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -251,6 +251,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::UI::DebugUIHandlerColor, ___nameLabel) == 0x60, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::UI::DebugUIHandlerColor, ___valueToggle) == 0x68, "Offset mismatch!");
@@ -271,4 +272,5 @@ static_assert(offsetof(::UnityEngine::Rendering::UI::DebugUIHandlerColor, ___m_C
 
 static_assert(sizeof(::UnityEngine::Rendering::UI::DebugUIHandlerColor) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::UI

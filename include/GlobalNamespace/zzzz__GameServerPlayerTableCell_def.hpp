@@ -150,10 +150,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameServerPlayerTableCell___c__DisplayClass29_0, ___modifiersList) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::GameServerPlayerTableCell___c__DisplayClass29_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies EntitlementStatus, System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>, System.Threading.CancellationToken
@@ -219,6 +221,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameServerPlayerTableCell__SetBeatmapUseButtonEnabledAsync_d__35, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameServerPlayerTableCell__SetBeatmapUseButtonEnabledAsync_d__35, __t__builder) == 0x8, "Offset mismatch!");
@@ -233,6 +236,7 @@ static_assert(offsetof(::GlobalNamespace::GameServerPlayerTableCell__SetBeatmapU
 
 static_assert(sizeof(::GlobalNamespace::GameServerPlayerTableCell__SetBeatmapUseButtonEnabledAsync_d__35) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies TableCellWithSeparator
 namespace GlobalNamespace {
@@ -633,6 +637,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameServerPlayerTableCell, ____playerNameText) == 0x80, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameServerPlayerTableCell, ____localPlayerBackgroundImage) == 0x88, "Offset mismatch!");
@@ -683,4 +688,5 @@ static_assert(offsetof(::GlobalNamespace::GameServerPlayerTableCell, ____getLeve
 
 static_assert(sizeof(::GlobalNamespace::GameServerPlayerTableCell) == 0x140, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

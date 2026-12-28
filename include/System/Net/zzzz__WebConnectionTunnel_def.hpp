@@ -133,10 +133,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebConnectionTunnel_NtlmAuthState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Net::WebConnectionTunnel_NtlmAuthState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -209,6 +211,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebConnectionTunnel__Initialize_d__42, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::WebConnectionTunnel__Initialize_d__42, __t__builder) == 0x8, "Offset mismatch!");
@@ -227,6 +230,7 @@ static_assert(offsetof(::System::Net::WebConnectionTunnel__Initialize_d__42, __u
 
 static_assert(sizeof(::System::Net::WebConnectionTunnel__Initialize_d__42) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>,
@@ -306,6 +310,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebConnectionTunnel__ReadHeaders_d__43, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::WebConnectionTunnel__ReadHeaders_d__43, __t__builder) == 0x8, "Offset mismatch!");
@@ -328,6 +333,7 @@ static_assert(offsetof(::System::Net::WebConnectionTunnel__ReadHeaders_d__43, __
 
 static_assert(sizeof(::System::Net::WebConnectionTunnel__ReadHeaders_d__43) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net
 // Dependencies System.Net.WebConnectionTunnel::NtlmAuthState, System.Object
 namespace System::Net {
@@ -621,6 +627,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::WebConnectionTunnel, ____Request_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::WebConnectionTunnel, ____ConnectUri_k__BackingField) == 0x18, "Offset mismatch!");
@@ -647,4 +654,5 @@ static_assert(offsetof(::System::Net::WebConnectionTunnel, ____Data_k__BackingFi
 
 static_assert(sizeof(::System::Net::WebConnectionTunnel) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

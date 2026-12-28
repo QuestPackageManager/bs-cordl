@@ -129,6 +129,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FloatArrayMaterialPropertyEffectTarget, ____materialPropertyBlockControllers) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FloatArrayMaterialPropertyEffectTarget, ____propertyName) == 0x28, "Offset mismatch!");
@@ -141,4 +142,5 @@ static_assert(offsetof(::GlobalNamespace::FloatArrayMaterialPropertyEffectTarget
 
 static_assert(sizeof(::GlobalNamespace::FloatArrayMaterialPropertyEffectTarget) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

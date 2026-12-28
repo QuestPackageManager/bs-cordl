@@ -397,6 +397,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Controls::TouchControl, ____press_k__BackingField) == 0x170, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Controls::TouchControl, ____displayIndex_k__BackingField) == 0x178, "Offset mismatch!");
@@ -425,4 +426,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::Controls::TouchControl, ____s
 
 static_assert(sizeof(::UnityEngine::InputSystem::Controls::TouchControl) == 0x1d8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Controls

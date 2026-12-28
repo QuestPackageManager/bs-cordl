@@ -172,10 +172,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameplayModifiers_PlayerSaveDataV1_0_1_EnabledObstacleType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::GameplayModifiers_PlayerSaveDataV1_0_1_EnabledObstacleType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -227,10 +229,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameplayModifiers_PlayerSaveDataV1_0_1_EnergyType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::GameplayModifiers_PlayerSaveDataV1_0_1_EnergyType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -286,10 +290,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameplayModifiers_PlayerSaveDataV1_0_1_SongSpeed, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::GameplayModifiers_PlayerSaveDataV1_0_1_SongSpeed) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies PlayerSaveDataV1_0_1::GameplayModifiers::EnabledObstacleType, PlayerSaveDataV1_0_1::GameplayModifiers::EnergyType, PlayerSaveDataV1_0_1::GameplayModifiers::SongSpeed, System.Object
 namespace GlobalNamespace {
@@ -450,6 +456,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_GameplayModifiers, ___energyType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_GameplayModifiers, ___noFail) == 0x14, "Offset mismatch!");
@@ -472,6 +479,7 @@ static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_GameplayModifiers
 
 static_assert(sizeof(::GlobalNamespace::PlayerSaveDataV1_0_1_GameplayModifiers) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -601,6 +609,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_PlayerSpecificSettings, ___staticLights) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_PlayerSpecificSettings, ___leftHanded) == 0x11, "Offset mismatch!");
@@ -619,6 +628,7 @@ static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_PlayerSpecificSet
 
 static_assert(sizeof(::GlobalNamespace::PlayerSaveDataV1_0_1_PlayerSpecificSettings) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -700,6 +710,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_PlayerAllOverallStatsData, ___campaignOverallStatsData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_PlayerAllOverallStatsData, ___soloFreePlayOverallStatsData) == 0x18, "Offset mismatch!");
@@ -708,6 +719,7 @@ static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_PlayerAllOverallS
 
 static_assert(sizeof(::GlobalNamespace::PlayerSaveDataV1_0_1_PlayerAllOverallStatsData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -881,6 +893,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_PlayerOverallStatsData, ___goodCutsCount) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_PlayerOverallStatsData, ___badCutsCount) == 0x14, "Offset mismatch!");
@@ -905,6 +918,7 @@ static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_PlayerOverallStat
 
 static_assert(sizeof(::GlobalNamespace::PlayerSaveDataV1_0_1_PlayerOverallStatsData) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapDifficulty, RankModel::Rank, System.Object
 namespace GlobalNamespace {
@@ -1034,6 +1048,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_PlayerLevelStatsData, ___levelId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_PlayerLevelStatsData, ___difficulty) == 0x18, "Offset mismatch!");
@@ -1052,6 +1067,7 @@ static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_PlayerLevelStatsD
 
 static_assert(sizeof(::GlobalNamespace::PlayerSaveDataV1_0_1_PlayerLevelStatsData) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -1109,12 +1125,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_PlayerMissionStatsData, ___missionId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_PlayerMissionStatsData, ___cleared) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PlayerSaveDataV1_0_1_PlayerMissionStatsData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -1172,12 +1190,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_AchievementsData, ___unlockedAchievements) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_AchievementsData, ___unlockedAchievementsToUpload) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PlayerSaveDataV1_0_1_AchievementsData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -1335,6 +1355,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_LocalPlayer, ___playerId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_LocalPlayer, ___playerName) == 0x18, "Offset mismatch!");
@@ -1357,6 +1378,7 @@ static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_LocalPlayer, ___a
 
 static_assert(sizeof(::GlobalNamespace::PlayerSaveDataV1_0_1_LocalPlayer) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -1415,12 +1437,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_GuestPlayer, ___playerName) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1_GuestPlayer, ___playerSpecificSettings) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PlayerSaveDataV1_0_1_GuestPlayer) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapDifficulty, System.Object
 namespace GlobalNamespace {
@@ -1529,6 +1553,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1, ___version) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1, ___localPlayers) == 0x18, "Offset mismatch!");
@@ -1539,4 +1564,5 @@ static_assert(offsetof(::GlobalNamespace::PlayerSaveDataV1_0_1, ___lastSelectedB
 
 static_assert(sizeof(::GlobalNamespace::PlayerSaveDataV1_0_1) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -179,6 +179,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Resources::ResourceFallbackManager__GetEnumerator_d__5, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Resources::ResourceFallbackManager__GetEnumerator_d__5, _____2__current) == 0x18, "Offset mismatch!");
@@ -191,6 +192,7 @@ static_assert(offsetof(::System::Resources::ResourceFallbackManager__GetEnumerat
 
 static_assert(sizeof(::System::Resources::ResourceFallbackManager__GetEnumerator_d__5) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Resources
 // Dependencies System.Object
 namespace System::Resources {
@@ -282,6 +284,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Resources::ResourceFallbackManager, ___m_startingCulture) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Resources::ResourceFallbackManager, ___m_neutralResourcesCulture) == 0x18, "Offset mismatch!");
@@ -290,4 +293,5 @@ static_assert(offsetof(::System::Resources::ResourceFallbackManager, ___m_usePar
 
 static_assert(sizeof(::System::Resources::ResourceFallbackManager) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Resources

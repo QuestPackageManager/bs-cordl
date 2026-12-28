@@ -96,8 +96,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Properties::TypeConversion_Unsafe) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Properties
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -149,8 +151,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Properties::PrimitiveConverters_TypeConversion___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Properties
 // Dependencies System.Object
 namespace Unity::Properties {
@@ -184,8 +188,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Properties::TypeConversion_PrimitiveConverters) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Properties
 // [VisibleToOtherModules(new[] { "UnityEngine.UIElementsModule" })]
 // Dependencies System.Object
@@ -257,8 +263,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Properties::TypeConversion_PrimitivesConverters) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Properties
 // Dependencies System.Object, Unity.Properties.ConversionRegistry
 namespace Unity::Properties {
@@ -320,6 +328,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Unity::Properties::TypeConversion) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Properties

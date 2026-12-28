@@ -94,10 +94,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::ReferenceConverter_ReferenceComparer, ____converter) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::ComponentModel::ReferenceConverter_ReferenceComparer) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel
 // Dependencies System.ComponentModel.TypeConverter
 namespace System::ComponentModel {
@@ -174,8 +176,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ComponentModel::ReferenceConverter, ____type) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::ComponentModel::ReferenceConverter) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::ComponentModel

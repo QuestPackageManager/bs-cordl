@@ -162,10 +162,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRGLTFAnimatinonNode_ThumbstickDirection, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRGLTFAnimatinonNode_ThumbstickDirection) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -229,10 +231,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRGLTFAnimatinonNode_OVRGLTFTransformType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRGLTFAnimatinonNode_OVRGLTFTransformType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -292,10 +296,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRGLTFAnimatinonNode_OVRInterpolationType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRGLTFAnimatinonNode_OVRInterpolationType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.Vector2
 namespace GlobalNamespace {
@@ -330,6 +336,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRGLTFAnimatinonNode_InputNodeState, down) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRGLTFAnimatinonNode_InputNodeState, t) == 0x4, "Offset mismatch!");
@@ -338,6 +345,7 @@ static_assert(offsetof(::GlobalNamespace::OVRGLTFAnimatinonNode_InputNodeState, 
 
 static_assert(sizeof(::GlobalNamespace::OVRGLTFAnimatinonNode_InputNodeState) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies OVRGLTFAnimatinonNode::InputNodeState, OVRGLTFInputNode, System.Object, UnityEngine.Vector2
 namespace GlobalNamespace {
@@ -566,6 +574,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRGLTFAnimatinonNode, ___m_intputNodeType) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRGLTFAnimatinonNode, ___m_jsonData) == 0x18, "Offset mismatch!");
@@ -588,4 +597,5 @@ static_assert(offsetof(::GlobalNamespace::OVRGLTFAnimatinonNode, ___m_additiveWe
 
 static_assert(sizeof(::GlobalNamespace::OVRGLTFAnimatinonNode) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

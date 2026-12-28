@@ -163,6 +163,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::AccessControl::ObjectAce, ___object_ace_type) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::AccessControl::ObjectAce, ___inherited_object_type) == 0x38, "Offset mismatch!");
@@ -171,4 +172,5 @@ static_assert(offsetof(::System::Security::AccessControl::ObjectAce, ___object_a
 
 static_assert(sizeof(::System::Security::AccessControl::ObjectAce) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::AccessControl

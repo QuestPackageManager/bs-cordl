@@ -203,10 +203,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVROverlay_OverlayShape, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVROverlay_OverlayShape) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -262,10 +264,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVROverlay_OverlayType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVROverlay_OverlayType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.MulticastDelegate
 namespace GlobalNamespace {
@@ -308,8 +312,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::OVROverlay_ExternalSurfaceObjectCreated) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.IntPtr, UnityEngine.Texture
 namespace GlobalNamespace {
@@ -349,6 +355,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVROverlay_LayerTexture, appTexture) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVROverlay_LayerTexture, appTexturePtr) == 0x8, "Offset mismatch!");
@@ -359,6 +366,7 @@ static_assert(offsetof(::GlobalNamespace::OVROverlay_LayerTexture, swapChainPtr)
 
 static_assert(sizeof(::GlobalNamespace::OVROverlay_LayerTexture) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [ExecuteInEditMode]
 // [HelpURL("https://developer.oculus.com/documentation/unity/unity-ovroverlay/")]
@@ -1249,6 +1257,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVROverlay, ___currentOverlayType) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVROverlay, ___isDynamic) == 0x24, "Offset mismatch!");
@@ -1361,4 +1370,5 @@ static_assert(offsetof(::GlobalNamespace::OVROverlay, ___xrDeviceConstructed) ==
 
 static_assert(sizeof(::GlobalNamespace::OVROverlay) == 0x218, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

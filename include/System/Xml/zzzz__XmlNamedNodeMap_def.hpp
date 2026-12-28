@@ -119,12 +119,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::SmallXmlNodeList_XmlNamedNodeMap_SingleObjectEnumerator, ___loneValue) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::SmallXmlNodeList_XmlNamedNodeMap_SingleObjectEnumerator, ___position) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::SmallXmlNodeList_XmlNamedNodeMap_SingleObjectEnumerator) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // [DefaultMember("Item")]
 // Dependencies
@@ -177,10 +179,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlNamedNodeMap_SmallXmlNodeList, field) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlNamedNodeMap_SmallXmlNodeList) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Object, System.Xml.XmlNamedNodeMap::SmallXmlNodeList
 namespace System::Xml {
@@ -281,10 +285,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XmlNamedNodeMap, ___parent) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XmlNamedNodeMap, ___nodes) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XmlNamedNodeMap) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

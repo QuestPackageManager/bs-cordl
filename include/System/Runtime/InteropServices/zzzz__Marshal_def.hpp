@@ -112,8 +112,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Runtime::InteropServices::Marshal_SecureStringAllocator) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::InteropServices
 // Dependencies System.Object
 namespace System::Runtime::InteropServices {
@@ -160,8 +162,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Runtime::InteropServices::Marshal_MarshalerInstanceKeyComparer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::InteropServices
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -217,8 +221,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Runtime::InteropServices::Marshal___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::InteropServices
 // Dependencies System.Object
 namespace System::Runtime::InteropServices {
@@ -485,6 +491,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Runtime::InteropServices::Marshal) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::InteropServices

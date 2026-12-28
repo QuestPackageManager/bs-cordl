@@ -177,8 +177,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::OculusStudios::GraphQL::Client::HttpPersistentTransport___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::GraphQL::Client
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -225,10 +227,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPersistentTransport___c__DisplayClass20_0, ___responseStream) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::OculusStudios::GraphQL::Client::HttpPersistentTransport___c__DisplayClass20_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::GraphQL::Client
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -291,12 +295,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPersistentTransport___c__DisplayClass20_1, ___reader) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPersistentTransport___c__DisplayClass20_1, ___CS$__8__locals1) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::OculusStudios::GraphQL::Client::HttpPersistentTransport___c__DisplayClass20_1) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::GraphQL::Client
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -359,12 +365,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPersistentTransport___c__DisplayClass20_2, ___resp) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPersistentTransport___c__DisplayClass20_2, ___CS$__8__locals2) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::OculusStudios::GraphQL::Client::HttpPersistentTransport___c__DisplayClass20_2) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::GraphQL::Client
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter
@@ -435,6 +443,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPersistentTransport__ExecuteAsync_d__18, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPersistentTransport__ExecuteAsync_d__18, __t__builder) == 0x8, "Offset mismatch!");
@@ -451,6 +460,7 @@ static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPersistentTransport
 
 static_assert(sizeof(::OculusStudios::GraphQL::Client::HttpPersistentTransport__ExecuteAsync_d__18) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::GraphQL::Client
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>, System.Threading.CancellationTokenRegistration, System.TimeSpan
@@ -576,6 +586,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPersistentTransport__ReadFromStream_d__20, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPersistentTransport__ReadFromStream_d__20, __t__builder) == 0x8, "Offset mismatch!");
@@ -620,6 +631,7 @@ static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPersistentTransport
 
 static_assert(sizeof(::OculusStudios::GraphQL::Client::HttpPersistentTransport__ReadFromStream_d__20) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::GraphQL::Client
 // Dependencies System.Object
 namespace OculusStudios::GraphQL::Client {
@@ -801,6 +813,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPersistentTransport, ____Endpoint_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPersistentTransport, ____AccessToken_k__BackingField) == 0x18, "Offset mismatch!");
@@ -813,4 +826,5 @@ static_assert(offsetof(::OculusStudios::GraphQL::Client::HttpPersistentTransport
 
 static_assert(sizeof(::OculusStudios::GraphQL::Client::HttpPersistentTransport) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OculusStudios::GraphQL::Client

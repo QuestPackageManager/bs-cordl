@@ -189,6 +189,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlanarMirrorBloomPass_PassData, ___cameraData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlanarMirrorBloomPass_PassData, ___mirrorFrameData) == 0x18, "Offset mismatch!");
@@ -207,6 +208,7 @@ static_assert(offsetof(::GlobalNamespace::PlanarMirrorBloomPass_PassData, ___xr)
 
 static_assert(sizeof(::GlobalNamespace::PlanarMirrorBloomPass_PassData) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -262,8 +264,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::PlanarMirrorBloomPass___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.Rendering.RenderGraphModule.TextureHandle, UnityEngine.Rendering.Universal.ScriptableRenderPass
 namespace GlobalNamespace {
@@ -332,10 +336,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PlanarMirrorBloomPass, ____effectOverride) == 0x60, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PlanarMirrorBloomPass, ____tempTextureHandles) == 0x68, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PlanarMirrorBloomPass) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

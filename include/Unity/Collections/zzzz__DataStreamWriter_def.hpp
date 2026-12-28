@@ -93,6 +93,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::DataStreamWriter_StreamData, buffer) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::DataStreamWriter_StreamData, length) == 0x8, "Offset mismatch!");
@@ -107,6 +108,7 @@ static_assert(offsetof(::Unity::Collections::DataStreamWriter_StreamData, failed
 
 static_assert(sizeof(::Unity::Collections::DataStreamWriter_StreamData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections
 // [MovedFrom(true, "Unity.Networking.Transport", "Unity.Networking.Transport", null)]
 // [GenerateTestsForBurstCompatibility]
@@ -355,10 +357,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Collections::DataStreamWriter, m_Data) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Collections::DataStreamWriter, m_SendHandleData) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Collections::DataStreamWriter) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Collections

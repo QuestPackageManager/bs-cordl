@@ -75,6 +75,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::Text::TextResourceManager_FontAssetRef, nameHashCode) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::Text::TextResourceManager_FontAssetRef, familyNameHashCode) == 0x4, "Offset mismatch!");
@@ -87,6 +88,7 @@ static_assert(offsetof(::UnityEngine::TextCore::Text::TextResourceManager_FontAs
 
 static_assert(sizeof(::UnityEngine::TextCore::Text::TextResourceManager_FontAssetRef) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::Text
 // Dependencies System.Object
 namespace UnityEngine::TextCore::Text {
@@ -161,6 +163,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::TextCore::Text::TextResourceManager) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::Text

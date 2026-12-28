@@ -71,8 +71,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::Experimental::PointerUpLinkTagEvent___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Experimental
 // Dependencies UnityEngine.UIElements.PointerEventBase`1<T>
 namespace UnityEngine::UIElements::Experimental {
@@ -160,10 +162,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Experimental::PointerUpLinkTagEvent, ____linkID_k__BackingField) == 0x118, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Experimental::PointerUpLinkTagEvent, ____linkText_k__BackingField) == 0x120, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::Experimental::PointerUpLinkTagEvent) == 0x128, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Experimental

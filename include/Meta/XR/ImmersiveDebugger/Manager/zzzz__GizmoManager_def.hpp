@@ -181,6 +181,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::GizmoManager___c__DisplayClass4_0, ___type) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::GizmoManager___c__DisplayClass4_0, _____4__this) == 0x18, "Offset mismatch!");
@@ -193,6 +194,7 @@ static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::GizmoManager___c_
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Manager::GizmoManager___c__DisplayClass4_0) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::Manager
 // [CompilerGenerated]
 // Dependencies Meta.XR.ImmersiveDebugger.Utils.InstanceHandle, System.Object
@@ -270,6 +272,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::GizmoManager___c__DisplayClass4_1, ___member) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::GizmoManager___c__DisplayClass4_1, ___instance) == 0x18, "Offset mismatch!");
@@ -278,6 +281,7 @@ static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::GizmoManager___c_
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Manager::GizmoManager___c__DisplayClass4_1) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::Manager
 // Dependencies System.Object
 namespace Meta::XR::ImmersiveDebugger::Manager {
@@ -396,6 +400,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::GizmoManager, ___GizmosDict) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::GizmoManager, ____uiPanel) == 0x18, "Offset mismatch!");
@@ -404,4 +409,5 @@ static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Manager::GizmoManager, ___
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Manager::GizmoManager) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::Manager

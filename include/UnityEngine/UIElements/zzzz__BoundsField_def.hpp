@@ -88,8 +88,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::BoundsField_UxmlFactory) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", false)]
 // Dependencies UnityEngine.Bounds, UnityEngine.UIElements.BaseField`1::UxmlTraits<TValueType>
@@ -199,6 +201,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BoundsField_UxmlTraits, ___m_CenterXValue) == 0x98, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::BoundsField_UxmlTraits, ___m_CenterYValue) == 0xa0, "Offset mismatch!");
@@ -213,6 +216,7 @@ static_assert(offsetof(::UnityEngine::UIElements::BoundsField_UxmlTraits, ___m_E
 
 static_assert(sizeof(::UnityEngine::UIElements::BoundsField_UxmlTraits) == 0xc8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [MovedFrom(true, "UnityEditor.UIElements", "UnityEditor.UIElementsModule", null)]
 // Dependencies UnityEngine.Bounds, UnityEngine.UIElements.BaseField`1<TValueType>
@@ -329,10 +333,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::BoundsField, ___m_CenterField) == 0x368, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::BoundsField, ___m_ExtentsField) == 0x370, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::BoundsField) == 0x378, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

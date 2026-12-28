@@ -284,10 +284,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Environment_SpecialFolder, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Environment_SpecialFolder) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // Dependencies
 namespace System {
@@ -343,10 +345,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Environment_SpecialFolderOption, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Environment_SpecialFolderOption) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System
 // [ComVisible(true)]
 // Dependencies System.Object
@@ -536,6 +540,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Environment) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

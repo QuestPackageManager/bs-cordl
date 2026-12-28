@@ -89,10 +89,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::Utility::VFXTriggerEventBinder_Activation, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::VFX::Utility::VFXTriggerEventBinder_Activation) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX::Utility
 // [RequireComponent(typeof(UnityEngine.Collider))]
 // Dependencies UnityEngine.VFX.Utility.VFXEventBinderBase, UnityEngine.VFX.Utility.VFXTriggerEventBinder::Activation
@@ -177,6 +179,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::VFX::Utility::VFXTriggerEventBinder, ___colliders) == 0x38, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::VFX::Utility::VFXTriggerEventBinder, ___activation) == 0x40, "Offset mismatch!");
@@ -185,4 +188,5 @@ static_assert(offsetof(::UnityEngine::VFX::Utility::VFXTriggerEventBinder, ___po
 
 static_assert(sizeof(::UnityEngine::VFX::Utility::VFXTriggerEventBinder) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::VFX::Utility

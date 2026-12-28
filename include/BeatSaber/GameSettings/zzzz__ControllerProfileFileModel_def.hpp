@@ -99,6 +99,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::GameSettings::ControllerProfileFileModel__LoadAsync_d__5, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::GameSettings::ControllerProfileFileModel__LoadAsync_d__5, __t__builder) == 0x8, "Offset mismatch!");
@@ -109,6 +110,7 @@ static_assert(offsetof(::BeatSaber::GameSettings::ControllerProfileFileModel__Lo
 
 static_assert(sizeof(::BeatSaber::GameSettings::ControllerProfileFileModel__LoadAsync_d__5) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::GameSettings
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -178,8 +180,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::GameSettings::ControllerProfileFileModel, ____fileStorage) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::BeatSaber::GameSettings::ControllerProfileFileModel) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::GameSettings

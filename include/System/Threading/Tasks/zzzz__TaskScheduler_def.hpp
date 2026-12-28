@@ -63,8 +63,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Threading::Tasks::TaskScheduler_SystemThreadingTasks_TaskSchedulerDebugView) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading::Tasks
 // [DebuggerDisplay("Id={Id}")]
 // [DebuggerTypeProxy(typeof(System.Threading.Tasks.TaskScheduler::SystemThreadingTasks_TaskSchedulerDebugView))]
@@ -180,8 +182,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::Tasks::TaskScheduler, ___m_taskSchedulerId) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::System::Threading::Tasks::TaskScheduler) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading::Tasks

@@ -63,8 +63,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PrivacyPolicyDisplayViewController, ____privacyPolicyView) == 0x78, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PrivacyPolicyDisplayViewController) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

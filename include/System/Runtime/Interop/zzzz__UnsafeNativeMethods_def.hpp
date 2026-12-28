@@ -155,8 +155,10 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Runtime::Interop::UnsafeNativeMethods_EventData) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Interop
 // Dependencies System.MulticastDelegate
 namespace System::Runtime::Interop {
@@ -193,8 +195,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Runtime::Interop::UnsafeNativeMethods_EtwEnableCallback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Interop
 // Dependencies System.Object
 namespace System::Runtime::Interop {
@@ -251,6 +255,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Runtime::Interop::UnsafeNativeMethods) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Runtime::Interop

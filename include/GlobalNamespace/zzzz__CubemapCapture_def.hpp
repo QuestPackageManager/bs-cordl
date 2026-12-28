@@ -95,10 +95,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CubemapCapture_ImageType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::CubemapCapture_ImageType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies CubemapCapture::ImageType, UnityEngine.CubemapFace, UnityEngine.InputSystem.Key, UnityEngine.MonoBehaviour, UnityEngine.Texture2D::EXRFlags, UnityEngine.Vector3
 namespace GlobalNamespace {
@@ -268,6 +270,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CubemapCapture, ____camera) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CubemapCapture, ____triggerKey) == 0x28, "Offset mismatch!");
@@ -288,4 +291,5 @@ static_assert(offsetof(::GlobalNamespace::CubemapCapture, ____faceAngles) == 0x5
 
 static_assert(sizeof(::GlobalNamespace::CubemapCapture) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

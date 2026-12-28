@@ -174,6 +174,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MaterialLightWithIds, ____meshRenderer) == 0x50, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MaterialLightWithIds, ____setAlphaOnly) == 0x58, "Offset mismatch!");
@@ -192,4 +193,5 @@ static_assert(offsetof(::GlobalNamespace::MaterialLightWithIds, ____propertyId) 
 
 static_assert(sizeof(::GlobalNamespace::MaterialLightWithIds) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -141,8 +141,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatSaber::AvatarCore::AvatarSystemCollection___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::AvatarCore
 // [CompilerGenerated]
 // Dependencies System.Collections.Generic.List`1::Enumerator<T>, System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -202,6 +204,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::AvatarCore::AvatarSystemCollection__CreateDefaultAvatarsForAvatarSystemsWithoutUserCreatedAvatarAsync_d__22, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::AvatarCore::AvatarSystemCollection__CreateDefaultAvatarsForAvatarSystemsWithoutUserCreatedAvatarAsync_d__22, __t__builder) == 0x8, "Offset mismatch!");
@@ -214,6 +217,7 @@ static_assert(offsetof(::BeatSaber::AvatarCore::AvatarSystemCollection__CreateDe
 
 static_assert(sizeof(::BeatSaber::AvatarCore::AvatarSystemCollection__CreateDefaultAvatarsForAvatarSystemsWithoutUserCreatedAvatarAsync_d__22) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::AvatarCore
 // [CompilerGenerated]
 // Dependencies MultiplayerAvatarsData, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
@@ -274,6 +278,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::AvatarCore::AvatarSystemCollection__GetMultiplayerAvatarsData_d__20, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::AvatarCore::AvatarSystemCollection__GetMultiplayerAvatarsData_d__20, __t__builder) == 0x8, "Offset mismatch!");
@@ -286,6 +291,7 @@ static_assert(offsetof(::BeatSaber::AvatarCore::AvatarSystemCollection__GetMulti
 
 static_assert(sizeof(::BeatSaber::AvatarCore::AvatarSystemCollection__GetMultiplayerAvatarsData_d__20) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::AvatarCore
 // Dependencies System.Object
 namespace BeatSaber::AvatarCore {
@@ -464,6 +470,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::AvatarCore::AvatarSystemCollection, ___avatarDidChangeEvent) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::AvatarCore::AvatarSystemCollection, ____availableAvatarSystems) == 0x18, "Offset mismatch!");
@@ -478,4 +485,5 @@ static_assert(offsetof(::BeatSaber::AvatarCore::AvatarSystemCollection, ____avai
 
 static_assert(sizeof(::BeatSaber::AvatarCore::AvatarSystemCollection) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::AvatarCore

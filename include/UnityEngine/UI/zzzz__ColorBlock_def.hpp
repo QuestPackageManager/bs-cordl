@@ -171,6 +171,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::ColorBlock, m_NormalColor) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::ColorBlock, m_HighlightedColor) == 0x10, "Offset mismatch!");
@@ -187,4 +188,5 @@ static_assert(offsetof(::UnityEngine::UI::ColorBlock, m_FadeDuration) == 0x54, "
 
 static_assert(sizeof(::UnityEngine::UI::ColorBlock) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI

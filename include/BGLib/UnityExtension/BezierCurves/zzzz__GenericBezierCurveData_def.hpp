@@ -99,10 +99,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::UnityExtension::BezierCurves::GenericBezierCurveData, ____startPoint) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::UnityExtension::BezierCurves::GenericBezierCurveData, ____endPoint) == 0x34, "Offset mismatch!");
 
 static_assert(sizeof(::BGLib::UnityExtension::BezierCurves::GenericBezierCurveData) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::UnityExtension::BezierCurves

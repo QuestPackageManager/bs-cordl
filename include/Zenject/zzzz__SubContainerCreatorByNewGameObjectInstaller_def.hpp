@@ -113,12 +113,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::SubContainerCreatorByNewGameObjectInstaller___c__DisplayClass3_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::SubContainerCreatorByNewGameObjectInstaller___c__DisplayClass3_0, ___args) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::SubContainerCreatorByNewGameObjectInstaller___c__DisplayClass3_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [NoReflectionBaking]
 // Dependencies Zenject.SubContainerCreatorByNewGameObjectDynamicContext
@@ -184,10 +186,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::SubContainerCreatorByNewGameObjectInstaller, ____installerType) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::SubContainerCreatorByNewGameObjectInstaller, ____extraArgs) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::SubContainerCreatorByNewGameObjectInstaller) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

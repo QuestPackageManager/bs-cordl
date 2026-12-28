@@ -95,8 +95,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Networking::PlayerConnection::PlayerEditorConnectionEvents_MessageEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Networking::PlayerConnection
 // Dependencies UnityEngine.Events.UnityEvent`1<T0>
 namespace UnityEngine::Networking::PlayerConnection {
@@ -130,8 +132,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Networking::PlayerConnection::PlayerEditorConnectionEvents_ConnectionChangeEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Networking::PlayerConnection
 // Dependencies System.Object
 namespace UnityEngine::Networking::PlayerConnection {
@@ -211,6 +215,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Networking::PlayerConnection::PlayerEditorConnectionEvents_MessageTypeSubscribers, ___m_messageTypeId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Networking::PlayerConnection::PlayerEditorConnectionEvents_MessageTypeSubscribers, ___subscriberCount) == 0x18, "Offset mismatch!");
@@ -219,6 +224,7 @@ static_assert(offsetof(::UnityEngine::Networking::PlayerConnection::PlayerEditor
 
 static_assert(sizeof(::UnityEngine::Networking::PlayerConnection::PlayerEditorConnectionEvents_MessageTypeSubscribers) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Networking::PlayerConnection
 // Dependencies System.Object
 namespace UnityEngine::Networking::PlayerConnection {
@@ -337,6 +343,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Networking::PlayerConnection::PlayerEditorConnectionEvents, ___m_MessageTypeSubscribers) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Networking::PlayerConnection::PlayerEditorConnectionEvents, ___m_SubscriberLookup) == 0x18, "Offset mismatch!");
@@ -347,4 +354,5 @@ static_assert(offsetof(::UnityEngine::Networking::PlayerConnection::PlayerEditor
 
 static_assert(sizeof(::UnityEngine::Networking::PlayerConnection::PlayerEditorConnectionEvents) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Networking::PlayerConnection

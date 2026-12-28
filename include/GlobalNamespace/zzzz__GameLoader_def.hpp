@@ -111,8 +111,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::GameLoader___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>,
@@ -174,6 +176,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameLoader__Start_d__4, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameLoader__Start_d__4, __t__builder) == 0x8, "Offset mismatch!");
@@ -186,6 +189,7 @@ static_assert(offsetof(::GlobalNamespace::GameLoader__Start_d__4, __u__1) == 0x4
 
 static_assert(sizeof(::GlobalNamespace::GameLoader__Start_d__4) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies UnityEngine.MonoBehaviour, UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle`1<TObject>, UnityEngine.ResourceManagement.ResourceProviders.SceneInstance
 namespace GlobalNamespace {
@@ -267,10 +271,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameLoader, ____context) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameLoader, ____handle) == 0x28, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::GameLoader) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

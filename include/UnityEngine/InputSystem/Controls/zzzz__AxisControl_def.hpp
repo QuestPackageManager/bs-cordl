@@ -84,10 +84,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Controls::AxisControl_Clamp, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Controls::AxisControl_Clamp) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Controls
 // Dependencies UnityEngine.InputSystem.Controls.AxisControl::Clamp, UnityEngine.InputSystem.InputControl`1<TValue>
 namespace UnityEngine::InputSystem::Controls {
@@ -282,6 +284,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Controls::AxisControl, ___clamp) == 0x104, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Controls::AxisControl, ___clampMin) == 0x108, "Offset mismatch!");
@@ -306,4 +309,5 @@ static_assert(offsetof(::UnityEngine::InputSystem::Controls::AxisControl, ___sca
 
 static_assert(sizeof(::UnityEngine::InputSystem::Controls::AxisControl) == 0x130, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Controls

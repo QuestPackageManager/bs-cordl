@@ -105,6 +105,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::ShaderDebugPrintInput, _pos_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::ShaderDebugPrintInput, _leftDown_k__BackingField) == 0x8, "Offset mismatch!");
@@ -115,4 +116,5 @@ static_assert(offsetof(::UnityEngine::Rendering::ShaderDebugPrintInput, _middleD
 
 static_assert(sizeof(::UnityEngine::Rendering::ShaderDebugPrintInput) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

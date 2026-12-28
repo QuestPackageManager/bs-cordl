@@ -104,6 +104,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::TableViewWithVariableSizedCells, ____totalHeight) == 0xc4, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::TableViewWithVariableSizedCells, ____cachedCellSizes) == 0xc8, "Offset mismatch!");
@@ -112,4 +113,5 @@ static_assert(offsetof(::HMUI::TableViewWithVariableSizedCells, ____cachedCumula
 
 static_assert(sizeof(::HMUI::TableViewWithVariableSizedCells) == 0xd8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

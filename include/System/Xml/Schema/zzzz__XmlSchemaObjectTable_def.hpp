@@ -141,10 +141,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XmlSchemaObjectTable_EnumeratorType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::Schema::XmlSchemaObjectTable_EnumeratorType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies
 namespace System::Xml::Schema {
@@ -179,12 +181,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XmlSchemaObjectTable_XmlSchemaObjectEntry, qname) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XmlSchemaObjectTable_XmlSchemaObjectEntry, xso) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::Schema::XmlSchemaObjectTable_XmlSchemaObjectEntry) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.Object
 namespace System::Xml::Schema {
@@ -277,12 +281,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XmlSchemaObjectTable_ValuesCollection, ___entries) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XmlSchemaObjectTable_ValuesCollection, ___size) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::Schema::XmlSchemaObjectTable_ValuesCollection) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.Object, System.Xml.Schema.XmlSchemaObjectTable::EnumeratorType
 namespace System::Xml::Schema {
@@ -408,6 +414,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XmlSchemaObjectTable_XSOEnumerator, ___entries) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XmlSchemaObjectTable_XSOEnumerator, ___enumType) == 0x18, "Offset mismatch!");
@@ -422,6 +429,7 @@ static_assert(offsetof(::System::Xml::Schema::XmlSchemaObjectTable_XSOEnumerator
 
 static_assert(sizeof(::System::Xml::Schema::XmlSchemaObjectTable_XSOEnumerator) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.Xml.Schema.XmlSchemaObjectTable::XSOEnumerator
 namespace System::Xml::Schema {
@@ -485,8 +493,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::Xml::Schema::XmlSchemaObjectTable_XSODictionaryEnumerator) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // [DefaultMember("Item")]
 // Dependencies System.Object
@@ -596,10 +606,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::XmlSchemaObjectTable, ___table) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::XmlSchemaObjectTable, ___entries) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::Schema::XmlSchemaObjectTable) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema

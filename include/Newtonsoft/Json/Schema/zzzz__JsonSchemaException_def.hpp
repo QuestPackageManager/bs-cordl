@@ -133,6 +133,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Schema::JsonSchemaException, ____LineNumber_k__BackingField) == 0x8c, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Schema::JsonSchemaException, ____LinePosition_k__BackingField) == 0x90, "Offset mismatch!");
@@ -141,4 +142,5 @@ static_assert(offsetof(::Newtonsoft::Json::Schema::JsonSchemaException, ____Path
 
 static_assert(sizeof(::Newtonsoft::Json::Schema::JsonSchemaException) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Schema

@@ -54,6 +54,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVR::OpenVR::VREvent_DualAnalog_t, x) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OVR::OpenVR::VREvent_DualAnalog_t, y) == 0x4, "Offset mismatch!");
@@ -66,4 +67,5 @@ static_assert(offsetof(::OVR::OpenVR::VREvent_DualAnalog_t, which) == 0x10, "Off
 
 static_assert(sizeof(::OVR::OpenVR::VREvent_DualAnalog_t) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR

@@ -100,12 +100,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGNet::Logging::Debug_LoggerLinkedList, ___logger) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BGNet::Logging::Debug_LoggerLinkedList, ___next) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::BGNet::Logging::Debug_LoggerLinkedList) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGNet::Logging
 // Dependencies
 namespace BGNet::Logging {
@@ -164,10 +166,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGNet::Logging::Debug___c__DisplayClass7_0, logger) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::BGNet::Logging::Debug___c__DisplayClass7_0) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGNet::Logging
 // Dependencies System.Object
 namespace BGNet::Logging {
@@ -245,6 +249,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BGNet::Logging::Debug) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGNet::Logging

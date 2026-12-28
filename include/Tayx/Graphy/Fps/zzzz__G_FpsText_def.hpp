@@ -251,6 +251,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Tayx::Graphy::Fps::G_FpsText, ___m_fpsText) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::Tayx::Graphy::Fps::G_FpsText, ___m_msText) == 0x28, "Offset mismatch!");
@@ -281,4 +282,5 @@ static_assert(offsetof(::Tayx::Graphy::Fps::G_FpsText, ___m_gpuMs) == 0x74, "Off
 
 static_assert(sizeof(::Tayx::Graphy::Fps::G_FpsText) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Tayx::Graphy::Fps

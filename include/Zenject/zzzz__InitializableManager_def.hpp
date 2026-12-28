@@ -122,12 +122,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::InitializableManager_InitializableInfo, ___Initializable) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::InitializableManager_InitializableInfo, ___Priority) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::InitializableManager_InitializableInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -196,8 +198,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Zenject::InitializableManager___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -254,10 +258,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::InitializableManager___c__DisplayClass2_0, ___initializable) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::InitializableManager___c__DisplayClass2_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject
 // Dependencies System.Object
 namespace Zenject {
@@ -343,10 +349,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Zenject::InitializableManager, ____initializables) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Zenject::InitializableManager, ____hasInitialized) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Zenject::InitializableManager) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Zenject

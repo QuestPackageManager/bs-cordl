@@ -153,10 +153,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DiffieHellmanUtility_KeyType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::DiffieHellmanUtility_KeyType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -218,12 +220,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DiffieHellmanKeyPair_DiffieHellmanUtility___c__DisplayClass5_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DiffieHellmanKeyPair_DiffieHellmanUtility___c__DisplayClass5_0, ___clientPublicKey) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::DiffieHellmanKeyPair_DiffieHellmanUtility___c__DisplayClass5_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -301,12 +305,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DiffieHellmanUtility_DiffieHellmanKeyPair, ____dhBasicAgreement) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DiffieHellmanUtility_DiffieHellmanKeyPair, ____publicKey) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::DiffieHellmanUtility_DiffieHellmanKeyPair) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -368,12 +374,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ElipticalCurveKeyPair_DiffieHellmanUtility___c__DisplayClass5_0, _____4__this) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ElipticalCurveKeyPair_DiffieHellmanUtility___c__DisplayClass5_0, ___clientPublicKey) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ElipticalCurveKeyPair_DiffieHellmanUtility___c__DisplayClass5_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -451,12 +459,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DiffieHellmanUtility_ElipticalCurveKeyPair, ____ecdhBasicAgreement) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DiffieHellmanUtility_ElipticalCurveKeyPair, ____publicKey) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::DiffieHellmanUtility_ElipticalCurveKeyPair) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -526,12 +536,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DiffieHellmanUtility_OperationTimer, ____stopwatch) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DiffieHellmanUtility_OperationTimer, ____operationName) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::DiffieHellmanUtility_OperationTimer) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -621,6 +633,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::DiffieHellmanUtility) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

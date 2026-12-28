@@ -489,6 +489,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::AppDomain, ____mono_app_domain) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::System::AppDomain, ____evidence) == 0x20, "Offset mismatch!");
@@ -525,4 +526,5 @@ static_assert(offsetof(::System::AppDomain, ___compatibility_switch) == 0x98, "O
 
 static_assert(sizeof(::System::AppDomain) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

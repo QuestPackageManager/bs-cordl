@@ -266,6 +266,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Utilities::StringHelpers__Split_d__9, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Utilities::StringHelpers__Split_d__9, _____2__current) == 0x18, "Offset mismatch!");
@@ -286,6 +287,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::Utilities::StringHelpers__Spl
 
 static_assert(sizeof(::UnityEngine::InputSystem::Utilities::StringHelpers__Split_d__9) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Utilities
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.InputSystem.Utilities.Substring
@@ -471,6 +473,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Utilities::StringHelpers__Tokenize_d__8, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Utilities::StringHelpers__Tokenize_d__8, _____2__current) == 0x18, "Offset mismatch!");
@@ -487,6 +490,7 @@ static_assert(offsetof(::UnityEngine::InputSystem::Utilities::StringHelpers__Tok
 
 static_assert(sizeof(::UnityEngine::InputSystem::Utilities::StringHelpers__Tokenize_d__8) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Utilities
 // [Extension]
 // Dependencies System.Object
@@ -603,6 +607,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::Utilities::StringHelpers) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Utilities

@@ -88,10 +88,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUResidentDrawerResources_Version, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUResidentDrawerResources_Version) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [SupportedOnRenderPipeline(new[] {  })]
 // [CategoryInfo(Name = "R: GPU Resident Drawers", Order = 1000)]
@@ -364,6 +366,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::GPUResidentDrawerResources, ___m_Version) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::GPUResidentDrawerResources, ___m_InstanceDataBufferCopyKernels) == 0x18, "Offset mismatch!");
@@ -386,4 +389,5 @@ static_assert(offsetof(::UnityEngine::Rendering::GPUResidentDrawerResources, ___
 
 static_assert(sizeof(::UnityEngine::Rendering::GPUResidentDrawerResources) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

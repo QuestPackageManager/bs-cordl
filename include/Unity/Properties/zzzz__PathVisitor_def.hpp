@@ -91,12 +91,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Properties::PathVisitor_PropertyScope, m_Visitor) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Properties::PathVisitor_PropertyScope, m_Property) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Properties::PathVisitor_PropertyScope) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Properties
 // Dependencies System.Object, Unity.Properties.PropertyPath, Unity.Properties.VisitReturnCode
 namespace Unity::Properties {
@@ -264,6 +266,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Properties::PathVisitor, ___m_PathIndex) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Unity::Properties::PathVisitor, ____Path_k__BackingField) == 0x18, "Offset mismatch!");
@@ -276,4 +279,5 @@ static_assert(offsetof(::Unity::Properties::PathVisitor, ____ReturnCode_k__Backi
 
 static_assert(sizeof(::Unity::Properties::PathVisitor) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Properties

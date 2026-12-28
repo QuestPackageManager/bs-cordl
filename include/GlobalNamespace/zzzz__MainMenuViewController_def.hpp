@@ -121,10 +121,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MainMenuViewController_MenuButton, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MainMenuViewController_MenuButton) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies HMUI.ViewController
 namespace GlobalNamespace {
@@ -411,6 +413,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MainMenuViewController, ____soloButton) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MainMenuViewController, ____partyButton) == 0x80, "Offset mismatch!");
@@ -441,4 +444,5 @@ static_assert(offsetof(::GlobalNamespace::MainMenuViewController, ___promoButton
 
 static_assert(sizeof(::GlobalNamespace::MainMenuViewController) == 0xe8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -197,6 +197,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSkeletonRenderer_SkeletonRendererData, _RootScale_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSkeletonRenderer_SkeletonRendererData, _IsDataValid_k__BackingField) == 0x4, "Offset mismatch!");
@@ -207,6 +208,7 @@ static_assert(offsetof(::GlobalNamespace::OVRSkeletonRenderer_SkeletonRendererDa
 
 static_assert(sizeof(::GlobalNamespace::OVRSkeletonRenderer_SkeletonRendererData) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -258,10 +260,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSkeletonRenderer_ConfidenceBehavior, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRSkeletonRenderer_ConfidenceBehavior) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies
 namespace GlobalNamespace {
@@ -313,10 +317,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSkeletonRenderer_SystemGestureBehavior, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRSkeletonRenderer_SystemGestureBehavior) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -428,6 +434,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSkeletonRenderer_BoneVisualization, ___BoneGO) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSkeletonRenderer_BoneVisualization, ___BoneBegin) == 0x18, "Offset mismatch!");
@@ -442,6 +449,7 @@ static_assert(offsetof(::GlobalNamespace::OVRSkeletonRenderer_BoneVisualization,
 
 static_assert(sizeof(::GlobalNamespace::OVRSkeletonRenderer_BoneVisualization) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object, UnityEngine.Vector3
 namespace GlobalNamespace {
@@ -552,6 +560,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSkeletonRenderer_CapsuleVisualization, ___CapsuleGO) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSkeletonRenderer_CapsuleVisualization, ___BoneCapsule) == 0x18, "Offset mismatch!");
@@ -566,6 +575,7 @@ static_assert(offsetof(::GlobalNamespace::OVRSkeletonRenderer_CapsuleVisualizati
 
 static_assert(sizeof(::GlobalNamespace::OVRSkeletonRenderer_CapsuleVisualization) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Feature((Meta.XR.Util.Feature)1)]
 // Dependencies OVRSkeletonRenderer::ConfidenceBehavior, OVRSkeletonRenderer::SystemGestureBehavior, UnityEngine.MonoBehaviour, UnityEngine.Quaternion
@@ -924,6 +934,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRSkeletonRenderer, ____dataProvider) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRSkeletonRenderer, ____confidenceBehavior) == 0x28, "Offset mismatch!");
@@ -964,4 +975,5 @@ static_assert(offsetof(::GlobalNamespace::OVRSkeletonRenderer, ____ShouldUseSyst
 
 static_assert(sizeof(::GlobalNamespace::OVRSkeletonRenderer) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

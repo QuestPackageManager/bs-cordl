@@ -166,6 +166,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FlickeringNeonSign__FlickeringCoroutine_d__16, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FlickeringNeonSign__FlickeringCoroutine_d__16, _____2__current) == 0x18, "Offset mismatch!");
@@ -174,6 +175,7 @@ static_assert(offsetof(::GlobalNamespace::FlickeringNeonSign__FlickeringCoroutin
 
 static_assert(sizeof(::GlobalNamespace::FlickeringNeonSign__FlickeringCoroutine_d__16) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/FlickeringNeonSign")]
 // Dependencies UnityEngine.AudioClip, UnityEngine.Color, UnityEngine.MonoBehaviour, UnityEngine.ParticleSystem
@@ -395,6 +397,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FlickeringNeonSign, ____flickeringSprite) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FlickeringNeonSign, ____light) == 0x28, "Offset mismatch!");
@@ -423,4 +426,5 @@ static_assert(offsetof(::GlobalNamespace::FlickeringNeonSign, ____sparksAudioCli
 
 static_assert(sizeof(::GlobalNamespace::FlickeringNeonSign) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

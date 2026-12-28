@@ -104,10 +104,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatSaberXRFeature_SessionState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BeatSaberXRFeature_SessionState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatSaberXRFeature::SessionState, UnityEngine.XR.OpenXR.Features.OpenXRFeature
 namespace GlobalNamespace {
@@ -196,10 +198,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatSaberXRFeature, ____currentSessionState_k__BackingField) == 0x6c, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatSaberXRFeature, ___sessionStateChangedEvent) == 0x70, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BeatSaberXRFeature) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

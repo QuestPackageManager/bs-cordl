@@ -111,8 +111,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::EventSystems::OVRPhysicsRaycaster___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::EventSystems
 // [HelpURL("https://developer.oculus.com/documentation/unity/unity-dronerage-example-scenes/")]
 // Dependencies UnityEngine.EventSystems.BaseRaycaster, UnityEngine.LayerMask
@@ -215,10 +217,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::EventSystems::OVRPhysicsRaycaster, ___m_EventMask) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::EventSystems::OVRPhysicsRaycaster, ___sortOrder) == 0x2c, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::EventSystems::OVRPhysicsRaycaster) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::EventSystems

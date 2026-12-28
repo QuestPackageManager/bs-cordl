@@ -100,6 +100,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Apache::Bzip2::CBZip2OutputStream_StackElem, ___ll) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Apache::Bzip2::CBZip2OutputStream_StackElem, ___hh) == 0x14, "Offset mismatch!");
@@ -108,6 +109,7 @@ static_assert(offsetof(::Org::BouncyCastle::Apache::Bzip2::CBZip2OutputStream_St
 
 static_assert(sizeof(::Org::BouncyCastle::Apache::Bzip2::CBZip2OutputStream_StackElem) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Apache::Bzip2
 // Dependencies System.IO.Stream
 namespace Org::BouncyCastle::Apache::Bzip2 {
@@ -722,6 +724,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Apache::Bzip2::CBZip2OutputStream, ___finished) == 0x28, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Apache::Bzip2::CBZip2OutputStream, ___last) == 0x2c, "Offset mismatch!");
@@ -794,4 +797,5 @@ static_assert(offsetof(::Org::BouncyCastle::Apache::Bzip2::CBZip2OutputStream, _
 
 static_assert(sizeof(::Org::BouncyCastle::Apache::Bzip2::CBZip2OutputStream) == 0xf8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Apache::Bzip2

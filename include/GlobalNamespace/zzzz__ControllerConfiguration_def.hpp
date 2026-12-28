@@ -160,6 +160,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ControllerConfiguration, ____positionActionReference_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::ControllerConfiguration, ____orientationActionReference_k__BackingField) == 0x18, "Offset mismatch!");
@@ -170,4 +171,5 @@ static_assert(offsetof(::GlobalNamespace::ControllerConfiguration, ____triggerAc
 
 static_assert(sizeof(::GlobalNamespace::ControllerConfiguration) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

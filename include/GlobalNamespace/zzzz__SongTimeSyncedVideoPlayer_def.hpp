@@ -172,6 +172,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SongTimeSyncedVideoPlayer__WaitForDependenciesAndPlay_d__20, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SongTimeSyncedVideoPlayer__WaitForDependenciesAndPlay_d__20, _____2__current) == 0x18, "Offset mismatch!");
@@ -180,6 +181,7 @@ static_assert(offsetof(::GlobalNamespace::SongTimeSyncedVideoPlayer__WaitForDepe
 
 static_assert(sizeof(::GlobalNamespace::SongTimeSyncedVideoPlayer__WaitForDependenciesAndPlay_d__20) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies EnvironmentContext, LightWithIdMonoBehaviour, UnityEngine.Color
 namespace GlobalNamespace {
@@ -367,6 +369,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SongTimeSyncedVideoPlayer, ____videoPlayer) == 0x40, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SongTimeSyncedVideoPlayer, ____materialPropertyBlockController) == 0x48, "Offset mismatch!");
@@ -383,4 +386,5 @@ static_assert(offsetof(::GlobalNamespace::SongTimeSyncedVideoPlayer, ____waitFor
 
 static_assert(sizeof(::GlobalNamespace::SongTimeSyncedVideoPlayer) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

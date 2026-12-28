@@ -180,6 +180,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Touch, m_FingerId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Touch, m_Position) == 0x4, "Offset mismatch!");
@@ -210,4 +211,5 @@ static_assert(offsetof(::UnityEngine::Touch, m_AzimuthAngle) == 0x40, "Offset mi
 
 static_assert(sizeof(::UnityEngine::Touch) == 0x44, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

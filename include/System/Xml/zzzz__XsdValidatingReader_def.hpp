@@ -220,10 +220,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XsdValidatingReader_ValidatingReaderState, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::XsdValidatingReader_ValidatingReaderState) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml
 // Dependencies System.Xml.AttributePSVIInfo, System.Xml.XmlCharType, System.Xml.XmlReader, System.Xml.XsdValidatingReader::ValidatingReaderState
 namespace System::Xml {
@@ -1122,6 +1124,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::XsdValidatingReader, ___coreReader) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::XsdValidatingReader, ___coreReaderNSResolver) == 0x18, "Offset mismatch!");
@@ -1200,4 +1203,5 @@ static_assert(offsetof(::System::Xml::XsdValidatingReader, ___savedState) == 0x1
 
 static_assert(sizeof(::System::Xml::XsdValidatingReader) == 0x128, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml

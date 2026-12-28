@@ -243,6 +243,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ProBuilder::Poly2Tri::TriangulationContext, ____DebugContext_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ProBuilder::Poly2Tri::TriangulationContext, ___Triangles) == 0x18, "Offset mismatch!");
@@ -259,4 +260,5 @@ static_assert(offsetof(::UnityEngine::ProBuilder::Poly2Tri::TriangulationContext
 
 static_assert(sizeof(::UnityEngine::ProBuilder::Poly2Tri::TriangulationContext) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::ProBuilder::Poly2Tri

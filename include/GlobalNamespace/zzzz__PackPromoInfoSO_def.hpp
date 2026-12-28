@@ -86,10 +86,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LevelPromoInfo_PackPromoInfoSO_PromoMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::LevelPromoInfo_PackPromoInfoSO_PromoMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies PackPromoInfoSO::LevelPromoInfo::PromoMode, System.Object
 namespace GlobalNamespace {
@@ -188,6 +190,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PackPromoInfoSO_LevelPromoInfo, ____levelID) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PackPromoInfoSO_LevelPromoInfo, ____promoBannerInfo) == 0x18, "Offset mismatch!");
@@ -196,6 +199,7 @@ static_assert(offsetof(::GlobalNamespace::PackPromoInfoSO_LevelPromoInfo, ____pr
 
 static_assert(sizeof(::GlobalNamespace::PackPromoInfoSO_LevelPromoInfo) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies PackPromoInfoSO::LevelPromoInfo, PersistentScriptableObject
 namespace GlobalNamespace {
@@ -279,10 +283,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::PackPromoInfoSO, ____promoBannerInfo) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::PackPromoInfoSO, ____levelsPromoInfo) == 0x20, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::PackPromoInfoSO) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

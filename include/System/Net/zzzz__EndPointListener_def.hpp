@@ -244,6 +244,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Net::EndPointListener, ___listener) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Net::EndPointListener, ___endpoint) == 0x18, "Offset mismatch!");
@@ -264,4 +265,5 @@ static_assert(offsetof(::System::Net::EndPointListener, ___unregistered) == 0x50
 
 static_assert(sizeof(::System::Net::EndPointListener) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Net

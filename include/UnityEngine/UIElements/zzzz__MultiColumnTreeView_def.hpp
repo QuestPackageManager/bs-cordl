@@ -119,8 +119,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::MultiColumnTreeView_UxmlFactory) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", false)]
 // Dependencies UnityEngine.UIElements.BaseTreeView::UxmlTraits
@@ -198,6 +200,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::MultiColumnTreeView_UxmlTraits, ___m_SortingMode) == 0xd0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::MultiColumnTreeView_UxmlTraits, ___m_Columns) == 0xd8, "Offset mismatch!");
@@ -206,6 +209,7 @@ static_assert(offsetof(::UnityEngine::UIElements::MultiColumnTreeView_UxmlTraits
 
 static_assert(sizeof(::UnityEngine::UIElements::MultiColumnTreeView_UxmlTraits) == 0xe8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.BaseTreeView, UnityEngine.UIElements.BindingId, UnityEngine.UIElements.ColumnSortingMode
 namespace UnityEngine::UIElements {
@@ -399,6 +403,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::MultiColumnTreeView, ___m_Columns) == 0x3e8, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::MultiColumnTreeView, ___m_SortingMode) == 0x3f0, "Offset mismatch!");
@@ -413,4 +418,5 @@ static_assert(offsetof(::UnityEngine::UIElements::MultiColumnTreeView, ___header
 
 static_assert(sizeof(::UnityEngine::UIElements::MultiColumnTreeView) == 0x418, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

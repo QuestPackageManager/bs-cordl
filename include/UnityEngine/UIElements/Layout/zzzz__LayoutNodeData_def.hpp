@@ -101,10 +101,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutNodeData_FlexStatus, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::Layout::LayoutNodeData_FlexStatus) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Layout
 // Dependencies UnityEngine.UIElements.Layout.FixedBuffer2`1<T>, UnityEngine.UIElements.Layout.LayoutHandle, UnityEngine.UIElements.Layout.LayoutList`1<T>,
 // UnityEngine.UIElements.Layout.LayoutNodeData::FlexStatus, UnityEngine.UIElements.Layout.LayoutValue
@@ -197,6 +199,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutNodeData, ResolvedDimensions) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutNodeData, TargetSize) == 0x10, "Offset mismatch!");
@@ -217,4 +220,5 @@ static_assert(offsetof(::UnityEngine::UIElements::Layout::LayoutNodeData, Status
 
 static_assert(sizeof(::UnityEngine::UIElements::Layout::LayoutNodeData) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::Layout

@@ -163,10 +163,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::Scrollbar_Direction, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UI::Scrollbar_Direction) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies UnityEngine.Events.UnityEvent`1<T0>
 namespace UnityEngine::UI {
@@ -200,8 +202,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UI::Scrollbar_ScrollEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies
 namespace UnityEngine::UI {
@@ -253,10 +257,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::Scrollbar_Axis, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UI::Scrollbar_Axis) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // [CompilerGenerated]
 // Dependencies System.Object, UnityEngine.Vector2
@@ -394,6 +400,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::Scrollbar__ClickRepeat_d__59, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::Scrollbar__ClickRepeat_d__59, _____2__current) == 0x18, "Offset mismatch!");
@@ -406,6 +413,7 @@ static_assert(offsetof(::UnityEngine::UI::Scrollbar__ClickRepeat_d__59, ___camer
 
 static_assert(sizeof(::UnityEngine::UI::Scrollbar__ClickRepeat_d__59) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // [AddComponentMenu("UI (Canvas)/Scrollbar", 36)]
 // [ExecuteAlways]
@@ -785,6 +793,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::Scrollbar, ___m_HandleRect) == 0x100, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::Scrollbar, ___m_Direction) == 0x108, "Offset mismatch!");
@@ -811,4 +820,5 @@ static_assert(offsetof(::UnityEngine::UI::Scrollbar, ___m_DelayedUpdateVisuals) 
 
 static_assert(sizeof(::UnityEngine::UI::Scrollbar) == 0x148, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI

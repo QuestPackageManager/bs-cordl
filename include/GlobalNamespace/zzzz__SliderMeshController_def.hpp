@@ -237,6 +237,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SliderMeshController, ____numberOfFixedVertexPathSegments) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SliderMeshController, ____controlPointDistancePerSqrtNotesDistance) == 0x24, "Offset mismatch!");
@@ -261,4 +262,5 @@ static_assert(offsetof(::GlobalNamespace::SliderMeshController, ____reusableCont
 
 static_assert(sizeof(::GlobalNamespace::SliderMeshController) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

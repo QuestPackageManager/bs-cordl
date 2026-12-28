@@ -220,6 +220,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager_BindingRequest, bindingId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager_BindingRequest, binding) == 0x98, "Offset mismatch!");
@@ -228,6 +229,7 @@ static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager_BindingRequ
 
 static_assert(sizeof(::UnityEngine::UIElements::DataBindingManager_BindingRequest) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies
 namespace UnityEngine::UIElements {
@@ -289,12 +291,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager_BindingDataCollection, m_BindingPerId) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager_BindingDataCollection, m_Bindings) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::DataBindingManager_BindingDataCollection) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Nullable`1<T>, System.Object, UnityEngine.UIElements.BindingResult, UnityEngine.UIElements.BindingTarget, UnityEngine.UIElements.DataSourceContext
 namespace UnityEngine::UIElements {
@@ -434,6 +438,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager_BindingData, ___version) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager_BindingData, ___target) == 0x18, "Offset mismatch!");
@@ -450,6 +455,7 @@ static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager_BindingData
 
 static_assert(sizeof(::UnityEngine::UIElements::DataBindingManager_BindingData) == 0x190, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // [IsReadOnly]
 // Dependencies
@@ -493,6 +499,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager_ChangesFromUI, version) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager_ChangesFromUI, binding) == 0x8, "Offset mismatch!");
@@ -501,6 +508,7 @@ static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager_ChangesFrom
 
 static_assert(sizeof(::UnityEngine::UIElements::DataBindingManager_ChangesFromUI) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.StyleSheets.HierarchyTraversal
 namespace UnityEngine::UIElements {
@@ -587,12 +595,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::HierarchyBindingTracker_DataBindingManager_HierarchicalBindingsSorter, ____boundElements_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::HierarchyBindingTracker_DataBindingManager_HierarchicalBindingsSorter, ____results_k__BackingField) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::HierarchyBindingTracker_DataBindingManager_HierarchicalBindingsSorter) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object
 namespace UnityEngine::UIElements {
@@ -773,6 +783,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager_HierarchyBindingTracker, ___m_Panel) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager_HierarchyBindingTracker, ___m_BindingSorter) == 0x18, "Offset mismatch!");
@@ -789,6 +800,7 @@ static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager_HierarchyBi
 
 static_assert(sizeof(::UnityEngine::UIElements::DataBindingManager_HierarchyBindingTracker) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object
 namespace UnityEngine::UIElements {
@@ -893,6 +905,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::HierarchyDataSourceTracker_DataBindingManager_SourceInfo, ___m_DetectedChanges) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::HierarchyDataSourceTracker_DataBindingManager_SourceInfo, ____lastVersion_k__BackingField) == 0x18, "Offset mismatch!");
@@ -901,6 +914,7 @@ static_assert(offsetof(::UnityEngine::UIElements::HierarchyDataSourceTracker_Dat
 
 static_assert(sizeof(::UnityEngine::UIElements::HierarchyDataSourceTracker_DataBindingManager_SourceInfo) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.StyleSheets.HierarchyTraversal
 namespace UnityEngine::UIElements {
@@ -968,12 +982,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::HierarchyDataSourceTracker_DataBindingManager_InvalidateDataSourcesTraversal, ___m_DataSourceTracker) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::HierarchyDataSourceTracker_DataBindingManager_InvalidateDataSourcesTraversal, ___m_VisitedElements) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::HierarchyDataSourceTracker_DataBindingManager_InvalidateDataSourcesTraversal) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object
 namespace UnityEngine::UIElements {
@@ -1019,8 +1035,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UIElements::HierarchyDataSourceTracker_DataBindingManager_ObjectComparer) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Object
 namespace UnityEngine::UIElements {
@@ -1253,6 +1271,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager_HierarchyDataSourceTracker, ___m_SourceInfosPool) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager_HierarchyDataSourceTracker, ___m_DataBindingManager) == 0x18, "Offset mismatch!");
@@ -1273,6 +1292,7 @@ static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager_HierarchyDa
 
 static_assert(sizeof(::UnityEngine::UIElements::DataBindingManager_HierarchyDataSourceTracker) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.BindingId
 namespace UnityEngine::UIElements {
@@ -1312,6 +1332,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager_IgnoreUIChangesData, element) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager_IgnoreUIChangesData, binding) == 0x8, "Offset mismatch!");
@@ -1320,6 +1341,7 @@ static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager_IgnoreUICha
 
 static_assert(sizeof(::UnityEngine::UIElements::DataBindingManager_IgnoreUIChangesData) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies UnityEngine.UIElements.DataBindingManager::IgnoreUIChangesData
 namespace UnityEngine::UIElements {
@@ -1364,12 +1386,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager_IgnoreUIChangesScope, m_ScopeData) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager_IgnoreUIChangesScope, manager) == 0xa8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::DataBindingManager_IgnoreUIChangesScope) == 0xb0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.Nullable`1<T>, System.Object, UnityEngine.PropertyName, UnityEngine.UIElements.BindingId, UnityEngine.UIElements.BindingLogLevel,
 // UnityEngine.UIElements.DataBindingManager::IgnoreUIChangesData
@@ -1654,6 +1678,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager, ___m_BindingDataLocalPool) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager, ___m_LogLevel) == 0x18, "Offset mismatch!");
@@ -1670,4 +1695,5 @@ static_assert(offsetof(::UnityEngine::UIElements::DataBindingManager, ___m_Ignor
 
 static_assert(sizeof(::UnityEngine::UIElements::DataBindingManager) == 0xe8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

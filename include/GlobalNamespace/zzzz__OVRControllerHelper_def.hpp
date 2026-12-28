@@ -109,10 +109,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRControllerHelper_ControllerType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OVRControllerHelper_ControllerType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [HelpURL("https://developer.oculus.com/documentation/unity/controller-animations/")]
 // Dependencies OVRControllerHelper::ControllerType, OVRInput::Controller, OVRInput::ControllerInHandState, OVRInput::InputDeviceShowState, UnityEngine.MonoBehaviour
@@ -502,6 +504,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRControllerHelper, ___m_modelOculusTouchQuestAndRiftSLeftController) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRControllerHelper, ___m_modelOculusTouchQuestAndRiftSRightController) == 0x28, "Offset mismatch!");
@@ -552,4 +555,5 @@ static_assert(offsetof(::GlobalNamespace::OVRControllerHelper, ___m_prevControll
 
 static_assert(sizeof(::GlobalNamespace::OVRControllerHelper) == 0xa8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

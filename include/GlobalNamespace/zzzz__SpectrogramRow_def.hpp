@@ -112,6 +112,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SpectrogramRow, ____meshRenderers) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SpectrogramRow, ____dataIndex) == 0x28, "Offset mismatch!");
@@ -120,4 +121,5 @@ static_assert(offsetof(::GlobalNamespace::SpectrogramRow, ____spectrogramData) =
 
 static_assert(sizeof(::GlobalNamespace::SpectrogramRow) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

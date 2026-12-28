@@ -154,6 +154,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::CreateServerViewController, ____createServerButton) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::CreateServerViewController, ____cancelCreateServerButton) == 0x80, "Offset mismatch!");
@@ -166,4 +167,5 @@ static_assert(offsetof(::GlobalNamespace::CreateServerViewController, ____multip
 
 static_assert(sizeof(::GlobalNamespace::CreateServerViewController) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

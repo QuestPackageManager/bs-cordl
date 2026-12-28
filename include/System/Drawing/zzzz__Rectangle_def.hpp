@@ -97,6 +97,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Drawing::Rectangle, x) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Drawing::Rectangle, y) == 0x4, "Offset mismatch!");
@@ -107,4 +108,5 @@ static_assert(offsetof(::System::Drawing::Rectangle, height) == 0xc, "Offset mis
 
 static_assert(sizeof(::System::Drawing::Rectangle) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Drawing

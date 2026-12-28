@@ -69,10 +69,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FeatureConfiguration_Remote, ___feature) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FeatureConfiguration_Remote, ___defaultValue) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::FeatureConfiguration_Remote) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

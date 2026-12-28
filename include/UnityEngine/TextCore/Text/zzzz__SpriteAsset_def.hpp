@@ -112,8 +112,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::TextCore::Text::SpriteAsset___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::Text
 // [ExcludeFromPreset]
 // [HelpURL("https://docs.unity3d.com/2023.3/Documentation/Manual/UIE-sprite.html")]
@@ -426,6 +428,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::Text::SpriteAsset, ___m_NameLookup) == 0x40, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::Text::SpriteAsset, ___m_GlyphIndexLookup) == 0x48, "Offset mismatch!");
@@ -452,4 +455,5 @@ static_assert(offsetof(::UnityEngine::TextCore::Text::SpriteAsset, ___m_IsSprite
 
 static_assert(sizeof(::UnityEngine::TextCore::Text::SpriteAsset) == 0xf0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::Text

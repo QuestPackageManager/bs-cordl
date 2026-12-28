@@ -126,8 +126,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::OccluderContext_ShaderIDs) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies Unity.Collections.NativeArray`1<T>, UnityEngine.Rendering.OccluderDepthPyramidConstants, UnityEngine.Rendering.OccluderDerivedData, UnityEngine.Rendering.OccluderMipBounds,
 // UnityEngine.Vector2Int
@@ -271,6 +273,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::OccluderContext, version) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::OccluderContext, depthBufferSize) == 0x4, "Offset mismatch!");
@@ -299,4 +302,5 @@ static_assert(offsetof(::UnityEngine::Rendering::OccluderContext, constantBuffer
 
 static_assert(sizeof(::UnityEngine::Rendering::OccluderContext) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

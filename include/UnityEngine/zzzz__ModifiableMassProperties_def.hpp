@@ -50,6 +50,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::ModifiableMassProperties, inverseMassScale) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::ModifiableMassProperties, inverseInertiaScale) == 0x4, "Offset mismatch!");
@@ -60,4 +61,5 @@ static_assert(offsetof(::UnityEngine::ModifiableMassProperties, otherInverseIner
 
 static_assert(sizeof(::UnityEngine::ModifiableMassProperties) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

@@ -202,6 +202,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MockPlayerLobbyPoseGeneratorAI, ____random) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MockPlayerLobbyPoseGeneratorAI, ____headPose) == 0x28, "Offset mismatch!");
@@ -228,4 +229,5 @@ static_assert(offsetof(::GlobalNamespace::MockPlayerLobbyPoseGeneratorAI, ____ne
 
 static_assert(sizeof(::GlobalNamespace::MockPlayerLobbyPoseGeneratorAI) == 0x138, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

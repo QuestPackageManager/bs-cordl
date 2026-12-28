@@ -305,6 +305,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightColorBeatmapEventData, ____groupId_k__BackingField) == 0x3c, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightColorBeatmapEventData, ____elementId_k__BackingField) == 0x40, "Offset mismatch!");
@@ -325,4 +326,5 @@ static_assert(offsetof(::GlobalNamespace::LightColorBeatmapEventData, ____strobe
 
 static_assert(sizeof(::GlobalNamespace::LightColorBeatmapEventData) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

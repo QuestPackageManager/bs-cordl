@@ -121,12 +121,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::Enumeration::FileSystemEnumerableFactory___c__DisplayClass3_0, ___expression) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::Enumeration::FileSystemEnumerableFactory___c__DisplayClass3_0, ___options) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::IO::Enumeration::FileSystemEnumerableFactory___c__DisplayClass3_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO::Enumeration
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -198,8 +200,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::IO::Enumeration::FileSystemEnumerableFactory___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO::Enumeration
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -261,12 +265,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::Enumeration::FileSystemEnumerableFactory___c__DisplayClass4_0, ___expression) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::Enumeration::FileSystemEnumerableFactory___c__DisplayClass4_0, ___options) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::IO::Enumeration::FileSystemEnumerableFactory___c__DisplayClass4_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO::Enumeration
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -328,12 +334,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::Enumeration::FileSystemEnumerableFactory___c__DisplayClass5_0, ___expression) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::Enumeration::FileSystemEnumerableFactory___c__DisplayClass5_0, ___options) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::IO::Enumeration::FileSystemEnumerableFactory___c__DisplayClass5_0) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO::Enumeration
 // Dependencies System.Object
 namespace System::IO::Enumeration {
@@ -392,6 +400,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::System::IO::Enumeration::FileSystemEnumerableFactory) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO::Enumeration

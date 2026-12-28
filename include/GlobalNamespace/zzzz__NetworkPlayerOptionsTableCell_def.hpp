@@ -132,6 +132,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::NetworkPlayerOptionsTableCell, ____buttons) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::NetworkPlayerOptionsTableCell, ____buttonTexts) == 0x80, "Offset mismatch!");
@@ -142,4 +143,5 @@ static_assert(offsetof(::GlobalNamespace::NetworkPlayerOptionsTableCell, ____pla
 
 static_assert(sizeof(::GlobalNamespace::NetworkPlayerOptionsTableCell) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

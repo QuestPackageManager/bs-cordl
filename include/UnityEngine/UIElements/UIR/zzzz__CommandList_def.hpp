@@ -298,6 +298,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::UIR::CommandList, ___m_Owner) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::UIR::CommandList, ___m_Renderer) == 0x18, "Offset mismatch!");
@@ -324,4 +325,5 @@ static_assert(offsetof(::UnityEngine::UIElements::UIR::CommandList, ____disposed
 
 static_assert(sizeof(::UnityEngine::UIElements::UIR::CommandList) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements::UIR

@@ -53,6 +53,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InstantiateParameters, parent) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InstantiateParameters, scene) == 0x8, "Offset mismatch!");
@@ -63,4 +64,5 @@ static_assert(offsetof(::UnityEngine::InstantiateParameters, originalImmutable) 
 
 static_assert(sizeof(::UnityEngine::InstantiateParameters) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

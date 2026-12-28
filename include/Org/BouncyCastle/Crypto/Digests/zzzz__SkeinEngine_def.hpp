@@ -108,10 +108,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Digests::SkeinEngine_Configuration, ___bytes) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Digests::SkeinEngine_Configuration) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Digests
 // Dependencies System.Object
 namespace Org::BouncyCastle::Crypto::Digests {
@@ -179,12 +181,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Digests::SkeinEngine_Parameter, ___type) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Digests::SkeinEngine_Parameter, ___value) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Digests::SkeinEngine_Parameter) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Digests
 // Dependencies System.Object
 namespace Org::BouncyCastle::Crypto::Digests {
@@ -290,12 +294,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Digests::SkeinEngine_UbiTweak, ___tweak) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Digests::SkeinEngine_UbiTweak, ___extendedPosition) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Digests::SkeinEngine_UbiTweak) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Digests
 // Dependencies System.Object
 namespace Org::BouncyCastle::Crypto::Digests {
@@ -404,6 +410,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Digests::SkeinEngine_UBI, ___tweak) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Digests::SkeinEngine_UBI, ___engine) == 0x18, "Offset mismatch!");
@@ -416,6 +423,7 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Digests::SkeinEngine_UBI, __
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Digests::SkeinEngine_UBI) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Digests
 // Dependencies Org.BouncyCastle.Crypto.Digests.SkeinEngine::Parameter, System.Object
 namespace Org::BouncyCastle::Crypto::Digests {
@@ -671,6 +679,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Digests::SkeinEngine, ___threefish) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Digests::SkeinEngine, ___outputSizeBytes) == 0x18, "Offset mismatch!");
@@ -691,4 +700,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Digests::SkeinEngine, ___sin
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Digests::SkeinEngine) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Digests

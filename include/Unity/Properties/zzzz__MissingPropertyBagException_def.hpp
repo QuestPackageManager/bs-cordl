@@ -65,8 +65,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Unity::Properties::MissingPropertyBagException, ____Type_k__BackingField) == 0x90, "Offset mismatch!");
 
 static_assert(sizeof(::Unity::Properties::MissingPropertyBagException) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Unity::Properties

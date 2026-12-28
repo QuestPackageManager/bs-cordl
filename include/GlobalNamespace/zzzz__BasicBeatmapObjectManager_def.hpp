@@ -175,6 +175,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BasicBeatmapObjectManager_InitData, ___disappearingArrows) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BasicBeatmapObjectManager_InitData, ___ghostNotes) == 0x11, "Offset mismatch!");
@@ -185,6 +186,7 @@ static_assert(offsetof(::GlobalNamespace::BasicBeatmapObjectManager_InitData, __
 
 static_assert(sizeof(::GlobalNamespace::BasicBeatmapObjectManager_InitData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatmapObjectManager, System.Nullable`1<T>
 namespace GlobalNamespace {
@@ -417,6 +419,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BasicBeatmapObjectManager, ____sliderControllerPool) == 0xa0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BasicBeatmapObjectManager, ____variableMovementDataProvider) == 0xa8, "Offset mismatch!");
@@ -443,4 +446,5 @@ static_assert(offsetof(::GlobalNamespace::BasicBeatmapObjectManager, ____firstBa
 
 static_assert(sizeof(::GlobalNamespace::BasicBeatmapObjectManager) == 0x100, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

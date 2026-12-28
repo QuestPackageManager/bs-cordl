@@ -148,8 +148,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UI::LayoutRebuilder___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies System.Object
 namespace UnityEngine::UI {
@@ -278,10 +280,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::LayoutRebuilder, ___m_ToRebuild) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::LayoutRebuilder, ___m_CachedHashFromTransform) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UI::LayoutRebuilder) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI

@@ -90,10 +90,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::SegmentedControlCell, ____cellNumber_k__BackingField) == 0x64, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::SegmentedControlCell, ____segmentedControl) == 0x68, "Offset mismatch!");
 
 static_assert(sizeof(::HMUI::SegmentedControlCell) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

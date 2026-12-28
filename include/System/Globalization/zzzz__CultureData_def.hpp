@@ -143,6 +143,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::CultureData_NumberFormatEntryManaged, currency_decimal_digits) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::Globalization::CultureData_NumberFormatEntryManaged, currency_decimal_separator) == 0x4, "Offset mismatch!");
@@ -191,6 +192,7 @@ static_assert(offsetof(::System::Globalization::CultureData_NumberFormatEntryMan
 
 static_assert(sizeof(::System::Globalization::CultureData_NumberFormatEntryManaged) == 0x5c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization
 // Dependencies System.Globalization.CalendarData, System.Object
 namespace System::Globalization {
@@ -640,6 +642,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Globalization::CultureData, ___sAM1159) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Globalization::CultureData, ___sPM2359) == 0x18, "Offset mismatch!");
@@ -682,4 +685,5 @@ static_assert(offsetof(::System::Globalization::CultureData, ___sListSeparator) 
 
 static_assert(sizeof(::System::Globalization::CultureData) == 0x88, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Globalization

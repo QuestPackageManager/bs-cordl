@@ -114,6 +114,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::AtlasAllocator_AtlasNode, ___m_RightChild) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::AtlasAllocator_AtlasNode, ___m_BottomChild) == 0x18, "Offset mismatch!");
@@ -122,6 +123,7 @@ static_assert(offsetof(::UnityEngine::Rendering::AtlasAllocator_AtlasNode, ___m_
 
 static_assert(sizeof(::UnityEngine::Rendering::AtlasAllocator_AtlasNode) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -183,8 +185,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::AtlasAllocator___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -289,6 +293,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::AtlasAllocator, ___m_Root) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::AtlasAllocator, ___m_Width) == 0x18, "Offset mismatch!");
@@ -301,4 +306,5 @@ static_assert(offsetof(::UnityEngine::Rendering::AtlasAllocator, ___m_NodePool) 
 
 static_assert(sizeof(::UnityEngine::Rendering::AtlasAllocator) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

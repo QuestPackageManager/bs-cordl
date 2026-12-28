@@ -164,6 +164,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::ButtonSpriteSwap, ____normalStateSprite) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::ButtonSpriteSwap, ____highlightStateSprite) == 0x28, "Offset mismatch!");
@@ -180,4 +181,5 @@ static_assert(offsetof(::HMUI::ButtonSpriteSwap, ____didStart) == 0x50, "Offset 
 
 static_assert(sizeof(::HMUI::ButtonSpriteSwap) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

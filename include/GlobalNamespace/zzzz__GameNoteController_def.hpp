@@ -106,8 +106,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::GameNoteController_Pool) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BoxCuttableBySaber, NoteController, NoteData::GameplayType, NoteVisualModifierType
 namespace GlobalNamespace {
@@ -336,6 +338,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::GameNoteController, ____bigCuttableBySaberList) == 0x88, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::GameNoteController, ____smallCuttableBySaberList) == 0x90, "Offset mismatch!");
@@ -354,4 +357,5 @@ static_assert(offsetof(::GlobalNamespace::GameNoteController, ____cutAngleTolera
 
 static_assert(sizeof(::GlobalNamespace::GameNoteController) == 0xc0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

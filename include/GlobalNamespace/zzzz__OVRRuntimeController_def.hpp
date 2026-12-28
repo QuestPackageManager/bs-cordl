@@ -163,6 +163,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRRuntimeController__UpdateControllerModel_d__16, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRRuntimeController__UpdateControllerModel_d__16, _____2__current) == 0x18, "Offset mismatch!");
@@ -171,6 +172,7 @@ static_assert(offsetof(::GlobalNamespace::OVRRuntimeController__UpdateController
 
 static_assert(sizeof(::GlobalNamespace::OVRRuntimeController__UpdateControllerModel_d__16) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [HelpURL("https://developer.oculus.com/documentation/unity/unity-runtime-controller/")]
 // Dependencies OVRInput::Controller, UnityEngine.MonoBehaviour
@@ -368,6 +370,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRRuntimeController, ___m_controller) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRRuntimeController, ___m_controllerModelShader) == 0x28, "Offset mismatch!");
@@ -390,4 +393,5 @@ static_assert(offsetof(::GlobalNamespace::OVRRuntimeController, ___m_animationNo
 
 static_assert(sizeof(::GlobalNamespace::OVRRuntimeController) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -138,6 +138,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::IconSegmentedControl_DataItem, ____icon_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::IconSegmentedControl_DataItem, ____hintText_k__BackingField) == 0x18, "Offset mismatch!");
@@ -146,6 +147,7 @@ static_assert(offsetof(::HMUI::IconSegmentedControl_DataItem, ____interactable_k
 
 static_assert(sizeof(::HMUI::IconSegmentedControl_DataItem) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI
 // Dependencies HMUI.IconSegmentedControl::DataItem, HMUI.SegmentedControl
 namespace HMUI {
@@ -329,6 +331,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::HMUI::IconSegmentedControl, ____iconSize) == 0x80, "Offset mismatch!");
 
 static_assert(offsetof(::HMUI::IconSegmentedControl, ____overrideCellSize) == 0x84, "Offset mismatch!");
@@ -351,4 +354,5 @@ static_assert(offsetof(::HMUI::IconSegmentedControl, ____isInitialized) == 0xb8,
 
 static_assert(sizeof(::HMUI::IconSegmentedControl) == 0xc0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace HMUI

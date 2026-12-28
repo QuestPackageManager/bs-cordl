@@ -144,10 +144,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::Tasks::AwaitTaskContinuation, ___m_capturedContext) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Threading::Tasks::AwaitTaskContinuation, ___m_action) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::System::Threading::Tasks::AwaitTaskContinuation) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading::Tasks

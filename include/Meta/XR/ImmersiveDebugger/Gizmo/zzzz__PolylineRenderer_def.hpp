@@ -348,6 +348,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Gizmo::PolylineRenderer, ____positions) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Gizmo::PolylineRenderer, ____positionsNeedUpdate) == 0x18, "Offset mismatch!");
@@ -388,4 +389,5 @@ static_assert(offsetof(::Meta::XR::ImmersiveDebugger::Gizmo::PolylineRenderer, _
 
 static_assert(sizeof(::Meta::XR::ImmersiveDebugger::Gizmo::PolylineRenderer) == 0xd8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Meta::XR::ImmersiveDebugger::Gizmo

@@ -197,6 +197,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Security::Principal::WellKnownAccount, ____WellKnownValue_k__BackingField) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Security::Principal::WellKnownAccount, ____IsAbsolute_k__BackingField) == 0x14, "Offset mismatch!");
@@ -211,4 +212,5 @@ static_assert(offsetof(::System::Security::Principal::WellKnownAccount, ____Sddl
 
 static_assert(sizeof(::System::Security::Principal::WellKnownAccount) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Security::Principal

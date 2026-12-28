@@ -100,10 +100,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::SchemaDeclBase_Use, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Xml::Schema::SchemaDeclBase_Use) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema
 // Dependencies System.Object, System.Xml.Schema.SchemaDeclBase::Use
 namespace System::Xml::Schema {
@@ -373,6 +375,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::SchemaDeclBase, ___name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::SchemaDeclBase, ___prefix) == 0x18, "Offset mismatch!");
@@ -397,4 +400,5 @@ static_assert(offsetof(::System::Xml::Schema::SchemaDeclBase, ___values) == 0x58
 
 static_assert(sizeof(::System::Xml::Schema::SchemaDeclBase) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema

@@ -125,12 +125,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SteamLevelProductCollectionModel_LevelDepotData, ___checkDepots) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SteamLevelProductCollectionModel_LevelDepotData, ___noEnvironmentKeywordsDepotId) == 0x14, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::SteamLevelProductCollectionModel_LevelDepotData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ProductDisplayMode, System.Object
 namespace GlobalNamespace {
@@ -242,6 +244,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SteamLevelProductCollectionModel_LevelProductData, ____levelId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SteamLevelProductCollectionModel_LevelProductData, ____appId) == 0x18, "Offset mismatch!");
@@ -252,6 +255,7 @@ static_assert(offsetof(::GlobalNamespace::SteamLevelProductCollectionModel_Level
 
 static_assert(sizeof(::GlobalNamespace::SteamLevelProductCollectionModel_LevelProductData) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies ProductDisplayMode, SteamLevelProductCollectionModel::LevelProductData, System.Object
 namespace GlobalNamespace {
@@ -366,6 +370,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SteamLevelProductCollectionModel_LevelPackProductData, ____levelPackId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SteamLevelProductCollectionModel_LevelPackProductData, ____bundleId) == 0x18, "Offset mismatch!");
@@ -376,6 +381,7 @@ static_assert(offsetof(::GlobalNamespace::SteamLevelProductCollectionModel_Level
 
 static_assert(sizeof(::GlobalNamespace::SteamLevelProductCollectionModel_LevelPackProductData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -482,6 +488,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SteamLevelProductCollectionModel_LevelPackRedirectionData, ____targetLevelPackId) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SteamLevelProductCollectionModel_LevelPackRedirectionData, ____shouldOwnLevelPackId) == 0x18, "Offset mismatch!");
@@ -492,6 +499,7 @@ static_assert(offsetof(::GlobalNamespace::SteamLevelProductCollectionModel_Level
 
 static_assert(sizeof(::GlobalNamespace::SteamLevelProductCollectionModel_LevelPackRedirectionData) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies System.Object
 namespace GlobalNamespace {
@@ -608,6 +616,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SteamLevelProductCollectionModel, ____levelIdToProductData) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SteamLevelProductCollectionModel, ____levelPackIdToProductData) == 0x18, "Offset mismatch!");
@@ -618,4 +627,5 @@ static_assert(offsetof(::GlobalNamespace::SteamLevelProductCollectionModel, ____
 
 static_assert(sizeof(::GlobalNamespace::SteamLevelProductCollectionModel) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

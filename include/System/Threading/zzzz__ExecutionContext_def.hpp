@@ -147,10 +147,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::ExecutionContext_Flags, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Threading::ExecutionContext_Flags) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading
 // Dependencies
 namespace System::Threading {
@@ -215,10 +217,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::ExecutionContext_Reader, m_ec) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Threading::ExecutionContext_Reader) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading
 // [Flags]
 // Dependencies
@@ -275,10 +279,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::ExecutionContext_CaptureOptions, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::System::Threading::ExecutionContext_CaptureOptions) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading
 // Dependencies System.Object, System.Threading.ExecutionContext::Flags
 namespace System::Threading {
@@ -569,6 +575,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Threading::ExecutionContext, ____syncContext) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Threading::ExecutionContext, ____syncContextNoFlow) == 0x18, "Offset mismatch!");
@@ -585,4 +592,5 @@ static_assert(offsetof(::System::Threading::ExecutionContext, ____localChangeNot
 
 static_assert(sizeof(::System::Threading::ExecutionContext) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Threading

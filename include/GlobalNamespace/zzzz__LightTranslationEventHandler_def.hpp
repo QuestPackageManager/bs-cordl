@@ -246,6 +246,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightTranslationEventHandler_InitData, ___xMirrored) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightTranslationEventHandler_InitData, ___yMirrored) == 0x11, "Offset mismatch!");
@@ -274,6 +275,7 @@ static_assert(offsetof(::GlobalNamespace::LightTranslationEventHandler_InitData,
 
 static_assert(sizeof(::GlobalNamespace::LightTranslationEventHandler_InitData) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies CompositeTransformMode, System.Object, UnityEngine.Vector2
 namespace GlobalNamespace {
@@ -526,6 +528,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::LightTranslationEventHandler, ____tweeningManager) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::LightTranslationEventHandler, ____transformMask) == 0x18, "Offset mismatch!");
@@ -560,4 +563,5 @@ static_assert(offsetof(::GlobalNamespace::LightTranslationEventHandler, ____tran
 
 static_assert(sizeof(::GlobalNamespace::LightTranslationEventHandler) == 0x78, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

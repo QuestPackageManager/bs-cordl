@@ -76,10 +76,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DlcPromoPanelDataSO_DlcPromoPanelType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::DlcPromoPanelDataSO_DlcPromoPanelType) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies DlcPromoPanelDataSO::DlcPromoPanelType, UnityEngine.ScriptableObject
 namespace GlobalNamespace {
@@ -266,6 +268,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::DlcPromoPanelDataSO, ____cutOffTest) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::DlcPromoPanelDataSO, ____minNumberOfNotOwnedPacks) == 0x1c, "Offset mismatch!");
@@ -284,4 +287,5 @@ static_assert(offsetof(::GlobalNamespace::DlcPromoPanelDataSO, ____customDlcProm
 
 static_assert(sizeof(::GlobalNamespace::DlcPromoPanelDataSO) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -157,6 +157,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::OverlapBoxCommand, _center_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::OverlapBoxCommand, _halfExtents_k__BackingField) == 0xc, "Offset mismatch!");
@@ -169,4 +170,5 @@ static_assert(offsetof(::UnityEngine::OverlapBoxCommand, queryParameters) == 0x3
 
 static_assert(sizeof(::UnityEngine::OverlapBoxCommand) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine

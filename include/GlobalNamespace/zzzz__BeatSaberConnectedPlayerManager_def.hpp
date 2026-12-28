@@ -118,10 +118,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatSaberConnectedPlayerManager_BeatSaberMessageType, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::BeatSaberConnectedPlayerManager_BeatSaberMessageType) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatSaberPlayerIdentityPacketData, ConnectedPlayerManager`3<TConnectedPlayer, TConnectedPlayerImpl, TGameSpecificIdentityData>, MultiplayerActiveHand, MultiplayerAvatarsData
 namespace GlobalNamespace {
@@ -282,6 +284,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::BeatSaberConnectedPlayerManager, ___playerAvatarChangedEvent) == 0x108, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::BeatSaberConnectedPlayerManager, ___playerControllerDataChangedEvent) == 0x110, "Offset mismatch!");
@@ -294,4 +297,5 @@ static_assert(offsetof(::GlobalNamespace::BeatSaberConnectedPlayerManager, ____b
 
 static_assert(sizeof(::GlobalNamespace::BeatSaberConnectedPlayerManager) == 0x140, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

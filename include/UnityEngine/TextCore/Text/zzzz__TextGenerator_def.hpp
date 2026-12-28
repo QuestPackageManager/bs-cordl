@@ -157,8 +157,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::TextCore::Text::TextGenerator_MissingCharacterEventCallback) == 0x80, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::Text
 // Dependencies
 namespace UnityEngine::TextCore::Text {
@@ -201,6 +203,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::Text::TextGenerator_SpecialCharacter, character) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::Text::TextGenerator_SpecialCharacter, fontAsset) == 0x8, "Offset mismatch!");
@@ -211,6 +214,7 @@ static_assert(offsetof(::UnityEngine::TextCore::Text::TextGenerator_SpecialChara
 
 static_assert(sizeof(::UnityEngine::TextCore::Text::TextGenerator_SpecialCharacter) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::Text
 // [VisibleToOtherModules(new[] { "UnityEngine.UIElementsModule" })]
 // Dependencies System.Object, UnityEngine.Color32, UnityEngine.Quaternion, UnityEngine.TextCore.Text.Extents, UnityEngine.TextCore.Text.FontStyleStack, UnityEngine.TextCore.Text.FontStyles,
@@ -2004,6 +2008,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::TextCore::Text::TextGenerator, ___m_TextBackingArray) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::TextCore::Text::TextGenerator, ___m_TextProcessingArray) == 0x20, "Offset mismatch!");
@@ -2236,4 +2241,5 @@ static_assert(offsetof(::UnityEngine::TextCore::Text::TextGenerator, ___m_Intern
 
 static_assert(sizeof(::UnityEngine::TextCore::Text::TextGenerator) == 0x1a40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::TextCore::Text

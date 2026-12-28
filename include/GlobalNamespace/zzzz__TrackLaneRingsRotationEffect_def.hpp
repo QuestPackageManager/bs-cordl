@@ -121,6 +121,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TrackLaneRingsRotationEffect_RingRotationEffect, ___rotationAngle) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TrackLaneRingsRotationEffect_RingRotationEffect, ___rotationStep) == 0x14, "Offset mismatch!");
@@ -133,6 +134,7 @@ static_assert(offsetof(::GlobalNamespace::TrackLaneRingsRotationEffect_RingRotat
 
 static_assert(sizeof(::GlobalNamespace::TrackLaneRingsRotationEffect_RingRotationEffect) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [DefaultExecutionOrder(-3)]
 // [AddComponentMenu("Beat Saber/Gameplay/TrackLaneRingsRotationEffect")]
@@ -301,6 +303,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::TrackLaneRingsRotationEffect, ____trackLaneRingsManager) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::TrackLaneRingsRotationEffect, ____startupRotationAngle) == 0x28, "Offset mismatch!");
@@ -319,4 +322,5 @@ static_assert(offsetof(::GlobalNamespace::TrackLaneRingsRotationEffect, ___ringR
 
 static_assert(sizeof(::GlobalNamespace::TrackLaneRingsRotationEffect) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

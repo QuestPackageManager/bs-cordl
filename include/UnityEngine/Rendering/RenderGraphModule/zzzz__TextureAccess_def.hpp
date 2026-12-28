@@ -68,6 +68,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RenderGraphModule::TextureAccess, textureHandle) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RenderGraphModule::TextureAccess, mipLevel) == 0x10, "Offset mismatch!");
@@ -78,4 +79,5 @@ static_assert(offsetof(::UnityEngine::Rendering::RenderGraphModule::TextureAcces
 
 static_assert(sizeof(::UnityEngine::Rendering::RenderGraphModule::TextureAccess) == 0x1c, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering::RenderGraphModule

@@ -58,6 +58,7 @@ public:
 };
 #pragma pack(pop)
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVR::OpenVR::RenderModel_TextureMap_t_Packed, unWidth) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OVR::OpenVR::RenderModel_TextureMap_t_Packed, unHeight) == 0x2, "Offset mismatch!");
@@ -66,4 +67,5 @@ static_assert(offsetof(::OVR::OpenVR::RenderModel_TextureMap_t_Packed, rubTextur
 
 static_assert(sizeof(::OVR::OpenVR::RenderModel_TextureMap_t_Packed) == 0xc, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR

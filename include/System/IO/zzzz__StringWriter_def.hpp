@@ -148,10 +148,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::IO::StringWriter, ____sb) == 0x30, "Offset mismatch!");
 
 static_assert(offsetof(::System::IO::StringWriter, ____isOpen) == 0x38, "Offset mismatch!");
 
 static_assert(sizeof(::System::IO::StringWriter) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::IO

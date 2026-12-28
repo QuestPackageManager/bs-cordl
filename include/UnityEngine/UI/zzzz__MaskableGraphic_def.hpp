@@ -83,8 +83,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::UI::MaskableGraphic_CullStateChangedEvent) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI
 // Dependencies UnityEngine.UI.Graphic, UnityEngine.Vector3
 namespace UnityEngine::UI {
@@ -340,6 +342,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UI::MaskableGraphic, ___m_ShouldRecalculateStencil) == 0xa1, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UI::MaskableGraphic, ___m_MaskMaterial) == 0xa8, "Offset mismatch!");
@@ -362,4 +365,5 @@ static_assert(offsetof(::UnityEngine::UI::MaskableGraphic, ___m_Corners) == 0xd0
 
 static_assert(sizeof(::UnityEngine::UI::MaskableGraphic) == 0xd8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UI

@@ -56,6 +56,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::LufsMetering::FilterCoefficients, a0) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::LufsMetering::FilterCoefficients, a1) == 0x4, "Offset mismatch!");
@@ -70,4 +71,5 @@ static_assert(offsetof(::LufsMetering::FilterCoefficients, b2) == 0x14, "Offset 
 
 static_assert(sizeof(::LufsMetering::FilterCoefficients) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace LufsMetering

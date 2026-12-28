@@ -221,6 +221,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::Xml::Schema::RestrictionFacets, ___Length) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::System::Xml::Schema::RestrictionFacets, ___MinLength) == 0x14, "Offset mismatch!");
@@ -251,4 +252,5 @@ static_assert(offsetof(::System::Xml::Schema::RestrictionFacets, ___FixedFlags) 
 
 static_assert(sizeof(::System::Xml::Schema::RestrictionFacets) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System::Xml::Schema

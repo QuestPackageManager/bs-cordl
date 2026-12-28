@@ -145,10 +145,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RayTracingAccelerationStructure_RayTracingModeMask, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::RayTracingAccelerationStructure_RayTracingModeMask) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies
 namespace UnityEngine::Rendering {
@@ -200,10 +202,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RayTracingAccelerationStructure_ManagementMode, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::RayTracingAccelerationStructure_ManagementMode) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.RayTracingAccelerationStructureBuildFlags, UnityEngine.Vector3
 namespace UnityEngine::Rendering {
@@ -255,12 +259,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RayTracingAccelerationStructure_BuildSettings, _buildFlags_k__BackingField) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RayTracingAccelerationStructure_BuildSettings, _relativeOrigin_k__BackingField) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::RayTracingAccelerationStructure_BuildSettings) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies UnityEngine.Rendering.RayTracingAccelerationStructure::ManagementMode, UnityEngine.Rendering.RayTracingAccelerationStructure::RayTracingModeMask,
 // UnityEngine.Rendering.RayTracingAccelerationStructureBuildFlags
@@ -340,6 +346,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RayTracingAccelerationStructure_Settings, managementMode) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::RayTracingAccelerationStructure_Settings, rayTracingModeMask) == 0x4, "Offset mismatch!");
@@ -354,6 +361,7 @@ static_assert(offsetof(::UnityEngine::Rendering::RayTracingAccelerationStructure
 
 static_assert(sizeof(::UnityEngine::Rendering::RayTracingAccelerationStructure_Settings) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies System.Object
 namespace UnityEngine::Rendering {
@@ -385,8 +393,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::Rendering::RayTracingAccelerationStructure_BindingsMarshaller) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // [MovedFrom("UnityEngine.Experimental.Rendering")]
 // Dependencies System.IntPtr, System.Object
@@ -531,8 +541,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::RayTracingAccelerationStructure, ___m_Ptr) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::RayTracingAccelerationStructure) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

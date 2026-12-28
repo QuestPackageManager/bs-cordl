@@ -87,6 +87,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::OVR::OpenVR::Compositor_OverlaySettings, size) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::OVR::OpenVR::Compositor_OverlaySettings, curved) == 0x4, "Offset mismatch!");
@@ -117,4 +118,5 @@ static_assert(offsetof(::OVR::OpenVR::Compositor_OverlaySettings, transform) == 
 
 static_assert(sizeof(::OVR::OpenVR::Compositor_OverlaySettings) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace OVR::OpenVR

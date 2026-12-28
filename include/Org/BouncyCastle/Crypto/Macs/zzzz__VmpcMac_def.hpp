@@ -217,6 +217,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Macs::VmpcMac, ___g) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Macs::VmpcMac, ___n) == 0x11, "Offset mismatch!");
@@ -241,4 +242,5 @@ static_assert(offsetof(::Org::BouncyCastle::Crypto::Macs::VmpcMac, ___x4) == 0x4
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Macs::VmpcMac) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Macs

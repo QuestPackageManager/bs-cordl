@@ -82,10 +82,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OptionsViewController_OptionsButton, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::OptionsViewController_OptionsButton) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies HMUI.ViewController
 namespace GlobalNamespace {
@@ -196,6 +198,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OptionsViewController, ____editAvatarButton) == 0x78, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OptionsViewController, ____playerOptionsButton) == 0x80, "Offset mismatch!");
@@ -206,4 +209,5 @@ static_assert(offsetof(::GlobalNamespace::OptionsViewController, ___didFinishEve
 
 static_assert(sizeof(::GlobalNamespace::OptionsViewController) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

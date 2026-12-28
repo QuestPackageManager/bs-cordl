@@ -86,10 +86,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionObjectiveCheckersManager_InitData, ___missionObjectives) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::MissionObjectiveCheckersManager_InitData) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [AddComponentMenu("Beat Saber/Gameplay/MissionObjectiveCheckersManager")]
 // Dependencies MissionObjectiveChecker, UnityEngine.MonoBehaviour
@@ -272,6 +274,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::MissionObjectiveCheckersManager, ____missionObjectiveCheckers) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::MissionObjectiveCheckersManager, ____initData) == 0x28, "Offset mismatch!");
@@ -288,4 +291,5 @@ static_assert(offsetof(::GlobalNamespace::MissionObjectiveCheckersManager, ____a
 
 static_assert(sizeof(::GlobalNamespace::MissionObjectiveCheckersManager) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

@@ -186,6 +186,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboardSampleControls__SetShaderCoroutine_d__19, _____1__state) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboardSampleControls__SetShaderCoroutine_d__19, _____2__current) == 0x18, "Offset mismatch!");
@@ -198,6 +199,7 @@ static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboardSampleControls__SetS
 
 static_assert(sizeof(::GlobalNamespace::OVRTrackedKeyboardSampleControls__SetShaderCoroutine_d__19) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [Feature((Meta.XR.Util.Feature)8)]
 // [Obsolete("The TrackedKeyboard feature has been removed as of v72. For real-time object tracking such as physical keyboards, we recommend using Trackables in MR Utility Kit.", true)]
@@ -423,6 +425,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboardSampleControls, ___trackedKeyboard) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboardSampleControls, ___StartingFocusField) == 0x28, "Offset mismatch!");
@@ -451,4 +454,5 @@ static_assert(offsetof(::GlobalNamespace::OVRTrackedKeyboardSampleControls, ___S
 
 static_assert(sizeof(::GlobalNamespace::OVRTrackedKeyboardSampleControls) == 0x98, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

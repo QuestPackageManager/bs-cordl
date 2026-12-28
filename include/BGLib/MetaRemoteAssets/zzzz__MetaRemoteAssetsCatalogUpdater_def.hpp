@@ -123,8 +123,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BGLib::MetaRemoteAssets::MetaRemoteAssetsCatalogUpdater___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::MetaRemoteAssets
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>,
@@ -192,6 +194,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::MetaRemoteAssets::MetaRemoteAssetsCatalogUpdater__CheckForCatalogUpdateWithInterval_d__10, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::MetaRemoteAssets::MetaRemoteAssetsCatalogUpdater__CheckForCatalogUpdateWithInterval_d__10, __t__builder) == 0x8, "Offset mismatch!");
@@ -206,6 +209,7 @@ static_assert(offsetof(::BGLib::MetaRemoteAssets::MetaRemoteAssetsCatalogUpdater
 
 static_assert(sizeof(::BGLib::MetaRemoteAssets::MetaRemoteAssetsCatalogUpdater__CheckForCatalogUpdateWithInterval_d__10) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::MetaRemoteAssets
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -330,6 +334,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BGLib::MetaRemoteAssets::MetaRemoteAssetsCatalogUpdater, ____remoteAssetsManager) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BGLib::MetaRemoteAssets::MetaRemoteAssetsCatalogUpdater, ____scenesManager) == 0x18, "Offset mismatch!");
@@ -340,4 +345,5 @@ static_assert(offsetof(::BGLib::MetaRemoteAssets::MetaRemoteAssetsCatalogUpdater
 
 static_assert(sizeof(::BGLib::MetaRemoteAssets::MetaRemoteAssetsCatalogUpdater) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BGLib::MetaRemoteAssets

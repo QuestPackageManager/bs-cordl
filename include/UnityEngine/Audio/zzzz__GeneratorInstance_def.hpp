@@ -226,12 +226,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::GeneratorInstance_Setup, speakerMode) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Audio::GeneratorInstance_Setup, sampleRate) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Audio::GeneratorInstance_Setup) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio
 // Dependencies
 namespace UnityEngine::Audio {
@@ -259,10 +261,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::GeneratorInstance_Properties, m_Reserved) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Audio::GeneratorInstance_Properties) == 0x1, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio
 // Dependencies Unity.IntegerTime.DiscreteTime, UnityEngine.Audio.GeneratorInstance::Properties, UnityEngine.Audio.GeneratorInstance::Setup
 namespace UnityEngine::Audio {
@@ -334,6 +338,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::GeneratorInstance_Configuration, Setup) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Audio::GeneratorInstance_Configuration, Properties) == 0x8, "Offset mismatch!");
@@ -348,6 +353,7 @@ static_assert(offsetof(::UnityEngine::Audio::GeneratorInstance_Configuration, Ha
 
 static_assert(sizeof(::UnityEngine::Audio::GeneratorInstance_Configuration) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio
 // [IsByRefLike]
 // [Obsolete("Types with embedded references are not supported in this version of your compiler.", true)]
@@ -385,10 +391,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::GeneratorInstance_Result, m_ProcessedFrames) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Audio::GeneratorInstance_Result) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio
 // [IsByRefLike]
 // [Obsolete("Types with embedded references are not supported in this version of your compiler.", true)]
@@ -418,10 +426,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::GeneratorInstance_Arguments, Speed) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Audio::GeneratorInstance_Arguments) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio
 // [JobProducerType(typeof(UnityEngine.Audio.IGeneratorControlExtensions::JobStruct`2<TUserControl, TUserProcessor>))]
 // Dependencies
@@ -521,12 +531,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::GeneratorInstance_GeneratorHeader, Processor) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Audio::GeneratorInstance_GeneratorHeader, Configuration) == 0x38, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Audio::GeneratorInstance_GeneratorHeader) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio
 // Dependencies UnityEngine.Audio.ProcessorInstance
 namespace UnityEngine::Audio {
@@ -615,8 +627,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Audio::GeneratorInstance, m_ProcessorInstance) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Audio::GeneratorInstance) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Audio

@@ -70,8 +70,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Crypto::Parameters::Iso18033KdfParameters, ___seed) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Crypto::Parameters::Iso18033KdfParameters) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Crypto::Parameters

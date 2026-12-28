@@ -95,6 +95,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceOcclusionEventDebugArray_Info, viewInstanceID) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceOcclusionEventDebugArray_Info, eventType) == 0x4, "Offset mismatch!");
@@ -107,6 +108,7 @@ static_assert(offsetof(::UnityEngine::Rendering::InstanceOcclusionEventDebugArra
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceOcclusionEventDebugArray_Info) == 0x14, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies Unity.Collections.LowLevel.Unsafe.UnsafeList`1<T>, UnityEngine.Rendering.AsyncGPUReadbackRequest, UnityEngine.Rendering.InstanceOcclusionEventDebugArray::Info
 namespace UnityEngine::Rendering {
@@ -139,12 +141,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceOcclusionEventDebugArray_Request, info) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceOcclusionEventDebugArray_Request, readback) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceOcclusionEventDebugArray_Request) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering
 // Dependencies Unity.Collections.LowLevel.Unsafe.UnsafeList`1<T>, Unity.Collections.NativeArray`1<T>, Unity.Collections.NativeQueue`1<T>, UnityEngine.Rendering.InstanceOcclusionEventDebugArray::Info,
 // UnityEngine.Rendering.InstanceOcclusionEventDebugArray::Request
@@ -231,6 +235,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::InstanceOcclusionEventDebugArray, m_CounterBuffer) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::InstanceOcclusionEventDebugArray, m_PendingInfo) == 0x8, "Offset mismatch!");
@@ -245,4 +250,5 @@ static_assert(offsetof(::UnityEngine::Rendering::InstanceOcclusionEventDebugArra
 
 static_assert(sizeof(::UnityEngine::Rendering::InstanceOcclusionEventDebugArray) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

@@ -77,10 +77,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::ConnectionErrorDialogViewController___c__DisplayClass1_0, ___buttonAction) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::ConnectionErrorDialogViewController___c__DisplayClass1_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies SimpleDialogPromptViewController
 namespace GlobalNamespace {
@@ -122,6 +124,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::GlobalNamespace::ConnectionErrorDialogViewController) == 0xa0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

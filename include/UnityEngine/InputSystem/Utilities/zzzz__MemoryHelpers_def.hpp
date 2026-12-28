@@ -67,12 +67,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::InputSystem::Utilities::MemoryHelpers_BitRegion, bitOffset) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::InputSystem::Utilities::MemoryHelpers_BitRegion, sizeInBits) == 0x4, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::InputSystem::Utilities::MemoryHelpers_BitRegion) == 0x8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Utilities
 // Dependencies System.Object
 namespace UnityEngine::InputSystem::Utilities {
@@ -160,6 +162,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::UnityEngine::InputSystem::Utilities::MemoryHelpers) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::InputSystem::Utilities

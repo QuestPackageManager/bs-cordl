@@ -176,10 +176,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Serialization::JsonSerializerInternalReader_PropertyPresence, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Serialization::JsonSerializerInternalReader_PropertyPresence) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Serialization
 // [NullableContext(2)]
 // [Nullable(0)]
@@ -291,6 +293,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Serialization::JsonSerializerInternalReader_CreatorPropertyContext, ___Name) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::Serialization::JsonSerializerInternalReader_CreatorPropertyContext, ___Property) == 0x18, "Offset mismatch!");
@@ -305,6 +308,7 @@ static_assert(offsetof(::Newtonsoft::Json::Serialization::JsonSerializerInternal
 
 static_assert(sizeof(::Newtonsoft::Json::Serialization::JsonSerializerInternalReader_CreatorPropertyContext) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Serialization
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -393,8 +397,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Newtonsoft::Json::Serialization::JsonSerializerInternalReader___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Serialization
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -446,10 +452,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::Serialization::JsonSerializerInternalReader___c__DisplayClass38_0, ___property) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::Newtonsoft::Json::Serialization::JsonSerializerInternalReader___c__DisplayClass38_0) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Serialization
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -698,6 +706,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Newtonsoft::Json::Serialization::JsonSerializerInternalReader) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json::Serialization

@@ -159,10 +159,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SettingsFlowCoordinator_FinishAction, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::GlobalNamespace::SettingsFlowCoordinator_FinishAction) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -217,6 +219,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SettingsFlowCoordinator__ApplySettingsAsync_d__28, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SettingsFlowCoordinator__ApplySettingsAsync_d__28, __t__builder) == 0x8, "Offset mismatch!");
@@ -227,6 +230,7 @@ static_assert(offsetof(::GlobalNamespace::SettingsFlowCoordinator__ApplySettings
 
 static_assert(sizeof(::GlobalNamespace::SettingsFlowCoordinator__ApplySettingsAsync_d__28) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -281,6 +285,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SettingsFlowCoordinator__CancelSettingsAsync_d__29, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SettingsFlowCoordinator__CancelSettingsAsync_d__29, __t__builder) == 0x8, "Offset mismatch!");
@@ -291,6 +296,7 @@ static_assert(offsetof(::GlobalNamespace::SettingsFlowCoordinator__CancelSetting
 
 static_assert(sizeof(::GlobalNamespace::SettingsFlowCoordinator__CancelSettingsAsync_d__29) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // [CompilerGenerated]
 // Dependencies SettingsNavigationController::FinishAction, System.Runtime.CompilerServices.AsyncVoidMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter
@@ -351,6 +357,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SettingsFlowCoordinator__HandleSettingsNavigationControllerDidFinishAsync_d__27, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SettingsFlowCoordinator__HandleSettingsNavigationControllerDidFinishAsync_d__27, __t__builder) == 0x8, "Offset mismatch!");
@@ -363,6 +370,7 @@ static_assert(offsetof(::GlobalNamespace::SettingsFlowCoordinator__HandleSetting
 
 static_assert(sizeof(::GlobalNamespace::SettingsFlowCoordinator__HandleSettingsNavigationControllerDidFinishAsync_d__27) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace
 // Dependencies BeatSaber.Settings.Settings, HMUI.FlowCoordinator
 namespace GlobalNamespace {
@@ -634,6 +642,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::SettingsFlowCoordinator, ___didFinishEvent) == 0xa8, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::SettingsFlowCoordinator, ____mainSettingsMenuViewController) == 0xb0, "Offset mismatch!");
@@ -660,4 +669,5 @@ static_assert(offsetof(::GlobalNamespace::SettingsFlowCoordinator, ____undoSetti
 
 static_assert(sizeof(::GlobalNamespace::SettingsFlowCoordinator) == 0x1f0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

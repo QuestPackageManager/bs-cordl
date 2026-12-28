@@ -79,6 +79,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::System::ParsingInfo, calendar) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::System::ParsingInfo, dayOfWeek) == 0x8, "Offset mismatch!");
@@ -99,4 +100,5 @@ static_assert(offsetof(::System::ParsingInfo, parseNumberDelegate) == 0x18, "Off
 
 static_assert(sizeof(::System::ParsingInfo) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace System

@@ -110,10 +110,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Rfc8032::Ed25519_Algorithm, value__) == 0x0, "Offset mismatch!");
 
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::Rfc8032::Ed25519_Algorithm) == 0x4, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC::Rfc8032
 // Dependencies System.Object
 namespace Org::BouncyCastle::Math::EC::Rfc8032 {
@@ -207,6 +209,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Rfc8032::Ed25519_PointAccum, ___x) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Rfc8032::Ed25519_PointAccum, ___y) == 0x18, "Offset mismatch!");
@@ -219,6 +222,7 @@ static_assert(offsetof(::Org::BouncyCastle::Math::EC::Rfc8032::Ed25519_PointAccu
 
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::Rfc8032::Ed25519_PointAccum) == 0x38, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC::Rfc8032
 // Dependencies System.Object
 namespace Org::BouncyCastle::Math::EC::Rfc8032 {
@@ -300,6 +304,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Rfc8032::Ed25519_PointExt, ___x) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Rfc8032::Ed25519_PointExt, ___y) == 0x18, "Offset mismatch!");
@@ -310,6 +315,7 @@ static_assert(offsetof(::Org::BouncyCastle::Math::EC::Rfc8032::Ed25519_PointExt,
 
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::Rfc8032::Ed25519_PointExt) == 0x30, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC::Rfc8032
 // Dependencies System.Object
 namespace Org::BouncyCastle::Math::EC::Rfc8032 {
@@ -379,6 +385,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Rfc8032::Ed25519_PointPrecomp, ___ypx_h) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::Org::BouncyCastle::Math::EC::Rfc8032::Ed25519_PointPrecomp, ___ymx_h) == 0x18, "Offset mismatch!");
@@ -387,6 +394,7 @@ static_assert(offsetof(::Org::BouncyCastle::Math::EC::Rfc8032::Ed25519_PointPrec
 
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::Rfc8032::Ed25519_PointPrecomp) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC::Rfc8032
 // Dependencies Org.BouncyCastle.Math.EC.Rfc8032.Ed25519::PointExt, System.Object
 namespace Org::BouncyCastle::Math::EC::Rfc8032 {
@@ -756,6 +764,8 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::Org::BouncyCastle::Math::EC::Rfc8032::Ed25519) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Org::BouncyCastle::Math::EC::Rfc8032

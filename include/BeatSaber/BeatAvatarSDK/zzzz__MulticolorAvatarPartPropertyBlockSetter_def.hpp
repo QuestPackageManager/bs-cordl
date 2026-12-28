@@ -132,6 +132,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::BeatAvatarSDK::MulticolorAvatarPartPropertyBlockSetter_ColorData, ____defaultColor) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::BeatAvatarSDK::MulticolorAvatarPartPropertyBlockSetter_ColorData, ____darkerColorMultiplier) == 0x20, "Offset mismatch!");
@@ -140,6 +141,7 @@ static_assert(offsetof(::BeatSaber::BeatAvatarSDK::MulticolorAvatarPartPropertyB
 
 static_assert(sizeof(::BeatSaber::BeatAvatarSDK::MulticolorAvatarPartPropertyBlockSetter_ColorData) == 0x28, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::BeatAvatarSDK
 // [CompilerGenerated]
 // Dependencies System.Object
@@ -192,8 +194,10 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(sizeof(::BeatSaber::BeatAvatarSDK::MulticolorAvatarPartPropertyBlockSetter___c) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::BeatAvatarSDK
 // Dependencies BeatSaber.BeatAvatarSDK.MulticolorAvatarPartPropertyBlockSetter::ColorData, UnityEngine.MonoBehaviour, UnityEngine.Vector4
 namespace BeatSaber::BeatAvatarSDK {
@@ -340,6 +344,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::BeatSaber::BeatAvatarSDK::MulticolorAvatarPartPropertyBlockSetter, ____colorDataList) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::BeatSaber::BeatAvatarSDK::MulticolorAvatarPartPropertyBlockSetter, ____renderer) == 0x28, "Offset mismatch!");
@@ -356,4 +361,5 @@ static_assert(offsetof(::BeatSaber::BeatAvatarSDK::MulticolorAvatarPartPropertyB
 
 static_assert(sizeof(::BeatSaber::BeatAvatarSDK::MulticolorAvatarPartPropertyBlockSetter) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace BeatSaber::BeatAvatarSDK

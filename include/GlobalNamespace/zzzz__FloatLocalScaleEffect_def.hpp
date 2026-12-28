@@ -101,6 +101,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::FloatLocalScaleEffect, ____transforms) == 0x20, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::FloatLocalScaleEffect, ____valueBounds) == 0x28, "Offset mismatch!");
@@ -109,4 +110,5 @@ static_assert(offsetof(::GlobalNamespace::FloatLocalScaleEffect, ____startScale)
 
 static_assert(sizeof(::GlobalNamespace::FloatLocalScaleEffect) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

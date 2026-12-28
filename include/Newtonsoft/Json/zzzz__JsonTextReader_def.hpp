@@ -464,6 +464,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsBooleanAsync_d__40, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsBooleanAsync_d__40, __t__builder) == 0x8, "Offset mismatch!");
@@ -482,6 +483,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsBooleanAsync_
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__DoReadAsBooleanAsync_d__40) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -564,6 +566,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsBytesAsync_d__42, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsBytesAsync_d__42, __t__builder) == 0x8, "Offset mismatch!");
@@ -584,6 +587,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsBytesAsync_d_
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__DoReadAsBytesAsync_d__42) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.DateTime, System.Nullable`1<T>, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>,
@@ -647,6 +651,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsDateTimeAsync_d__45, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsDateTimeAsync_d__45, __t__builder) == 0x8, "Offset mismatch!");
@@ -659,6 +664,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsDateTimeAsync
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__DoReadAsDateTimeAsync_d__45) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.DateTimeOffset, System.Nullable`1<T>, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>,
@@ -723,6 +729,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsDateTimeOffsetAsync_d__47, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsDateTimeOffsetAsync_d__47, __t__builder) == 0x8, "Offset mismatch!");
@@ -735,6 +742,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsDateTimeOffse
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__DoReadAsDateTimeOffsetAsync_d__47) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Decimal, System.Nullable`1<T>, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>,
@@ -798,6 +806,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsDecimalAsync_d__49, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsDecimalAsync_d__49, __t__builder) == 0x8, "Offset mismatch!");
@@ -810,6 +819,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsDecimalAsync_
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__DoReadAsDecimalAsync_d__49) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Nullable`1<T>, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>,
@@ -873,6 +883,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsDoubleAsync_d__51, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsDoubleAsync_d__51, __t__builder) == 0x8, "Offset mismatch!");
@@ -885,6 +896,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsDoubleAsync_d
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__DoReadAsDoubleAsync_d__51) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Nullable`1<T>, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>,
@@ -948,6 +960,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsInt32Async_d__53, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsInt32Async_d__53, __t__builder) == 0x8, "Offset mismatch!");
@@ -960,6 +973,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsInt32Async_d_
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__DoReadAsInt32Async_d__53) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>,
@@ -1023,6 +1037,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsStringAsync_d__55, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsStringAsync_d__55, __t__builder) == 0x8, "Offset mismatch!");
@@ -1035,6 +1050,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsStringAsync_d
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__DoReadAsStringAsync_d__55) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>,
@@ -1102,6 +1118,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsync_d__3, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsync_d__3, __t__builder) == 0x8, "Offset mismatch!");
@@ -1116,6 +1133,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__DoReadAsync_d__3, __u
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__DoReadAsync_d__3) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -1182,6 +1200,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__EatWhitespaceAsync_d__17, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__EatWhitespaceAsync_d__17, __t__builder) == 0x8, "Offset mismatch!");
@@ -1196,6 +1215,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__EatWhitespaceAsync_d_
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__EatWhitespaceAsync_d__17) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -1262,6 +1282,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__HandleNullAsync_d__35, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__HandleNullAsync_d__35, __t__builder) == 0x8, "Offset mismatch!");
@@ -1276,6 +1297,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__HandleNullAsync_d__35
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__HandleNullAsync_d__35) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies Newtonsoft.Json.JsonToken, System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>,
@@ -1350,6 +1372,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__MatchAndSetAsync_d__21, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__MatchAndSetAsync_d__21, __t__builder) == 0x8, "Offset mismatch!");
@@ -1368,6 +1391,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__MatchAndSetAsync_d__2
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__MatchAndSetAsync_d__21) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>,
@@ -1435,6 +1459,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__MatchValueAsync_d__19, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__MatchValueAsync_d__19, __t__builder) == 0x8, "Offset mismatch!");
@@ -1449,6 +1474,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__MatchValueAsync_d__19
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__MatchValueAsync_d__19) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>,
@@ -1516,6 +1542,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__MatchValueWithTrailingSeparatorAsync_d__20, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__MatchValueWithTrailingSeparatorAsync_d__20, __t__builder) == 0x8, "Offset mismatch!");
@@ -1530,6 +1557,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__MatchValueWithTrailin
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__MatchValueWithTrailingSeparatorAsync_d__20) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -1613,6 +1641,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseCommentAsync_d__16, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseCommentAsync_d__16, __t__builder) == 0x8, "Offset mismatch!");
@@ -1635,6 +1664,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseCommentAsync_d__
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ParseCommentAsync_d__16) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -1720,6 +1750,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseConstructorAsync_d__25, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseConstructorAsync_d__25, __t__builder) == 0x8, "Offset mismatch!");
@@ -1742,6 +1773,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseConstructorAsync
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ParseConstructorAsync_d__25) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies Newtonsoft.Json.ReadType, System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -1813,6 +1845,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseNumberAsync_d__29, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseNumberAsync_d__29, __t__builder) == 0x8, "Offset mismatch!");
@@ -1831,6 +1864,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseNumberAsync_d__2
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ParseNumberAsync_d__29) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies Newtonsoft.Json.ReadType, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>,
@@ -1902,6 +1936,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseNumberNaNAsync_d__26, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseNumberNaNAsync_d__26, __t__builder) == 0x8, "Offset mismatch!");
@@ -1918,6 +1953,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseNumberNaNAsync_d
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ParseNumberNaNAsync_d__26) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies Newtonsoft.Json.ReadType, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>,
@@ -1989,6 +2025,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseNumberNegativeInfinityAsync_d__28, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseNumberNegativeInfinityAsync_d__28, __t__builder) == 0x8, "Offset mismatch!");
@@ -2005,6 +2042,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseNumberNegativeIn
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ParseNumberNegativeInfinityAsync_d__28) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies Newtonsoft.Json.ReadType, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>,
@@ -2076,6 +2114,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseNumberPositiveInfinityAsync_d__27, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseNumberPositiveInfinityAsync_d__27, __t__builder) == 0x8, "Offset mismatch!");
@@ -2092,6 +2131,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseNumberPositiveIn
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ParseNumberPositiveInfinityAsync_d__27) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -2165,6 +2205,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseObjectAsync_d__15, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseObjectAsync_d__15, __t__builder) == 0x8, "Offset mismatch!");
@@ -2181,6 +2222,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseObjectAsync_d__1
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ParseObjectAsync_d__15) == 0x60, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -2252,6 +2294,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParsePostValueAsync_d__4, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParsePostValueAsync_d__4, __t__builder) == 0x8, "Offset mismatch!");
@@ -2268,6 +2311,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParsePostValueAsync_d
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ParsePostValueAsync_d__4) == 0x58, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter, System.Threading.CancellationToken
@@ -2336,6 +2380,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParsePropertyAsync_d__31, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParsePropertyAsync_d__31, __t__builder) == 0x8, "Offset mismatch!");
@@ -2352,6 +2397,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParsePropertyAsync_d_
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ParsePropertyAsync_d__31) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies Newtonsoft.Json.ReadType, System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -2419,6 +2465,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseStringAsync_d__18, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseStringAsync_d__18, __t__builder) == 0x8, "Offset mismatch!");
@@ -2435,6 +2482,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseStringAsync_d__1
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ParseStringAsync_d__18) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>,
@@ -2498,6 +2546,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseUnicodeAsync_d__12, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseUnicodeAsync_d__12, __t__builder) == 0x8, "Offset mismatch!");
@@ -2510,6 +2559,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseUnicodeAsync_d__
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ParseUnicodeAsync_d__12) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>, System.Threading.CancellationToken
@@ -2574,6 +2624,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseUnquotedPropertyAsync_d__33, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseUnquotedPropertyAsync_d__33, __t__builder) == 0x8, "Offset mismatch!");
@@ -2588,6 +2639,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseUnquotedProperty
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ParseUnquotedPropertyAsync_d__33) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -2667,6 +2719,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseValueAsync_d__8, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseValueAsync_d__8, __t__builder) == 0x8, "Offset mismatch!");
@@ -2685,6 +2738,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ParseValueAsync_d__8,
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ParseValueAsync_d__8) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>
@@ -2746,6 +2800,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ProcessCarriageReturnAsync_d__11, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ProcessCarriageReturnAsync_d__11, __t__builder) == 0x8, "Offset mismatch!");
@@ -2758,6 +2813,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ProcessCarriageReturn
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ProcessCarriageReturnAsync_d__11) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>,
@@ -2831,6 +2887,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadCharsAsync_d__14, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadCharsAsync_d__14, __t__builder) == 0x8, "Offset mismatch!");
@@ -2849,6 +2906,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadCharsAsync_d__14,
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ReadCharsAsync_d__14) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>,
@@ -2918,6 +2976,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadDataAsync_d__7, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadDataAsync_d__7, __t__builder) == 0x8, "Offset mismatch!");
@@ -2934,6 +2993,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadDataAsync_d__7, _
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ReadDataAsync_d__7) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -3000,6 +3060,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadFinishedAsync_d__36, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadFinishedAsync_d__36, __t__builder) == 0x8, "Offset mismatch!");
@@ -3014,6 +3075,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadFinishedAsync_d__
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ReadFinishedAsync_d__36) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -3081,6 +3143,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadFromFinishedAsync_d__5, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadFromFinishedAsync_d__5, __t__builder) == 0x8, "Offset mismatch!");
@@ -3095,6 +3158,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadFromFinishedAsync
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ReadFromFinishedAsync_d__5) == 0x50, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter, System.Threading.CancellationToken
@@ -3154,6 +3218,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadIntoWrappedTypeObjectAsync_d__43, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadIntoWrappedTypeObjectAsync_d__43, __t__builder) == 0x8, "Offset mismatch!");
@@ -3166,6 +3231,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadIntoWrappedTypeOb
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ReadIntoWrappedTypeObjectAsync_d__43) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>,
@@ -3228,6 +3294,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadNullCharAsync_d__34, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadNullCharAsync_d__34, __t__builder) == 0x8, "Offset mismatch!");
@@ -3240,6 +3307,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadNullCharAsync_d__
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ReadNullCharAsync_d__34) == 0x40, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1::ConfiguredTaskAwaiter<TResult>, System.Threading.CancellationToken
@@ -3304,6 +3372,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadNumberIntoBufferAsync_d__32, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadNumberIntoBufferAsync_d__32, __t__builder) == 0x8, "Offset mismatch!");
@@ -3318,6 +3387,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadNumberIntoBufferA
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ReadNumberIntoBufferAsync_d__32) == 0x48, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies Newtonsoft.Json.ReadType, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -3395,6 +3465,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadNumberValueAsync_d__38, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadNumberValueAsync_d__38, __t__builder) == 0x8, "Offset mismatch!");
@@ -3413,6 +3484,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadNumberValueAsync_
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ReadNumberValueAsync_d__38) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -3520,6 +3592,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadStringIntoBufferAsync_d__9, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadStringIntoBufferAsync_d__9, __t__builder) == 0x8, "Offset mismatch!");
@@ -3554,6 +3627,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadStringIntoBufferA
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ReadStringIntoBufferAsync_d__9) == 0x90, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [CompilerGenerated]
 // Dependencies Newtonsoft.Json.ReadType, System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<TResult>, System.Runtime.CompilerServices.ConfiguredTaskAwaitable::ConfiguredTaskAwaiter,
@@ -3636,6 +3710,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadStringValueAsync_d__37, __1__state) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadStringValueAsync_d__37, __t__builder) == 0x8, "Offset mismatch!");
@@ -3656,6 +3731,7 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader__ReadStringValueAsync_
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader__ReadStringValueAsync_d__37) == 0x70, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json
 // [NullableContext(1)]
 // [Nullable(0)]
@@ -4391,6 +4467,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader, ____safeAsync) == 0x72, "Offset mismatch!");
 
 static_assert(offsetof(::Newtonsoft::Json::JsonTextReader, ____reader) == 0x78, "Offset mismatch!");
@@ -4417,4 +4494,5 @@ static_assert(offsetof(::Newtonsoft::Json::JsonTextReader, ____PropertyNameTable
 
 static_assert(sizeof(::Newtonsoft::Json::JsonTextReader) == 0xd0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace Newtonsoft::Json

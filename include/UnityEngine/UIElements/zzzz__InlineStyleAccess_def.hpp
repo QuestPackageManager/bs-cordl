@@ -218,12 +218,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::InlineStyleAccess_InlineRule, sheet) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::InlineStyleAccess_InlineRule, rule) == 0x8, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccess_InlineRule) == 0x10, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements
 // Dependencies System.IConvertible, UnityEngine.UIElements.FilterFunction, UnityEngine.UIElements.InlineStyleAccess::InlineRule, UnityEngine.UIElements.StyleBackgroundSize,
 // UnityEngine.UIElements.StyleCursor, UnityEngine.UIElements.StyleList`1<T>, UnityEngine.UIElements.StyleRotate, UnityEngine.UIElements.StyleScale, UnityEngine.UIElements.StyleTextAutoSize,
@@ -1492,6 +1494,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::UIElements::InlineStyleAccess, ___m_ValuesManaged) == 0x18, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::UIElements::InlineStyleAccess, ____ve_k__BackingField) == 0x20, "Offset mismatch!");
@@ -1536,4 +1539,5 @@ static_assert(offsetof(::UnityEngine::UIElements::InlineStyleAccess, ___m_Inline
 
 static_assert(sizeof(::UnityEngine::UIElements::InlineStyleAccess) == 0x148, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::UIElements

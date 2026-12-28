@@ -209,6 +209,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::GlobalNamespace::HelpFlowCoordinator, ____helpMenuViewController) == 0xa8, "Offset mismatch!");
 
 static_assert(offsetof(::GlobalNamespace::HelpFlowCoordinator, ____menuTransitionsHelper) == 0xb0, "Offset mismatch!");
@@ -225,4 +226,5 @@ static_assert(offsetof(::GlobalNamespace::HelpFlowCoordinator, ___didFinishEvent
 
 static_assert(sizeof(::GlobalNamespace::HelpFlowCoordinator) == 0xe0, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace GlobalNamespace

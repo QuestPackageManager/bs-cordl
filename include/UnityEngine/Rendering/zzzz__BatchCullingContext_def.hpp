@@ -142,6 +142,7 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::Rendering::BatchCullingContext, cullingPlanes) == 0x0, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::Rendering::BatchCullingContext, cullingSplits) == 0x10, "Offset mismatch!");
@@ -174,4 +175,5 @@ static_assert(offsetof(::UnityEngine::Rendering::BatchCullingContext, occlusionB
 
 static_assert(sizeof(::UnityEngine::Rendering::BatchCullingContext) == 0xb8, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::Rendering

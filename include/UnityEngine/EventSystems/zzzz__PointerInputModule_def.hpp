@@ -140,12 +140,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::EventSystems::PointerInputModule_ButtonState, ___m_Button) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::EventSystems::PointerInputModule_ButtonState, ___m_EventData) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::EventSystems::PointerInputModule_ButtonState) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::EventSystems
 // Dependencies System.Object
 namespace UnityEngine::EventSystems {
@@ -205,10 +207,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::EventSystems::PointerInputModule_MouseState, ___m_TrackedButtons) == 0x10, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::EventSystems::PointerInputModule_MouseState) == 0x18, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::EventSystems
 // Dependencies System.Object, UnityEngine.EventSystems.PointerEventData::FramePressState
 namespace UnityEngine::EventSystems {
@@ -272,12 +276,14 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::EventSystems::PointerInputModule_MouseButtonEventData, ___buttonState) == 0x10, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::EventSystems::PointerInputModule_MouseButtonEventData, ___buttonData) == 0x18, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::EventSystems::PointerInputModule_MouseButtonEventData) == 0x20, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::EventSystems
 // Dependencies UnityEngine.EventSystems.BaseInputModule
 namespace UnityEngine::EventSystems {
@@ -399,10 +405,12 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
+#ifdef CORDL_CHECKS
 static_assert(offsetof(::UnityEngine::EventSystems::PointerInputModule, ___m_PointerData) == 0x58, "Offset mismatch!");
 
 static_assert(offsetof(::UnityEngine::EventSystems::PointerInputModule, ___m_MouseState) == 0x60, "Offset mismatch!");
 
 static_assert(sizeof(::UnityEngine::EventSystems::PointerInputModule) == 0x68, "Size mismatch!");
 
+#endif // CORDL_CHECKS
 } // namespace UnityEngine::EventSystems
